@@ -83,6 +83,30 @@ and rounding to eight bits. These are invented pigments. A narrow
 stripe can disappear between samples. A difference in the three
 stored fractions can also disappear at display precision.
 
+## What we lost at the edge
+
+The table uses 660 pixels along the long edge and 2 × 2 samples to
+make edits quick. Its detail samples a new square one eighth of the
+shorter window dimension across. Keep the paper print separate.
+
+Hold the dial at 720 × 480 in reflection and compare three prints to
+a fourth with 4 × 4 samples per pixel. Count a pixel once if any of its
+three displayed values changes by at least 16 steps out of 255. Read
+pixel addresses from zero at the upper left.
+
+| Samples | Pixels changing by 16 or more | Largest change | First pixel at that change |
+| --- | ---: | ---: | --- |
+| 1 × 1 | 14,715 | 185 | (263, 70) |
+| 2 × 2 | 4,818 | 126 | (341, 30) |
+| 3 × 3 | 3,105 | 101 | (348, 81) |
+
+The denser print keeps more of the fine gold and ivory edges together.
+At the top of the dial a single pixel still changes by 101 levels.
+Treat the last grid as another approximation. Neither a true pixel
+integral nor a visibility threshold follows from this comparison.
+The [measurement script](measure.mjs) also traces the clear and enamel
+slots and the orange disc through to their landing points.
+
 ## Check the argument
 
 From the repository root, with `A_PULSO` pointing to an existing
@@ -92,6 +116,7 @@ From the repository root, with `A_PULSO` pointing to an existing
 proof="$PWD/preproduction/matte/work/Coat.lean"
 (cd "$A_PULSO" && lake env lean "$proof")
 deno test preproduction/matte/work
+deno run preproduction/matte/measure.mjs
 ```
 
 [Language](language.md)

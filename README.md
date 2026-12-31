@@ -15,6 +15,8 @@ the sun and the sky are fixed. [Only water moves in the picture](workshop/commis
 can see past a painted branch.
 The [machine shop](preproduction/machine-shop/) measures the water gap
 between two pieces of bare glass.
+The [matte department](preproduction/matte/) paints an orange disc
+and follows its olive shadow down to the sand.
 [Ocean science](preproduction/ocean-science/) compares three temperatures
 and measures how much of an apricot mark gets back to the camera.
 The [first water experiment](workshop/choices.md) is still a proposal.

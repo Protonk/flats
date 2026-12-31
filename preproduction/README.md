@@ -37,6 +37,16 @@ all three scenes.
 glass. A change of 0.05° costs us the clearance we wanted. The
 [inspection bench](machine-shop/inspection/bench.html) lets us try again.
 
+## Matte department
+
+| Solar dial | Its shadow on painted sand |
+| --- | --- |
+| [![Twelve black slots on a red and gold dial](matte/plates/iris-reflect.png)](matte/) | [![Twelve openings in a colored shadow reveal the painting underneath](matte/plates/iris-shadow.png)](matte/) |
+
+The [painters](matte/) repeat one opening around the dial. On the
+[proofing table](matte/plates/bench.html) try filling those openings
+with opal. The [paint language](matte/language.md) leaves the glass intact.
+
 ## Ocean science
 
 [![Three free waves, three seconds after a push. The coldest one retains the least height.](ocean-science/plates/ripples.svg)](ocean-science/)

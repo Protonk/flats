@@ -23,6 +23,11 @@ edges of the glass and the holes in the paint.
 For an overlap we like, draw a line from the eye and another from the sun.
 What did we successfully hide? Can light still get in?
 
+Follow a mark to its landing on the second sheet. The [matte
+department](matte/) prints the upper painting in reflected and transmitted
+light and the shadow it casts on the lower painting. Keep a copy of the
+lower painting under the same lamp with the upper one removed.
+
 Now take the paint away. Mark the two nearest points on the glass in
 section. How much room is left for water? The [shop's first pair](machine-shop/)
 shows how a bevel changes where to measure.

@@ -44,8 +44,8 @@ points on the glass.
 The [moving bench](../preproduction/ocean-science/crossing.md#take-it-apart)
 lets us linger over a wave. Its speed depends on the display.
 On this Mac [24 card exposures](book.md#receipt) at 720 × 480
-took **16–23 seconds** to make and encode in two trials. Two frames
-matched the old prints. We still need a timed screening copy and a
+took **16–26 seconds** to make and encode across three runs. Two frames
+matched the old prints each time. We still need a timed screening copy and a
 price for a second of reef.
 
 ## The first bookings

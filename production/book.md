@@ -43,8 +43,10 @@ rehearsal. No motion print, screening or director's approval yet.
   one passage in 15.72 seconds. The whole process including inspections
   took 17.97 seconds with 147,292,160 bytes peak resident memory.
   A second run during other checks spent 22.57 seconds on the stills.
-  Each produced 560,526 bytes of PNG data before disposal. Frames 6
-  and 18 matched the saved pair byte for byte, counting from zero.
+  The [independent checkout](https://github.com/Protonk/flats/tree/2e30f4c0fa1a9542a071bc123324580194b82925)
+  took 25.70 seconds. All three runs produced 560,526 bytes of PNG data
+  before disposal. Frames 6 and 18 matched the saved pair byte for byte,
+  counting from zero.
   This checks two frames. Saving, playing, restarting a take and
   running a reef remain unpriced.
 

@@ -17,6 +17,7 @@ unrelated things? For a moment the eye should put them together.
 
 ## The Cathedral
 
+A reef in Antarctic water. Leave the surface open to the sun.
 A narrow route between two walls. Arches in front of recesses, overhangs
 with a little space behind them. Deep ultramarine, vermilion, electric greens
 and nearly absolute black. Give the light several ways in. Let a single
@@ -46,6 +47,18 @@ in the daylight here. Recognize a neighborhood by the way its lights come on.
 Allow the paint absorption, transmission, reflection, scattering and prompt
 fluorescence. Consider a very small allowance of afterglow in neon blue,
 yellow, green, orange, red and purple. Give any stored light a history.
+
+## What fills the set
+
+Commission one homogeneous solution for each view. Nothing is suspended
+in it. Its composition and temperature are constant throughout the shot.
+Dissolved salts can change how the water moves and bends light. Dissolved
+organic matter can take color out of a long path through it.
+
+Give Garden warm lagoon water, The Cathedral ice-cold Antarctic water
+and A Precipice the temperature of Monterey Bay. [Ocean science](../preproduction/ocean-science/)
+keeps the measurements, chooses a working temperature and salinity for
+each and supplies the same water to the flow calculation and the camera.
 
 ## What moves
 

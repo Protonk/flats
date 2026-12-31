@@ -26,7 +26,13 @@ Use the same starting state, tick, grid, exposure and sampling positions in each
 | Fill the clear interval with opaque paint | Its contribution disappears behind the paint. Hydraulic readings stay the same. |
 | Keep the paint, let water pass through the support in a diagnostic copy | The optical reading at identical water state should agree. Let the two waters evolve. A difference now can come through flow. |
 | Remove the driver from rest, then reverse the stroke in a separate run | Rest stays at rest. Follow the changed wave through both later readings. Reversing a drive needn't reverse a dissipative history. |
-| Reuse identical light at the paint while changing only the return medium | In uniform water the same point stays under the same pixel. With an index gradient, compare the inferred shift against independently traced paths. |
+| Reuse identical light at the paint and change only the return absorption | At fixed index and geometry the same point stays under the same pixel. Measure the loss along that path. |
+| Change the uniform refractive index at the window | Retrace the rays. Even two perfectly uniform fills can give different framing through a flat port. |
+
+For a [change of water](../preproduction/ocean-science/), first play the
+same surface history through each optical calculation. Then drive each
+fill from rest with the same prescribed paddle motion and measure its work
+again. The second comparison lets changes in the flow reach the image.
 
 Once storage is allowed, distinguish freezing the **whole instant** from holding the water still while charged paint fades. Repeat from two histories ending at identical illumination. Empty the stores in both copies. The difference attributed to afterglow should vanish.
 

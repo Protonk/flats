@@ -18,6 +18,7 @@ on the sand?
 | --- | --- |
 | One arrangement, two descriptions | The solid outline stops water. The painted pattern admits light. Check that the sheets fit in three dimensions even where the eye sees a single continuous surface. An invisible support is a useful early approximation. |
 | Fixed eye, changing light paths | [Save the surfaces behind each pixel in order](../sources/graphics.md). Recompute where the waves send sunlight and which holes it gets through. Bending the return path can invalidate that list. |
+| One fill per view | Keep the [water record](../preproduction/ocean-science/) with the shot. Give both journeys of the light and the entire body of water the same composition. Compare substitutions on separate copies. |
 | Water resolved through depth | Start with [a vertical section](../sources/water.md) for a controlled comparison. A browser model using a few layers might be affordable. An inclined sheet can split a single column into disconnected parts. Reserve a fully three-dimensional comparison for possible leaks and flow around the sides. |
 | Light and stored energy | Carry wavelength and power on both journeys. Begin with direct light at fixed exposure. Test a colored bounce before spending [the afterglow allowance](../sources/light.md). Each addition needs a way to turn it off in a comparison. |
 | One clock | Give each view the same work allowance per simulated second. Let [the browser](../sources/browser.md) present completed instants. Keep the water independent of window size. Real-time cost is unknown. |

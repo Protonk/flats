@@ -13,3 +13,7 @@ far we could fall?
 
 There is a possible [piece of architecture to discover in the dark](../storyboards.md#the-arch).
 The two ends of the arch might be a long way apart on the set.
+
+Imagine an [Antarctic reef](../ocean-science/#the-first-fills) in water
+at 0 °C. Keep the surface open. Can a great distance of clear water above
+the gallery help us feel the cold while we keep both patches of vermilion?

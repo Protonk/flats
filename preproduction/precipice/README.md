@@ -14,3 +14,7 @@ put a wall across the opening?
 Leave the [return journey](../../sources/water.md) open to experiment.
 The far edge can hold perfectly still while we decide whether we want
 to see it at all.
+
+Take [one temperature from Monterey Bay](../ocean-science/#the-first-fills).
+How much light reaches us from that pale shoulder, and how much reaches us
+from the water in front of it?

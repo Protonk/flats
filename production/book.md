@@ -27,8 +27,9 @@ the viewfinder, low Garden view, camera trials, tank and screenings.
 
 > I'm prepared to tolerate a lot and a variable lot.
 
-Keep both Precipices. These are framing references. Lens, distances,
-colour and finished edges remain open. Dim, diffusely lit sets and
+The director chose [three basic plates](#the-basic-plates--31-december-2026).
+Keep the other Precipice at the matte table for comparison. Lens,
+distances, colour and finished edges remain open. Dim, diffusely lit sets and
 a camera with limited reach are acceptable. The [brief](brief.md)
 describes what we hope a visitor might discover in each view.
 
@@ -45,6 +46,14 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## The basic plates · 31 December 2026
+
+The director chose [Garden, The Cathedral and A Precipice](../README.md#the-basic-plates)
+for the front page. Their working prints are Garden B, The Cathedral A
+and A Precipice A. The letters stay with the [working drawings and
+paintings](../preproduction/matte/easel/). The wall beyond the steps
+in A Precipice B stays there too. No paint changed.
 
 ## One field · 31 December 2026
 

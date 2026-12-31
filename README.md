@@ -8,18 +8,15 @@ A little ways under water, between two painterly branches, you can just see verm
 proposed views from inside that arrangement. The camera, the paintings,
 the sun and the sky are fixed. [Only water moves in the picture](production/brief.md#what-moves).
 
-## The paintings
+## The basic plates
 
-| Garden B | The Cathedral A |
-| --- | --- |
-| [![The last bend](preproduction/matte/easel/plates/garden-B.png)](preproduction/garden/) | [![The broken vault](preproduction/matte/easel/plates/cathedral-A.png)](preproduction/cathedral/) |
-| **A Precipice A** | **A Precipice B** |
-| [![Water to the right edge](preproduction/matte/easel/plates/precipice-A.png)](preproduction/precipice/) | [![A wall beyond the steps](preproduction/matte/easel/plates/precipice-B.png)](preproduction/precipice/) |
+| Garden | The Cathedral | A Precipice |
+| --- | --- | --- |
+| [![The last bend](preproduction/matte/easel/plates/garden-B.png)](preproduction/garden/) | [![The broken vault](preproduction/matte/easel/plates/cathedral-A.png)](preproduction/cathedral/) | [![Steps into open water](preproduction/matte/easel/plates/precipice-A.png)](preproduction/precipice/) |
 
+Follow the sand around the bend in Garden, the light above the ledge
+in The Cathedral and the steps into open water in A Precipice.
 [Compare the drawings with the dry paintings](preproduction/matte/easel/).
-One pale stroke separates the two views of A Precipice. In The Cathedral
-look at the light above the ledge, then try the quieter rim. In Garden
-follow the sand as far as you can.
 
 ## Review a painting
 

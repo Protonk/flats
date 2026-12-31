@@ -71,7 +71,7 @@ const plate = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" ro
   <title>Garden · Two views of the sand at a single setting</title>
   <rect width="1120" height="620" fill="${page}"/>
   ${label(36, 46, "Where the two rays go", 30, ink, "Georgia, serif")}
-  ${label(744, 44, "GARDEN   /   WORKSHOP 01    ·    mm", 16, green)}
+  ${label(744, 44, "GARDEN   /   OVERHEAD    ·    mm", 16, green)}
   ${line([36, 66], [1084, 66], rule)}
   ${line([568, 85], [568, 564], rule)}
   ${plan(hang(cuts.shelf)).trim()}

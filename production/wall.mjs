@@ -46,8 +46,8 @@ h2{font-size:clamp(22px,2vw,32px);margin-bottom:.5rem}
 img{display:block;width:100%;height:auto}
 figure{position:relative;margin:0 0 .65rem}
 figcaption{position:absolute;top:10px;left:10px;color:#062c36;background:#fffbe8;padding:.05rem .5rem}
-.workshop{background:#09282d;color:#fff4df;padding:1.6rem max(4%,(100% - 1160px)/2) 2.3rem}
-.workshop>.row{margin:0 0 1.3rem}
+.overhead{background:#09282d;color:#fff4df;padding:1.6rem max(4%,(100% - 1160px)/2) 2.3rem}
+.overhead>.row{margin:0 0 1.3rem}
 fieldset{border:none;padding:0;margin:0;min-width:0;display:flex;gap:.4rem;flex-wrap:wrap}
 input{position:absolute;opacity:0;width:1px;height:1px}
 label,summary{cursor:pointer}
@@ -73,16 +73,16 @@ details img{max-width:1000px;margin:1.2rem auto}
 ${pair("garden", "Garden")}${pair("cathedral", "The Cathedral")}${pair("precipice", "A Precipice")}
 </div>
 </main>
-<div class="workshop">
+<div class="overhead">
 <div class="row"><h1>The bend in the sand</h1><small>Garden · Overhead view</small></div>
 <fieldset aria-label="Compare stills">
 ${proofs.map(([key, title, alt], i) =>
-  `<input type="radio" name="proof" id="${key}"${i === 0 ? " checked" : ""}><label for="${key}">${title}</label><div class="take">${image("garden/workshop/plates/" + key + ".png", alt)}</div>`
+  `<input type="radio" name="proof" id="${key}"${i === 0 ? " checked" : ""}><label for="${key}">${title}</label><div class="take">${image("garden/overhead/plates/" + key + ".png", alt)}</div>`
 ).join("\n")}
 </fieldset>
 <details><summary>Open the inspection drawings</summary>
 <p>Follow the little apricot eye and the chalk stroke beside it. The same hinge holds all four cuts 0.55 mm above the sand. The fork belongs to the underside and travels with its centre.</p>
-${image("garden/workshop/plates/lines.svg", "Plan and sight lines of the first and third shelves")}
+${image("garden/overhead/plates/lines.svg", "Plan and sight lines of the first and third shelves")}
 <p>Compare Longer with Ink’s return. Increasing the length from 124 to 125 mm at the same bevel reveals the eye beside the chalk. The eye is now in shadow.</p>
 <p>At the shop a painted line has to cross a join. How much of it survives if we ease the edges first?</p>
 ${image("machine-shop/inspection/bridge.svg", "Finish the outer rim after fusion to keep the whole stroke")}

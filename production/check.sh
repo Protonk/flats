@@ -11,6 +11,6 @@ for department in machine-shop matte ocean-science civil-engineering lighting se
 do
   sh "preproduction/$department/print.sh" --check
 done
-sh preproduction/garden/workshop/check.sh
+sh preproduction/garden/overhead/check.sh
 sh preproduction/matte/easel/print.sh --check
 deno run -R=preproduction,production/wall.html production/wall.mjs --check

@@ -39,7 +39,7 @@ highlights enter this test.
 Use this bench for camera comparisons across [all three views](../).
 Keep a photograph made to choose the height of Garden's table with Garden.
 
-The [Garden workshop](../garden/workshop/) borrows this port for a
+The [overhead Garden study](../garden/overhead/) borrows this port for a
 close overhead view of a different fork. The sharp point gets past
 the paint again, this time in the shadow of its own obstruction.
 

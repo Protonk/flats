@@ -9,7 +9,7 @@ difference of the [drawings](../seats.md).
 The easel spacing supplies no focus distance or lens choice.
 
 The [current work](../../production/book.md#current-work) keeps camera
-trials on hold. The [overhead Garden proof](../garden/workshop/) uses
+trials on hold. The [overhead Garden proof](../garden/overhead/) uses
 the same wet window. Changing the glass changes which mark we see
 through the pupil. For a future low view, try two distances to the
 obstruction before changing the lens. Record any loss of reach.

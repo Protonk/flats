@@ -36,7 +36,7 @@ how to trace a reading to its print. The three tools are proposals.
 
 **Missing print test.** The [review page](wall.html) contains a copy
 of the 124 mm print with the narrow bevel. With every copy and its
-[record](../preproduction/garden/workshop/plates/readings.json) withheld,
+[record](../preproduction/garden/overhead/plates/readings.json) withheld,
 the one-millimetre comparison was unavailable. The 120 and 125 mm
 prints still showed the eye in light and shadow.
 
@@ -107,7 +107,7 @@ are measurements. A fine green wire disappears in the fast preview.
 The dry proofs use independent flat illumination on each face.
 Wet optics, shadows and visitor readings are open.
 
-## Still workshop 01 · 31 December 2026
+## Drawing comparisons and overhead Garden study · 31 December 2026
 
 **Storyboards.** Paint Sol drew the two editable sheets for each pair.
 Paint Luna read the first prints. The first captions misread the parallax.
@@ -131,20 +131,20 @@ The packed, fixed screw clears by 2.85 and 3.80 mm in the two middle
 sections. Neither reading certifies the sweep or the full width.
 
 **Garden.** Codex painted and printed an overhead study of the bend in
-Garden 01. Use [the lock and meter record](../preproduction/garden/workshop/plates/readings.json)
+Garden 01. Use [the lock and meter record](../preproduction/garden/overhead/plates/readings.json)
 for dimensions, sources and sample counts. Each row changes one thing
 from its parent. The paintings, pupil, light, exposure and hinge stay put.
 
 | Cut | Parent | Print | Result |
 | --- | --- | --- | --- |
-| [120 mm](../preproduction/sets/trials/shelf.set) | Original shelf | [First](../preproduction/garden/workshop/plates/shelf.png) | Apricot eye clear, centre chalk hidden |
-| [124 mm](../preproduction/garden/workshop/work/long.set) | First, length only | [Longer](../preproduction/garden/workshop/plates/long.png) | Chalk appears, eye hidden |
-| [0.25 mm bevel](../preproduction/sets/trials/returned.set) | Longer, bevel only | [Wider bevel](../preproduction/garden/workshop/plates/returned.png) | Gives back 0.10 mm of travel, still no eye |
-| [125 mm](../preproduction/garden/workshop/work/ink.set) | Longer, length only | [Ink Luna's return](../preproduction/garden/workshop/plates/ink.png) | Both points in view, direct light lost on the eye |
+| [120 mm](../preproduction/sets/trials/shelf.set) | Original shelf | [First](../preproduction/garden/overhead/plates/shelf.png) | Apricot eye clear, centre chalk hidden |
+| [124 mm](../preproduction/garden/overhead/work/long.set) | First, length only | [Longer](../preproduction/garden/overhead/plates/long.png) | Chalk appears, eye hidden |
+| [0.25 mm bevel](../preproduction/sets/trials/returned.set) | Longer, bevel only | [Wider bevel](../preproduction/garden/overhead/plates/returned.png) | Gives back 0.10 mm of travel, still no eye |
+| [125 mm](../preproduction/garden/overhead/work/ink.set) | Longer, length only | [Ink Luna's return](../preproduction/garden/overhead/plates/ink.png) | Both points in view, direct light lost on the eye |
 
 **Handoff.** The first wording mixed up recovery and revision. Ink Luna
 changed the length first and got a different print. We retained it, then
-separated the [two instructions](../preproduction/garden/workshop/#another-maker).
+separated the [two instructions](../preproduction/garden/overhead/#another-maker).
 Ink Luna recovered the unchanged 124 mm PNG byte for byte in 11.8 seconds.
 The order records matched too. The new 125 mm trial took about 11.3 seconds.
 Sets independently reproduced its picture and record. Both used the same

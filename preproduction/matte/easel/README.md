@@ -105,7 +105,7 @@ far the camera can reach in water.
 and two paint sources. The [hand calculation](tracing.md) explains
 the two scales, the lamp and what the Lean proofs cover. This is a
 dry comparison under flat white light. It has no cast shadows or wet
-optics. Keep the [overhead proof](../../garden/workshop/) separate.
+optics. Keep the [overhead proof](../../garden/overhead/) separate.
 
 ## Read a stroke
 

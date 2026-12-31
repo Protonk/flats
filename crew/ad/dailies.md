@@ -85,18 +85,18 @@ tests below. Its captions make this an **informed** viewing.
 
 ## Acceptance at review
 
-Use the [overhead Garden study](../../preproduction/garden/workshop/)
-and its [record](../../preproduction/garden/workshop/plates/readings.json).
+Use the [overhead Garden study](../../preproduction/garden/overhead/)
+and its [record](../../preproduction/garden/overhead/plates/readings.json).
 This table belongs to the editor’s key. Count clear pupil samples out
-of 4,096 at gate points (−2.62, 0) and (0, 0) in mm. The [print](../../preproduction/garden/workshop/print.mjs)
+of 4,096 at gate points (−2.62, 0) and (0, 0) in mm. The [print](../../preproduction/garden/overhead/print.mjs)
 uses 32 rays per pixel. The point probes are separate measurements.
 
 | Print | Length × width, bevel in mm | Eye | Chalk | Angled light at the eye point |
 | --- | --- | ---: | ---: | --- |
-| [First shelf](../../preproduction/garden/workshop/plates/shelf.png) | 120 × 24, 0.15 | 4,096 | 0 | Reaches it |
-| [Longer](../../preproduction/garden/workshop/plates/long.png) | 124 × 24, 0.15 | 0 | 4,096 | Reaches it |
-| [Wider bevel](../../preproduction/garden/workshop/plates/returned.png) | 124 × 24, 0.25 | 0 | 4,096 | Reaches it |
-| [Ink’s return](../../preproduction/garden/workshop/plates/ink.png) | 125 × 24, 0.15 | 4,096 | 4,096 | Blocked |
+| [First shelf](../../preproduction/garden/overhead/plates/shelf.png) | 120 × 24, 0.15 | 4,096 | 0 | Reaches it |
+| [Longer](../../preproduction/garden/overhead/plates/long.png) | 124 × 24, 0.15 | 0 | 4,096 | Reaches it |
+| [Wider bevel](../../preproduction/garden/overhead/plates/returned.png) | 124 × 24, 0.25 | 0 | 4,096 | Reaches it |
+| [Ink’s return](../../preproduction/garden/overhead/plates/ink.png) | 125 × 24, 0.15 | 4,096 | 4,096 | Blocked |
 
 - **One more millimetre.** Put Longer beside Ink’s return. The
   narrow bevel holds. With the hinge fixed, the upper painting shifts
@@ -107,7 +107,7 @@ uses 32 rays per pixel. The point probes are separate measurements.
   for First shelf. Both show the white point. On its chief ray the
   linear red reading falls from 0.47 to 0.3572. The broad fill remains.
   The length difference here is five millimetres. Neither the
-  [two point readings](../../preproduction/garden/workshop/#put-the-eye-to-the-glass)
+  [two point readings](../../preproduction/garden/overhead/#put-the-eye-to-the-glass)
   nor the chief ray tell us what drew a viewer’s attention.
 - **Withhold Longer in stages.** Remove the loose PNG. If admitted
   and verified, the review page carries an identical copy. Withhold every
@@ -117,8 +117,8 @@ uses 32 rays per pixel. The point probes are separate measurements.
   comparison survives all three trials. Invert the test and give me
   the pictures alone. Let me describe the change and withhold the cause.
 - **A mistaken owner.** Keep a reader’s impression that the eye rides
-  on the fork. Then show [the sand](../../preproduction/garden/workshop/plates/bare.png)
-  and [the upper paint](../../preproduction/garden/workshop/plates/lip.png).
+  on the fork. Then show [the sand](../../preproduction/garden/overhead/plates/bare.png)
+  and [the upper paint](../../preproduction/garden/overhead/plates/lip.png).
   The eye and chalk both belong to the lower painting. A reader who
   already saw the [review captions](../../production/wall.mjs) can
   challenge that account, with prior knowledge recorded.
@@ -129,7 +129,7 @@ uses 32 rays per pixel. The point probes are separate measurements.
   choice. The wet print called Longer is ineligible as their parent.
 - **A second editor.** Swap crews and reverse the offered file order.
   Recover both Garden selections by identity. Substitute the
-  [sparse shelf](../../preproduction/garden/workshop/plates/sparse.png)
+  [sparse shelf](../../preproduction/garden/overhead/plates/sparse.png)
   under the fine print’s name. Catch the sampling change. Keep the
   [refused order](../../preproduction/sets/plates/rejected/inspection.json)
   in the account without putting a picture in its place.

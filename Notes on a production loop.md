@@ -41,7 +41,7 @@ return](preproduction/machine-shop/language.md) and hang it again.
 
 Trace the view, the light and the gap for water separately. A clear
 stroke still has glass behind it. Two settings of the same cut can
-cast different shadows. The [overhead study](preproduction/garden/workshop/)
+cast different shadows. The [overhead study](preproduction/garden/overhead/)
 shows how another millimetre can recover a mark and lose the light on
 it. Keep that problem for a physical set. The dry drawing gives us
 no distance through water.

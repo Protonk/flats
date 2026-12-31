@@ -6,7 +6,7 @@ on either image, find a stroke or try another size of glass.
 The [dry studies](easel/) pair each drawing with its paintings.
 For the editable order and full-size prints, use the
 [matte table instructions](easel/#give-the-saved-order-to-another-maker).
-[The overhead Garden study](../garden/workshop/) puts other paint
+[The overhead Garden study](../garden/overhead/) puts other paint
 on a tilted shelf and uses a wet window.
 
 ## Single faces and coloured shadows

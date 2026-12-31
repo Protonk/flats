@@ -1,7 +1,7 @@
 # Plan for Lighting
 
 For the [dry paintings](../matte/easel/), each coat has flat unit
-light. Use the [overhead study](../garden/workshop/) for the separate
+light. Use the [overhead study](../garden/overhead/) for the separate
 test with diffuse illumination and one angled ray. The comparisons
 below are optional. Tests that need a physical set, simulated water
 or a motion sequence belong to [deferred work](../../production/PLAN.md#deferred-work).

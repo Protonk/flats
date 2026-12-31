@@ -44,7 +44,7 @@ image. Undo history ends when you close the file.
   asks how light might reveal the shape of a room.
 - [A drawing to the painter and back](Notes%20on%20a%20production%20loop.md)
   follows a change to Garden. The [earlier comparisons](production/wall.html)
-  show six drawings and a separate [overhead study](preproduction/garden/workshop/)
+  show six drawings and a separate [overhead study](preproduction/garden/overhead/)
   of how glass placement affects sight and shadow.
 - [Photograph a wave](preproduction/ocean-science/crossing.md) follows
   sunlight through two painted sheets. The ripple is prescribed.

@@ -73,7 +73,7 @@ checks distinct.
 ## Deferred work
 
 The low Garden view, lens comparisons, tank and screenings are on hold.
-The [overhead study](../preproduction/garden/workshop/) and the
+The [overhead study](../preproduction/garden/overhead/) and the
 [earlier motion test](book.md#rings-01--31-december-2026) are references.
 Neither establishes how water will move in a reef.
 

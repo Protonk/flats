@@ -11,7 +11,7 @@ inspection but the far window runs off the glass at the corners.
 
 ## Existing checks
 
-The [Garden proof](../garden/workshop/) uses a bed and an elliptical
+The [Garden proof](../garden/overhead/) uses a bed and an elliptical
 lip. The 16 mm lip passes the bend test. Its 18 mm painting is too wide.
 The [inspection bench](inspection/bench.html) checks the gap for one
 centered placement. Move the lip until it just fails, restore the gap

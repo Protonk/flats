@@ -143,9 +143,9 @@ measurements of the existing prints. Reader responses remain open.
   Garden’s first near cup moves from (250, 400) to (210, 400).
   Its centred 20 × 20 detail matches after that shift. The 24 × 24
   detail centred on the far clock stays put against the terrace.
-  The [wet Garden eye](../../preproduction/garden/workshop/plates/shelf.png)
-  occupies almost the same place on the screen, painted on [sand](../../preproduction/garden/workshop/work/sand.matte#L72).
-  The [upper paint alone](../../preproduction/garden/workshop/plates/lip.png)
+  The [wet Garden eye](../../preproduction/garden/overhead/plates/shelf.png)
+  occupies almost the same place on the screen, painted on [sand](../../preproduction/garden/overhead/work/sand.matte#L72).
+  The [upper paint alone](../../preproduction/garden/overhead/plates/lip.png)
   omits that eye and still has four loops at lower left. A proposed
   absence of every ring fails on the picture itself.
 - **Leave a usable note.** Try this as a crew proposal. Keep the clock

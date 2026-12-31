@@ -7,7 +7,7 @@ for water? Take the paint off both pieces and look along the glass.
 On GitHub, download that one file and open it locally in a browser.
 It works offline. Try 0.45° and 0.50° at the same height. Watch the
 lower end of the bevel in the third window. Try the suggested lift,
-then reset. Nothing here moves the scenery during a shot.
+then reset. The blanks stay fixed throughout each exposure.
 
 ![An elevation and four enlarged sections of a tilted ellipse over a bed. Two pass, one is short of clearance and the last overlaps.](inspection/clearance.svg)
 
@@ -89,4 +89,4 @@ sh preproduction/machine-shop/print.sh --check
 deno test preproduction/machine-shop/work
 ```
 
-[Machine shop handoff](HANDOFF.md) · [Three seats](../)
+[Machine shop handoff](HANDOFF.md) · [Three views](../)

@@ -4,7 +4,8 @@ Can a point hanging from the ceiling of the Cathedral move down while
 the distant edge stays up? Could a similar rig carry a wall out towards
 open water in A Precipice? Try the same bench motion with different
 stock. These exercises exaggerate the turn to make its order visible.
-Neither seat has a director's note.
+The glass dimensions are trials. See the [drawings](../../seats.md)
+for the viewpoints used in the two scenes.
 
 ## Work it by hand
 
@@ -26,8 +27,8 @@ The handle starts at zero. One positive turn advances the screw 6 mm
 from the projected centre towards the fixed knee. Ask the dropping end to pass
 a fifth turn and stop short of a third to keep the top facing partly
 up at the first bound and avoid the steeper return at the second.
-These are rehearsal limits. A half turn exceeds the range and
-one third lands on the stop. Between zero and one third try one fourth.
+These are trial limits. A half turn exceeds the range and
+one third lands on the stop. Try one quarter between one fifth and one third.
 Every positive fraction with denominator at most three reaches the
 upper stop or exceeds it. Two handle turns would invert the face.
 

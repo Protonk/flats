@@ -1,9 +1,11 @@
 # The matte department
 
 **[Open the matte table](easel/plates/table.html)** from the checkout
-or download the file. Use it to put a [broad request](../storyboards.md#brush-notes)
-beside either painting, find a stroke, or try a different cut.
-[The eight dry studies](easel/) keep the drawings beside the replies.
+or download the HTML file and open it locally. Draw a [brush note](../storyboards.md#brush-notes)
+on either image, find a stroke or try another size of glass.
+The [dry studies](easel/) pair each drawing with its paintings.
+For the editable order and full-size prints, use the
+[matte table instructions](easel/#give-the-saved-order-to-another-maker).
 [The overhead Garden study](../garden/workshop/) puts other paint
 on a tilted shelf and uses a wet window.
 
@@ -27,7 +29,7 @@ pigments to try out the tools. Both trials leave out water, the lens and changes
 
 ## Try the proofing table
 
-**[Open the table](plates/bench.html)** in a browser. On GitHub download
+**[Open the proofing table](plates/bench.html)** in a browser. On GitHub download
 that single file first. It works offline. Select a point in any view or
 enter its coordinates. The detail is sampled again at the larger scale.
 The numbers and the paint order always refer to the upper sheet. On
@@ -85,9 +87,9 @@ deno run preproduction/matte/measure.mjs
 sh preproduction/matte/print.sh --check
 ```
 
-The last command compares the offline table and all nine PNGs byte for
+The last command checks the proofing table and its nine PNGs byte for
 byte. Omit `--check` to reprint them from the [trials](trials/),
 [page](work/bench.html) and [controls](work/bench.mjs). Keep the original
 source and print beside any deliberate change to a study.
 
-[Plan for the department](PLAN.md) · [Three seats](../)
+[Plan for the department](PLAN.md) · [Three views](../)

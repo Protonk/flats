@@ -1,26 +1,12 @@
 # Plan for the matte department
 
-**Work on the [matte table](easel/plates/table.html).** We have
-[three pairs of paintings](easel/) for the four framing references.
-The [window checks](language.md#registering-a-real-face) cover the
-returned stock. Keep the independent sources, the rounded corner
-refusal, the asymmetric back-face test and the stroke across the joint.
+For [current work](../../production/book.md#current-work), use the
+[matte table](easel/) and [review procedure](../../production/PLAN.md#review).
+If a note suggests adding paint to the far sheet, compare it with
+lifting colour from the near one. Keep the [placement](../sets/easel/)
+fixed during a paint comparison.
 
-## Another visit to a painting
-
-Trade one broad [brush note](../storyboards.md#brush-notes) with
-Storyboards. Try an answer on the other sheet. Can clearing the near
-coat give us what a new far stroke would cost? Keep the first print,
-the brushwork and the loss together. Let a second maker read the pair
-and write back. The [current call](../../production/book.md#current-call)
-keeps the director's framing preferences separate from crew trials.
-
-A narrow wire on the Cathedral print disappears under one-point
-sampling. Keep it as a control. Compare the fast and fine readings
-before changing a stroke. The older dial and currents remain available
-for a measurement independent of these drawings.
-
-## Printing trials
+## Optional experiments
 
 1. **Find the smallest opening we can trust in a print.** Isolate a
    single slot from the dial over the seam on the sand. Try clear,
@@ -39,18 +25,16 @@ for a measurement independent of these drawings.
    declines, then measure how much bleed survives. Try a mark
    crossing a panel off centre. Repainting the clear margin must
    leave the solid and the water gap unchanged.
-
-3. **When the light is called, try a shadow.** Start from a
-   [physical section](../storyboards.md#blocking). Ask the foreground
-   to hide something the sun can still reach. Try the chalk and apricot
-   pair from [ocean science](../ocean-science/PLAN.md#work-on-the-fills) at two
-   distances. Match bands by wavelength and convert millimetres to
+3. **Compare a shadow at two distances.** This [deferred study](../../production/PLAN.md#deferred-work)
+   needs a [physical section](../storyboards.md#blocking). Let the
+   foreground hide a point the sun can still reach. Use the
+   [chalk and apricot pair](../ocean-science/PLAN.md#work-on-the-fills). Match bands by wavelength and convert millimetres to
    metres at the boundary. Follow both paths through water with
    [photography](../photography/bench.md). Keep the seat, aperture,
    exposure and geometry fixed. Compare the dry proof, direct light
    under a flat surface and a saved [crossing](../../experiments/attribution.md).
    Closing the slit should change the light without changing the water.
-4. **Let the painter bring back a failed drawing.** Save the smallest
+4. **Test a limit of the paint language.** Save the smallest
    passage that needs a curved lasso, a different join or a fill shared
    between marks. Try it with the current vocabulary first. Compare
    the editing effort, reflection, shadow and close detail. Keep old

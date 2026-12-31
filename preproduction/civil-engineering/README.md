@@ -49,8 +49,8 @@ material. No undercuts, hollow hills, little stones or surface decoration.
 Keep water between the floor and the flats. A narrow gap under a sheet
 still counts, however thoroughly the painter has hidden it.
 
-Give the basin no scenic privileges. Check the view through the port,
-the illumination of the set and every return path the shot admits.
+Check the view through the port, the illumination of the set and every
+return path to the camera.
 If the ground supplies a silhouette, shadow or bounce, change the
 basin or the blocking. Keep real obstructions in the calculation.
 The [commission](../../workshop/commission.md#the-basin) applies to
@@ -61,7 +61,7 @@ the sides of the tank and its machinery too.
 ![Three proposals seen from above. Garden has a broad bank, The Cathedral has a narrowing channel, A Precipice has a shelf with a short steep descent.](work/basins.svg)
 
 **Plate 2 · Unscaled plans.** The dashed outlines reserve space for
-camera, light and scenery. They are the starting brief for each survey.
+camera, light and scenery. Survey the layout before assigning dimensions.
 In Garden try bringing the water over the shoulder of a broad bank.
 In The Cathedral see what arrives between two converging banks. In
 A Precipice let a shelf drop steeply to a finite floor. The apparent
@@ -105,4 +105,4 @@ and depth in millimetres. A single trial exits with 0 for clear, 1 for
 review or blocked, 2 for invalid input. Omit `--check` to reprint the
 section and offline bench. Keep the original alongside any new study.
 
-[Measurements and Lean checks](measurement.md) · [Department plan](PLAN.md) · [Three seats](../)
+[Measurements and Lean checks](measurement.md) · [Department plan](PLAN.md) · [Three views](../)

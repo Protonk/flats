@@ -48,7 +48,7 @@ The order texts travel with the module for offline use.
   the same local mark on both cuts.
 * `stop` and the three centre readings on each sheet describe the
   clamped return. `gapMm` is the vertical separation of the bounding
-  planes. A zero or negative result holds the job.
+  planes. A zero or negative gap stops registration.
 
 No adjuster is fitted to these seats. A different bearing needs its
 own reason and order. The registrations end before the drawing is

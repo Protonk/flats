@@ -119,7 +119,7 @@ proof="$PWD/preproduction/photography/work/Window.lean"
 
 ## A ray for Sets
 
-The [port](work/port.mjs) hands the next department the point on the
+The [port](work/port.mjs) gives Sets the point on the
 outer window and two slopes in water, per millimetre of depth. That
 lets a sloping face supply its own crossing. [Extend those rays](work/port_test.mjs)
 to the two original distances to check the convention against this camera.

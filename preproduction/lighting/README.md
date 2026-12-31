@@ -9,9 +9,9 @@ Look at the tips of the two long painted marks. Then try a different
 opening. The sun is directly overhead for every picture on this page.
 
 Lighting can propose a direction in air, a sky, a piece of black paint
-or a surface to return some light. Each proposal gets a trial through
-the water and back to the eye. Keep the camera, exposure, sky, sun and
-paint still throughout a take. If a light misses its mark, keep the print.
+or a surface to return some light. Follow the light through the water
+and back to the eye. Hold the camera, exposure, sky, sun and paint
+fixed while the wave passes. Keep the print if the light misses its mark.
 
 ## 1 · Shadow
 

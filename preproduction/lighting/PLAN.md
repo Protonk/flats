@@ -1,30 +1,23 @@
 # Plan for Lighting
 
-The [matte table](../matte/easel/) gives each coat flat unit light.
-Reading through the near coat there says nothing about a shadow.
-[Garden's overhead study](../garden/workshop/) used a local diffuse
-allowance and one angled ray. Keep the dim print. When a physical
-section is called, trace light from a steady sky to the sand and
-compare the same setup with the opening painted shut.
+For the [dry paintings](../matte/easel/), each coat has flat unit
+light. Use the [overhead study](../garden/workshop/) for the separate
+test with diffuse illumination and one angled ray. The comparisons
+below are optional. Tests that need a physical set, simulated water
+or a motion sequence belong to [deferred work](../../production/PLAN.md#deferred-work).
 
 ## Reflector trial
 
-**Try to lose the change on purpose.** Take [the reflector](README.md#4--reflector)
-and let a little sky into the shadow. Look at the same three patches
-of sand with and without the rose's help. How much of the sky would
-we have to cover before we missed the rose? Draw the cover in plan
-and section. Keep a print if the answer is that the cover gets in the
-way of the shot.
+In the [reflector study](README.md#4--reflector) a patch of sand
+changes by four red counts in the dark. Does the difference survive
+when some sky reaches the shadow? Try different amounts of sky cover
+with and without the reflected light. Compare the same three patches
+of sand. Draw the cover in plan and section and record any other
+light path it blocks. Leave visibility to the reader.
 
-The starting point is [four tests](README.md) in Garden water. We
-can exchange the light between two rings. We can read a card under
-a painted-shut opening. The daylight pink is easy to miss. In the dark
-we can measure a change of four red counts at one mark. No one has
-demonstrated that a viewer will notice it.
+## Further comparisons
 
-## First comparisons
-
-1. **Put the two calculations in the same room.** Begin with level
+1. **Combine direct and reflected light.** Begin with level
    water. Give the finite sky a view of both paintings, including
    the shadow the rose casts on the bed. Spend one input across disc
    and sky. Compare direct sun, visible sky, reflected sun and
@@ -33,12 +26,12 @@ demonstrated that a viewer will notice it.
    Repeat with the same total illumination and a larger diffuse share.
    Test a directional sky against the uniform one before choosing
    weather. The 75/25 division was a trial.
-2. **Lower the sun in air between takes.** Try one oblique angle in
+2. **Test a lower sun angle in air.** Try one oblique angle in
    the existing section. Predict both shadow edges by hand in still
    water. Enlarge the entry patch until its borders stop affecting the
    result. Account for projected input, grazing losses and light past
    the ends. Compare with a full disc in three dimensions. Follow the
-   [bounds on reachable directions](measurement.md#what-the-gaffer-can-ask-for)
+   [bounds on reachable directions](measurement.md#reachable-light-directions)
    at every surface. Keep a missed landing. A painted reflector needs
    its own place on the set, its own shadow and a source of light.
 3. **Move only the water.** Start with the prescribed ripples. Resolve
@@ -48,11 +41,11 @@ demonstrated that a viewer will notice it.
    timing and machinery with the laboratory and the water. Swap in
    flat readings, freeze one surface, and replay on another date.
    With the same inputs the readings must repeat. Try two-dimensional
-   wave fronts before judging the form of a moving highlight.
+   wave fronts before interpreting a moving highlight.
 
 ## One view worth lighting
 
-When a wet set is called, take the [blocking](../storyboards.md#blocking)
+For a wet set, take the [blocking](../storyboards.md#blocking)
 from the chosen seat and name one mark on each painting. Show the
 sun, sky, glass, water level, camera window and actual light paths
 in section. Check the [water gaps](../machine-shop/) and extend the

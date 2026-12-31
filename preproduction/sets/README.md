@@ -1,11 +1,11 @@
-# Sets · The blocking book
+# Positioning the glass
 
 Keep the small brass dot at the right of the picture where it is.
 Move the painting away from the camera. Can sunlight still pick out
 one dot and leave the other in the dark?
 
-**[Open the blocking book](plates/bench.html)** from the checkout or
-download that one file and open it offline. The book opens on a failure.
+**[Open the placement test](plates/bench.html)** from the checkout or
+download that one file and open it offline. The first setting fails.
 Watch the left end of the apricot in the first exposure. Press
 **Try the proposed gears**, then **Back to my order**.
 
@@ -19,8 +19,8 @@ Watch the left end of the apricot in the first exposure. Press
 
 We have [Lighting's two rings](../lighting/#1--shadow), its fixed
 sun and its prescribed wave. The two angles are readings of the
-water in the laboratory. Set the wheel **between takes**. Nothing
-in the order can operate during an exposure.
+water in the laboratory. Set the wheel **between exposures** and
+lock it before each exposure.
 
 The [order for the lower pair](trials/rings.set) reads
 
@@ -127,5 +127,6 @@ right grows even when the painter brings the point back.
 [Set 1 language and tools](language.md) · [Measurements](measurement.md) ·
 [Plan for Sets](PLAN.md) · [Notes on a production loop](../../Notes%20on%20a%20production%20loop.md)
 
-The Set 1 boards, carrier and easel are workshop constructions. Garden B
-gives us the broad view. Its full-scale setting is open.
+The Set 1 boards, carrier and easel use trial dimensions. See the
+[framing decisions](../../production/book.md#current-work) before
+choosing dimensions for a scene.

@@ -7,7 +7,7 @@ of the three bands one unit of irradiance on a horizontal plane in air.
 Report relative power and camera readings. There is no calibration in
 lux or to a particular film stock.
 
-## What the gaffer can ask for
+## Reachable light directions
 
 Set the direction **in air**. In [our water](../ocean-science/work/sun.mjs)
 at 550 nm the index is 1.33996. With a level surface, even the limiting

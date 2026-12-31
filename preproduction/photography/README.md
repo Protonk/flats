@@ -8,7 +8,7 @@ front of it. Can we see the dot without moving the camera?
 | [![The entire opening is sharp. A branch crosses the sand.](plates/pinhole.png)](plates/pinhole.png) | [![The opening softens. A bright point appears on the dark branch.](plates/sand.png)](plates/sand.png) | [![A sharp fork against a soft path of pale sand.](plates/branch.png)](plates/branch.png) |
 | ![The branch covers the mark.](plates/pinhole-detail.png) | ![A small disc of light shows through the soft edge.](plates/sand-detail.png) | ![A dim crescent rests against the sharp edge.](plates/branch-detail.png) |
 
-**Plate 1 · The same seat, three calculations.** The second row looks
+**Plate 1 · One camera position, three calculations.** The second row looks
 again at the middle 90 × 60 pixels, sampled at four times the resolution
 in each direction. The two focus settings are separate stills. The camera
 stays put, the paintings stay lit and nothing in the water moves.
@@ -36,9 +36,8 @@ highlights enter this test.
 
 ## Where the pictures belong
 
-This bench is shared by [all three seats](../). A camera comparison
-belongs here when the set serves the camera. A photograph made to choose
-the height of Garden's table belongs with Garden.
+Use this bench for camera comparisons across [all three views](../).
+Keep a photograph made to choose the height of Garden's table with Garden.
 
 The [Garden workshop](../garden/workshop/) borrows this port for a
 close overhead view of a different fork. The sharp point gets past

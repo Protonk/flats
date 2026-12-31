@@ -1,8 +1,9 @@
-# Six seats · 01
+# Six framing studies
 
-**Framing references.** Take Garden B, The Cathedral A and both versions
-of A Precipice to [Matte](matte/easel/). The remaining two views
-keep the change of eye height visible. These are drawing dimensions.
+The [paintings](matte/easel/) use Garden B, The Cathedral A and both
+versions of A Precipice. Compare the pairs below to see the effect of
+raising the eye in Garden and The Cathedral. The viewpoint stays fixed
+in A Precipice.
 
 | A | B |
 | --- | --- |
@@ -27,6 +28,6 @@ Garden and Cathedral use this lift. A Precipice holds the eye fixed.
 Edit the two local sheets at A. Run `python3 preproduction/tools/seats.py`
 from the checkout to print both composites per view. The upper margin
 supplies the extra drawing for the raised eye. Add `--check` to compare
-the saved prints. Keep the director's choice and note in [the book](../production/book.md#current-call).
+the saved prints. Keep the director's choice and note in [the book](../production/book.md#current-work).
 
-[Failed layouts · first contact](failed-seats.md)
+[Earlier layouts with blocked openings](failed-seats.md)

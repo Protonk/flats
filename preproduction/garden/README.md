@@ -2,7 +2,7 @@
 
 *Short and low.*  [Mood board 1 · How much room under a table?](mood/01.md)
 
-[Compare the two seats](seats/01.md) · [All six drawings](../seats.md)
+[Compare the two viewpoints](seats/01.md) · [All six drawings](../seats.md)
 
 The eye is down among the tables. We can see the underside of the nearest
 one. The next one has a skyline.

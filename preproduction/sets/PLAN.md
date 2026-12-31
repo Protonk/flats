@@ -1,40 +1,35 @@
 # Plan for Sets
 
-**Hold the stops while Matte works.** On the [drawing easel](easel/)
-all four framings have been hung and inspected. A longer NEAR moved
-the whole painting left by 4 mm. It uncovered the last 20 drawing
-pixels on the right. Keep both [local replies](../matte/easel/) and
-their exposed edge. If more bleed is wanted, check the full window
-including its corners before asking the painter to extend anything.
+**Keep the two stops fixed.** For the [current exchange](../../production/PLAN.md#the-next-exchange),
+hang the same paintings on the [drawing easel](easel/). Report the
+paint margins at both ends, the corners and the gap between the blanks.
+Read the unmarked picture before checking individual marks. If Matte
+needs more bleed, check the whole window before asking for more paint.
 
-The low section through the [overhead Garden problem](../garden/workshop/)
-can wait. The [current exchange](../../production/PLAN.md#the-next-exchange)
-uses the same stops and the existing reader.
+The [longer blank](../matte/easel/#garden--which-turn-do-we-follow)
+shows why the whole window matters. Its exposed edge persists after
+a local repaint.
 
-The two [Set 1 boards](language.md) now send their orders through
-[the shop reader](../machine-shop/language.md). The [carrier](carrier/)
-uses two more tickets and the same bearing construction for both.
-It can exchange the order of a feed and a turn in a centre section.
-The fixture is a worked construction. A general assembly reader,
-continuous clearance and a view from the gallery remain open.
+## Physical sections
 
-## When a physical section is called
-
-1. Put a drawing beside its alternative. Try the chief ray and the whole
-   pupil through [Photography's window](../photography/). Record the
+1. Once camera tests resume, put a drawing beside its alternative.
+   Try the chief ray and the whole pupil through
+   [Photography's window](../photography/). Record the
    change in the picture. Remove the camera and verify that the
    mechanism still hangs the same glass.
-2. Try the carrier against an actual painted edge. Keep one forward
-   path to each part. Treat further constraints as inspections.
-   If a second guide is necessary, try to interchange the adjustments
-   and reject any circular drive.
+2. Try the [carrier](carrier/) against an actual painted edge. Check
+   clearance across its width and over its full travel. Test the view
+   from the gallery. A general assembly reader needs one drive path
+   to each part. Use additional constraints to check the result.
+   If a second guide is necessary, test both adjustment orders on the
+   new guide and reject any circular drive.
 3. Find the smallest paint window leaving room for both views and
    [Matte's bleed](../matte/PLAN.md). Ask for one available profile.
    Read back the [actual features](../machine-shop/HANDOFF.md) and
    their uncertainty. Rehang by the same feature. Repeat the view,
    the water inspection and the shadow. Keep the failed return.
 
-## Earn the next adjustment
+## Limits on adjustment
 
 - For two fixed orientations on straight guides, work in relative
   travel. Enlarge the forbidden translations by the water allowance.

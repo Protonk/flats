@@ -12,13 +12,12 @@ Watch the little dark rings at opposite ends of the marks.
 [Light through a slot](crossing.md) follows a prescribed surface
 through two painted sheets to one fixed underwater camera. Compare
 the six prints, trace the ray that crosses the centre and
-[account for the light](balance.md). The [plan for Experiments I–V](PLAN.md)
-keeps the work on the fills and the first tank together.
+[account for the light](balance.md). The [experiment plan](PLAN.md) separates
+optical comparisons from the [deferred tank work](../../production/PLAN.md#deferred-work).
 
 ## Three waters
 
-What can we change in the picture by filling the tank once, before the
-camera rolls?
+How much does the choice of water change the colour of the sand?
 
 Ocean science chooses the solution. We owe the people moving the water
 a density, a viscosity and a surface tension. We owe photography a
@@ -64,7 +63,7 @@ into the view. The [meter](measurement.md) isolates the water loss.
 
 ### The first fills
 
-| Seat | Water temperature | Place to start looking |
+| View | Water temperature | Place to start looking |
 | --- | ---: | --- |
 | [Garden](../garden/) | 27.3 °C | The warm surface of a deep lagoon at Heron Reef |
 | [The Cathedral](../cathedral/) | 0 °C | Open water near Rothera, Antarctic Peninsula |
@@ -76,9 +75,9 @@ Use clean seawater as the common starting point. Keep a freshwater control
 and a second saltwater trial based on measured dissolved absorption for Garden.
 The amount of that absorption in the pictures is open.
 
-These are choices for a production. The places lend us temperatures.
-They have different tides, mixtures and ways of letting the light in.
-We have taken liberties even with the [air above the water](../../workshop/commission.md#what-moves).
+The locations supply reference temperatures. The other water
+properties and the [air above the water](../../workshop/commission.md#what-moves)
+are assumptions for the studies.
 
 ### A short wave
 
@@ -145,4 +144,4 @@ sh preproduction/ocean-science/print.sh --check
 deno test preproduction/ocean-science/work
 ```
 
-[Ocean science plan](PLAN.md) · [Three seats](../) · [Commission](../../workshop/commission.md#what-fills-the-set)
+[Ocean science plan](PLAN.md) · [Three views](../) · [Commission](../../workshop/commission.md#what-fills-the-set)

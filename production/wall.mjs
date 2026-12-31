@@ -27,7 +27,7 @@ const html = `<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>flats · The first stills</title>
+<title>flats · Drawing comparisons and Garden study</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f5f1e3;color:#10323a;font:17px/1.5 Georgia,serif}
@@ -66,15 +66,15 @@ details img{max-width:1000px;margin:1.2rem auto}
   label{padding:.4rem .6rem}
 }
 </style>
-<header><b>flats</b><small>WORKSHOP 01 &nbsp; / &nbsp; 31 DEC 2026</small></header>
+<header><b>flats</b><small>Drawing studies &nbsp; / &nbsp; 31 Dec 2026</small></header>
 <main>
-<div class="row"><h1>Six seats</h1><small>Paint · Two sheets per view</small></div>
+<div class="row"><h1>Framing comparisons</h1><small>Two sheets per view</small></div>
 <div class="seats">
 ${pair("garden", "Garden")}${pair("cathedral", "The Cathedral")}${pair("precipice", "A Precipice")}
 </div>
 </main>
 <div class="workshop">
-<div class="row"><h1>The bend in the sand</h1><small>Garden · An overhead study</small></div>
+<div class="row"><h1>The bend in the sand</h1><small>Garden · Overhead view</small></div>
 <fieldset aria-label="Compare stills">
 ${proofs.map(([key, title, alt], i) =>
   `<input type="radio" name="proof" id="${key}"${i === 0 ? " checked" : ""}><label for="${key}">${title}</label><div class="take">${image("garden/workshop/plates/" + key + ".png", alt)}</div>`
@@ -83,14 +83,14 @@ ${proofs.map(([key, title, alt], i) =>
 <details><summary>Open the inspection drawings</summary>
 <p>Follow the little apricot eye and the chalk stroke beside it. The same hinge holds all four cuts 0.55 mm above the sand. The fork belongs to the underside and travels with its centre.</p>
 ${image("garden/workshop/plates/lines.svg", "Plan and sight lines of the first and third shelves")}
-<p>Ink’s extra millimetre on the second cut lets us see both marks. The eye has slipped into shadow.</p>
+<p>Compare Longer with Ink’s return. Increasing the length from 124 to 125 mm at the same bevel reveals the eye beside the chalk. The eye is now in shadow.</p>
 <p>At the shop a painted line has to cross a join. How much of it survives if we ease the edges first?</p>
 ${image("machine-shop/inspection/bridge.svg", "Finish the outer rim after fusion to keep the whole stroke")}
 <p>Try the carrier in two other sections. Green and peach differ in the order of a turn and a feed. These are centre sections only.</p>
 ${image("sets/carrier/sections.svg", "The same hinge and guide tried against the arch and the wall")}
 </details>
 </div>
-<footer><small>Ink &amp; Paint</small><small>Still studies · All seats open</small></footer>
+<footer><small>Ink &amp; Paint</small><small>Overhead study · Fixed light and focus</small></footer>
 </html>
 `;
 const target = new URL("wall.html", import.meta.url);

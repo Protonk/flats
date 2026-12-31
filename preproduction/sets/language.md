@@ -1,14 +1,14 @@
 # Set 1
 
-A file gives one wheel and the train it drives on one blocking board.
-The board supplies a physical registration for each guide. A wheel
-reading is enough to put everything back. The inspection measures what
-happened at the seat.
+Each file specifies one wheel and the gear train it drives on a
+placement board. The board supplies a physical registration for each
+guide. Restore a setting from the order and the wheel reading. Inspect
+the result from the chosen viewpoint.
 
 ## First order
 
 Save the [original](trials/shelf.set) or type it into the
-[blocking book](plates/bench.html).
+[placement test](plates/bench.html).
 
 ```text
 SET 1
@@ -152,14 +152,14 @@ order to make another run.
 Keep the setting with the ticket. [Spoiled](trials/spoiled.set) and
 [corrected](trials/rings.set) ask for identical stock. In a private
 print `order.set` is what we inspected and `proposed.set` is a suggestion.
-In the checked-in book the orders live in [trials](trials/), and these
+The example orders are in [trials](trials/). These
 proposals share [one copy](trials/rings.set). Substituting the proposal
 for the original would lose the failed exposure.
 
 A passing inspection or successful fit returns 0. A valid trial that
 misses a demand, a refused cut, an unsupported inspection or a failed
 fit returns 1. A bad instruction, invalid travel, wrong command or file
-error returns 2. The text bench works on a private copy. **Save .set**
+error returns 2. The editor works on a private copy. **Save .set**
 downloads the text. Reopening a preset loads the original.
 
-[The blocking book](README.md) · [Working rules](AGENTS.md)
+[Positioning the glass](README.md) · [Working rules](AGENTS.md)

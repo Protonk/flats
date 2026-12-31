@@ -1,4 +1,4 @@
-# The matte table · 02
+# The matte table
 
 **[Open the table](plates/table.html)** from the checkout or download
 the single HTML file. Everything works offline. For a first look, leave
@@ -11,10 +11,9 @@ the notes hidden.
 | [![A Precipice A drawing](../../precipice/seats/A.svg)](../../precipice/seats/01.md) | [![Steps into open water](plates/precipice-A.png)](plates/precipice-A.png) |
 | [![A Precipice B drawing](../../precipice/seats/B.svg)](../../precipice/seats/01.md) | [![A channel tapering below a bright wall](plates/precipice-B.png)](plates/precipice-B.png) |
 
-The director liked these overall shapes for the field of view. Paint Sol
-wrote the six face paintings. Paint Luna read the broad masses. The
-[notes](../../storyboards.md#brush-notes) are the crew's proposals.
-We can keep two different ideas about the blue at the right edge.
+These are the [framing references](../../../production/book.md#current-work).
+Paint Sol wrote the six face paintings. Paint Luna reviewed the shapes.
+The [brush notes](../../storyboards.md#brush-notes) are team suggestions.
 
 ## Where a note goes
 
@@ -22,7 +21,7 @@ We can keep two different ideas about the blue at the right edge.
    name the gesture and pick the sheet you have in mind. **Keep note**
    puts it on the drawing. Try **Show on both** and **Overlay**. Leave
    that pencil stroke where it is while you try another piece of stock.
-2. **Ask Sets.** Try **116 mm** under *At the desks*. Ink reads the
+2. **Ask Sets.** Try **116 mm** under **Glass and paint**. Ink reads the
    [ticket](../../sets/easel/recut.ticket) and seats both returned knees
    at their [fixed stops](../../sets/easel/). The whole near painting
    goes with its glass. Try **tight corners**. All four straight edges

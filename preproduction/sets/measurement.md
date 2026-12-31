@@ -1,8 +1,8 @@
 # From a mark to a gear
 
 The [orders](trials/) keep their counts. The following measurements
-choose and test two couplings for one seat. No other camera fit or
-ocean follows from this one.
+choose and test two couplings for one camera position and one
+prescribed water surface.
 
 ## The sight line
 

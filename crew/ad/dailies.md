@@ -1,26 +1,22 @@
 # The AD’s dailies editor · requirements
 
-**Did the extra millimetre give us back the bright eye?** I have two
-places on the wall. To show the eye coming back I need one pair. To
-show how much light we lost on it I need another. I want to catch that
-before I invite anyone in.
+**Did the extra millimetre give us back the bright eye?** I can show
+two stills. The pair that shows the eye coming back differs from the
+pair that shows how much light it lost.
 
-The editor takes delivered stills and makes a selection for one reading
-at review. I work through a local Deno library and a shell command under
-the [common requirements](README.md). The director can see the two
-unmarked prints on their own. The [first review wall](../../production/wall.html)
-is a source of pictures and an example of an **informed** viewing.
-
-These are requirements. The pictures and records below already exist.
+The proposed editor selects existing stills for review. It needs a
+local Deno library and shell command under the [common requirements](README.md).
+The director can see the two unmarked prints on their own. The
+[review page](../../production/wall.html) supplies pictures for the
+tests below. Its captions make this an **informed** viewing.
 
 ## Make the selection
 
 1. **Give me a private brief I can edit.** Name the reader, question,
    available material, viewing conditions and allowance. For this
-   exercise I get two whole frames and no new exposures. Ask what a change
-   bought us, or simply which view I would keep. Split a question that
-   needs different controls. Leave the second question on file if I
-   spend both places on the first.
+   exercise I get two whole frames and no new exposures. I can ask
+   what changed or simply which view I would keep. If two questions
+   need different controls, save a separate comparison for each.
 2. **Show what arrived.** List each version, print, order and reading
    offered for this review. Let me inspect one by ID. Track a refusal,
    a missing item, a stale print and an extra copy separately. A proof
@@ -85,7 +81,7 @@ These are requirements. The pictures and records below already exist.
     file behind an old name. A different selection gets a separate key and
     its own readings. Let another study take the selection, either
     still or the excluded rival by ID, with the history of what each
-    reader saw, without opening the wall.
+    reader saw, without opening the review page.
 
 ## Acceptance at review
 
@@ -114,7 +110,7 @@ uses 32 rays per pixel. The point probes are separate measurements.
   [two point readings](../../preproduction/garden/workshop/#put-the-eye-to-the-glass)
   nor the chief ray tell us what drew a viewer’s attention.
 - **Withhold Longer in stages.** Remove the loose PNG. If admitted
-  and verified, the wall carries an identical copy. Withhold every
+  and verified, the review page carries an identical copy. Withhold every
   copy but keep the record. The counts survive and the visual pair
   does not. Withhold its order and readings too, including duplicates.
   The one-millimetre attribution stays open. The five-millimetre
@@ -124,7 +120,7 @@ uses 32 rays per pixel. The point probes are separate measurements.
   on the fork. Then show [the sand](../../preproduction/garden/workshop/plates/bare.png)
   and [the upper paint](../../preproduction/garden/workshop/plates/lip.png).
   The eye and chalk both belong to the lower painting. A reader who
-  already saw the [wall captions](../../production/wall.mjs) can
+  already saw the [review captions](../../production/wall.mjs) can
   challenge that account, with prior knowledge recorded.
 - **A question of taste.** Take [Rubbing and Spur](../../preproduction/matte/easel/#garden--which-turn-do-we-follow)
   from the matte bench. Both answer Longer **on the dry easel**.

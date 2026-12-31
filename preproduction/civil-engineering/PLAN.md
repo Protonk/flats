@@ -1,19 +1,20 @@
 # Plan for Civil Engineering
 
-Start with the [failed corner](measurement.md#one-reading-beyond-the-grid).
-Keep that placement as a control. The department has one section,
-one blank card, a static lamp and three unscaled ideas for the floor.
-There is no commissioned basin, moving surface, driver or flow result.
+These are [deferred experiments](../../production/PLAN.md#deferred-work).
+Use the [failed corner](measurement.md#one-reading-beyond-the-grid)
+as a control. A basin design needs a surveyed camera position and
+physical dimensions. The [three layouts](README.md#three-ways-to-build-the-tank)
+are unscaled.
 
 ## Before the water
 
 The future [empty tank](../ocean-science/PLAN.md#experiment-ii--release-a-wave)
 starts with a level bed. The [dry easel](../sets/easel/) gives no
-tank dimensions. When a physical section is called, take a blocking
-study from above and from the side. Place one bank outside both the
+tank dimensions. For a physical section, draw the arrangement
+from above and from the side. Place one bank outside both the
 view and the light.
 
-1. **Survey one seat.** Take the [chosen camera](../photography/bench.md),
+1. **Survey a viewpoint.** Take the [chosen camera](../photography/bench.md),
    actual port and [two broad sheets](../storyboards.md#blocking).
    Put them in one coordinate system with a waterline, units and
    elevations. Record the whole support including bevels. Reserve
@@ -47,7 +48,7 @@ view and the light.
    reflecting end and vary the length and strength of an
    [absorbing strip](../../sources/water.md#a-choice-of-oceans).
    Record work, losses, level and returning amplitude.
-5. **Earn each simplification.** Set the shot's tolerances before
+5. **Earn each simplification.** Set the tolerances for the view before
    comparing floors. With one drive and starting state, first refine
    the numerical grid and time step on a fixed floor. Then simplify
    the survey, compare free slip with viscous no-slip and measure

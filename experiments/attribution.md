@@ -52,4 +52,4 @@ Take a few matched times through independent, densely sampled paths to the real 
 
 Keep the revision, input state, physical and optical scales, driver history, numerical choices and display conditions with any claim. Before comparing full flows, check one impulse and one isolated coast against [the corresponding Lean identities](../sources/mathematics.md).
 
-Direct observation comes first. Ask someone where their eye went and what they thought moved before showing a difference image. Preserve an unpersuasive picture if the readings explain why. A long sitting is useful when there is something to discover.
+Direct observation comes first. Ask someone where their eye went and what they thought moved before showing a difference image. Preserve an unpersuasive picture if the readings explain why. If a detail takes time to notice, record when it first stood out.

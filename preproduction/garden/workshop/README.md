@@ -1,4 +1,4 @@
-# A good cut costs an eye
+# Garden from above
 
 | The shelf | The replacement |
 | --- | --- |
@@ -8,11 +8,10 @@ Look at the bend in the sand at the tip of the fork. Both prints use
 the same paintings. The sand hasn't moved. Both pieces of glass passed
 inspection, and the same hinge holds the same water gap.
 
-**Workshop 01 · Garden.** We borrowed the problem of the
-[pinched path](../seats/01.md) for a small piece of scenery. Here
-we look straight down through the wet window at the shop's shelf.
-This overhead seat lets us see a displacement of two millimetres.
-The low view in the drawing is still to be built.
+The [low Garden drawing](../seats/01.md) suggested the bend in the sand.
+Here we look straight down through the wet window at the shelf. From
+above we can see a displacement of two millimetres. How that change
+would look from the low viewpoint remains open.
 
 ## Set the two paintings down separately
 
@@ -112,10 +111,10 @@ deno run -R=plates drawing.mjs --check
 deno run -R=plates print.mjs --check
 ```
 
-**First recover the middle print unchanged.** Leave [the 124 mm
-order](work/long.set) alone. Choose a fresh directory. Both comparisons
+**To reproduce Longer**, use the [124 mm order](work/long.set)
+with the 0.15 mm bevel. Choose a fresh directory. Both comparisons
 below must exit zero. The private record calls the single job
-`trial`. In the full book the same job is called `long`.
+`trial`. In the full record the same job is called `long`.
 
 ```sh
 deno run -R=work -W=proof print.mjs --trial work/long.set proof
@@ -123,10 +122,14 @@ cmp proof/trial.png plates/long.png
 deno eval 'import assert from "node:assert/strict"; const cuts = dir => JSON.parse(Deno.readTextFileSync(dir + "/readings.json")).cuts; assert.deepEqual(cuts("proof").trial, cuts("plates").long)'
 ```
 
-**Then make one change.** Copy the original to `work/revision.set`,
-alter one dimension and print to another new directory with
-`--trial work/revision.set revision`. The changed picture can differ
-from the middle print. Read the new ticket, return, hinge, light and
-eye measurements. A failed cut, unsupported placement or painting
-too large for the glass stops before printing. Keep the failed order.
-Bring both versions back to [the book](../../../production/book.md#current-call).
+**To test a change**, copy the order to `work/revision.set`, edit
+one dimension and use a separate, new output directory.
+
+```sh
+deno run -R=work -W=revision print.mjs --trial work/revision.set revision
+```
+
+Compare the image and the new ticket, glass, hinge and light readings.
+A failed cut, unsupported placement or painting too large for the glass
+stops the print. Keep the failed order.
+Bring both versions back to [the book](../../../production/book.md#current-work).

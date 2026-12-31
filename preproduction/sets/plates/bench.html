@@ -2422,6 +2422,24 @@
       };
     }
   }
+  function checkOrder(cut, order) {
+    const l = read(order.length), w = read(order.width), b = read(order.bevel);
+    const numerator = w.p * w.p * l.q;
+    const denominator = 2n * l.p * w.q * w.q;
+    const allowed = w.p * l.q <= l.p * w.q && 2n * b.p < BigInt(stock.thickness) * b.q && numerator >= BigInt(cut.minimumRadiusMm) * denominator && numerator * b.q > b.p * denominator;
+    if (allowed === cut.accepted) return {
+      ...cut,
+      reviewRequired: false
+    };
+    return {
+      ...cut,
+      shopReading: cut.reason,
+      orderPasses: allowed,
+      accepted: false,
+      reason: "Stock dimensions and shop reading disagree",
+      reviewRequired: true
+    };
+  }
   function footprint(length2, width2, centerX) {
     const a = length2 / 2, h = stock.thickness / 2;
     const bedBevel = stock.bevel;
@@ -2440,7 +2458,7 @@
       marginYmm: halfY - reachY
     };
   }
-  function shelf({ degrees, width: width2 = 24, length: length2 = 120, bevel = 0.15, reserve = 0.05 }) {
+  function shelf({ degrees, width: width2 = 24, length: length2 = 120, bevel = 0.15, reserve = 0.05 }, order) {
     finitePositive("lip width", width2);
     finitePositive("lip length", length2);
     finitePositive("lip bevel", bevel);
@@ -2448,7 +2466,8 @@
     if (!Number.isFinite(reserve) || reserve < 0) {
       throw new RangeError("reserve must be finite and nonnegative");
     }
-    const cut = cutReading(length2, width2, bevel);
+    const measured = cutReading(length2, width2, bevel);
+    const cut = order ? checkOrder(measured, order) : measured;
     const hingeXmm = stock.lipLength / 2 - stock.bevel;
     const localKneeXmm = length2 / 2 - bevel;
     const h = stock.thickness / 2;
@@ -2472,7 +2491,7 @@
     const bedWorld = section(stock.bedLength, stock, 0, 0);
     const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - h : null;
     const marginMm = trueGap === null ? null : trueGap - limits.clearance;
-    const status = !cut.accepted ? "cut-rejected" : !supported ? "unsupported" : trueGap < -toleranceMm ? "overlap" : trueGap <= toleranceMm ? "touch" : trueGap + toleranceMm < limits.clearance ? "reserve-short" : "pass";
+    const status = !cut.accepted && cut.reviewRequired ? "cut-review" : !cut.accepted ? "cut-rejected" : !supported ? "unsupported" : trueGap < -toleranceMm ? "overlap" : trueGap <= toleranceMm ? "touch" : trueGap + toleranceMm < limits.clearance ? "reserve-short" : "pass";
     const naiveResult = domain ? measure(stock, limits, rise, degrees) : null;
     const localKnee = [
       localKneeXmm,
@@ -2613,7 +2632,7 @@
     const job = lock(source);
     const travel2 = resolve(job);
     if (job.board === "shelf") {
-      const shop = shelf(travel2);
+      const shop = shelf(travel2, job.order);
       return {
         report: {
           job,
@@ -2925,7 +2944,7 @@
     );
     put(
       "advice",
-      cut.reviewRequired ? "The radius is at a numerical boundary. The shop needs a finer reading." : "The virtual pivot is at the junction of the underside and the right bevel. The bed and the lip are separate pieces. The water allowance applies to this trial only."
+      cut.reviewRequired ? "The exact order and the numerical shop gauge disagree. Hold for a finer reading." : "The virtual pivot is at the junction of the underside and the right bevel. The bed and the lip are separate pieces. The water allowance applies to this trial only."
     );
     line3("Required water gap  " + gap.requiredMm + " mm");
     line3("Additional reserve  " + travel2.reserve + " mm");

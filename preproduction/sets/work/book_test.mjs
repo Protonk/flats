@@ -61,3 +61,22 @@ Deno.test("reorder the stock and hang it again by the same knee", () => {
   assert.doesNotMatch(ticket(other), /WHEEL|RELEASE|DRIVE/);
   assert.equal(ticket(first), ticket(inspect(orders.shelf.replace("dip 1", "dip 2")).report));
 });
+
+Deno.test("a rounded shop reading cannot grant clearance on a disagreed cut", () => {
+  const cut = (l, w) =>
+    inspect(orders.shelf.replace("120mm", l + "mm").replace("24mm", w + "mm")).report;
+  const exact = cut("8", "4");
+  assert.equal(exact.status, "pass");
+  assert.equal(exact.shop.cut.reviewRequired, false);
+  const below = cut("8", "399999999999999999/100000000000000000");
+  assert.equal(below.shop.cut.radiusMm, exact.shop.cut.radiusMm);
+  assert.equal(below.shop.cut.orderPasses, false);
+  const roundedDown = cut("2601/200", "51/10");
+  assert.equal(roundedDown.shop.cut.orderPasses, true);
+  for (const r of [below, roundedDown]) {
+    assert.equal(r.status, "cut-review");
+    assert.equal(r.shop.cut.reviewRequired, true);
+    assert.equal(r.shop.gap.minimumMm, null);
+    assert.equal(r.shop.placement, null);
+  }
+});

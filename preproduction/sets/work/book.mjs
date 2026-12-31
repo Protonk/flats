@@ -59,7 +59,7 @@ export function inspect(source, quality = preview) {
   const job = lock(source);
   const travel = resolve(job);
   if (job.board === "shelf") {
-    const shop = shelf(travel);
+    const shop = shelf(travel, job.order);
     return { report: { job, status: shop.status, travel, shop } };
   }
   const { d, side, slide, tolerance } = travel;

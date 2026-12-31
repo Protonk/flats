@@ -147,7 +147,7 @@ function shelf({ shop, travel }) {
   put(
     "advice",
     cut.reviewRequired
-      ? "The radius is at a numerical boundary. The shop needs a finer reading."
+      ? "The exact order and the numerical shop gauge disagree. Hold for a finer reading."
       : "The virtual pivot is at the junction of the underside and the right bevel. The bed and the lip are separate pieces. The water allowance applies to this trial only.",
   );
   line("Required water gap  " + gap.requiredMm + " mm");

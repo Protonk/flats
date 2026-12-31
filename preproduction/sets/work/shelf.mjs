@@ -1,5 +1,6 @@
 import { blanks, measure, section } from "../../machine-shop/work/gauges.mjs";
 import { limits, rise as centeredRise, stock } from "../../machine-shop/work/trial.mjs";
+import { read } from "./brocot.mjs";
 
 const toleranceMm = 1e-10;
 
@@ -52,6 +53,28 @@ function cutReading(length, width, bevel) {
   }
 }
 
+// Check the written fractions before accepting the shop's numerical
+// reading. On this batch the radius limit and thickness are whole mm.
+// A disagreement cannot promote a rejected cut, even at equality.
+function checkOrder(cut, order) {
+  const l = read(order.length), w = read(order.width), b = read(order.bevel);
+  const numerator = w.p * w.p * l.q;
+  const denominator = 2n * l.p * w.q * w.q;
+  const allowed = w.p * l.q <= l.p * w.q &&
+    2n * b.p < BigInt(stock.thickness) * b.q &&
+    numerator >= BigInt(cut.minimumRadiusMm) * denominator &&
+    numerator * b.q > b.p * denominator;
+  if (allowed === cut.accepted) return { ...cut, reviewRequired: false };
+  return {
+    ...cut,
+    shopReading: cut.reason,
+    orderPasses: allowed,
+    accepted: false,
+    reason: "Stock dimensions and shop reading disagree",
+    reviewRequired: true,
+  };
+}
+
 function footprint(length, width, centerX) {
   const a = length / 2, h = stock.thickness / 2;
   const bedBevel = stock.bevel;
@@ -72,7 +95,7 @@ function footprint(length, width, centerX) {
 }
 
 /** A shop-backed hinged placement. All dimensions and returned points are mm. */
-export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve = 0.05 }) {
+export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve = 0.05 }, order) {
   finitePositive("lip width", width);
   finitePositive("lip length", length);
   finitePositive("lip bevel", bevel);
@@ -81,7 +104,8 @@ export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve
     throw new RangeError("reserve must be finite and nonnegative");
   }
 
-  const cut = cutReading(length, width, bevel);
+  const measured = cutReading(length, width, bevel);
+  const cut = order ? checkOrder(measured, order) : measured;
   const hingeXmm = stock.lipLength / 2 - stock.bevel;
   const localKneeXmm = length / 2 - bevel;
   const h = stock.thickness / 2;
@@ -105,7 +129,9 @@ export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve
   const bedWorld = section(stock.bedLength, stock, 0, 0);
   const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - h : null;
   const marginMm = trueGap === null ? null : trueGap - limits.clearance;
-  const status = !cut.accepted
+  const status = !cut.accepted && cut.reviewRequired
+    ? "cut-review"
+    : !cut.accepted
     ? "cut-rejected"
     : !supported
     ? "unsupported"

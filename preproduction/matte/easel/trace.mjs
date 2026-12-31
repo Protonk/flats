@@ -17,6 +17,13 @@ export function gate(face, x, y) {
   return [480 + (x + face.centreX) * s, 270 - y * s];
 }
 
+// Negative allowance exposes the edge of a paint window in the drawing.
+export function bleed(face) {
+  const [l, t] = gate(face, -face.width / 2, face.height / 2);
+  const [r, b] = gate(face, face.width / 2, -face.height / 2);
+  return { left: -l, right: r - 960, top: -t, bottom: b - 540 };
+}
+
 export function probe({ near, far }, u, v) {
   const front = near.sample(...local(near, u, v));
   const back = far.sample(...local(far, u, v));

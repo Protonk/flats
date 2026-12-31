@@ -3,7 +3,7 @@ import { tickets } from "../../sets/easel/easel.mjs";
 import { boards, study } from "./studies.mjs";
 import { longer, quieter, rubbed, tooth } from "./returns.mjs";
 import { dab, openStudy, readNote } from "./notes.mjs";
-import { probe } from "./trace.mjs";
+import { bleed, probe } from "./trace.mjs";
 import { plate } from "./plate.mjs";
 
 Deno.test("independent notes can disagree with a painting without moving or repainting it", () => {
@@ -16,9 +16,11 @@ Deno.test("independent notes can disagree with a painting without moving or repa
     assert.deepEqual(plate(other, "pair", 80, 1), plate(first, "pair", 80, 1));
     assert.deepEqual(study(id), original);
     for (const note of original.notes) {
-      const { samples, screen, last } = readNote(first, note);
+      const { samples, nearTransmission, farTransmission, last } = readNote(first, note);
       assert(samples > 0);
-      assert.equal(samples, screen.opaque + screen.clear + screen.mixed);
+      for (const coat of [nearTransmission, farTransmission]) {
+        assert.equal(samples, coat.opaque + coat.clear + coat.mixed);
+      }
       assert.equal(samples, Object.values(last).reduce((a, b) => a + b, 0));
     }
   }
@@ -38,7 +40,11 @@ Deno.test("count a round band once, including repeated points, ends and the oute
 Deno.test("the longer blank moves every near mark, the rough and redrawn replies leave the ticket alone", () => {
   const rows = [study("garden-B"), longer(), rubbed(), tooth()];
   const pairs = rows.map(openStudy);
-  const screens = rows.map((order, i) => order.notes.map((n) => readNote(pairs[i], n).screen));
+  const screens = rows.map((order, i) =>
+    order.notes.map((n) => readNote(pairs[i], n).nearTransmission)
+  );
+  assert.deepEqual(bleed(pairs[1].near), { left: 60, right: -20, top: 20, bottom: 20 });
+  assert.deepEqual(bleed(pairs[1].far), { left: 20, right: 20, top: 20, bottom: 20 });
   assert.equal(rows[0].near, rows[1].near);
   for (const r of rows) {
     assert.equal(r.far, rows[0].far);
@@ -63,7 +69,7 @@ Deno.test("lift a near patch over a FAR request, paint then lift again", () => {
   assert.deepEqual(t(erased), [1, 1, 1]);
   assert.equal(erased.far, o.far);
   const tinted = dab(erased, note, "near", "gauze", "cut");
-  assert(readNote(openStudy(tinted), note).screen.mixed > 0);
+  assert(readNote(openStudy(tinted), note).nearTransmission.mixed > 0);
   assert.deepEqual(t(dab(tinted, note, "near", "clear", "cut")), [1, 1, 1]);
   assert(dab(o, note, "far", "red", "cut").far.includes("disc 3.6"));
 });
@@ -77,6 +83,26 @@ Deno.test("only the far shoulder distinguishes the two painted Precipices", () =
   assert.deepEqual(readNote(openStudy(a), band).last, { sea: 1319 });
   assert.deepEqual(readNote(openStudy(b), band).last, { shoulder: 1319 });
   assert.deepEqual(readNote(openStudy(a), a.notes[3]), readNote(openStudy(b), b.notes[3]));
+});
+
+Deno.test("WebKit handoff · a request on FAR answered by lifting paint on NEAR", () => {
+  const turn = {
+    title: "A different turn",
+    on: "far",
+    radius: 14,
+    path: [[307.2, 291.6], [393.6, 243], [499.2, 226.8]],
+  };
+  const page = rubbed();
+  page.notes.push(turn);
+  const pair = openStudy(JSON.parse(JSON.stringify(dab(page, turn, "near", "clear", "cut"))));
+  const r = readNote(pair, turn);
+  assert.equal(r.samples, 400);
+  assert.equal(r.nearTransmission.clear, 397);
+  assert.equal(r.farTransmission.opaque, 400);
+  const end = probe(pair, ...turn.path.at(-1));
+  assert.equal(end.near.history.at(-1).first, "clear");
+  assert.deepEqual(end.near.transmit, [1, 1, 1]);
+  assert.deepEqual(end.linear, end.far.reflect);
 });
 
 Deno.test("a rim belongs to a different instruction from its bright pupil", () => {

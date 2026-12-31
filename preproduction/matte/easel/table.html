@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>flats · The matte table</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f8f4e9;--sea:#123b40;--muted:#486562;--line:#bcc9bc;--action:#923f2d;--pale:#eee9da;--peach:#f5c89f}
+body{margin:0;background:var(--paper);color:var(--sea);font:17px/1.45 Georgia,serif}
+main,header,footer{width:min(95%,1580px);margin:auto}
+header,footer,.line,.tools,nav,.label{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+header,footer,.line,.label{justify-content:space-between}
+header{padding:14px 0;border-bottom:1px solid var(--line)}
+.brand{font:italic 34px/1 Georgia;letter-spacing:-.05em;margin-right:.45em}
+small,.sub,button,select,input,textarea,.label,output,summary{font:13px/1.4 ui-monospace,Menlo,monospace}
+small,.sub,.label{color:var(--muted)}
+h1,h2,h3,p,figure{margin:0;font-weight:normal}
+h1{font-size:clamp(28px,3.2vw,48px);letter-spacing:-.035em;line-height:1.13}
+h2{font-size:24px;letter-spacing:-.015em}
+p{max-width:69ch}
+button,input,select,.file{color:inherit;border:1px solid #97a99f;background:transparent;border-radius:3px;max-width:100%;padding:7px 10px;min-height:34px}
+button,.file,summary{cursor:pointer}
+button:hover:not(:disabled),.file:hover{background:#dfebdc;color:#0b3437}
+button[aria-pressed=true],.solid{color:white;background:var(--sea);border-color:var(--sea)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #dd8a57;outline-offset:2px}
+.file{position:relative;overflow:hidden;font:13px/1.4 ui-monospace,Menlo,monospace}
+.file:focus-within{outline:3px solid #dd8a57}
+.file input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+#top{padding:18px 0 15px;align-items:flex-end}
+#takes{margin-top:6px}
+#takes button{border:0;padding:4px 9px;min-height:29px}
+#takes button[aria-pressed=true]{background:#e9debf;color:#673823}
+.plates,.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4vw}
+.label{margin-bottom:7px;min-height:36px}
+.label strong{letter-spacing:.08em;text-transform:uppercase}
+.paper{position:relative;aspect-ratio:16/9;cursor:crosshair;isolation:isolate;overflow:hidden;background:#11313a}
+.paper img,.paper canvas{position:absolute;display:block;inset:0;width:100%;height:100%;pointer-events:none;user-select:none}
+.paper canvas.trace{pointer-events:auto;touch-action:manipulation}
+.drawing canvas.trace{touch-action:none;cursor:copy}
+[hidden]{display:none!important}
+output{display:block;padding:10px 12px;background:#dfe9dd;margin:12px 0}
+output.error{background:#f9dbca;color:#782b24}
+#blend{width:106px;vertical-align:middle;accent-color:var(--sea);min-height:20px;margin:0;padding:0}
+#show{min-height:0;accent-color:var(--sea)}
+.columns{margin:14px 0}
+section{min-width:0}
+section h2{margin:0 0 10px}
+section .tools{margin-bottom:9px}
+#pick,#caption{overflow-wrap:anywhere}
+#notes{flex:1;min-width:0;max-width:100%;background:var(--paper)}
+#title{flex:1;min-width:90px}
+#radius{width:67px}
+.reading{font:14px/1.5 ui-monospace,Menlo,monospace;min-height:1.6em;overflow-wrap:anywhere}
+.mark{color:var(--action);font-weight:600}
+.stack{border-left:2px solid #c4cfc2;padding-left:12px;margin-top:9px}
+.stack button{padding:1px 5px;margin:3px 5px 1px 0;min-height:25px;border-color:#c1cabe;overflow-wrap:anywhere}
+#paint,.rule{border-top:1px solid var(--line);padding-top:12px;margin-top:13px}
+#source{display:block;width:100%;margin:9px 0;border:0;padding:13px 15px;color:#f6f3e6;background:#10343a;line-height:21px;white-space:pre;overflow:auto;tab-size:2}
+#source::selection{background:var(--peach);color:var(--sea)}
+#write{border-left:3px solid var(--action);padding-left:12px;margin-bottom:10px}
+details{border-top:1px solid var(--line);padding:15px 0}
+summary{font-size:15px}
+details p{margin:.7rem 0}
+footer{padding:16px 0 30px;border-top:1px solid var(--line)}
+@media(max-width:840px){
+  .plates,.columns{grid-template-columns:1fr;gap:12px}
+  main,header,footer{width:93%}
+  nav{gap:4px;align-items:stretch}
+  nav button{flex:1}
+  #boards,#takes{display:grid;grid-template-columns:repeat(2,1fr);width:100%}
+  #takes:has(:only-child){display:flex}
+  #top>div:first-child{width:100%}
+  button,.file,select,input{padding:7px}
+  #top{padding:13px 0 8px}
+  #source{font-size:14px}
+  .label{margin:0 0 4px}
+  header{gap:14px}
+  h1{font-size:32px}
+  .paper{width:100%}
+  .sub,small{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="tools"><span class="brand">flats</span><small>MATTE DEPARTMENT &nbsp; / &nbsp; 02</small></div>
+<nav id="boards" aria-label="Framing"></nav>
+</header>
+<main>
+<div class="line" id="top">
+<div><h1 id="name"></h1><nav id="takes" aria-label="Saved studies"></nav></div>
+<div class="tools">
+<button id="undo">Undo</button>
+<button id="redo">Redo</button>
+<label class="file">Open order<input type="file" accept=".json,application/json" id="load"></label>
+<button id="save" class="solid">Save order</button>
+</div>
+</div>
+<div class="plates">
+<figure>
+<figcaption class="label"><strong>01 &nbsp; Storyboard</strong><span id="seat"></span></figcaption>
+<div class="paper"><img id="board" alt=""><canvas width="960" height="540" class="trace" aria-label="Point on the storyboard"></canvas></div>
+</figure>
+<figure>
+<figcaption class="label"><strong>02 &nbsp; Matte</strong>
+<div class="tools"><label>Overlay <input type="range" min="0" max="100" value="0" id="blend"></label>
+<select id="view" aria-label="Inspect a face"><option value="pair">Together</option><option value="near">Near alone</option><option value="far">Far alone</option><option value="through">Through near</option></select></div></figcaption>
+<div class="paper"><img id="print" alt=""><canvas id="custom" hidden></canvas><img id="onion" alt="" style="opacity:0"><canvas width="960" height="540" class="trace" aria-label="Point on the painting"></canvas></div>
+</figure>
+</div>
+<output id="status" role="status" aria-live="polite"></output>
+<div class="columns">
+<section>
+<div class="line"><h2>Leave a brush note</h2><label class="sub"><input type="checkbox" id="show"> Show on both</label></div>
+<div class="tools"><select id="notes" aria-label="Storyboard notes"></select><button id="new">Draw a note</button></div>
+<div id="write" hidden>
+<p class="sub">Drag on either picture or tap once. A new stroke replaces the draft. Keep the note to pass it on.</p>
+<div class="tools"><input id="title" maxlength="100" placeholder="What should happen here?" aria-label="Note title"><select id="on" aria-label="Intended face"><option value="near">Near</option><option value="far">Far</option></select></div>
+<div class="tools"><label class="sub">Radius <input type="number" min="4" max="80" value="14" id="radius"> px</label><button id="keep" class="solid">Keep note</button><button id="cancel">Cancel</button></div>
+</div>
+<div id="reading" class="reading"></div>
+<div id="paint">
+<div class="tools"><span class="sub">Try on</span>
+<select id="side" aria-label="Paint on"><option value="near">Near</option><option value="far">Far</option></select>
+<select id="fill" aria-label="Fill"></select><select id="edge" aria-label="Edge"></select><button id="rub">Rub in</button></div>
+<p class="sub">Copy the selected note into local paint with a row of round dabs. Choose clear to lift paint. Undo keeps the earlier version within reach.</p>
+</div>
+</section>
+<section>
+<h2>Pick a point</h2>
+<div class="tools"><span class="sub">Board</span>
+<input id="x" type="number" step="any" min="0" max="960" aria-label="Drawing X" style="width:83px">
+<input id="y" type="number" step="any" min="0" max="540" aria-label="Drawing Y" style="width:83px">
+<button id="locate">Find</button><button id="hide">Hide marks</button></div>
+<p class="sub" id="pick">Touch either picture to find the brushwork. Pick a mark below to edit its line.</p>
+<div id="layers"></div>
+</section>
+</div>
+<div class="rule">
+<div class="line"><h2>At the desks</h2>
+<div class="tools"><small>Sets</small><button id="home">108 mm</button><button id="recut">116 mm</button><button id="refused">Try tight corners</button></div></div>
+<p id="where" class="reading"></p>
+<div class="line" style="margin-top:10px">
+<nav id="files" aria-label="Source"></nav>
+<div class="tools"><button id="download">Save source</button><button id="discard">Discard edit</button><button id="apply" class="solid">Apply edit</button></div>
+</div>
+<textarea id="source" rows="11" spellcheck="false" wrap="off" autocorrect="off" autocapitalize="off" aria-label="Editable order source"></textarea>
+</div>
+<details><summary>How to pass a study on</summary>
+<p>Start with a drawing. The versions under the title recall both paintings and the cut. Your brush notes stay with the drawing. Overlay fades the storyboard over the dry painting. Pick a point to see both coats, including layers now buried. Both points and brush notes stay on the drawing when the stock changes.</p>
+<p>Draw a loose request for either sheet. A note can be left unanswered. The counts use one point in each four by four patch of the stroke. Read each coat separately. Clear means all three bands get through that coat. Opaque means none gets through. The most frequent final brush contacts on the requested face include erasures, even under other glass. A wash or feather may still show what is underneath.</p>
+<p>Try another cut. The fixed stop carries the entire near painting left when the longer blank arrives. To answer just one passage, select an existing fill and edge or edit a line below. ⌘ or Ctrl + Enter applies the edit. The fast proof takes one point per pixel. Fine uses four. Compare the fine print for hairlines.</p>
+<p>Save order includes the board ID, ticket, both Matte sources and notes. Open it here to recover the work. Save source downloads the text in the editor. Each view keeps a separate history until you close the table.</p>
+</details>
+</main>
+<footer><small>DRY PROOFS &nbsp; / &nbsp; ONE UNIT OF WHITE LIGHT</small><div class="tools"><small id="quality"></small><button id="fine">Fine print</button><button id="png">Save picture</button></div></footer>
+<script type="module" src="table.mjs"></script>
+</body>
+</html>

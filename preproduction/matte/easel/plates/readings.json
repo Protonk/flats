@@ -21,7 +21,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -38,7 +44,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -46,10 +58,15 @@
           "on": "far",
           "samples": 526,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 417,
             "mixed": 0,
             "opaque": 109
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 526
           },
           "last": {
             "sand": 500,
@@ -90,10 +107,15 @@
           "on": "near",
           "samples": 2982,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 25,
             "mixed": 51,
             "opaque": 2906
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 2982
           },
           "last": {
             "canopy": 2850,
@@ -130,7 +152,12 @@
           "on": "near",
           "samples": 190,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 190
+          },
+          "farTransmission": {
             "clear": 0,
             "mixed": 0,
             "opaque": 190
@@ -161,10 +188,15 @@
           "on": "far",
           "samples": 250,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 250,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 250
           },
           "last": {
             "water": 239,
@@ -207,7 +239,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -224,7 +262,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -232,7 +276,12 @@
           "on": "near",
           "samples": 251,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 251
+          },
+          "farTransmission": {
             "clear": 0,
             "mixed": 0,
             "opaque": 251
@@ -264,10 +313,15 @@
           "on": "far",
           "samples": 965,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 965,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 965
           },
           "last": {
             "sea": 952,
@@ -298,10 +352,15 @@
           "on": "far",
           "samples": 875,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 875,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 875
           },
           "last": {
             "sea": 782,
@@ -335,10 +394,15 @@
           "on": "near",
           "samples": 1341,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 11,
             "mixed": 0,
             "opaque": 1330
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 1341
           },
           "last": {
             "cutwater": 474,
@@ -388,7 +452,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -405,7 +475,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -413,10 +489,15 @@
           "on": "near",
           "samples": 770,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 1,
             "mixed": 0,
             "opaque": 769
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 770
           },
           "last": {
             "promontory": 541,
@@ -451,10 +532,15 @@
           "on": "far",
           "samples": 424,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 424,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 424
           },
           "last": {
             "crest": 193,
@@ -490,10 +576,15 @@
           "on": "far",
           "samples": 1319,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 1319,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 1319
           },
           "last": {
             "sea": 1319
@@ -523,10 +614,15 @@
           "on": "far",
           "samples": 911,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 911,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 911
           },
           "last": {
             "sea": 911
@@ -568,7 +664,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -585,7 +687,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -593,10 +701,15 @@
           "on": "near",
           "samples": 770,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 1,
             "mixed": 0,
             "opaque": 769
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 770
           },
           "last": {
             "promontory": 541,
@@ -631,10 +744,15 @@
           "on": "far",
           "samples": 424,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 424,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 424
           },
           "last": {
             "crest": 193,
@@ -670,10 +788,15 @@
           "on": "far",
           "samples": 1319,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 1319,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 1319
           },
           "last": {
             "shoulder": 1319
@@ -703,10 +826,15 @@
           "on": "far",
           "samples": 911,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 911,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 911
           },
           "last": {
             "sea": 911
@@ -748,7 +876,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 60,
+          "right": -20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -765,7 +899,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -773,10 +913,15 @@
           "on": "far",
           "samples": 526,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 464,
             "mixed": 0,
             "opaque": 62
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 526
           },
           "last": {
             "sand": 500,
@@ -817,10 +962,15 @@
           "on": "near",
           "samples": 2982,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 130,
             "mixed": 109,
             "opaque": 2743
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 2982
           },
           "last": {
             "canopy": 2682,
@@ -857,10 +1007,15 @@
           "on": "near",
           "samples": 190,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 82,
             "mixed": 0,
             "opaque": 108
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 190
           },
           "last": {
             "canopy": 105,
@@ -888,10 +1043,15 @@
           "on": "far",
           "samples": 250,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 250,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 250
           },
           "last": {
             "water": 239,
@@ -934,7 +1094,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 60,
+          "right": -20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -951,7 +1117,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -959,10 +1131,15 @@
           "on": "far",
           "samples": 526,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 439,
             "mixed": 0,
             "opaque": 87
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 526
           },
           "last": {
             "sand": 500,
@@ -1003,10 +1180,15 @@
           "on": "near",
           "samples": 2982,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 130,
             "mixed": 109,
             "opaque": 2743
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 2982
           },
           "last": {
             "canopy": 2682,
@@ -1043,10 +1225,15 @@
           "on": "near",
           "samples": 190,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 4,
             "mixed": 0,
             "opaque": 186
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 190
           },
           "last": {
             "dab1": 183,
@@ -1075,10 +1262,15 @@
           "on": "far",
           "samples": 250,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 250,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 250
           },
           "last": {
             "water": 239,
@@ -1121,7 +1313,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 60,
+          "right": -20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -1138,7 +1336,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -1146,10 +1350,15 @@
           "on": "far",
           "samples": 526,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 445,
             "mixed": 1,
             "opaque": 80
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 526
           },
           "last": {
             "sand": 500,
@@ -1190,10 +1399,15 @@
           "on": "near",
           "samples": 2982,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 130,
             "mixed": 109,
             "opaque": 2743
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 2982
           },
           "last": {
             "canopy": 2682,
@@ -1230,10 +1444,15 @@
           "on": "near",
           "samples": 190,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 49,
             "mixed": 2,
             "opaque": 139
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 190
           },
           "last": {
             "spur": 62,
@@ -1264,10 +1483,15 @@
           "on": "far",
           "samples": 250,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 250,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 250
           },
           "last": {
             "water": 239,
@@ -1310,7 +1534,13 @@
         "windowMm": [
           100,
           58
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "far": {
         "stop": [
@@ -1327,7 +1557,13 @@
         "windowMm": [
           400,
           232
-        ]
+        ],
+        "bleedPixels": {
+          "left": 20,
+          "right": 20,
+          "top": 20,
+          "bottom": 20
+        }
       },
       "notes": [
         {
@@ -1335,7 +1571,12 @@
           "on": "near",
           "samples": 251,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 251
+          },
+          "farTransmission": {
             "clear": 0,
             "mixed": 0,
             "opaque": 251
@@ -1367,10 +1608,15 @@
           "on": "far",
           "samples": 965,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 965,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 965
           },
           "last": {
             "sea": 952,
@@ -1401,10 +1647,15 @@
           "on": "far",
           "samples": 875,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 875,
             "mixed": 0,
             "opaque": 0
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 875
           },
           "last": {
             "sea": 782,
@@ -1438,10 +1689,15 @@
           "on": "near",
           "samples": 1341,
           "outside": 0,
-          "screen": {
+          "nearTransmission": {
             "clear": 11,
             "mixed": 0,
             "opaque": 1330
+          },
+          "farTransmission": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 1341
           },
           "last": {
             "cutwater": 474,

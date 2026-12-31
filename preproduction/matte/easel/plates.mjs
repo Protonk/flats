@@ -4,6 +4,7 @@ import { longer, quieter, rubbed, tooth } from "./returns.mjs";
 import { openStudy, readNote } from "./notes.mjs";
 import { plate } from "./plate.mjs";
 import { tickets } from "../../sets/easel/easel.mjs";
+import { bleed } from "./trace.mjs";
 
 const [command, file, directory] = Deno.args;
 const check = command === "--check", trial = command === "--trial";
@@ -45,6 +46,7 @@ for (const [name, order] of Object.entries(orders)) {
     centreMm: [face.centreX, face.centreY, face.centreZ],
     marks: face.count,
     windowMm: [face.width, face.height],
+    bleedPixels: bleed(face),
   });
   book.readings[name] = {
     board: order.board,

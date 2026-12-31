@@ -68,16 +68,21 @@ export function readNote(pair, note) {
   checkNote(note);
   const { on, path, radius } = note, target = pair[on];
   const hits = footprint(note), marks = new Map();
-  const screen = { clear: 0, mixed: 0, opaque: 0 };
+  const nearTransmission = { clear: 0, mixed: 0, opaque: 0 };
+  const farTransmission = { clear: 0, mixed: 0, opaque: 0 };
+  function record(t, tally) {
+    if (t.every((x) => x === 1)) tally.clear++;
+    else if (t.every((x) => x === 0)) tally.opaque++;
+    else tally.mixed++;
+  }
   let outside = 0;
   for (const p of hits) {
     const u = p % 960, v = Math.floor(p / 960);
     const near = pair.near.sample(...local(pair.near, u, v));
-    const t = near.transmit;
-    if (t.every((x) => x === 1)) screen.clear++;
-    else if (t.every((x) => x === 0)) screen.opaque++;
-    else screen.mixed++;
-    const face = on === "near" ? near : target.sample(...local(target, u, v));
+    const far = pair.far.sample(...local(pair.far, u, v));
+    record(near.transmit, nearTransmission);
+    record(far.transmit, farTransmission);
+    const face = on === "near" ? near : far;
     if (!face.inWindow) outside++;
     // Last brush contact on the requested face, even where obscured by the other.
     const last = face.history.findLast((m) => m.coverage > 0)?.lasso ?? "(bare)";
@@ -88,7 +93,8 @@ export function readNote(pair, note) {
     on,
     samples: hits.size,
     outside,
-    screen,
+    nearTransmission,
+    farTransmission,
     last: Object.fromEntries([...marks.entries()].sort((p, q) => q[1] - p[1])),
     radiusMm: radius / scale(target),
     pathMm: path.map(([u, v]) => local(target, u, v)),

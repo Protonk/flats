@@ -7,8 +7,9 @@
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
 locally. See the [review instructions](PLAN.md#the-next-exchange)
-for how to save and share a change. The [light meter requirements](../crew/cinematographer/light-meter.md)
-use existing stills. [Deferred work](PLAN.md#deferred-work) includes
+for how to save and share a change. The [crew](../crew/) can use the
+existing prints to try the proposed tools’ questions by hand.
+[Deferred work](PLAN.md#deferred-work) includes
 the viewfinder, low Garden view, camera trials, tank and screenings.
 
 **Director’s decisions**
@@ -24,11 +25,63 @@ describes what we hope a visitor might discover in each view.
 
 | Owner | Open question |
 | --- | --- |
-| Director | Which passage, if any, would you change after seeing the paint? |
+| Director | Which passage, if any, deserves a closer study? The crew proposes [the bend in Garden B](#the-bend-in-garden-b--31-december-2026). |
 | [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
 | [Cinematographer](../crew/cinematographer/) | How little blue at [the gallery edge](#the-gallery-edge--31-december-2026) would keep the vault close and still suggest depth? |
+| [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Camera audition · 31 December 2026
+
+The director chose the [camera audition](../crew/dp/camera-audition.md)
+for the DP’s requirements. [Photography](../preproduction/photography/HANDOFF.md)
+supplies the models. Ink and Paint swapped the instructions for
+commissioning a comparison and reading it with the names hidden.
+They separated noticing a difference, identifying a camera and
+preferring a picture.
+
+**Test of the proposed question.** In the saved prints at `3a672ab`,
+the four central pixels distinguish the pinhole from the ideal lens
+focused on sand. Refocus that same lens on the branch and all four
+match the pinhole. The [crescent beside them](#light-meter--31-december-2026)
+still differs. This defeats identification by the dark centre alone.
+We knew the pictures. No independent reader or new exposure was used.
+The project checks passed, including 142 tests and reproduction of
+the eight Photography prints. The audition remains a proposal.
+
+## The bend in Garden B · 31 December 2026
+
+**What to paint.** [Garden’s brief](brief.md#garden) asks for abundant
+detail close to the eye. The [drawing](../preproduction/garden/seats/01.md)
+and [dry returns](../preproduction/matte/easel/#garden--which-turn-do-we-follow)
+test how much sand the foreground can hide. The choice still open is
+how much close work the nearest branch can bear before the bend is lost.
+
+**Where to try it.** Ink and Paint proposed matching the outline of
+one vermilion tendril on two different sheets. We checked the empty
+space for its tip in the existing [first order](../preproduction/matte/easel/studies.mjs)
+and [Longer](../preproduction/matte/easel/returns.mjs). Read the
+[dry probe](../preproduction/matte/easel/trace.mjs) at each drawing
+point. All four fine samples in each corresponding pixel agreed
+on the two marks.
+
+| Order | Drawing point | NEAR in mm | FAR in mm |
+| --- | --- | --- | --- |
+| Garden B | (500, 270) | (2, 0) clear | (8, 0) sand |
+| Longer | (500, 270) | (6, 0) canopy | (8, 0) sand |
+| Longer | (460, 270) | (2, 0) clear | (−8, 0) sand |
+
+**Proposal for review.** Paint the tip first on NEAR and separately
+on FAR. Ink would rehang both versions unchanged on the longer blank.
+The near tip should follow the canopy to the left. The far tip should
+vanish behind it. Keep the exposed strip at right in the comparison.
+Show the full pictures before the detail. Can someone still follow the
+sand and find a second shape on returning to the opening?
+
+No tendril has been painted. These readings establish where the dry
+paint would go. [Sight, sunlight and room for water](../preproduction/storyboards.md#blocking)
+remain separate questions for a physical section.
 
 ## Light meter · 31 December 2026
 
@@ -60,8 +113,7 @@ including 142 tests. Crew time was unmeasured.
 test would ask which differences survive a change of focus. A common
 print test would ask whether one photographic treatment can serve all
 three waters. [Photography](../preproduction/photography/HANDOFF.md)
-supplies the camera and lens models. The director’s choice of tool
-is open.
+supplies the camera and lens models.
 
 In Photography’s existing [pinhole](../preproduction/photography/plates/pinhole.png)
 and [branch focus](../preproduction/photography/plates/branch.png)

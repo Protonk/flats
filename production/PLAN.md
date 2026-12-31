@@ -33,6 +33,12 @@ to check a point against its surroundings. Give the AD your preference,
 the loss you would accept and the evidence separately from the prints.
 The [light meter](../crew/cinematographer/light-meter.md) is a proposal.
 
+**Director of photography (DP).** Use [Photography’s existing prints](../preproduction/photography/)
+to challenge a preference for a camera. Ask the AD to keep the names
+hidden. Record the detail that would justify a substitution and what
+else it would cost. The [DP guide](../crew/dp/) explains the exercise.
+The dry paintings alone cannot settle a camera choice.
+
 **Paint.** Keep a [brush note](../preproduction/storyboards.md#brush-notes)
 on the drawing and [paint](../preproduction/matte/language.md) on the
 chosen face in local millimetres. A request for more sand on the far

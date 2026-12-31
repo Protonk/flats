@@ -1,0 +1,9 @@
+SET 1
+BOARD shelf
+ORDER lip LENGTH 120mm WIDTH 24mm BEVEL 3/20mm
+RESERVE 1/20mm
+
+WHEEL dip PITCH 1/720turn
+DRIVE lip.hinge FROM dip
+ADVANCE dip 1
+LOCK

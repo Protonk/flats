@@ -18,10 +18,10 @@ in turn. Count crew time separately.
 
 **Ink** starts [Experiment II](../preproduction/ocean-science/PLAN.md#experiment-ii--release-a-wave)
 with an empty, level tank. First show that water at rest stays at rest.
-Save a starting record, a later reading and instructions another
-operator can follow. Keep the water needed to restart the tank and
-the readings needed to print a picture distinct. Bring the quiet run
-or the first failure to wrap. The wave can wait.
+Save the starting state, a checkpoint and a later reading. Leave
+restart instructions for another operator. Keep the printer's surface
+readings separate from the tank record. Bring the quiet run or the
+first failure to wrap. The wave can wait.
 
 **Paint** puts the artist and editor on [the six drawings](../preproduction/storyboards.md#finding-the-seat).
 Use the same rectangle throughout. Each A/B pair asks one question
@@ -56,8 +56,9 @@ chooses among all three.
    together. The director names one drawing, one mark to protect, a
    loss we can accept and **one change**. Paint enters the words,
    the drawing ID and the next maker in [the book](book.md). File any
-   card suggestion for the first accepted set. If the director hasn't
-   chosen, leave the question open. Ink can keep working.
+   card suggestion for the first accepted set. Until both a drawing
+   and a note are on record, Paint holds the revision. Ink continues
+   with the tank.
 
 ## Call 2 · Can the note survive the night?
 

@@ -8,14 +8,17 @@ the booking changes. Keep the old drawings, refusals and decisions.
 
 | Owner | Due | Last recorded result |
 | --- | --- | --- |
+| Producer | Name the makers, set a time to return the Mac and reserve ten minutes for review | Names and times open until the call starts |
 | Ink | Empty tank at rest, with a record a second operator can read | No tank yet |
 | Paint | Garden A/B, Cathedral A/B, Precipice A/B | Three [mood boards](../preproduction/), no seat drawings yet |
 | Paint at wrap | One unaided observation, then all six drawings together | [First print](screening/first.mp4) ready. No first impression recorded |
 | Director | Name the drawing, a mark to protect, what can give and one change overnight | Open. No seat or shop order approved |
 
-At wrap add links to the work and name the second maker. Quote the
-note as given. If the decision is pending, say so and leave the
-revision open. Use [the entry below](#at-the-next-call) for the details.
+At wrap link the tank record and all three pairs. Keep the first
+observation in the viewer's words. Quote the director's note separately
+and name the second maker. If the decision is pending, say so and
+leave the revision open. Use [the entry below](#at-the-next-call)
+for the details.
 
 ## Rings 01 · 31 December 2026
 

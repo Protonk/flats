@@ -1,0 +1,6 @@
+[
+  {"title":"Join the gallery to the vault","on":"near","radius":11,"path":[[363,260],[445,231],[519,208]]},
+  {"title":"Leave a long drop below the tip","on":"far","radius":26,"path":[[550,236],[502,302],[450,381],[465,459]]},
+  {"title":"Keep the high cut of blue","on":"far","radius":22,"path":[[890,41],[872,117],[818,177],[772,292]]},
+  {"title":"A foothold in the dark","on":"near","radius":30,"path":[[72,429],[221,409],[368,476]]}
+]

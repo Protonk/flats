@@ -1,0 +1,79 @@
+matte 1
+face NEAR front
+window 100 58
+pigment night reflect .003 .001 .014 transmit 0 0 0
+pigment plum reflect .046 .009 .069 transmit 0 0 0
+pigment lapis reflect .032 .026 .163 transmit 0 0 0
+pigment wine reflect .183 .014 .072 transmit 0 0 0
+pigment flame reflect .943 .057 .014 transmit 0 0 0
+pigment nectar reflect .995 .425 .143 transmit 0 0 0
+pigment ice reflect .15 .726 .98 transmit 0 0 0
+pigment malachite reflect .026 .468 .268 transmit 0 0 0
+pigment haze reflect .018 .002 .049 transmit .39 .35 .56
+lasso pier polygon -51 30 -17 30 -17.4 29 -22.4 23.5 -23.6 17.4 -27.4 15.6 -28.2 -0.5 -30.1 -9.3 -32.8 -10.9 -35.3 -28.4 -51 -28.4
+lasso gallery polygon -51.5 -8.5 -38.1 -5.7 -29.7 -6.3 -26.6 -9.2 -24.5 -2.1 -16.5 1.4 -7.9 4.9 -3 6 0.3 6.4 4.1 7.6 6.1 6.4 2.1 2.7 -6.5 0.1 -11.1 -5.7 -16.5 -14.2 -15 -16.4 -6.9 -18.1 -5.6 -20.3 -3.5 -20.5 -1.5 -29.6 -51.5 -29.6
+lasso palm polygon -16.4 29.1 -21.3 22.8 -22.7 17.1 -26.4 15 -27.3 1.2 -31.7 -4.2 -29.6 13.6 -27.2 17.9 -27.3 22.9 -24 29.1
+lasso bluff polygon -50.5 26.2 -35.6 29.2 -37.3 17.5 -39.8 15.4 -39.9 0.4 -44.1 -8.3 -50.5 -9.7
+lasso skirting polygon -30.7 -12.6 -24.4 -3.1 -8.1 4.2 0.2 6.1 3.5 6.5 1.1 4.1 -7.8 1.5 -13.7 -4.8 -17.7 -12 -16.7 -15.4 -22.9 -19.8 -19.9 -27.3 -29.4 -27.1
+lasso cutwater polygon -50 -10.6 -35.1 -7.6 -28.2 -11.9 -30.6 -13.1 -31.9 -19.9 -26.2 -23.7 -24.7 -29.4 -50 -29.4
+
+fill velvet wash night plum 57 18
+fill bank wash night lapis 40 65
+fill black solid night
+fill stripe solid lapis
+fill dusk solid wine
+fill fire solid flame
+fill rind solid nectar
+fill shine solid ice
+fill glow solid malachite
+fill air solid haze
+edge cut sharp
+edge soft feather .15
+edge salt rim .06 nectar
+lasso wire box .07 5 .03
+lasso slit box .23 10 .11
+lasso bead disc .17
+lasso wick disc .063
+lasso rosette disc 1.1
+lasso pupil disc .71
+lasso bar box 4.5 .16 .08
+lasso scratch box 1.5 .06 .03
+lasso lamp polygon 0 .7 .13 .14 .41 -.14 0 -.63 -.35 -.2 -.24 .12
+
+# A narrow skin of colour where the pier thins.
+lay palm air soft at 0 0
+lay pier velvet cut at 0 0
+lay bluff black cut at 0 0
+lay slit stripe cut at -35 20 turn -6 row 5 .53 -.44
+lay wire dusk cut at -32 17 turn -6 row 6 .55 -.5
+lay slit black cut at -27 12 turn -2 row 4 .78 -.25
+lay wire stripe cut at -28 9 turn -3 row 3 .37 -.84
+lay wire glow cut at -28.6 11 turn -2
+lay bead shine cut at -28.51 13.6 row 3 -.02 .53
+lay rosette dusk salt at -32 2
+lay pupil black cut at -32 2
+lay bead fire cut at -32.78 2 orbit 11 32.727 -32 2
+lay wick rind cut at -32 2
+
+lay gallery bank cut at 0 0
+lay skirting velvet soft at 0 0
+lay cutwater black cut at 0 0
+lay bar dusk cut at -12 2 turn 22
+lay scratch fire cut at -11 2.5 turn 22
+lay bar dusk cut at -3 4.78 turn 10
+lay bar fire cut at 1 5.5 turn 12
+lay scratch rind cut at 3 6.02 turn 12
+lay wire dusk cut at -6 -1.4 row 7 .41 .14
+lay lamp fire cut at -6 -4 row 7 .41 .14
+lay bead rind cut at -6 -4.24 row 7 .41 .14
+lay wire shine cut at -7.5 -.27
+lay wire shine cut at -7.5 -1.95
+lay lamp glow cut at -7.5 -4.6
+lay wick shine cut at -7.5 -4.78
+lay bar stripe cut at -18 -15 turn -21
+lay scratch glow cut at -16 -16 turn -21 row 4 -.42 -.45
+lay rosette dusk salt at -12 -20
+lay pupil black cut at -12 -20
+lay bead fire cut at -12.78 -20 orbit 12 30 -12 -20
+lay wick rind cut at -12 -20
+lay slit stripe cut at -25 -23 turn 14 row 5 .67 -.4

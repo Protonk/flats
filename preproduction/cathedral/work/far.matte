@@ -1,0 +1,60 @@
+matte 1
+face FAR front
+window 400 232
+pigment ultra reflect .015 .043 .276 transmit 0 0 0
+pigment sky reflect .16 .82 1 transmit 0 0 0
+pigment violet reflect .041 .026 .176 transmit 0 0 0
+pigment slate reflect .019 .013 .078 transmit 0 0 0
+pigment light reflect .061 .107 .398 transmit 0 0 0
+pigment iris reflect .132 .202 .593 transmit 0 0 0
+pigment flare reflect .875 .074 .04 transmit 0 0 0
+pigment pearl reflect .44 .933 .797 transmit 0 0 0
+pigment stain reflect .011 .003 .034 transmit .54 .56 .79
+lasso vault polygon -200 126 160 126 144.4 99.2 138.8 102 136 78 125.2 66.8 120.8 22.8 114.4 19.2 110.4 -10 100 -14.8 98.4 -46.8 91.2 -31.6 92.4 27.6 82.8 36.8 80.4 73.6 67.6 70.8 64 55.2 52.4 51.6 44 30.8 33.6 38.4 26.4 34.8 16.4 32.8 11.6 27.6 -12.8 18 -27.2 19.2 -36 28 -50 34.4 -64 50.8 -77.2 55.2 -82 118 -200 118
+lasso apse polygon 200 84 128 13.6 108.8 -47.2 95.6 -52.4 89.6 -116 200 -116
+lasso choir polygon -202 -116 -202 10 -108.4 18.8 -79.6 -31.6 -68.4 -22.4 -60.8 -61.6 -47.2 -68.8 -44 -116
+lasso spire polygon -2.4 -116 3.2 -60 10.8 -54.8 18.8 -32.8 27.6 -36.4 28 -66 33.2 -68 37.2 -116
+lasso column polygon -8.4 117.2 28.8 117.2 23.6 63.2 18 41.2 -1.2 34.4 -13.6 56.8
+lasso windowlight polygon 131.6 13.6 172 53.2 160.4 7.6 148 1.2 142.8 -52.4 134.4 -90.4 126 -106 118 -109.6 122.8 -47.2
+lasso vein polygon -67.6 119.2 -42.8 119.2 -36.8 62.4 -31.6 47.6 -30.8 32.8 -48 43.6 -50.4 62.4 -60 66.8
+
+lasso sea box 404 236 0
+lasso pipe box 5.2 55 2.6
+lasso spike box 1.2 38 .6
+lasso spark disc 1.7
+lasso ring disc 6
+lasso core disc 4.9
+fill water wash ultra sky 225 93
+fill hall wash slate violet 143 92
+fill back wash violet light 192 80
+fill gleam solid iris
+fill tint solid stain
+fill hot solid flare
+fill pearlcoat solid pearl
+fill ink solid slate
+edge cut sharp
+edge fade feather 4
+edge air feather 1.2
+lay sea water cut at 0 0
+lay choir back cut at 0 0
+lay spire back cut at 0 0
+lay spike gleam cut at 16 -84 turn -5 row 3 3 1.5
+lay spark pearlcoat air at 16 -64 row 3 3 1.5
+lay vault hall cut at 0 0
+lay apse hall cut at 0 0
+lay windowlight back fade at 0 0
+lay vein back fade at 0 0
+lay column tint fade at 0 0
+lay pipe ink cut at -15 83 turn -3 row 4 8 4
+lay spike gleam cut at -13 64 turn -3 row 3 7 4
+lay ring hot cut at -11 35
+lay core ink cut at -11 35
+lay spark pearlcoat cut at -10 36
+lay pipe back cut at 107 62 turn -4 row 3 5 -9
+lay spike gleam cut at 104 21 turn -2 row 3 3 -5
+lay spark hot cut at 100 9 row 6 .1 -4.5
+lay spike gleam cut at 169 -75 turn -4 row 4 5 11
+lay pipe ink cut at 176 -69 turn -8 row 3 7 11
+lay ring hot cut at 177 -30
+lay core ink cut at 177 -30
+lay spark pearlcoat cut at 178 -29

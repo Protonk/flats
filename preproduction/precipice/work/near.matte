@@ -1,0 +1,75 @@
+matte 1
+face NEAR front
+window 100 58
+pigment tar reflect .002 .012 .024 transmit 0 0 0
+pigment teal reflect .003 .056 .083 transmit 0 0 0
+pigment seaweed reflect .032 .134 .147 transmit 0 0 0
+pigment straw reflect .793 .36 .102 transmit 0 0 0
+pigment carmine reflect .504 .057 .056 transmit 0 0 0
+pigment opal reflect .28 .875 .759 transmit 0 0 0
+pigment mauve reflect .173 .131 .276 transmit 0 0 0
+pigment foam reflect .025 .098 .117 transmit .61 .72 .74
+lasso cliff polygon -50.4 30 -40.1 28 -41.2 22.7 -37 21.1 -37.3 18.8 -30.4 17.1 -29.5 15.2 -22.6 14.5 -23.1 12.9 -19.1 12.2 -19 10.5 -13.4 9.6 -12.9 8 -8.8 7.4 -10.5 5.8 -14.1 5.4 -16.4 3 -20.1 2.6 -21.2 0.1 -27 -2.2 -27.6 -5.5 -29.3 -6.4 -26.3 -7 -23.9 -5.5 -21.4 -6.4 -16.6 -4.9 -14.3 -6 -6.6 -3.9 -4.7 -4.7 -1.1 -4.3 -0.2 -5.6 5.1 -5.6 7.3 -6.8 6.1 -8.3 2.5 -8.8 1.1 -11.2 -3.7 -11.9 -6.3 -14.4 -9.7 -15.1 -10.7 -19 -12.3 -19.5 -11.9 -22.6 -16.5 -29.5 -50.4 -29.5
+lasso crown polygon -50.5 20.3 -40.7 22 -37.8 20.1 -39.7 18.7 -35 16.9 -32.8 14.7 -26.6 13.8 -25.3 11.7 -21.5 11.2 -20.1 9.8 -14.8 8.8 -14.2 7.6 -10.5 7.2 -13.9 6.6 -27 9.4 -41.6 15.5 -50.5 14.6
+lasso cove polygon -50 13.8 -39.7 12.3 -29.3 6.2 -23.8 5.7 -25.5 3.3 -33.9 2.1 -35.2 -0.2 -38.7 -1.3 -39.5 -8.8 -50 -10.3
+lasso promontory polygon -50 -11.9 -41.1 -11.3 -33.9 -8.4 -28.2 -8.6 -23.2 -7.2 -20 -8.4 -9.2 -5.2 -7.1 -5.8 -3.4 -5.5 -1.6 -6.7 3.6 -7.1 0.7 -8.5 -5.3 -9.5 -8.2 -8 -22.7 -11 -26.8 -15.1 -32.7 -16.2 -35.9 -20.2 -50 -21.6
+lasso descent polygon -49.8 -24 -34.5 -19.8 -27.5 -20.5 -25.1 -17.8 -21.3 -17.6 -16.2 -14.1 -11.1 -14.1 -9.8 -14.9 -12.1 -17.1 -13.3 -21.1 -18.8 -28.5 -49.8 -28.5
+
+lasso ribbon box 6 .13 .065
+lasso hair box .083 2.3 .04
+lasso loop disc .72
+lasso mouth disc .53
+lasso comma polygon 0 0 .26 .02 .42 .3 .3 .65 .1 .7 .18 .45 .06 .22 -.19 .09
+lasso stalk polygon -.12 0 -.06 1.55 -.56 2.53 -.27 2.33 .1 1.66 .32 2.34 .74 2.68 .35 2.08 .11 1.2 .05 0
+lasso dot disc .105
+lasso bud disc .22
+fill deep wash tar teal 55 76
+fill black solid tar
+fill cold solid seaweed
+fill purple solid mauve
+fill orange solid straw
+fill red solid carmine
+fill bright solid opal
+fill glass solid foam
+edge cut sharp
+edge fog feather .34
+edge lip rim .065 straw
+edge spread feather .11
+
+lay cliff deep cut at 0 0
+lay crown cold fog at 0 0
+lay cove black cut at 0 0
+lay promontory cold fog at 0 0
+lay descent black fog at 0 0
+lay ribbon black cut at -31 16 turn -13
+lay ribbon purple cut at -29 15.7 turn -13
+lay hair orange cut at -30 14.6 turn -13 row 5 .59 -.13
+lay comma red cut at -30.4 13.28 turn 165 row 5 .59 -.13
+lay ribbon black cut at -19 9 turn -9
+lay dot bright cut at -21 9.32 row 8 .46 -.075
+lay loop red lip at -35 6 row 4 1.42 -.38
+lay mouth black cut at -35 6 row 4 1.42 -.38
+lay dot orange cut at -35 6.17 row 4 1.42 -.38
+
+# Branches thin out towards the final step.
+lay stalk cold cut at -30 -9 turn 21
+lay stalk purple cut at -29.5 -9 turn -8
+lay stalk red cut at -28.5 -9 turn -29
+lay bud orange cut at -27.84 -6.54
+lay stalk cold cut at -22 -7 turn 13
+lay stalk red cut at -21.3 -7 turn -18
+lay stalk cold cut at -13 -6.8 turn 19
+lay stalk glass cut at -12.5 -6.8 turn -25
+lay ribbon black cut at -10 -7 turn 14
+lay ribbon orange cut at -10 -6.82 turn 14
+lay comma purple cut at -6 -5.3 turn 35 row 4 .52 -.09
+lay ribbon black cut at 2 -7.5 turn 4
+lay bud red cut at 1 -7.2 row 6 .57 .035
+lay dot orange cut at 1 -7.14 row 6 .57 .035
+lay dot bright cut at 5.1 -6.95
+lay ribbon cold cut at -5 -10 turn 13
+lay loop purple lip at -17 -15 row 4 1.52 .63
+lay mouth black cut at -17 -15 row 4 1.52 .63
+lay comma bright cut at -17.25 -15.2 turn -36 row 4 1.52 .63
+lay hair cold cut at -22 -21 turn -9 row 10 .53 .05
+lay hair purple cut at -21 -21 turn -9 row 4 .53 .05

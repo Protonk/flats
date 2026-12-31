@@ -1,0 +1,53 @@
+matte 1
+face FAR front
+window 400 232
+pigment deep reflect .006 .043 .109 transmit 0 0 0
+pigment azure reflect .025 .22 .333 transmit 0 0 0
+pigment mist reflect .256 .493 .461 transmit 0 0 0
+pigment frost reflect .43 .636 .561 transmit 0 0 0
+pigment farblue reflect .039 .239 .286 transmit 0 0 0
+pigment farink reflect .015 .083 .149 transmit 0 0 0
+pigment middle reflect .011 .059 .108 transmit 0 0 0
+pigment light reflect .041 .169 .218 transmit 0 0 0
+pigment lilac reflect .253 .331 .561 transmit 0 0 0
+pigment citrus reflect .989 .498 .171 transmit 0 0 0
+lasso shoulder polygon 200 88 172.8 80.8 150.4 69.2 137.6 57.6 128.8 42 117.2 37.2 108 14 100.4 8.4 93.2 -28.8 82.4 -36.4 69.2 -84.8 66.4 -116 200 -116
+lasso crest polygon -203.2 -116 -203.2 13.2 -47.2 -2 -28 2.4 -15.6 1.6 7.2 11.2 18.4 9.2 36.4 16.4 44.8 14 60.8 16.4 50.8 8.8 38.4 5.6 29.6 -5.2 20.4 -6.8 4.8 -33.2 -3.6 -116
+lasso steps polygon -203.2 -116 -203.2 -18.4 -82.4 -12.4 -70 -6 -61.2 -7.6 -35.6 4.8 -16.8 6 -7.6 2 -10.8 -4 -28 -8.4 -34 -16.8 -46.8 -21.6 -54 -46.4 -30 -73.2 -14 -72.4 2 -60.8 14.4 -62.4 30.4 -54.4 40.4 -58.4 32.4 -68.8 22 -71.6 8.4 -116
+lasso flank polygon -50.4 -45.6 -39.6 -29.2 -24 -12.8 -11.6 -12.4 5.6 -2 30.4 6.8 23.6 -1.2 12.8 -6.4 2 -21.6 -4.4 -51.2 -18.8 -59.2 -32.8 -60.4
+lasso shell polygon -51.6 -86 -18.8 -78 5.2 -66.4 15.6 -67.6 28.8 -58.4 35.6 -59.6 29.6 -64.4 17.6 -69.2 -4.4 -103.6 -11.2 -114.8 -51.6 -114.8
+
+lasso sea box 404 236 0
+lasso skerry box 21 1.1 .55
+lasso ring disc 2.8
+lasso well disc 2.2
+lasso star disc .62
+lasso spur polygon -.4 0 -1.3 3 -3 4 -1 4 0 2 1 7 2 8 .6 0
+fill water wash deep azure 253 81
+fill glacier wash mist frost 224 68
+fill cold wash farink farblue 96 80
+fill ledge wash middle farink 173 90
+fill blue solid light
+fill pale solid lilac
+fill gold solid citrus
+fill dark solid middle
+edge cut sharp
+edge haze feather 2
+edge silver rim .6 frost
+lay sea water cut at 0 0
+
+# B alone. Keep the shoulder behind every other ledge.
+lay shoulder glacier cut at 0 0
+lay crest cold cut at 0 0
+lay flank blue haze at 0 0
+lay skerry pale cut at 43 7 turn 20
+lay spur blue cut at 39 6 turn 31 row 4 3 1
+lay star pale cut at 48 10 row 3 2.6 .77
+lay steps ledge cut at 0 0
+lay shell dark haze at 0 0
+lay skerry blue cut at -26 -1 turn 12
+lay skerry blue cut at 16 -71 turn 20
+lay ring blue silver at 12 -73 row 3 5.6 2
+lay well dark cut at 12 -73 row 3 5.6 2
+lay star gold cut at 12 -73 row 3 5.6 2
+lay star gold cut at -12 0 row 4 2 .5

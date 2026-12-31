@@ -1,0 +1,74 @@
+matte 1
+face FAR front
+window 400 232
+pigment shallows reflect .34 .82 .652 transmit 0 0 0
+pigment blue reflect .038 .306 .34 transmit 0 0 0
+pigment green reflect .031 .192 .173 transmit 0 0 0
+pigment deep reflect .014 .082 .106 transmit 0 0 0
+pigment cap reflect .089 .376 .29 transmit 0 0 0
+pigment cream reflect 1 .803 .405 transmit 0 0 0
+pigment ochre reflect .65 .294 .135 transmit 0 0 0
+pigment bone reflect 1 .925 .698 transmit 0 0 0
+pigment rouge reflect .88 .141 .115 transmit 0 0 0
+pigment rose reflect .39 .049 .073 transmit 0 0 0
+pigment shade reflect .013 .035 .054 transmit .52 .57 .6
+lasso terrace polygon -202 20 -55.2 24.4 -46 29.6 -32.8 32 -9.2 31.6 -3.2 36 24 32.8 31.6 38.8 53.2 34 68.4 36.8 80 34.4 88 29.2 80.4 23.2 47.2 17.6 44 9.6 48.4 -3.2 66 -13.6 95.2 -15.6 112 -2.4 108.4 8.8 90 10 79.6 13.6 85.2 16.4 100.8 18.8 127.2 20.4 140.4 27.6 154 24.8 165.6 33.2 196.8 34.4 196.8 -116 -202 -116
+lasso sand polygon -200 -46 -71.6 -30.4 -32.8 -29.6 -2 -24.4 18 -19.6 27.6 -13.2 25.2 -9.2 16.4 -5.6 -16.4 1.2 9.2 11.2 49.2 12.4 17.2 4.8 16 3.6 20.4 2 34 -0.4 51.6 -5.6 60 -11.2 62.4 -16.8 58.8 -23.2 45.6 -29.6 40.4 -34.4 45.2 -38 57.2 -39.6 76.8 -40.8 196 -28 196 -116 -200 -116
+lasso dune polygon -110.4 -90 -41.2 -58.8 0.4 -50.4 33.6 -33.2 31.6 -37.6 0.8 -53.6 -37.2 -62 -104.8 -92
+lasso blade polygon -1 0 -2 4 0.1 8 1.5 3 1 0
+
+lasso water box 404 236 0
+lasso shelf box 42 5 2.5
+lasso slash box 21 1.15 .57
+lasso stalk box 2 23 1
+lasso bud disc 1.6
+lasso grain disc .8
+lasso clock disc 4.4
+lasso dial disc 3.7
+fill sky wash blue shallows 216 85
+fill sea wash deep green 150 95
+fill beach wash ochre cream 98 79
+fill grass solid cap
+fill shadecoat solid shade
+fill white solid bone
+fill red solid rouge
+fill heart solid rose
+fill dark solid deep
+fill pale solid cream
+edge cut sharp
+edge soft feather .8
+edge bloom feather 3
+lay water sky cut at 0 0
+lay terrace sea cut at 0 0
+lay shelf grass cut at 59 17 turn -4
+lay stalk grass cut at 78 4 turn 17
+lay stalk grass cut at 45 17 turn -4 row 3 4 .2
+lay slash red cut at 49 27 turn 2
+lay stalk dark cut at 137 -4 turn 11 row 2 11 1
+lay shelf dark cut at 132 17 turn 6
+lay slash pale cut at 136 18 turn 6
+lay stalk grass cut at 162 22 turn -9 row 4 7 1
+lay shelf grass cut at 163 33 turn 7
+lay blade grass cut at 29 34 turn 26
+lay blade grass cut at 30 34 turn -23
+lay blade grass cut at 35 34 turn -61
+lay sand beach cut at 0 0
+lay dune white bloom at 0 0
+lay clock heart cut at -28 0
+lay dial red cut at -28 0
+lay bud dark cut at -28 0
+lay grain white cut at -28.5 .6
+lay slash white cut at 32 -18 turn -12
+lay grain red cut at 35 -21 row 3 3 -.65
+lay bud pale cut at -21 -57 row 5 8 3.4
+lay shelf dark cut at -84 -13 turn 4
+lay slash red cut at -78 -12 turn 4
+lay shelf grass cut at -92 5 turn 6
+lay slash pale cut at -95 5 turn 6
+lay shelf dark cut at 90 -49 turn 13
+lay slash red cut at 94 -48 turn 13
+lay bud white soft at 83 -46 row 6 5 1.15
+lay blade dark cut at 159 -36 turn 22
+lay blade dark cut at 161 -37 turn -9
+lay blade dark cut at 167 -36 turn -41
+lay blade dark cut at 173 -36 turn -58

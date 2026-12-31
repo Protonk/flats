@@ -1,0 +1,6 @@
+[
+  {"title":"Weight on the last ledge","on":"near","radius":15,"path":[[142,392],[295,365],[423,346],[527,341]]},
+  {"title":"Step down to the small tip","on":"far","radius":11,"path":[[327,288],[425,272],[551,248],[610,236]]},
+  {"title":"A pale wall behind the passage","on":"far","radius":32,"path":[[746,402],[809,264],[909,238],[946,234]]},
+  {"title":"Keep an opening to the bottom","on":"far","radius":26,"path":[[675,277],[620,372],[604,501]]}
+]

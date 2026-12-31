@@ -1,0 +1,83 @@
+matte 1
+face NEAR front
+window 100 58
+pigment pitch reflect .002 .013 .023 transmit 0 0 0
+pigment vine reflect .009 .067 .067 transmit 0 0 0
+pigment moss reflect .022 .155 .122 transmit 0 0 0
+pigment gum reflect .25 .038 .044 transmit 0 0 0
+pigment flesh reflect .92 .235 .142 transmit 0 0 0
+pigment butter reflect 1 .705 .249 transmit 0 0 0
+pigment foil reflect .095 .38 .289 transmit 0 0 0
+pigment veil reflect .003 .017 .021 transmit .42 .55 .47
+lasso canopy polygon -51 31 19.5 31 20.8 28.7 25.5 29.1 28.4 28.4 29.3 26.9 33.6 26 34.1 24.8 33 23.7 33.6 22.8 31.5 21.4 27.8 21 28 20.2 26.7 19.5 23 19 21.8 17.2 19.7 16.3 16.3 16.4 13.7 15 9.9 14.8 7.2 13.3 3.7 13.5 0.9 12.4 0.2 13 -3.6 11.2 -6 11.8 -9.1 10 -11.9 9.6 -14.7 6.7 -14.5 3.8 -15.9 2.5 -7.8 -2.1 0.9 -1.8 6 0.9 9.5 -1.7 7.3 -3.4 -5.3 -5.8 -15.9 -6.8 -6.2 -8.1 -5.4 -10.1 1.1 -9.9 3.6 -11.7 8.2 -11.6 10.9 -12.6 11.9 -13.6 17.8 -14.5 20.7 -30 -51 -30
+lasso toe polygon 50.5 -8.4 46.1 -8.5 44 -9.4 43.4 -11.1 40.9 -11 38.8 -13.5 34.4 -13.7 32.8 -14.6 33 -16.3 28.7 -17.4 27.5 -18.9 29.9 -19.8 33.3 -19.3 35.2 -21.4 27.5 -22.9 23.6 -29 50.5 -29
+lasso fold polygon -50.5 4.5 -32.9 7 -16.7 13.4 2.6 15.7 20.3 19.8 30.6 23.6 35.8 23.2 33.4 20.6 25.8 19 12.7 13.2 -15.4 6.1 -18.4 -0.8 -33.9 -4.1 -50.5 -7.4
+lasso root polygon -50 -10.6 -33.6 -8.1 -23.9 -9.7 -12.5 -12 -1.7 -14.6 0.1 -20.5 7.9 -28.1 -50 -28.9
+lasso blade polygon -1 0 -0.4 1.2 0 1.6 0.25 0.7 0.1 0
+
+fill body wash pitch vine 52 76
+fill ink solid pitch
+fill pool solid vine
+fill warm solid gum
+fill melon solid flesh
+fill sun solid butter
+fill leaf solid moss
+fill gauze solid veil
+fill jade solid foil
+edge cut sharp
+edge air feather .35
+edge rind rim .08 flesh
+edge soft feather .12
+lasso pip disc .26
+lasso seed disc .125
+lasso branch box 5.8 .43 .21
+lasso filament box .085 1.45 .04
+lasso pad box 3.8 .55 .27
+lasso thread box 6.2 .085 .04
+lasso cup disc .66
+lasso hollow disc .49
+
+# The thin cool veil behind the canopy runs onto open water.
+lay fold gauze air at 0 0
+lay canopy body cut at 0 0
+lay toe body cut at 0 0
+lay root ink air at 0 0
+lay thread jade cut at 25 21 turn 10
+lay branch pool cut at 26 21.5 turn 10
+lay pad leaf cut at 19.2 19 turn 7
+lay thread warm cut at 13.8 16 turn 5
+lay branch ink cut at 7.6 15 turn 7
+lay pip melon soft at 5.4 15.2 row 8 .59 .075
+lay seed sun cut at 5.36 15.29 row 8 .59 .075
+lay branch ink cut at -7 12 turn 12
+lay seed jade cut at -9 11.96 row 6 .52 .105
+lay thread leaf cut at -16 10 turn 14
+lay blade pool cut at -24 9 turn -16 row 6 .48 .14
+lay pad ink cut at -32 5.5 turn 14
+lay branch leaf cut at -34 6 turn 12
+lay thread melon cut at -34 6.22 turn 12
+lay branch ink cut at -40 3.8 turn 3
+lay filament warm cut at -38 4.4 turn 9 row 5 .38 .02
+lay pip melon cut at -38.11 5.15 row 5 .38 .02
+lay seed sun cut at -38.18 5.25 row 5 .38 .02
+
+# Along the edge of the lower tooth.
+lay pad leaf cut at 4 -2 turn 19
+lay seed sun cut at 3.2 -1.84 row 5 .36 .12
+lay branch pool cut at -9 -3 turn -4
+lay pad ink cut at -7 -3.01 turn -4
+lay thread warm cut at -10 -3.31 turn -2
+lay branch warm cut at -32 -12 turn -7
+lay pad melon cut at -31 -11.8 turn -7
+lay cup pool rind at -23 -13 row 4 1.29 -.31
+lay hollow ink cut at -23 -13 row 4 1.29 -.31
+lay seed sun cut at -23.11 -12.81 row 4 1.29 -.31
+lay blade leaf cut at -13 -16 turn 30 row 8 .37 -.12
+lay blade warm cut at 41 -14 turn 27
+lay blade melon cut at 41.4 -14 turn -13
+lay blade warm cut at 42 -13.8 turn -41
+lay blade leaf cut at 42.5 -13.5 turn -55
+lay pad leaf cut at 42 -15 turn 12
+lay branch ink cut at 36 -18 turn 18
+lay pip melon cut at 34 -18.37 row 4 .65 .2
+lay seed sun cut at 34 -18.28 row 4 .65 .2

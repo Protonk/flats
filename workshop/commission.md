@@ -18,7 +18,7 @@ unrelated things? For a moment the eye should put them together.
 ## The Cathedral
 
 A narrow route between two walls. Arches in front of recesses, overhangs
-with a little space behind them. Ultramarine, vermilion, electric greens
+with a little space behind them. Deep ultramarine, vermilion, electric greens
 and nearly absolute black. Give the light several ways in. Let a single
 opening divide a patch of light between two landings.
 

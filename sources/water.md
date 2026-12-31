@@ -2,6 +2,12 @@
 
 ## A clear day with the camera underwater
 
+Under [the commission](../workshop/commission.md#what-moves) we solve for
+the water and its free surface. Air supplies constant external pressure,
+zero wind stress and a fixed refractive index at each wavelength. Sun and
+sky are steady. The normal to the interface changes as the water moves.
+No atmospheric flow field is required.
+
 Think first of a narrow band of sunlight on two steps of a stair. Change the slope of the sea above it. Neighboring rays turn through different angles at the air–water boundary, crowd onto one step and leave the other in shade. The bright band may travel across a stationary edge. The edge itself need never shift a pixel.
 
 [Hieronymi and Macke’s open-ocean measurements, 2010](https://doi.org/10.2971/jeos.2010.10019s) give a physical precedent. Compare [Hieronymi and Macke, 2012](https://os.copernicus.org/articles/8/455/2012/os-8-455-2012.html). Their two-dimensional simulation deliberately favors focusing. Short waves strongly affect the shallow flashes and longer waves can focus much deeper. Treat their peaks as an upper-limit study. We can use deterministic quadrature over the solar disc here.
@@ -28,6 +34,6 @@ Shrink *all* lengths to a quarter. In the gravity-dominated limit at fixed gravi
 
 [Wavefront tracking by Jeschke and Wojtan](https://visualcomputing.ist.ac.at/publications/2015/WWAvWPI/) offers a way to carry many interfering surface waves. Test dispersion and travel time against the flat-bed example. A surface description alone cannot tell us how much flow separated behind an inclined plate.
 
-For the expensive comparison, favor incompressible flow resolved through depth with an evolving free surface. Start with air pressure prescribed above it. Resolve the air if wind feedback, overturning or trapped air becomes consequential. Impose zero normal flux on both faces. Compare free slip and viscous no-slip conditions before interpreting a wake. [Azevedo, Batty and Oliveira, 2016](https://uwspace.uwaterloo.ca/items/339d8054-56bf-4ed3-8b6c-b44997ee82f3) cut grid cells along thin solids so that fluid either side stays separate while narrow gaps stay open. This costs more than marking whole cells solid. A rounded outline in the plane does not specify a bevel through the thickness.
+For the expensive comparison, favor incompressible flow resolved through depth with an evolving free surface. Impose zero normal flux on both faces of each stationary sheet. Compare free slip and viscous no-slip conditions before interpreting a wake. [Azevedo, Batty and Oliveira, 2016](https://uwspace.uwaterloo.ca/items/339d8054-56bf-4ed3-8b6c-b44997ee82f3) cut grid cells along thin solids so that fluid either side stays separate while narrow gaps stay open. This costs more than marking whole cells solid. A rounded outline in the plane does not specify a bevel through the thickness.
 
 Put a driven wheel beyond the view. A difference between two nearby frequencies can produce a slow envelope. Check that envelope against reflections from the far wall and beats with the display clock. Try a reflecting tank and a long absorbing strip. [Perić and Abdel-Maksoud, 2018](https://tore.tuhh.de/entities/publication/3fdc3a93-92b3-4e15-93e0-c6e752617fa7) treat the reflection caused by the strip itself. Vary its length and damping. Track incident and returning amplitudes, mean level, volume, boundary flux, drive work and losses. A periodic box will send outgoing waves back into the picture.

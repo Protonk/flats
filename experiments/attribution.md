@@ -1,6 +1,8 @@
 # Did the water do it?
 
-Proposed first comparison. No runs yet.
+Proposed first comparison. No runs yet. Hold [the atmosphere](../workshop/commission.md#what-moves)
+fixed across every run, including pressure, refractive index and sky
+illumination. The moving water supplies the changing surface normals.
 
 Under a fixed sun put one inclined sheet above a second one carrying a pale mark. Leave a clear interval between two opaque strokes on the upper sheet. Put the camera underwater, looking at the mark past a fixed dark edge. Let a paddle outside the frame make a single measured stroke. Use fixed exposure and fixed sample locations. Leave out glow and visible beams. Keep the paddle out of the light paths too.
 

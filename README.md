@@ -6,8 +6,8 @@ Between two painted branches there is a little opening. You can see through
 it. Sunlight gets through it. Water has to go all the way round the glass.
 
 [Garden, The Cathedral and A Precipice](workshop/commission.md) are three
-proposed views from inside that arrangement. The camera, the paintings and
-the sun are fixed. Only water moves.
+proposed views from inside that arrangement. The camera, the paintings,
+the sun and the sky are fixed. [Only water moves in the picture](workshop/commission.md#what-moves).
 
 [Preproduction](preproduction/) opens with three possible seats and
 [a storyboard for an arch](preproduction/storyboards.md#the-arch).

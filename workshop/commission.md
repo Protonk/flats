@@ -47,10 +47,21 @@ Allow the paint absorption, transmission, reflection, scattering and prompt
 fluorescence. Consider a very small allowance of afterglow in neon blue,
 yellow, green, orange, red and purple. Give any stored light a history.
 
-Fix the camera and sun. No fish, anemones, waving plants, bubbles, drifting
-specks or visible beams in the early work. The motion comes from water.
-Machines outside the frame may drive it. Give the ocean room on every side
-of the picture.
+## What moves
+
+The water is the only moving medium in the picture. The atmosphere
+supplies fixed optical and mechanical boundary conditions. The sun, sky,
+camera, scenery and paint remain stationary. Machinery outside the
+picture may supply energy to the water. Every changing pattern of
+illumination must have an account of how it got there.
+
+The sea surface is free to rise, fall and turn the light. The air above
+it supplies a fixed refractive index and constant pressure, with no wind
+stress. The sky supplies steady illumination. A stationary pigment may
+still release light it absorbed earlier.
+
+No fish, anemones, waving plants, bubbles, drifting specks or visible
+beams in the early work. Give the ocean room on every side of the picture.
 
 ## The visit
 

@@ -5,29 +5,26 @@ someone could discover from one seat in our own picture.
 
 ## Finding the seat
 
-For the [first call](../production/PLAN.md) give Paint **six small
-drawings in all**. Each drawing combines two silhouettes, near and
-far. Use the same rectangle throughout. Change one thing between A
-and B. Keep the rest of each construction and the lens fixed.
+[Six seats](seats.md) puts all three pairs on the wall. Each has a near
+sheet and a far sheet. The same frame and point eye serve all six drawings.
+Keep a mark on the far sheet in mind as you move between A and B.
 
-- [Garden](garden/) A nearly closes the path under the table. B raises
-  the eye until we can follow the sand.
-- [The Cathedral](cathedral/) A joins the overhang to the recess.
-  B raises the eye to let blue through. Keep the floor hidden.
-- [A Precipice](precipice/) A leaves the blue open. At the same seat
-  B admits a pale shoulder in the distance. Keep the bottom out of sight.
+- [Garden](garden/seats/01.md) raises the eye to follow a bend in the sand.
+- [The Cathedral](cathedral/seats/01.md) raises it to open a seam above
+  the gallery. The floor stays hidden.
+- [A Precipice](precipice/seats/01.md) keeps the glancing view. A
+  pale shoulder comes into the blue.
 
-In each scene folder put the editable sheets in `work/` and show the
-two composites together in `seats/01.md`. Identify scene, A or B,
-maker, eye height, direction, field of view and what changed. Say
-which dimensions are still guesses. Link all three pairs from
-[the book](../production/book.md#current-call).
+[Our first attempt](failed-seats.md) closed two of the openings.
+In a level view, raising the eye brings the nearer edge down faster.
+Check which side of that edge owns the opening.
 
-At [wrap](../production/PLAN.md#at-wrap) show all six after the
-screening. Keep the director's words with the chosen drawing. A second
-maker works from that record and the editable sheets. Add the revision
-beside its parent and say what happened to the protected mark. Keep
-the original even when the director prefers the revision.
+Keep the editable sheets in each scene's `work/`. Give the pair an ID
+in `seats/` and credit its maker. Keep the eye, aim, field and guessed
+dimensions with the plates. At [review](../production/PLAN.md#at-wrap)
+look at the unmarked pictures first. Record any note in [the book](../production/book.md).
+A second maker can then work from the drawings and the note. Keep both
+versions and describe what changed, including any loss.
 
 More pairs can follow if the seat needs work. Try changing the distance
 to the nearest obstruction, then looking across an edge and almost
@@ -35,7 +32,7 @@ along it. Give each comparison its own question.
 
 ## Blocking
 
-Enlarge the view the director kept. Four or five values from black to white
+Enlarge one passage for a shop study. Four or five values from black to white
 should do. Start with two broad painted sheets. Draw each separately,
 then put the two together. A plan seen from above and an elevation seen
 from the side should let us find the camera, the sun direction, the

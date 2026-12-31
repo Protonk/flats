@@ -16,9 +16,9 @@ and [Kajikazawa in Kai Province](https://www.metmuseum.org/art/collection/search
 The Metropolitan Museum of Art, [Open Access](https://www.metmuseum.org/hubs/open-access).
 
 Each print opens a mood board. All three camera positions are open.
-For the [first call](../production/PLAN.md), try [one pair of drawings
-per view](storyboards.md#finding-the-seat). Put all six beside one
-another before commissioning a set.
+See [the six drawings together](seats.md) and the [two openings we
+closed by mistake](failed-seats.md). The [storyboard](storyboards.md)
+takes a mark from the drawing into the shop.
 The [commission](../workshop/commission.md) describes the pictures we have in mind.
 
 ## Photography

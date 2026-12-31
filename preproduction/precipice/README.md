@@ -2,6 +2,8 @@
 
 *Long and deep.*  [Mood board 1 · What holds the blue open?](mood/01.md)
 
+[Compare the two seats](seats/01.md) · [All six drawings](../seats.md)
+
 Look along the face at a glancing angle. The nearest ledge runs out
 through the edge of the picture. Its successors get smaller and bluer.
 We never see the bottom.

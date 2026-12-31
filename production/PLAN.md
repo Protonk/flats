@@ -7,14 +7,13 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-Start with [One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md).
-Ask where the eye went first. Follow **Look again** before showing
-the [key](https://github.com/Protonk/grainstacks/blob/storyboards/review/key.md)
-or the [crew’s readings](book.md#one-field--31-december-2026).
-The director can keep either foot, both or neither. Settle how much
-of that dark line we want to lose before spending the
-[three sittings](../preproduction/grainstacks/PLAN.md#three-readings-of-the-drawing).
-Keep the storyboard and the work on glass separate.
+Show the director [the two skies](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
+and [the pair on plain cloth](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/ground.md).
+Ask which turn, if any, to keep above the grove. Then compare the
+[casts](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/key.md)
+and [crew’s readings](book.md#above-the-field--31-december-2026).
+Keep both feet available for the [three sittings](../preproduction/grainstacks/PLAN.md#three-readings-of-the-drawing).
+The storyboard brush has no assignment on glass.
 
 ## The next exchange
 

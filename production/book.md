@@ -4,14 +4,13 @@
 
 ## Current work
 
-**31 December 2026 · Storyboards.** [Look at One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
-and follow **Look again**. The AD can take the first reading before
-showing the [key](https://github.com/Protonk/grainstacks/blob/storyboards/review/key.md)
-or the [crew’s account](#one-field--31-december-2026). Paint has
-two versions of the foot. Ink can replay the last stroke. The
-director’s choice of how much dark to leave under the bale comes
-before the [three sittings](../preproduction/grainstacks/PLAN.md).
-The house style remains open.
+**31 December 2026 · Storyboards.** [Above the field](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
+gives the director two strengths of turn. The AD can also show
+[the shorter strokes alone](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/ground.md).
+Paint can change where the hand lifts. Ink can move either centre
+of the [ripples](#above-the-field--31-december-2026). Which sky
+should we take into the [three sittings](../preproduction/grainstacks/PLAN.md)?
+The foot and the house style remain open.
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
@@ -46,6 +45,67 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Above the field · 31 December 2026
+
+**Director’s reading of the first pair**
+
+> The far terrain melding into the sky is great in both. the trees on the right are great in both. We have a bit of an unfortunate full sweep over the canvas in texture in the sky which I think would look better if we broke the strokes up. The color is nice but the texture needs some thought.
+
+The director suggested concentric ripples from a-pulso and a spell
+with the effect turned up. We held the foot at 01 for comparison.
+There was no decision between 01 and 02.
+
+**[Two skies](https://github.com/Protonk/grainstacks/blob/0add033f262d3cd8fd2bad372db55a6e94340556/review/sky/README.md)**
+· [Plain cloth](https://github.com/Protonk/grainstacks/blob/0add033f262d3cd8fd2bad372db55a6e94340556/review/sky/ground.md)
+· [Casts and controls](https://github.com/Protonk/grainstacks/blob/0add033f262d3cd8fd2bad372db55a6e94340556/review/sky/key.md)
+· [Passes and costs](https://github.com/Protonk/grainstacks/blob/0add033f262d3cd8fd2bad372db55a6e94340556/review/sky/prints/sky.json).
+
+| Print | What changed from 01 | What we saw |
+| --- | --- | --- |
+| 04 | Paint Sol broke the upper blue into 56 overlapping washes and 621 short pulls. | The high ridges break up. Some long lines still cross the pale band. |
+| 05 | Two groups of ripples under the paint. A short stroke can turn along the slope. | The arc on the left picks up the turn of the bale. The space above the hill stays quiet. |
+| 06 | Four times the relief of 05, with the same brush response. | The two fans meet high above the roll. The downward strokes can take the eye away from the field. |
+
+**Ink.** Ink Luna tried three taps at the centre of the
+[Freeboard pool](https://github.com/Protonk/a-pulso/blob/2239b991c8f7af1a910caec4abedae03af1c4b65/site/freeboard/fluid.js#L210-L245)
+at ticks 0, 18 and 36. Ink Sol [sampled the surface](https://github.com/Protonk/grainstacks/tree/ac3c256c138308896b8eb621bc6932e3a4c0d9f7/studio/boards#three-taps)
+at tick 54. We used the copy of a-pulso pinned by the first studio.
+The mean over 64 bearings gave four crests and three troughs.
+The largest spread around one circle was 2.07 mm. Doubling the
+bearings gave 2.15 mm and kept the crests and troughs at the same
+radii. The resting control stayed flat.
+The [Lean work](../sources/mathematics.md#a-pulso) backs the local
+mixing and work calculations. The pool readings are measurements.
+Placing them in the cloth and turning a brush are drawing choices.
+
+**Paint.** Paint Luna placed the centres above the picture at
+(240, −120) and (1050, −170). With the long sweeps on the stronger
+relief, the comb still showed. With the shorter strokes on the
+lighter relief, the hairs picked up and gave back different amounts
+of paint. Only when the hand turned did the two arcs read clearly.
+The [drawing and hand](https://github.com/Protonk/grainstacks/tree/75989cca7c99bd53056763b3b795426eb71a0625/studio/boards#try-a-different-sky)
+work from the same small set of readings. No water runs at the easel.
+
+**Exchange.** Ink Luna preferred the lighter turn. Paint Luna
+preferred the accent. Both noticed the downward marks at the top
+centre. We shortened two and let a few little strokes break into
+the pearl at different heights. On the final prints Paint Sol
+preferred 05. The crew knew the question.
+
+**Checks.** All six runs agree in the full oil across the hills,
+roll and right grove. At 720 × 540 the lowest change from 01 is
+row 196, counting from zero. The fans alone reach row 176. The upper
+180 rows average about three levels less red on an eight-bit scale.
+Green and blue move less than one level each. The new skies cost
+12,187 extra ticks and save about 150,441 units of paint per field.
+
+Paint Sol repeated the six runs with just the studio folder in
+20.30 seconds. The 27 PNGs and the account matched byte for byte.
+All 15 studio tests and nine original plate checksums passed. We
+checked the three review pages, the new prints and the relief
+guide on GitHub. The [flats checks](PLAN.md#checks) passed,
+including 142 tests, the saved prints and the offline pages.
 
 ## The basic plates · 31 December 2026
 

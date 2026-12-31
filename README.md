@@ -38,9 +38,10 @@ image. Undo history ends when you close the file.
 
 ## At the storyboard table
 
-[One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
-is a first sitting with the [three influences](preproduction/).
-Look at the whole field twice before opening the brush record.
+In [Above the field](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
+the brush follows ripples in the cloth. Compare the skies with
+[the first sitting](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
+or look through the [three influences](preproduction/).
 
 ## Studies
 

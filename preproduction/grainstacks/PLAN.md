@@ -14,17 +14,20 @@ to the right. Share one editable drawing, palette and set of brushes.
 Give each picture a different place to spend the painter’s time.
 Work in the original 4:3 frame. Nothing here specifies paint on glass.
 
+## Above the field
+
+Look at [05 and 06](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
+at 720 × 540. Does the movement overhead help the hill slip into the
+sky? Compare [01 and 04](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/ground.md)
+before showing the [brush record](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/key.md).
+Leave the choice of sky to the director. If the turn at the top
+draws too much attention, move just one centre and keep the dips,
+the slopes of the hills and the right grove fixed.
+
 ## The first comparison
 
-[One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
-is ready for the director. Show 01 with 02 at 720 × 540. Keep all four
-edges. Ask where the eye went first. Then ask where the weight rests
-and bring in 03. Keep the [key](https://github.com/Protonk/grainstacks/blob/storyboards/review/key.md)
-and the [crew’s readings](../../production/book.md#one-field--31-december-2026)
-until after the pictures. Record prior knowledge with the first words.
-
-How much of the dark under the bale can we lose? Keep either version,
-both or neither. If the change needs a magnifier, try the ridge for
+Keep [both feet](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
+available. If the change needs a magnifier, try the ridge for
 the next whole board. For a separate brush trial, give the hand a
 longer turn from yellow into shade. Keep the same rise in resistance
 and accept another tie. The [studio instructions](https://github.com/Protonk/grainstacks/tree/storyboards/studio/boards)
@@ -36,7 +39,7 @@ Draw on Hokusai, Palmer and Vuillard [together](../) in each picture.
 The links below give the passages and credits. Leave the reproductions
 with the boards. The painter gets our drawing and directions.
 
-1. **Weight.** Keep the sky in long thin sweeps. Crowd the stubble
+1. **Weight.** Keep the opening above the roll quiet. Crowd the stubble
    up against the roll. Hokusai’s [little props](../garden/mood/01.md)
    hold up a whole pine. Palmer’s [rail](../garden/mood/02.md)
    slips in and out of the hedge. In Vuillard’s [chestnuts](../garden/mood/03.md)

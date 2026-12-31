@@ -3,8 +3,8 @@
 The mood board collects things we have seen. The storyboard asks what
 someone could discover from one viewpoint in our own picture.
 
-Look at [One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md).
-Where did your eye go first? The second pair leads to the details.
+Look at [Above the field](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md).
+How much movement can the blue take before the hill comes forward?
 See [Three visits to one field](grainstacks/PLAN.md) for the other
 drawings we might try and the [production book](../production/book.md#current-work)
 for the decision in front of us.

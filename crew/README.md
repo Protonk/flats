@@ -7,7 +7,7 @@ The crew can disagree and bring separate recommendations to the director.
 | --- | --- |
 | [Assistant director](ad/) | A comparison that could change our minds, the original pictures and an account of what someone saw before we explained them. |
 | [Cinematographer](cinematographer/) | A passage to bring out or hold back, a choice of light and the detail that choice could cost us. |
-| Director of photography (proposed) | A choice of photographic treatment and the tests that would justify using a different camera. [Photography](../preproduction/photography/) supplies the models and their limits. |
+| [Director of photography (DP)](dp/) | A photographic treatment and the [comparison](dp/camera-audition.md) that would justify changing cameras. [Photography](../preproduction/photography/) supplies the models and their limits. |
 
 ## What the tools owe each other
 

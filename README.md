@@ -36,6 +36,7 @@ image. Undo history ends when you close the file.
 [Review instructions](production/PLAN.md#the-next-exchange) ·
 [Crew](crew/) · [AD tool requirements](crew/ad/) ·
 [Light meter requirements](crew/cinematographer/light-meter.md) ·
+[Camera audition requirements](crew/dp/camera-audition.md) ·
 [Project checks](production/PLAN.md#checks)
 
 ## Studies

@@ -4,8 +4,8 @@ Read [current work](production/book.md#current-work) and the
 [production plan](production/PLAN.md) first. The book records decisions,
 evidence and open questions. The plan sets the order of work.
 Department plans hold optional experiments. The [crew guides](crew/)
-cover the AD and cinematographer, their proposed tools and the evidence
-they share.
+cover the AD, cinematographer and director of photography, their
+proposed tools and the evidence they share.
 
 ## Working together
 

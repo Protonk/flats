@@ -1,6 +1,6 @@
 # At the AD’s desk
 
-**[Matte bench · requirements](matte.md)** · [Current call](../../production/book.md#current-call)
+**[Matte bench](matte.md)** · **[Dailies editor](dailies.md)** · [Current call](../../production/book.md#current-call)
 
 I work from small local studies. I need pictures I can inspect, questions
 I can ask from a shell and a way to carry a judgement across shifts. The

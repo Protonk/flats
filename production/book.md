@@ -18,14 +18,44 @@ includes the low Garden view, camera trials, the tank and screenings.
 
 Keep both Precipices. These are framing references. Lens, distances,
 colour and finished edges remain open. Dim, diffusely lit sets and
-a camera with limited reach are acceptable.
+a camera with limited reach are acceptable. The [brief](brief.md)
+describes what we hope a visitor might discover in each view.
 
 | Owner | Open question |
 | --- | --- |
 | Director | Which passage, if any, would you change after seeing the paint? |
 | [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
+| [Cinematographer (proposed)](#the-gallery-edge--31-december-2026) | How little of the blue behind the gallery would we need to keep the vault close and still suggest depth? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## The gallery edge · 31 December 2026
+
+**Crew preference.** Looking for a reference for [The Cathedral](brief.md#the-cathedral),
+Ink and Paint favoured the rising line in Photography’s [branch focus](../preproduction/photography/plates/branch.png).
+They would give up the second line visible in the [sand focus](../preproduction/photography/plates/sand.png)
+to keep that edge. The [pale crescent](../preproduction/photography/plates/branch-detail.png)
+comes from the far painting. It can look like a bead on the near fork.
+Both teams would keep it even if it did little to suggest depth.
+No lens or focus has been chosen for the reef.
+
+**The dry painting.** At the tip of [Cathedral A](../preproduction/matte/easel/plates/cathedral-A.png),
+the [gallery](../preproduction/cathedral/work/near.matte#L58) covers
+the [vault](../preproduction/cathedral/work/far.matte#L43) at all four
+samples of pixel (510, 198). At (515, 195) three samples show blue sea
+through clear foreground. The fourth hits the gallery. Ink Luna
+reproduced the counts. The [easel probe](../preproduction/matte/easel/trace.mjs)
+at quarter and three-quarter positions on both axes gave the saved
+RGB values (42, 37, 96) and (83, 170, 200) after averaging in linear
+light and encoding. Count pixels from zero at top left on the 960 × 540
+print at `5ab530e`. These samples locate the change from overlap to
+opening. They tell us nothing about how soon anyone sees it.
+
+**Proposal.** Keep the silhouette and try changing only the contrast
+of the blue at the tip. The cinematographer would bring a preferred
+version and the nearest one where the join falls apart. The AD could
+ask a fresh reader to describe the room before pointing out the tip.
+The director’s choice remains open.
 
 ## AD requirements · 31 December 2026
 

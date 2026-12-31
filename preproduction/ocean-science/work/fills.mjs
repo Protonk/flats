@@ -62,9 +62,10 @@ export function index(t, s, nm) {
 
 // An isolated, small, 20 mm traveling wave in deep water. Speed in m/s.
 // Amplitude half-life in seconds with weak viscosity and a clean interface.
+export const wavelength = 0.02;
 export function ripple(t, s = salt) {
   const { density, viscosity, tension } = liquid(t, s);
-  const k = 2 * Math.PI / 0.02;
+  const k = 2 * Math.PI / wavelength;
   return {
     phaseSpeed: Math.sqrt(9.81 / k + tension * k / density),
     halfLife: Math.LN2 / (2 * viscosity * k * k),

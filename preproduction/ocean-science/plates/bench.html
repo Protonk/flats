@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three waters · Flats ocean science</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; font: 16px/1.45 system-ui, sans-serif; color: #133439; background: #f2f0e5 }
+  main { width: min(100%, 1200px); margin: auto; padding: 1.3rem clamp(1rem, 3.5vw, 2.5rem) 3rem }
+  header, .tools, .group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem }
+  header, .tools { justify-content: space-between }
+  header { border-bottom: 1px solid; padding-bottom: .7rem }
+  header b { text-transform: uppercase; letter-spacing: .14em; font-size: .74rem }
+  header a { color: inherit; font-size: .9rem; text-underline-offset: .22em }
+  h1, h2 { font: normal clamp(1.9rem, 4vw, 2.6rem)/1.15 Georgia, serif; margin: 1.5rem 0 .4rem }
+  h3 { font-size: 1.05rem; margin: 0 0 .55rem; font-weight: 550 }
+  p { margin: .3rem 0 .85rem; max-width: 78ch }
+  small, footer { font-size: .9rem; color: #405c5e }
+  button { cursor: pointer; font: inherit; font-size: .9rem; min-height: 40px; padding: .4rem .9rem;
+    color: #153f42; background: transparent; border: 1px solid #617d78; border-radius: 4px }
+  #reveal { color: #fff; background: #154e50; border-color: #154e50 }
+  :focus-visible { outline: 3px solid #b85223; outline-offset: 3px }
+  button:hover { background: #dce8db }
+  #reveal:hover { background: #0a393c }
+  .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem }
+  #cards { margin: 1.3rem 0 1rem }
+  svg { display: block; width: 100%; height: auto }
+  output, table, #result { font-variant-numeric: tabular-nums }
+  output { color: #085c55; float: right; font-weight: 600 }
+  label { display: block; font-size: .93rem }
+  input { accent-color: #10685e; width: 100%; height: 1.4rem; display: block; margin: .4rem 0 0 }
+  table { border-collapse: collapse; width: 100%; margin-top: .5rem; font-size: .9rem }
+  th, td { text-align: right; padding: .22rem 0; font-weight: normal }
+  th:first-child { text-align: left }
+  thead { border-bottom: 1px solid #95afa6; color: #405c5e }
+  td:last-child { font-weight: 650 }
+  .tools { margin-bottom: 1.1rem }
+  #result { border-left: 3px solid #237260; padding-left: .9rem; margin: .85rem 0 }
+  #waves { border-top: 1px solid; margin-top: 2rem }
+  #waves label { max-width: 28rem; margin-top: 1.3rem }
+  #strip { overflow-x: auto; margin: .8rem 0 }
+  #strip svg { min-width: 780px }
+  footer { border-top: 1px solid #95afa6; padding-top: 1rem }
+  @media(max-width: 810px) { .trio { grid-template-columns: 1fr } #cards { gap: .9rem }
+    #cards article { max-width: 500px; width: 100%; margin: auto } }
+</style>
+<main>
+  <header><b>Flats &nbsp; / &nbsp; Ocean science</b><a href="#waves">Compare temperatures ↓</a></header>
+  <noscript>Enable JavaScript for the bench. The two companion SVG plates work without it.</noscript>
+  <h1>An apricot table</h1>
+  <p>Three fills, one painted card. Find the closest pair. Check the pale dots on the sand,
+    then the tips of the table. Can you tell fresh water from clean seawater?</p>
+  <div id="cards" class="trio"></div>
+  <div class="tools">
+    <div class="group">
+      <button id="reveal" type="button" aria-expanded="false" aria-controls="cards result">Reveal readings</button>
+      <button id="order" type="button">Next arrangement</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <div class="group" aria-label="Light path presets">
+      <button id="short" type="button">2.5 m</button>
+      <button id="long" type="button">10 m</button>
+      <button id="swap" type="button">Swap legs</button>
+    </div>
+  </div>
+  <div class="trio">
+    <label>Surface to paint <output id="d" for="down"></output>
+      <input id="down" type="range" min="0" max="10" step="0.1" value="0.9"></label>
+    <label>Paint to window <output id="b" for="back"></output>
+      <input id="back" type="range" min="0" max="10" step="0.1" value="1.6"></label>
+    <label>Reef absorption at 440 nm <output id="a" for="dye"></output>
+      <input id="dye" type="range" min="0" max="0.1" step="0.001" value="0.05"></label>
+  </div>
+  <p id="result" role="status"></p>
+  <small>Only the reef trial adds dissolved organic absorption. Fresh and clean salt water differ here
+    only in molecular scattering. Colors stand in for three direct samples at fixed exposure.
+    Every mark has the same path lengths. No lens, scattered light entering the view or
+    temperature correction to optical loss.</small>
+  <section id="waves">
+    <h2>After the push</h2>
+    <p>Give the three sets the same small ripple in clean seawater at 35 g/kg.
+      Stop driving it. How much of the original height survives?</p>
+    <label>Time since last push <output id="s" for="seconds"></output>
+      <input id="seconds" type="range" min="0" max="8" step="0.01" value="3"></label>
+    <div id="strip" tabindex="0" aria-label="Three wave profiles, scroll sideways on a narrow screen"></div>
+    <footer>A separate calculation in open, deep water. These are free traveling waves.
+      They do not light the card above. A film at the surface, glass or a nearby bed could change the result.</footer>
+  </section>
+</main>
+<script>
+(() => {
+  // work/fills.mjs
+  var seats = [
+    {
+      name: "Garden",
+      celsius: 27.3
+    },
+    {
+      name: "The Cathedral",
+      celsius: 0
+    },
+    {
+      name: "A Precipice",
+      celsius: 12.5
+    }
+  ];
+  var salt = 35;
+  var fresh = [
+    [
+      0,
+      999.9,
+      17.92
+    ],
+    [
+      10,
+      999.5,
+      13.07
+    ],
+    [
+      20,
+      998,
+      10.04
+    ],
+    [
+      25,
+      996.9,
+      8.93
+    ],
+    [
+      30,
+      995.6,
+      8.01
+    ]
+  ];
+  var sea = [
+    [
+      0,
+      1028,
+      18.54
+    ],
+    [
+      10,
+      1027,
+      13.6
+    ],
+    [
+      20,
+      1024.9,
+      10.5
+    ],
+    [
+      25,
+      1023.6,
+      9.37
+    ],
+    [
+      30,
+      1022,
+      8.42
+    ]
+  ];
+  var tension = [
+    [
+      0,
+      75.65,
+      76.5,
+      76.79
+    ],
+    [
+      10,
+      74.22,
+      75.11,
+      75.41
+    ],
+    [
+      20,
+      72.74,
+      73.66,
+      73.97
+    ],
+    [
+      30,
+      71.19,
+      72.15,
+      72.47
+    ]
+  ];
+  function interpolate(rows, t) {
+    const i = rows.findIndex(([end2], j) => j > 0 && t <= end2);
+    const [start, ...a] = rows[i - 1];
+    const [end, ...b] = rows[i];
+    return a.map((v, j) => v + (b[j] - v) * (t - start) / (end - start));
+  }
+  function check(t, s) {
+    if (!Number.isFinite(t) || t < 0 || t > 30) throw new RangeError("Use 0 to 30 \xB0C");
+    if (s !== 0 && s !== salt) throw new RangeError("Use 0 or 35 g/kg");
+  }
+  function liquid(t, s = salt) {
+    check(t, s);
+    const [density, nu] = interpolate(s === 0 ? fresh : sea, t);
+    const [zero, low, high] = interpolate(tension, t);
+    return {
+      density,
+      viscosity: nu * 1e-7,
+      tension: (s === 0 ? zero : (low + high) / 2) * 1e-3
+    };
+  }
+  var wavelength = 0.02;
+  function ripple(t, s = salt) {
+    const { density, viscosity, tension: tension2 } = liquid(t, s);
+    const k = 2 * Math.PI / wavelength;
+    return {
+      phaseSpeed: Math.sqrt(9.81 / k + tension2 * k / density),
+      halfLife: Math.LN2 / (2 * viscosity * k * k)
+    };
+  }
+
+  // work/light.mjs
+  var water = [
+    {
+      nm: 440,
+      absorption: 635e-5,
+      scattering: 39e-4
+    },
+    {
+      nm: 550,
+      absorption: 0.0565,
+      scattering: 15e-4
+    },
+    {
+      nm: 640,
+      absorption: 0.3108,
+      scattering: 76e-5
+    }
+  ];
+  var median = 0.05;
+  var relative = (nm) => Math.exp(0.0135 * (440 - nm));
+  function sample(name, salts, a440) {
+    const bands = water.map(({ nm, absorption, scattering }) => {
+      const out = scattering * (salts === 0 ? 1 : 1.3);
+      const dissolved = a440 * relative(nm);
+      return {
+        nm,
+        absorption,
+        out,
+        dissolved,
+        extinction: absorption + out + dissolved
+      };
+    });
+    return {
+      name,
+      salts,
+      a440,
+      bands
+    };
+  }
+  function samples(a440 = median) {
+    if (!Number.isFinite(a440) || a440 < 0 || a440 > 0.1) {
+      throw new RangeError("Use dissolved absorption at 440 nm from 0 to 0.1 per metre");
+    }
+    return [
+      sample("Fresh water", 0, 0),
+      sample("Clean seawater", salt, 0),
+      sample("Reef trial", salt, a440)
+    ];
+  }
+  function crossover() {
+    const [blue, green] = samples()[1].bands;
+    return (green.extinction - blue.extinction) / (1 - relative(green.nm));
+  }
+  function transmit(fill, down2, back2) {
+    if (!Number.isFinite(down2) || !Number.isFinite(back2) || !Number.isFinite(down2 + back2) || down2 < 0 || back2 < 0) {
+      throw new RangeError("Use finite nonnegative light paths in metres");
+    }
+    return fill.bands.map(({ nm, extinction }) => {
+      const incident = Math.exp(-extinction * down2);
+      const returning = Math.exp(-extinction * back2);
+      return {
+        nm,
+        incident,
+        returning,
+        direct: incident * returning
+      };
+    });
+  }
+
+  // work/card.mjs
+  var inks = {
+    deep: [
+      0.018,
+      0.089,
+      0.13
+    ],
+    bank: [
+      0.02,
+      0.138,
+      0.151
+    ],
+    jade: [
+      0.06,
+      0.265,
+      0.235
+    ],
+    surf: [
+      0.285,
+      0.575,
+      0.515
+    ],
+    sand: [
+      0.76,
+      0.66,
+      0.45
+    ],
+    chalk: [
+      0.94,
+      0.94,
+      0.94
+    ],
+    apricot: [
+      0.97,
+      0.352,
+      0.133
+    ],
+    rose: [
+      0.74,
+      0.146,
+      0.116
+    ],
+    root: [
+      0.33,
+      0.059,
+      0.081
+    ],
+    plum: [
+      0.086,
+      0.031,
+      0.062
+    ],
+    kelp: [
+      0.013,
+      0.05,
+      0.061
+    ],
+    ink: [
+      5e-3,
+      0.012,
+      0.017
+    ]
+  };
+  function encode(x) {
+    const s = x <= 31308e-7 ? 12.92 * x : 1.055 * x ** (1 / 2.4) - 0.055;
+    return Math.round(255 * s).toString(16).padStart(2, "0");
+  }
+  function palette(rays) {
+    const gain = rays.map((r) => r.direct).reverse();
+    const mix = (color) => "#" + color.map((x, i) => encode(x * gain[i])).join("");
+    return Object.fromEntries(Object.entries(inks).map(([name, color]) => [
+      name,
+      mix(color)
+    ]));
+  }
+  function crown() {
+    let forks2 = "", tips2 = "";
+    for (let i = 0; i < 19; i++) {
+      const t = i - 9;
+      const x = 126 + 8 * t;
+      const y = 82 + 0.12 * t * t + 3 * Math.sin(i * 1.3);
+      const h = 11 + 4 * Math.cos(i * 1.7);
+      const u = (x + t * 1.8).toFixed(1);
+      const v = (y - h).toFixed(1);
+      forks2 += `M${x} ${Math.round(89 + 0.06 * t * t)} L${u} ${v} m-1 6 l-5 -6 m6 7 l4 -5`;
+      tips2 += `M${u} ${v} l0 -3 m-6 3 l-1 -2 m11 3 l1 -1`;
+    }
+    return {
+      forks: forks2,
+      tips: tips2
+    };
+  }
+  var { forks, tips } = crown();
+  function card(rays) {
+    const p = palette(rays);
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" overflow="hidden">
+  <rect width="360" height="216" fill="${p.deep}"/>
+  <path fill="${p.bank}" d="M0 48 Q42 58 88 90 T193 85 T302 62 Q328 70 360 45 V216 H0Z"/>
+  <path fill="${p.jade}" d="M0 154 C76 159 108 116 199 140 S295 102 360 93 V216 H0Z"/>
+  <path fill="${p.surf}" d="M0 180 Q85 144 164 152 T278 141 Q338 110 360 120 V216 H0Z"/>
+  <path fill="${p.sand}" d="M0 182 Q64 164 127 167 C255 175 254 136 360 136 V216 H0Z"/>
+  <path fill="${p.chalk}" d="M73 184 Q191 151 263 171 Q214 166 107 185Z M154 203 Q268 169 347 186 Q241 183 203 200Z"/>
+  <path fill="${p.jade}" d="M360 77 Q300 77 272 91 L273 97 Q307 89 312 106 L317 146 L360 151Z"/>
+  <path fill="${p.surf}" d="M360 77 Q304 73 270 94 Q263 96 259 90 Q289 70 322 71 Q334 66 360 68Z"/>
+  <path fill="${p.plum}" d="M0 121 Q51 153 105 145 Q126 119 73 92 Q147 82 193 97 Q132 110 139 147 L179 158 Q155 180 120 195 L0 216Z"/>
+  <path fill="${p.root}" d="M123 155 Q136 116 101 109 L62 106 L27 94 Q87 82 103 84 Q169 79 221 99 Q184 113 150 111 Q132 123 123 155Z"/>
+  <path fill="${p.rose}" d="M25 98 Q91 60 163 77 Q195 79 225 97 Q195 104 126 99 Q53 107 25 98Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="${p.apricot}" stroke-width="4.5" d="${forks}"/>
+    <path stroke="${p.chalk}" stroke-width="2.5" d="${tips}"/>
+    <path stroke="${p.apricot}" stroke-width="6" d="M28 98 Q118 81 160 89 T224 97"/>
+    <path stroke="${p.sand}" stroke-width="2.4" d="M30 95 Q117 77 167 87 T220 95"/>
+  </g>
+  <path fill="${p.kelp}" d="M0 96 Q35 100 49 119 L63 142 L92 138 L129 158 L113 196 L0 216Z"/>
+  <path fill="${p.ink}" d="M0 103 L30 125 L39 149 L94 163 L139 153 L161 163 L174 174 L125 184 L119 196 L95 216 H0Z"/>
+  <path fill="${p.rose}" d="M91 162 Q103 135 158 152 Q175 160 154 166 Q135 161 91 162Z"/>
+  <path fill="${p.apricot}" d="M90 159 Q102 138 151 148 L163 154 Q117 147 90 159Z"/>
+  <path fill="${p.ink}" d="M360 102 L332 130 L325 159 L291 170 L284 193 L241 199 L211 216 H360Z"/>
+  <path fill="${p.kelp}" d="M360 96 L326 119 L299 127 Q253 135 237 153 L271 162 L311 159 L333 147 L360 147Z"/>
+  <path fill="${p.jade}" d="M360 104 Q320 114 307 124 L299 129 L249 138 L227 151 Q264 148 303 135 L360 120Z"/>
+  <path fill="${p.apricot}" d="M360 103 Q321 110 302 122 Q278 127 251 135 L225 146 L228 152 L264 138 L311 127Z"/>
+  <g fill="${p.chalk}">
+    <circle cx="182" cy="185" r="7"/><circle cx="201" cy="182" r="3"/><circle cx="213" cy="180" r="1.5"/>
+  </g>
+  <g transform="translate(268 19)">
+    ${[
+      "chalk",
+      "sand",
+      "apricot",
+      "rose",
+      "jade",
+      "plum"
+    ].map((key, i) => `<rect x="${i * 12}" width="10" height="10" fill="${p[key]}"/>`).join("")}
+  </g>
+</svg>`;
+  }
+
+  // work/ripples.mjs
+  function profile(celsius, seconds) {
+    if (!Number.isFinite(seconds) || seconds < 0) throw new RangeError("Expected elapsed seconds");
+    const { phaseSpeed, halfLife } = ripple(celsius);
+    const fraction = 2 ** (-seconds / halfLife);
+    const phase = phaseSpeed * seconds / wavelength;
+    const heights = Array.from({
+      length: 361
+    }, (_, i) => 0.1 * fraction * Math.cos(2 * Math.PI * (i / 360 * 0.1 / wavelength - phase)));
+    return {
+      fraction,
+      heights,
+      halfLife
+    };
+  }
+  function waves(seconds) {
+    const strips = seats.map(({ name, celsius }, i) => {
+      const { heights, fraction, halfLife } = profile(celsius, seconds);
+      const line = heights.map((h, x) => x + "," + (42 - 3.6 * 80 * h).toFixed(2)).join(" ");
+      return `<g transform="translate(${24 + i * 376} 0)">
+      <text font-size="22" y="38">${name}</text>
+      <text font-size="18" x="360" y="38" text-anchor="end">${celsius} \xB0C</text>
+      <g transform="translate(0 58)">
+        <rect fill="#e1e6dc" width="360" height="84"/>
+        <path d="M0 84 L${line} L360 84 Z" fill="#19505c"/>
+        <path d="M0 42 H360" stroke="#79b6ae" stroke-dasharray="4 4"/>
+        <polyline fill="none" stroke="#066957" stroke-width="2" points="${line}"/>
+      </g>
+      <text y="171" font-size="17">${(fraction * 100).toFixed(1)}% left</text>
+      <text y="171" x="360" font-size="17" text-anchor="end">Half in ${halfLife.toFixed(2)} s</text>
+    </g>`;
+    });
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="246" viewBox="0 0 1160 246">
+    <title>Amplitude of the same 20 mm wave after ${seconds.toFixed(2)} seconds</title>
+    <rect fill="#f2f0e5" width="1160" height="246"/>
+    <g font-family="sans-serif" fill="#14363a">
+      ${strips.join("\n")}
+      <path d="M24 193 H1136" stroke="#91a39b"/>
+      <text x="24" y="225" font-size="17">After ${seconds.toFixed(2)} s \xB7 fraction of initial amplitude</text>
+      <text x="1136" y="225" font-size="17" text-anchor="end">20 mm wavelength \xB7 0.1 mm starting amplitude \xB7 height exaggerated 80\xD7</text>
+    </g>
+  </svg>
+`;
+  }
+
+  // work/bench.mjs
+  var get = (id) => document.getElementById(id);
+  var down = get("down");
+  var back = get("back");
+  var dye = get("dye");
+  var time = get("seconds");
+  var orders = [[1, 2, 0], [2, 0, 1], [0, 1, 2], [2, 1, 0], [1, 0, 2], [0, 2, 1]];
+  var order = 0;
+  var revealed = false;
+  var pct = (v) => (v * 100).toFixed(2) + "%";
+  function meter(rays) {
+    const rows = rays.map(
+      ({ nm, incident, returning, direct }) => `<tr><th scope="row">${nm} nm</th><td>${pct(incident)}</td>
+       <td>${pct(returning)}</td><td>${pct(direct)}</td></tr>`
+    );
+    return `<table aria-label="Direct transmission">
+    <thead><tr><th>Band</th><th>Down</th><th>Back</th><th>Both</th></tr></thead>
+    <tbody>${rows.join("")}</tbody></table>`;
+  }
+  function refresh() {
+    const x = down.valueAsNumber, y = back.valueAsNumber, a = dye.valueAsNumber;
+    get("d").textContent = x.toFixed(1) + " m";
+    get("b").textContent = y.toFixed(1) + " m";
+    get("a").textContent = a.toFixed(3) + " m\u207B\xB9";
+    get("reveal").textContent = revealed ? "Hide readings" : "Reveal readings";
+    get("reveal").setAttribute("aria-expanded", String(revealed));
+    const fills = samples(a);
+    get("cards").innerHTML = orders[order].map((n, i) => {
+      const rays = transmit(fills[n], x, y);
+      const label = "ABC"[i] + (revealed ? " \xB7 " + fills[n].name : "");
+      return `<article><h3>${label}</h3><div role="img" aria-label="Table coral and a trail of chalk marks on sand">
+      ${card(rays)}</div>${revealed ? meter(rays) : ""}</article>`;
+    }).join("");
+    const path = (x + y).toFixed(1) + " m through water";
+    const threshold = crossover();
+    const lead = a > threshold ? "more green than blue" : "more blue than green";
+    const report = x + y === 0 ? "All bands pass unchanged." : `The reef trial passes ${lead}. The 440 and 550 nm readings meet at ${threshold.toFixed(4)} m\u207B\xB9.`;
+    get("result").textContent = revealed ? path + ". " + report : path + " \xB7 arrangement " + (order + 1) + " of " + orders.length + " \xB7 labels hidden";
+  }
+  function profiles() {
+    get("s").textContent = time.valueAsNumber.toFixed(2) + " s";
+    get("strip").innerHTML = waves(time.valueAsNumber);
+  }
+  function setPaths(x, y) {
+    down.value = x;
+    back.value = y;
+    refresh();
+  }
+  down.oninput = back.oninput = dye.oninput = refresh;
+  time.oninput = profiles;
+  get("reveal").onclick = () => {
+    revealed = !revealed;
+    refresh();
+  };
+  get("order").onclick = () => {
+    order = (order + 1) % orders.length;
+    revealed = false;
+    refresh();
+  };
+  get("short").onclick = () => setPaths(0.9, 1.6);
+  get("long").onclick = () => setPaths(0.9, 9.1);
+  get("swap").onclick = () => setPaths(back.value, down.value);
+  get("reset").onclick = () => {
+    order = 0;
+    revealed = false;
+    dye.value = median;
+    time.value = 3;
+    profiles();
+    setPaths(0.9, 1.6);
+  };
+  get("reset").onclick();
+})();
+</script>
+</html>

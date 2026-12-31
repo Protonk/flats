@@ -1,12 +1,10 @@
 # Plan for the matte department
 
-Leave the branch alone. There are no production paintings here. Start
-from the [dial and two currents](README.md), with their sources, probes
-and original prints intact. Keep the unfinished work in this file.
-
-Paint's [first pairs](../storyboards.md#finding-the-seat) need
-separable silhouettes. Wait for the director's choice and the shop's
-return before registering a production painting to a face.
+[Two workshop paintings](../garden/workshop/) are now registered to
+real returns. Keep the [window checks](language.md#registering-a-real-face),
+the asymmetric back-face test and the stroke across the joint.
+The [six drawings](../seats.md) remain independent of this exercise.
+No production painting has been chosen.
 
 ## Printing trials
 
@@ -25,14 +23,13 @@ should say how much of it survives the crossing.
    pixel](measurement.md#what-we-lost-at-the-edge) with the same tools.
    Give the painter a warning in the proof at the intended resolution.
    A printing limit says nothing about the minimum size of a glass blank.
-2. **Fit the drawing to a named piece.** Agree on the exposed face and
-   its frame with the [shop](../machine-shop/stock.md). Use plain trial
-   dimensions while the [ticket](../machine-shop/language.md) is still
-   on paper. Try an asymmetric mark on each side. Show where the
-   drawing runs off an ellipse, crosses a bevel or lands inside a joint.
-   Check registration from the other side. Paint must leave the solid,
-   the water gap and the flow boundary unchanged. The shop alone cuts
-   and fuses glass.
+2. **Find the true edge of the face.** Compare the conservative
+   rectangle test with a direct distance to the actual inset near
+   the tip of an ellipse. Show a usable window the current test
+   declines, then measure how much bleed survives. Try a mark
+   crossing a panel off centre. Repainting the clear margin must
+   leave the solid and the water gap unchanged.
+
 3. **Put two broad paintings in one shot.** Start from a
    [blocking drawing](../storyboards.md#blocking). Ask the foreground
    to hide something the sun can still reach. Try the chalk and apricot

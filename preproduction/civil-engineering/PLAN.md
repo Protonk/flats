@@ -7,10 +7,9 @@ There is no commissioned basin, moving surface, driver or flow result.
 
 ## Before the water
 
-Ink's [empty tank](../ocean-science/PLAN.md#experiment-ii--release-a-wave)
-starts with a level bed. When the director keeps a drawing, take the
-first two-sheet blocking study from above and from the side. Place one
-bank outside both the view and the light.
+The future [empty tank](../ocean-science/PLAN.md#experiment-ii--release-a-wave)
+starts with a level bed. Take a workshop blocking study from above
+and from the side. Place one bank outside both the view and the light.
 
 1. **Survey one seat.** Take the [chosen camera](../photography/bench.md),
    actual port and [two broad sheets](../storyboards.md#blocking).

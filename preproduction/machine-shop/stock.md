@@ -33,15 +33,15 @@ Two separate pieces must have a positive water gap. A mounting that
 requires contact belongs to an explicitly fused assembly. We take the
 assembly's fixed position as given. There are no fasteners to simulate.
 
-For the first joint we propose a flat patch of contact with positive area.
+The first joint requires a flat patch of contact with positive area.
 Mere tangency, a common line or an accidental overlap fails that test.
 [Open CASCADE, Boolean operations, cases 20–22](https://dev.opencascade.org/doc/overview/html/specification__boolean_operations.html)
 illustrates the difference between joining at a face, an edge and a vertex.
 
 Consider two 2 mm thick blanks meeting along straight sides. Beveling
 each first with 0.15 mm legs leaves 1.70 mm of contact through the
-thickness and a 0.30 mm wide groove at each face. Our proposed order is
-to fuse the square edges first, then finish the exposed rims. For identical
+thickness and a 0.30 mm wide groove at each face. Fuse the square
+edges first, then finish the exposed rims. For identical
 glass the buried faces disappear from the optics and from the water.
 Keep the identities of both pieces and their remaining paintable faces.
 The no-holes rule still applies to the finished work.

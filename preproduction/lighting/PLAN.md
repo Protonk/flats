@@ -1,8 +1,10 @@
 # Plan for Lighting
 
-The [first screening](../../production/PLAN.md#at-wrap) already has
-its print. Keep any lighting note for [the accepted set](#one-view-worth-lighting).
-There we want the same daylight with the opening clear and painted shut.
+[Garden's overhead study](../garden/workshop/) takes a local diffuse
+allowance and one angled ray. Keep the dim print. In the [next
+section](../../production/PLAN.md#the-next-exchange) trace light
+from a steady sky to the sand, then compare the same setup with the
+opening painted shut. Carry the measured loss back to the drawing.
 
 ## Reflector trial
 

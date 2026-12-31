@@ -1,42 +1,33 @@
 # Plan for Sets
 
-**Start with the drawing the director keeps after the overnight change.**
-Take the seat, both sheets, one mark to protect and the agreed loss
-from [the production book](../../production/book.md#current-call).
-Keep all [three pairs](../storyboards.md#finding-the-seat) in
-contention until the director chooses. Hold the shop order until then.
+**Bring the underside into view.** The first [Garden proof](../garden/workshop/)
+used an overhead eye. A longer piece gave us the chalk stroke and took
+away the apricot eye. Put both marks in a low section for the
+[next exchange](../../production/PLAN.md#the-next-exchange).
+Keep all [three pairs](../seats.md) available.
 
-If [Garden](../garden/) wins, put a mark on the far sand and another
-on the underside of the near table. Can we keep the first just visible
-while bringing the second down to meet it?
-
-The [first book](README.md) uses two purpose-built boards. Its
-[orders](language.md) can drive their guides, calculate a pair of
-gears, requisition profiles and hang a replacement shelf. The shop
-still has paper tickets. No board has a general assembly reader,
-a working tank or a finished camera.
+The two [Set 1 boards](language.md) now send their orders through
+[the shop reader](../machine-shop/language.md). The [carrier](carrier/)
+uses two more tickets and the same bearing construction for both.
+It can exchange the order of a feed and a turn in a centre section.
+The fixture is a worked construction. A general assembly reader,
+continuous clearance and a view from the gallery remain open.
 
 ## Walk one drawing through the shop
 
-1. Put the accepted drawing beside its alternative. Check the mark
-   and the sacrifice against both. Try the chief ray and the whole
-   pupil through [Photography's window](../photography/). Name the bearing on the
-   scenery. Remove the camera from the calculation of placement and
-   verify that the order still hangs the same glass.
-2. Turn the board registrations into reusable declarations. Start
-   with a named face, a line through two named features and one
-   pivot riding on a guide. Order matters when the carrier turns.
-   Demonstrate one pair of turns that cannot be interchanged.
-   Keep a single forward path to each part, with additional
-   relationships as checks. Reject a circular drive. Try the same
-   construction on the other two views before extending the vocabulary.
-3. Pass the sight lines through each proposed face and find the
-   smallest paint window that leaves room for both views. Ask
-   [Matte](../matte/PLAN.md) for registration and bleed. Request
-   one available profile. Read back the [shop's actual features](../machine-shop/HANDOFF.md)
-   and their uncertainty. Rehang by the same feature. Repeat the
-   view, the water inspection and the shadow. Keep a failed return.
-   Neither a crop nor a stretched painting can repair the order.
+1. Put a drawing beside its alternative. Try the chief ray and the whole
+   pupil through [Photography's window](../photography/). Record the
+   change in the picture. Remove the camera and verify that the
+   mechanism still hangs the same glass.
+2. Try the carrier against an actual painted edge. Keep one forward
+   path to each part. Treat further constraints as inspections.
+   If a second guide is necessary, try to interchange the adjustments
+   and reject any circular drive.
+3. Find the smallest paint window leaving room for both views and
+   [Matte's bleed](../matte/PLAN.md). Ask for one available profile.
+   Read back the [actual features](../machine-shop/HANDOFF.md) and
+   their uncertainty. Rehang by the same feature. Repeat the view,
+   the water inspection and the shadow. Keep the failed return.
 
 ## Earn the next adjustment
 

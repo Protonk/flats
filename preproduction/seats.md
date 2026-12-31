@@ -1,12 +1,12 @@
 # Six seats · 01
 
-| Eye A | Eye B |
+| A | B |
 | --- | --- |
 | **Garden** | **Garden** |
 | ![Garden A](garden/seats/A.svg) | ![Garden B](garden/seats/B.svg) |
-| **Cathedral** | **Cathedral** |
+| **The Cathedral** | **The Cathedral** |
 | ![Cathedral A](cathedral/seats/A.svg) | ![Cathedral B](cathedral/seats/B.svg) |
-| **Precipice** | **Precipice** |
+| **A Precipice** | **A Precipice** |
 | ![Precipice A](precipice/seats/A.svg) | ![Precipice B](precipice/seats/B.svg) |
 
 [Garden](garden/seats/01.md) · [The Cathedral](cathedral/seats/01.md) · [A Precipice](precipice/seats/01.md)

@@ -6,10 +6,11 @@ it just fails, put it back with the suggested lift, then read the
 centered placement. The [ticket reader](language.md) inspects loose
 cuts and one kind of joined panel in local coordinates.
 
-The [first set](../../production/PLAN.md#after-the-drawing) asks for
-two separate blanks once Sets supplies a drawing and an order. Inspect
-the returned features and tell Sets where its request exceeds the gauges.
-Use [the two hand orders](trials/) for practice while the drawing is open.
+The [Garden return](../garden/workshop/) uses both loose blanks.
+A 16 mm wide lip clears the bend gauge and fails the painter's window.
+For the [next exchange](../../production/PLAN.md#the-next-exchange)
+inspect the low section and report any edge beyond the available gauges.
+Keep [both worked orders](trials/) and the first refusal.
 
 ## Shop experiments
 

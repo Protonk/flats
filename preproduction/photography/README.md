@@ -40,6 +40,10 @@ This bench is shared by [all three seats](../). A camera comparison
 belongs here when the set serves the camera. A photograph made to choose
 the height of Garden's table belongs with Garden.
 
+The [Garden workshop](../garden/workshop/) borrows this port for a
+close overhead view of a different fork. The sharp point gets past
+the paint again, this time in the shadow of its own obstruction.
+
 The [camera references](bench.md) distinguish the disposable camera from
 a published Fuji lens design. The [exposure record](window.md) gives the
 geometry, proof, editable paintings and instructions for printing these

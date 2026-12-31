@@ -19,6 +19,8 @@ Each print opens a mood board. All three camera positions are open.
 See [the six drawings together](seats.md) and the [two openings we
 closed by mistake](failed-seats.md). The [storyboard](storyboards.md)
 takes a mark from the drawing into the shop.
+On the [review wall](../production/wall.html), compare the drawings
+with [four cuts of the shelf](garden/workshop/) from Garden.
 The [commission](../workshop/commission.md) describes the pictures we have in mind.
 
 ## Photography

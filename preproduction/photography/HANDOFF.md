@@ -6,9 +6,11 @@ two paintings and bright disc are a reusable target. We have two of the
 four proposed cameras on it. The third still is a change of focus.
 All three final reef compositions remain open.
 
-For [the first drawings](../storyboards.md#finding-the-seat), lend
-Paint one framing and keep it through each pair. Check the retained
-seat through the wet window. The lens trials below can wait.
+The [six drawings](../seats.md) share a 60° point-eye framing.
+The [Garden proof](../garden/workshop/) borrows this bench's wet
+window for an overhead close-up. A cut changes which mark we see
+through the pupil. Take the low section through the same port next.
+Keep any loss of reach, even if the far table disappears altogether.
 
 ## Camera tests
 

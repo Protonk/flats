@@ -9,14 +9,24 @@ it. Sunlight gets through it. Water has to go all the way round the glass.
 proposed views from inside that arrangement. The camera, the paintings,
 the sun and the sky are fixed. [Only water moves in the picture](workshop/commission.md#what-moves).
 
-## What's next?
+## In the still workshop
 
-Read [the current call](production/book.md#current-call) and
-[the production plan](production/PLAN.md). We open with Ink trying
-to keep a tank of water still and Paint putting six drawings on the
-wall. There's a second of film to watch before looking at the drawings.
-Can somebody else take a note from the director tonight and bring
-back both versions of a drawing tomorrow?
+| [First shelf](preproduction/garden/workshop/plates/shelf.png) | [Replacement](preproduction/garden/workshop/plates/returned.png) |
+| --- | --- |
+| ![Little apricot eye at the bend in the sand](preproduction/garden/workshop/plates/shelf.png) | ![A stroke of chalk where the fork was](preproduction/garden/workshop/plates/returned.png) |
+
+[Two good cuts](preproduction/garden/workshop/) of the same kind of
+glass. What did the longer one cost us?
+
+[Open the review wall](production/wall.html) locally or download that
+single file to compare the six drawings and turn through the four
+cuts of the shelf. [The drawing notes](preproduction/seats.md) give
+the seats and editable originals.
+
+Paint sends a passage to Ink in the [machine shop](preproduction/machine-shop/language.md).
+Sets hangs the returned glass. Keep the dark picture too.
+[The book](production/book.md#current-call) records what came back.
+[The plan](production/PLAN.md) sets the next exchange.
 
 ## Around the studio
 

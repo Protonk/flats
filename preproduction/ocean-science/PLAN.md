@@ -1,13 +1,13 @@
 # Plan for Ocean Science
 
-**First, keep an empty tank still.** Ink has first use of the Mac on
-[the shared call](../../production/PLAN.md). Begin Experiment II below.
-Bring a quiet run or the first failure to review. A released wave
-comes after an independent restart. It has no delivery date yet.
+**For the still workshop**, lend the painters the [three fills](README.md)
+and measure two paths when the low section has distances. The
+[shared plan](../../production/PLAN.md) parks the tank. When water is
+called, start Experiment II with a level-bed quiet run and an
+independent restart. There is no wave delivery date.
 
-Keep the [photograph](crossing.md) beside it. The short ripple has enough
-optical leverage to make a line. The much larger wave can almost
-pass for a still. We have yet to make either of them with water.
+The [first photograph](crossing.md) shows what a prescribed surface
+can do. We have yet to make that surface with water.
 
 ## What to keep across experiments
 
@@ -46,7 +46,8 @@ feeding intervals through one complete passage. Change the entry grid
 origin and check a finite patch against a second, dense ray calculation.
 Find the weakest ripple that still registers with a finite pupil, an
 exposure and the same gain. Ask for a blind comparison of the two quiet
-frames. Carry a failure forward. The empty tank can start independently.
+frames. Carry a failure forward. The empty tank can start independently
+when the [tank programme](../../production/PLAN.md#later-when-the-water-is-called) resumes.
 
 ## Experiment II · Release a wave
 

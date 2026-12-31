@@ -1,45 +1,34 @@
-# Notes on a production loop
+# A drawing to the shop and back
 
-Start with something we would like somebody to notice. Perhaps the
-eye can get under the nearest table of coral just far enough to see
-a path across the sand.
+Take a little gesture in the [drawing](preproduction/garden/seats/01.md).
+The sand doubles back on itself under a table. Could somebody follow it
+with a finger? Make it almost disappear.
 
-For [the opening calls](production/PLAN.md), put the three views
-beside one another. Take one note from the director. Give the drawing
-and the note to a second maker overnight. Keep the two versions
-together. This trip to the shop starts with the one the director keeps.
+Paint keeps two sheets. Ink needs a plan, an elevation, a guess at the
+scale and a reason for the size of the clear margin. The two departments
+can borrow a passage before the director settles on a seat.
 
-Keep a [blocking book](preproduction/storyboards.md) for the shot.
-It wants four things.
+1. **Draw.** Name a mark on each sheet. Follow a sightline and a light
+   path separately. An opening can pass both, either or neither. Any
+   clear glass between the strokes still gets in the way of the water.
+2. **Construct.** [Sets](preproduction/sets/) gives the sheets bearings,
+   guides and pivots. Keep the wheel zero, pitch, signed turns and ratios.
+   Ask what range the marks allow and let [Brocot](preproduction/sets/setting.md)
+   find a simple ratio inside it. Keep the rejected neighbours.
+3. **Order.** Give the [shop](preproduction/machine-shop/language.md) a
+   numbered request in local dimensions. Specify a joint explicitly.
+   Keep the setting with the ticket. Two different shadows came with
+   identical requests for glass.
+4. **Hang it again.** Take the returned features back to the same
+   bearings. Fit the [paint windows](preproduction/matte/language.md#registering-a-real-face).
+   Inspect the water gap and say where a lower bound is all we have.
+   Keep the solid fixed when comparing paint and light.
+5. **Look.** At the [first workshop](preproduction/garden/workshop/)
+   a replacement kept the gap to a fraction of a millimetre and took
+   a little painted eye out of the picture. That might be a price
+   worth paying. Bring the still as well as the inspection.
 
-1. **A drawing.** Pick a seat. Name a few marks on two broad paintings.
-   Say how much of the path must show, which edge may hide it and where
-   we hope the sun can get in. Leave some latitude.
-2. **A construction.** Sets gives the paintings bearings, pivots and
-   guides. Gear together the adjustments that ought to travel together.
-   Find the range that works and let [Brocot](preproduction/sets/setting.md)
-   find a simple ratio inside it. Photography can follow a sight line
-   through the window and tell us how much painted face we need.
-3. **A requisition.** Send dimensions, stock, finish and any intended
-   joint to the [shop](preproduction/machine-shop/). Take back the
-   pieces it can make. Find the actual face, edge or seam we meant to
-   hang each one by.
-4. **An inspection.** Hang them again. Print the plan, the elevation
-   and the view. Report how much water we can guarantee between the
-   pieces. Say when we found the closest pair and when we have only
-   [a lower bound](preproduction/sets/#hang-it-by-the-bevel). Follow
-   the light as well as the eye. Keep the misses beside the hits.
-
-A wider blank might save the drawing and close the passage underneath.
-Go back to the construction. Sometimes a turn will do. Sometimes the
-painter needs a different piece of glass. Sometimes we liked the
-first drawing for a reason that becomes clear only after losing it.
-
-Lock the arrangement for a take. Give Lighting and Ocean Science the
-same set. Keep what we drew, what we could build and what the water
-actually showed us side by side.
-
-Enter the setting with the ticket in the [production book](production/book.md).
-Two different shadows came with identical requests for glass.
-After a screening, put down what somebody saw before telling them what
-to look for. Which single change is worth tomorrow's call?
+Keep each version, including the miss, in [the book](production/book.md).
+Pass the written record to another maker. Rebuilding the same thing
+is the first test. A new drawing in response to something the director
+noticed is the next.

@@ -83,3 +83,5 @@ byte. Omit `--check` to reprint them from the [trials](trials/),
 source and print beside any deliberate change to a study.
 
 [Plan for the department](PLAN.md) · [Three seats](../)
+
+[Paint on the returned glass](../garden/workshop/) follows a branch and two marks on sand through four cuts.

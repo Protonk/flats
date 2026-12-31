@@ -100,7 +100,8 @@ pin or metalwork enters the water.
 3. **[New blank](plates/returned/inspection.svg).** Try a 124 mm
    length and a 0.25 mm bevel. Keep the hinge and turns. The centre
    moves about 1.900 mm left and 0.017 mm up. The gap holds. Any
-   painting registered to the centre would move with it.
+   painting registered to the centre moves with it. See
+   [the painted return](../garden/workshop/) and the mark we lost.
 
 The knee gives the actual minimum within the [shop's assumptions](setting.md#hinge-setting).
 We can only give a conservative lower bound on the water between

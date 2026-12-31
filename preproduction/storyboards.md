@@ -3,10 +3,11 @@
 The mood board collects things we have seen. The storyboard asks what
 someone could discover from one viewpoint in our own picture.
 
-In [Three visits to one field](grainstacks/PLAN.md), how much of a
-dark line under a bale of hay can we lose before the bale floats?
-The [production book](../production/book.md#current-work) keeps the
-proposal separate from the work on glass.
+Look at [One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md).
+Where did your eye go first? The second pair leads to the details.
+See [Three visits to one field](grainstacks/PLAN.md) for the other
+drawings we might try and the [production book](../production/book.md#current-work)
+for the decision in front of us.
 
 ## Brush notes
 

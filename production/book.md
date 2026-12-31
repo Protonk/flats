@@ -4,13 +4,14 @@
 
 ## Current work
 
-**31 December 2026 · Storyboard proposal.** [Three visits to one field](../preproduction/grainstacks/PLAN.md)
-starts from the [first Grainstacks](#at-the-foot-of-the-bale--31-december-2026).
-Ink proposes an independent brush. Paint proposes one field and three
-ways through it. For the first review bring [two versions of the
-foot](../preproduction/grainstacks/PLAN.md#the-first-comparison).
-The director can decide how much of the dark line to lose. The
-branch, pictures and choice of style are still open.
+**31 December 2026 · Storyboards.** [Look at One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
+and follow **Look again**. The AD can take the first reading before
+showing the [key](https://github.com/Protonk/grainstacks/blob/storyboards/review/key.md)
+or the [crew’s account](#one-field--31-december-2026). Paint has
+two versions of the foot. Ink can replay the last stroke. The
+director’s choice of how much dark to leave under the bale comes
+before the [three sittings](../preproduction/grainstacks/PLAN.md).
+The house style remains open.
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
@@ -44,6 +45,84 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## One field · 31 December 2026
+
+**First sitting.** [Whole prints](https://github.com/Protonk/grainstacks/blob/085812c61ea058c7934255d8117e1666577ffbaf/review/README.md)
+· [Second pair](https://github.com/Protonk/grainstacks/blob/085812c61ea058c7934255d8117e1666577ffbaf/review/again.md)
+· [Details, strips, colour, cast and crossings](https://github.com/Protonk/grainstacks/blob/085812c61ea058c7934255d8117e1666577ffbaf/review/key.md).
+One drawing of *Weight* with three returns to the same wet paint.
+The director has yet to choose a foot. Both versions can stay.
+
+**What we took from the pictures.** In the [proof of *The turn*](https://github.com/Protonk/grainstacks/blob/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/site/studio/proofs/2.jpg)
+the bale has a little dark runner. In the [oil](https://github.com/Protonk/grainstacks/blob/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/site/plates/2.jpg)
+the dark comes and goes. The first painters changed several things
+at once. We wanted to see what one straw could do.
+Hokusai’s [pine props](../preproduction/garden/mood/01.md) suggested
+trying a thin support under a heavy shape. Palmer’s [broken rail](../preproduction/garden/mood/02.md)
+gave us the pieces of dark. Vuillard’s [leaf beside a head](../preproduction/garden/mood/03.md)
+gave us the scale. The loose straw and the heavy trunk beyond the
+wall take the same width of brush. We used only the local plates.
+
+**Drawing.** Paint Sol drew [the field](https://github.com/Protonk/grainstacks/blob/cc12ecca2a30c43b37beb428a2930ead89cb54a6/studio/boards/land.js).
+The first groups of stubble fell into rows. Breaking up their spacing
+cost us some of the little forked tips. Paint Luna drew [the roll](https://github.com/Protonk/grainstacks/blob/cc12ecca2a30c43b37beb428a2930ead89cb54a6/studio/boards/hay.js).
+We broke the long violet wedge across the furrows and let a little
+light into the lower sheaves. The edge of the shadow is harder to
+follow now. The turn of the roll is already strong in opaque strips.
+The oil softens the big steps in the sky but puts horizontal lines
+through the light. Up close the weave shows under the roll.
+
+**Last movement.** Ink Sol saved the wet field and a loaded brush
+in memory after 7,443 passes. Ink Luna built the printer and checked
+what changed. The painter works at 2,880 × 2,160. We averaged light
+in four by four squares to give the AD 720 × 540 prints.
+
+| Return | Instruction | Observation |
+| --- | --- | --- |
+| 01 | Hold the brush up for 32 ticks. | The dark holds together under the yellow end. |
+| 02 | Finish the wisp, lift and rest. | A pale point reaches the field. Just 342 pixels change, all within 42 × 29 pixels. |
+| 03 | Lift on a rise of 0.055 in resistance between advances. | The largest rise is 0.04148. The brush finishes. Colour and thickness match 02 exactly. |
+
+The [account](https://github.com/Protonk/grainstacks/blob/085812c61ea058c7934255d8117e1666577ffbaf/review/prints/field.json)
+gives 128,481 ticks out of 150,000 and 19.26 million units of paint
+out of 22 million in each return. We wiped before every new dip.
+About 14.05 million units went into the rag. The brush follows
+the exposed colour only. It cannot pick up a buried layer. Hair
+groups, contact and resistance are approximations.
+
+**An earlier lift.** With the [same rule on fresh blue](https://github.com/Protonk/grainstacks/blob/085812c61ea058c7934255d8117e1666577ffbaf/review/crossing/crossing.json),
+moving the ridge one brush width changed the first pickup at tick
+61 and moved the lift from 88 to 132 drawing units. Scale matters
+too. Paint the field directly at 720 × 540 and 03 lifts after eight
+units. The [coarse sitting](https://github.com/Protonk/grainstacks/blob/085812c61ea058c7934255d8117e1666577ffbaf/review/coarse.png)
+leaves a fleck. At 1,440 × 1,080 it finishes, as on the fine cloth.
+
+**Exchange.** Ink Luna and Paint Sol knew the question. Both went
+first to the bright spiral and preferred 01. The wisp connects the
+roll to the stubble but its pointed end can look like a prop. The
+long shadow still carries weight. No fresh reading yet. The longer
+turn into shade remains available for a [separate trial](../preproduction/grainstacks/PLAN.md#the-first-comparison).
+
+**Handback.** We branched from [the first edition](https://github.com/Protonk/grainstacks/tree/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f).
+Ink wrote a [new brush](https://github.com/Protonk/grainstacks/commit/15d8787ff44552d47a7b568b8934f48a4a092192),
+then [separated a sweep from contact](https://github.com/Protonk/grainstacks/commit/c0931db7029774eeda9fa48afaa703b038af935f).
+Both teams contributed
+[the field](https://github.com/Protonk/grainstacks/commit/cc12ecca2a30c43b37beb428a2930ead89cb54a6)
+and [the prints](https://github.com/Protonk/grainstacks/commit/085812c61ea058c7934255d8117e1666577ffbaf)
+to the `storyboards` branch. Paint Sol repeated the fine run with
+just [the studio files](https://github.com/Protonk/grainstacks/tree/storyboards/studio/boards)
+in 4.27 seconds. All twelve PNGs and the account matched byte for
+byte. Raising one spray by twelve drawing units in a separate copy
+cost 27 ticks. It changed 2,026 pixels in each small print and left
+all three details alone.
+
+A fresh checkout from GitHub repeated the prints in 4.61 seconds
+with Deno 2.9.10. Eleven studio tests and all nine original plate
+checksums passed. We checked the two review pages, the key and the
+three viewing prints on the remote. Both galleries stayed in place.
+The flats [project checks](PLAN.md#checks) passed, including 142
+tests, the saved prints and the offline pages.
 
 ## At the foot of the bale · 31 December 2026
 

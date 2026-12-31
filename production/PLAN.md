@@ -5,13 +5,16 @@ propose a variation. Keep the original available.
 A dim result, a short reach or a lost detail can be acceptable in
 one picture and worth revisiting in another.
 
-## Storyboard proposal
+## Storyboard review
 
-For [Grainstacks](../preproduction/grainstacks/PLAN.md), try one
-brush crossing a wet ridge and one drawing of the field. Review
-the foot of the bale before spending three sittings. Exchange the
-instructions and repeat the study without the musicians. Bring
-back the pictures and the cost of the change.
+Start with [One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md).
+Ask where the eye went first. Follow **Look again** before showing
+the [key](https://github.com/Protonk/grainstacks/blob/storyboards/review/key.md)
+or the [crew’s readings](book.md#one-field--31-december-2026).
+The director can keep either foot, both or neither. Settle how much
+of that dark line we want to lose before spending the
+[three sittings](../preproduction/grainstacks/PLAN.md#three-readings-of-the-drawing).
+Keep the storyboard and the work on glass separate.
 
 ## The next exchange
 

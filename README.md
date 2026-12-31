@@ -39,6 +39,12 @@ image. Undo history ends when you close the file.
 [Camera audition requirements](crew/dp/camera-audition.md) ·
 [Project checks](production/PLAN.md#checks)
 
+## At the storyboard table
+
+[One field](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
+is a first sitting with the [three influences](preproduction/).
+Look at the whole field twice before opening the brush record.
+
 ## Studies
 
 - [Three views](preproduction/) collects the visual references, drawings

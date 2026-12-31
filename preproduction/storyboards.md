@@ -23,6 +23,10 @@ edges of the glass and the holes in the paint.
 For an overlap we like, draw a line from the eye and another from the sun.
 What did we successfully hide? Can light still get in?
 
+Now take the paint away. Mark the two nearest points on the glass in
+section. How much room is left for water? The [shop's first pair](machine-shop/)
+shows how a bevel changes where to measure.
+
 ## The arch
 
 A possible light storyboard for The Cathedral. Trace the same drawing five

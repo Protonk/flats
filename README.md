@@ -13,6 +13,8 @@ the sun are fixed. Only water moves.
 [a storyboard for an arch](preproduction/storyboards.md#the-arch).
 [A photograph of a hole](preproduction/photography/) shows how a lens
 can see past a painted branch.
+The [machine shop](preproduction/machine-shop/) measures the water gap
+between two pieces of bare glass.
 The [first water experiment](workshop/choices.md) is still a proposal.
 There is no running scene yet.
 

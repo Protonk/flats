@@ -29,6 +29,14 @@ The [commission](../workshop/commission.md) describes the pictures we have in mi
 get past a branch. The [camera bench](photography/bench.md) is common to
 all three scenes.
 
+## Machine shop
+
+[![Four readings of the space under a tilted shelf](machine-shop/inspection/clearance.svg)](machine-shop/)
+
+[Water under the lip](machine-shop/) takes the paint off two pieces of
+glass. A change of 0.05° costs us the clearance we wanted. The
+[inspection bench](machine-shop/inspection/bench.html) lets us try again.
+
 ## Printing the mood boards
 
 The [catalogue](sources/references.json) holds the credits and reuse terms.

@@ -29,7 +29,7 @@ equally to all three scenes.
 
 ## Joining
 
-Two separate pieces must have daylight between them. A mounting that
+Two separate pieces must have a positive water gap. A mounting that
 requires contact belongs to an explicitly fused assembly. We take the
 assembly's fixed position as given. There are no fasteners to simulate.
 

@@ -21,7 +21,23 @@ on the sand?
 | One fill per view | Keep the [water record](../preproduction/ocean-science/) with the shot. Give both journeys of the light and the entire body of water the same composition. Compare substitutions on separate copies. |
 | Water resolved through depth | Start with [a vertical section](../sources/water.md) for a controlled comparison. A browser model using a few layers might be affordable. An inclined sheet can split a single column into disconnected parts. Reserve a fully three-dimensional comparison for possible leaks and flow around the sides. |
 | Light and stored energy | Carry wavelength and power on both journeys. Begin with direct light at fixed exposure. Test a colored bounce before spending [the afterglow allowance](../sources/light.md). Each addition needs a way to turn it off in a comparison. |
-| One clock | Give each view the same work allowance per simulated second. Let [the browser](../sources/browser.md) present completed instants. Keep the water independent of window size. Real-time cost is unknown. |
+| Time in the laboratory | Give each view the same work allowance per simulated second. Let [the browser](../sources/browser.md) present completed instants. Keep the water independent of window size and frame rate. Real-time cost is unknown. |
+
+## Can we take the clock out?
+
+Give the laboratory a clock. Let it choose a duration, schedule a trial
+stroke, open a shutter and label a frame. Inside the tank, advance from
+the state in hand by the duration supplied. A spring can remember its
+extension, a rotor its angle and speed, a pigment its charge. None needs
+to ask the laboratory for the date.
+
+Keep prescribed waves and recorded strokes on the laboratory side. Mark
+each one as an input to an experiment. Give the light calculation just
+the water it can see. A long exposure can take several such readings.
+Move a saved experiment to a new starting date with the same durations
+and inputs. Check that every subsequent reading agrees. Later, disconnect
+the prescribed drive. Whatever continues has to carry its own state
+and pay for its motion.
 
 Follow [Ordinary and Red Sky](../sources/paintings.md) with an introduction, an uninterrupted view and separate studies for each work.
 

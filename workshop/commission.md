@@ -82,6 +82,10 @@ camera, scenery and paint remain stationary. Machinery outside the
 picture may supply energy to the water. Every changing pattern of
 illumination must have an account of how it got there.
 
+[The laboratory keeps time](choices.md#can-we-take-the-clock-out).
+Give the machinery and the water their present state and a duration.
+The date of the performance has no part to play in it.
+
 The sea surface is free to rise, fall and turn the light. The air above
 it supplies a fixed refractive index and constant pressure, with no wind
 stress. The sky supplies steady illumination. A stationary pigment may

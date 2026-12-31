@@ -9,7 +9,9 @@ import lip from "./lip.matte" with { type: "text" };
 import sand from "./sand.matte" with { type: "text" };
 import long from "./long.set" with { type: "text" };
 
-export const cuts = { shelf: orders.shelf, long, returned: orders.returned };
+import ink from "./ink.set" with { type: "text" };
+
+export const cuts = { shelf: orders.shelf, long, returned: orders.returned, ink };
 export const rig = {
   portZ: 16, filmWidth: shot.gate[0], sunX: .55, sunY: -.25, diffuse: .76, gain: .47,
 };

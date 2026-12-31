@@ -54,6 +54,23 @@ in reserve on this job. The [section gauge](../../sets/setting.md#hinge-setting)
 covers this lock. Its reading does not establish a flow rate.
 One turn of the dip wheel means half a degree in every print.
 
+## Another millimetre
+
+[![The apricot eye just appears beside the fork, under its shadow. The chalk remains visible.](plates/ink.png)](plates/ink.png)
+
+**Ink Luna's return.** An ambiguity in our first instructions sent
+the second maker straight to a new order. They added one millimetre
+to [the middle print](work/long.set), keeping the 0.15 mm bevel.
+We kept [their order](work/ink.set). A different half millimetre
+of paint now crosses each ray.
+
+All 4,096 samples at each of the two gate points get through. Look
+at the left edge of the apricot ring, still caught by the fork.
+The angled light can no longer reach the white point directly.
+Only the broad fill remains there. The red reading on its chief ray
+falls from 0.47 on the first shelf to 0.3572. We recovered sight of
+the point and lost light on it. The water gap still holds.
+
 ## Put the eye to the glass
 
 Read two points on the horizontal centre line of the gate, X−2.62 mm
@@ -95,14 +112,21 @@ deno run -R=plates drawing.mjs --check
 deno run -R=plates print.mjs --check
 ```
 
-Copy [the order](work/long.set) and change one dimension. Give the
-printer a fresh directory. It writes one picture and the order, ticket,
-shop return, hinge and readings together. An unsupported placement,
-bad cut or painting too large for the glass stops before printing.
+**First recover the middle print unchanged.** Leave [the 124 mm
+order](work/long.set) alone. Choose a fresh directory. Both comparisons
+below must exit zero. The private record calls the single job
+`trial`. In the full book the same job is called `long`.
 
 ```sh
 deno run -R=work -W=proof print.mjs --trial work/long.set proof
 cmp proof/trial.png plates/long.png
+deno eval 'import assert from "node:assert/strict"; const cuts = dir => JSON.parse(Deno.readTextFileSync(dir + "/readings.json")).cuts; assert.deepEqual(cuts("proof").trial, cuts("plates").long)'
 ```
 
-Keep the failed order. Bring both versions back to [the book](../../../production/book.md#current-call).
+**Then make one change.** Copy the original to `work/revision.set`,
+alter one dimension and print to another new directory with
+`--trial work/revision.set revision`. The changed picture can differ
+from the middle print. Read the new ticket, return, hinge, light and
+eye measurements. A failed cut, unsupported placement or painting
+too large for the glass stops before printing. Keep the failed order.
+Bring both versions back to [the book](../../../production/book.md#current-call).

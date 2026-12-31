@@ -5,7 +5,7 @@ import lip from "./lip.matte" with { type: "text" };
 
 const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-10, a + " vs " + b);
 
-Deno.test("intersect the actual underside at the predicted point on all three returns", () => {
+Deno.test("intersect the actual underside at the predicted point on all four returns", () => {
   const stages = Object.values(cuts).map((order) => hang(order));
   for (const dx of [-.41, 0, .41]) {
     for (const origin of [-4, 0, 4]) {
@@ -24,7 +24,8 @@ Deno.test("intersect the actual underside at the predicted point on all three re
       });
       close(hits[1].x - hits[0].x, 2);
       close(hits[2].x - hits[0].x, 1.9);
-      close(hits[2].z, hits[0].z);
+      close(hits[3].x - hits[0].x, 2.5);
+      for (const hit of hits) close(hit.z, hits[0].z);
     }
   }
 });
@@ -38,8 +39,8 @@ Deno.test("the fixed pupil trades the apricot eye for the chalk stroke", () => {
       assert.equal(chalk.centre.lastLower, "tick");
       assert.equal(apricot.centre.lastLower, "point");
       assert.equal(chalk.seen, name === "shelf" ? 0 : count);
-      assert.equal(apricot.seen, name === "shelf" ? count : 0);
-      assert.equal(apricot.centre.toSand, 1);
+      assert.equal(apricot.seen, name === "shelf" || name === "ink" ? count : 0);
+      assert.equal(apricot.centre.toSand, name === "ink" ? 0 : 1);
       assert.equal(chalk.centre.toSand, 1);
     }
   }

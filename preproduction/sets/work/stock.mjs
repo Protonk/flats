@@ -1,3 +1,4 @@
+import { readTicket } from "../../machine-shop/reader.mjs";
 import { blanks } from "../../machine-shop/work/gauges.mjs";
 import { limits, stock } from "../../machine-shop/work/trial.mjs";
 import { studio } from "../../ocean-science/work/studio.mjs";
@@ -25,20 +26,22 @@ function support(face) {
 
 export function supports({ d, slide }) {
   const card = support(studio.receiver), shutter = support(studio.slit);
+  const delivery = readTicket(ticket({ glass: { card, shutter } }));
+  const { SHUTTER, CARD } = delivery.parts;
   const cos = 1 / Math.hypot(1, tilt), sin = tilt * cos;
-  const shallow = stop * 1000 - (shutter.lengthMm / 2 + slide) * sin;
-  const deep = shallow + shutter.lengthMm * sin + shutter.thicknessMm * cos;
+  const shallow = stop * 1000 - (SHUTTER.x / 2 + slide) * sin;
+  const deep = shallow + SHUTTER.x * sin + SHUTTER.t * cos;
   // The paint lies on each upper face. Opposing horizontal planes bound
   // the gap. They need not touch the glass at nearest points.
   const front = bottom * 1000 + d;
   const bounds = {
     betweenMm: front - deep,
     underTroughMm: shallow - waves[3].amplitude * 1000,
-    aboveFloorMm: 1000 - front - card.thicknessMm,
+    aboveFloorMm: 1000 - front - CARD.t,
   };
   const requiredMm = limits.clearance;
   const accepted = Object.values(bounds).every((v) => v >= requiredMm);
-  return { card, shutter, bounds, requiredMm, accepted };
+  return { card, shutter, delivery, bounds, requiredMm, accepted };
 }
 
 // Keep the old short decimals only when they spell the exact written fraction.

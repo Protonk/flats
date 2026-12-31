@@ -1,5 +1,7 @@
 import { blanks, measure, section } from "../../machine-shop/work/gauges.mjs";
 import { limits, rise as centeredRise, stock } from "../../machine-shop/work/trial.mjs";
+import { ticket } from "./stock.mjs";
+import { readTicket } from "../../machine-shop/reader.mjs";
 import { read } from "./brocot.mjs";
 
 const toleranceMm = 1e-10;
@@ -104,13 +106,58 @@ export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve
     throw new RangeError("reserve must be finite and nonnegative");
   }
 
+  const request = {
+    stock: "PURE",
+    bed: {
+      shape: "RECT",
+      lengthMm: stock.bedLength,
+      widthMm: stock.bedWidth,
+      cornerMm: stock.corner,
+      thicknessMm: stock.thickness,
+      bevelMm: stock.bevel,
+    },
+    lip: {
+      shape: "ELLIPSE",
+      lengthMm: length,
+      widthMm: width,
+      thicknessMm: stock.thickness,
+      bevelMm: bevel,
+    },
+    limits: { bendRadiusMm: stock.thickness * limits.radiusPerThickness, gapMm: limits.clearance },
+    requestedReserveMm: reserve,
+    degrees,
+  };
+
+  // A numerical gauge can still be exercised on its own. A Set 1 order
+  // always goes out as text before we attempt the placement.
+  let delivery;
+  if (order) {
+    const paper = ticket({ job: { order }, shop: { request } });
+    try {
+      delivery = readTicket(paper);
+      const lip = delivery.parts.LIP;
+      length = lip.x;
+      width = lip.y;
+      bevel = lip.w;
+    } catch (error) {
+      if (!error.code) throw error;
+      delivery = { status: error.code, line: error.line, reason: error.message };
+    }
+  }
   const measured = cutReading(length, width, bevel);
   const cut = order ? checkOrder(measured, order) : measured;
+  if (delivery && !delivery.parts && (cut.accepted || delivery.status === "cut-review")) {
+    cut.accepted = false;
+    cut.reviewRequired = true;
+    cut.reason = delivery.reason;
+  }
   const hingeXmm = stock.lipLength / 2 - stock.bevel;
-  const localKneeXmm = length / 2 - bevel;
-  const h = stock.thickness / 2;
+  const knee = delivery?.parts?.LIP.features.knee;
+  const localKneeXmm = knee ? knee[0] : length / 2 - bevel;
+  const h = knee ? -knee[2] : stock.thickness / 2;
+  const bedTop = delivery?.parts?.BED.faces.top.z ?? stock.thickness / 2;
   const targetGapMm = limits.clearance + reserve;
-  const hingeZmm = h + targetGapMm;
+  const hingeZmm = bedTop + targetGapMm;
   const angle = degrees * Math.PI / 180;
   const sin = Math.sin(angle), cos = Math.cos(angle);
   const centerXmm = hingeXmm - localKneeXmm * cos + h * sin;
@@ -127,7 +174,7 @@ export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve
   const lipLocal = localSection(length, bevel);
   const lipWorld = transformed(lipLocal, centerXmm, centerZmm, degrees);
   const bedWorld = section(stock.bedLength, stock, 0, 0);
-  const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - h : null;
+  const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - bedTop : null;
   const marginMm = trueGap === null ? null : trueGap - limits.clearance;
   const status = !cut.accepted && cut.reviewRequired
     ? "cut-review"
@@ -152,27 +199,8 @@ export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve
   const leftKnee = [-localKneeXmm, -h];
 
   return {
-    request: {
-      stock: "PURE",
-      bed: {
-        shape: "RECT",
-        lengthMm: stock.bedLength,
-        widthMm: stock.bedWidth,
-        cornerMm: stock.corner,
-        thicknessMm: stock.thickness,
-        bevelMm: stock.bevel,
-      },
-      lip: {
-        shape: "ELLIPSE",
-        lengthMm: length,
-        widthMm: width,
-        thicknessMm: stock.thickness,
-        bevelMm: bevel,
-      },
-      limits: { bendRadiusMm: stock.thickness * limits.radiusPerThickness, gapMm: limits.clearance },
-      requestedReserveMm: reserve,
-      degrees,
-    },
+    request,
+    delivery,
     status,
     cut,
     gauge: {

@@ -89,3 +89,23 @@ Deno.test("tickets retain nonterminating lengths and bevels beside the original 
   assert.match(paper, /N020 ELLIPSE LIP X361\/3 Y24 T2/);
   assert.match(paper, /N030 BEVEL BED W0.15 A45\nN040 BEVEL LIP W1\/7 A45/);
 });
+
+Deno.test("send the literal request out and hang the returned knee, including a refusal", () => {
+  const { shop } = inspect(orders.returned).report;
+  const { BED, LIP } = shop.delivery.parts;
+  assert.equal(shop.delivery.status, "inspected");
+  assert.equal(BED.faces.top.z, 1);
+  assert.equal(LIP.faces.underside.inset, 0.25);
+  assert.deepEqual(shop.hinge.localKneeMm, [LIP.features.knee[0], LIP.features.knee[2]]);
+  assert.equal(LIP.features.knee[0], 61.75);
+  const reject = inspect(orders.rejected).report.shop;
+  assert.equal(reject.delivery.line, "N020");
+  assert.equal(reject.delivery.status, "cut-rejected");
+  assert.equal(reject.delivery.parts, undefined);
+  assert.equal(reject.placement, null);
+  const bad = inspect(orders.spoiled).report;
+  const corrected = inspect(orders.rings).report;
+  assert.deepEqual(bad.glass.delivery, corrected.glass.delivery);
+  assert.equal(bad.glass.delivery.parts.CARD.x, 496);
+  assert.notEqual(bad.status, corrected.status);
+});

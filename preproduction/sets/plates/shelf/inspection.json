@@ -56,6 +56,97 @@
       "requestedReserveMm": 0.05,
       "degrees": 0.5
     },
+    "delivery": {
+      "job": "SHELF",
+      "status": "inspected",
+      "stock": "PURE",
+      "units": "MM",
+      "parts": {
+        "BED": {
+          "id": "BED",
+          "shape": "RECT",
+          "x": 160,
+          "y": 80,
+          "t": 2,
+          "r": 8,
+          "exact": {
+            "r": "8",
+            "x": "160",
+            "y": "80",
+            "t": "2",
+            "w": "0.15"
+          },
+          "join": null,
+          "radius": 8,
+          "minimum": 1,
+          "features": {
+            "centre": [
+              0,
+              0,
+              0
+            ],
+            "knee": [
+              79.85,
+              0,
+              -1
+            ]
+          },
+          "w": 0.15,
+          "faces": {
+            "top": {
+              "z": 1,
+              "inset": 0.15
+            },
+            "underside": {
+              "z": -1,
+              "inset": 0.15
+            }
+          }
+        },
+        "LIP": {
+          "id": "LIP",
+          "shape": "ELLIPSE",
+          "x": 120,
+          "y": 24,
+          "t": 2,
+          "r": null,
+          "exact": {
+            "r": null,
+            "x": "120",
+            "y": "24",
+            "t": "2",
+            "w": "0.15"
+          },
+          "join": null,
+          "radius": 2.4,
+          "minimum": 1,
+          "features": {
+            "centre": [
+              0,
+              0,
+              0
+            ],
+            "knee": [
+              59.85,
+              0,
+              -1
+            ]
+          },
+          "w": 0.15,
+          "faces": {
+            "top": {
+              "z": 1,
+              "inset": 0.15
+            },
+            "underside": {
+              "z": -1,
+              "inset": 0.15
+            }
+          }
+        }
+      },
+      "joint": null
+    },
     "status": "pass",
     "cut": {
       "accepted": true,

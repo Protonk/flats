@@ -56,6 +56,11 @@
       "requestedReserveMm": 0.05,
       "degrees": 0.5
     },
+    "delivery": {
+      "status": "cut-rejected",
+      "line": "N020",
+      "reason": "N020 · LIP radius 0.6000000000000001 mm below 1 mm"
+    },
     "status": "cut-rejected",
     "cut": {
       "accepted": false,

@@ -139,12 +139,15 @@ deno run -R=trials -W=proof set.mjs print trials/spoiled.set proof
 
 Use a fresh directory name for a print. The last command intentionally
 prints a failed setting and returns 1. Keep the order, inspection JSON,
-plan and elevation, and paper ticket together. The optical job adds
+plan and elevation, and numbered ticket together. The optical job adds
 two PNGs and, when a fit exists, a proposed order and bracket diagram.
 A [ticket](plates/shelf/ticket.txt) asks the shop for an inspection in
-its [proposed vocabulary](../machine-shop/language.md). It has no
-machine authority. The shop gauges read the same local dimensions.
-No CNC interpreter is involved.
+its [local language](../machine-shop/language.md). Sets sends the text
+through the shop reader at every inspection. Find the stock return under
+`shop.delivery` on Shelf or `glass.delivery` on Rings. A refusal names the
+numbered line. A passed shelf hangs by the returned knee. Neither board can
+issue RELEASE. The JSON and SVG are records of this run. Rebuild from the
+order to make another run.
 
 Keep the setting with the ticket. [Spoiled](trials/spoiled.set) and
 [corrected](trials/rings.set) ask for identical stock. In a private

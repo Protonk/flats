@@ -485,9 +485,394 @@
     returned: returned_default
   };
 
+  // work/brocot.mjs
+  function ratio(p, q = 1n) {
+    if (q <= 0n) throw new RangeError("The denominator must be positive");
+    let a = p < 0n ? -p : p, b = q;
+    while (b) [a, b] = [
+      b,
+      a % b
+    ];
+    return {
+      p: p / a,
+      q: q / a
+    };
+  }
+  function read(token) {
+    if (!/^[+-]?\d+(\/\d+)?$/.test(token)) throw new SyntaxError("Expected an integer or fraction");
+    const [n2, d = "1"] = token.split("/");
+    return ratio(BigInt(n2), BigInt(d));
+  }
+  var show = ({ p, q }) => q === 1n ? String(p) : p + "/" + q;
+  var times = (a, b) => ratio(a.p * b.p, a.q * b.q);
+  var plus = (a, b) => ratio(a.p * b.q + b.p * a.q, a.q * b.q);
+  function value({ p, q }) {
+    const x = Number(p) / Number(q);
+    if (!Number.isFinite(x) || p !== 0n && x === 0) {
+      throw new RangeError("Wheel reading exceeds numerical precision");
+    }
+    return x;
+  }
+  var cross = (a, b) => a.p * b.q - b.p * a.q;
+  var step = (a, b, k) => ({
+    p: a.p + k * b.p,
+    q: a.q + k * b.q
+  });
+  function between(lower, upper) {
+    const low = read(lower), high = read(upper);
+    let left = ratio(0n), right = ratio(1n);
+    if (low.p < 0n || high.p > high.q || cross(high, low) <= 0n) {
+      throw new RangeError("Choose a nonempty interval of reductions between 0 and 1");
+    }
+    const path = [];
+    while (true) {
+      const middle = step(left, right, 1n);
+      if (cross(middle, low) <= 0n) {
+        const count = cross(low, left) / cross(right, low);
+        left = step(left, right, count);
+        path.push("R" + count);
+      } else if (cross(middle, high) >= 0n) {
+        const count = cross(right, high) / cross(high, left);
+        right = step(right, left, count);
+        path.push("L" + count);
+      } else {
+        return {
+          bounds: [
+            show(low),
+            show(high)
+          ],
+          parents: [
+            show(left),
+            show(right)
+          ],
+          path,
+          pick: show(middle)
+        };
+      }
+    }
+  }
+  function reduction([low, high]) {
+    if (![
+      low,
+      high
+    ].every(Number.isFinite)) throw new RangeError("Expected finite measurements");
+    const scale = 1e9;
+    const l = Math.max(0, Math.floor(low * scale) + 1);
+    const h = Math.min(scale, Math.ceil(high * scale) - 1);
+    const result = {
+      measured: [
+        low,
+        high
+      ]
+    };
+    if (l >= h) return {
+      ...result,
+      pick: null
+    };
+    return {
+      ...result,
+      ...between(l + "/" + scale, h + "/" + scale)
+    };
+  }
+
+  // ../machine-shop/work/trial.mjs
+  var stock = {
+    thickness: 2,
+    bevel: 0.15,
+    discDiameter: 48,
+    bedLength: 160,
+    bedWidth: 80,
+    corner: 8,
+    lipLength: 120,
+    firstWidth: 12,
+    lipWidth: 24
+  };
+  var limits = {
+    radiusPerThickness: 0.5,
+    clearance: 0.5
+  };
+  var rise = 3;
+
+  // ../machine-shop/reader.mjs
+  function refuse(line4, code, reason) {
+    const error = new Error(line4 + " \xB7 " + reason);
+    error.line = line4;
+    error.code = code;
+    throw error;
+  }
+  function expect(ok, line4, message, code = "syntax") {
+    if (!ok) refuse(line4, code, message);
+  }
+  var name = /^[A-Z][A-Z0-9_-]{0,39}$/;
+  var half = ratio(1n, 2n);
+  var compare = (a, b) => a.p * b.q - b.p * a.q;
+  function parse(raw) {
+    const [whole, decimals] = raw.split(".");
+    return decimals ? ratio(BigInt(whole + decimals), 10n ** BigInt(decimals.length)) : read(raw);
+  }
+  function number(line4, token, letter, signed2 = false) {
+    expect(token?.startsWith(letter), line4, "Expected " + letter);
+    const raw = token.slice(1);
+    expect(raw.length <= 64 && /^[+-]?\d+(?:\.\d+|\/\d+)?$/.test(raw), line4, "Invalid " + letter);
+    let q;
+    try {
+      q = parse(raw);
+    } catch {
+      refuse(line4, "syntax", "Invalid denominator for " + letter);
+    }
+    expect(signed2 || q.p > 0n, line4, letter + " must be positive", "cut-rejected");
+    return raw;
+  }
+  function check(line4, exactPass, pass, reason, code = "cut-rejected") {
+    if (exactPass !== pass) {
+      refuse(line4, "cut-review", "Gauge disagreement for " + reason);
+    }
+    if (!pass) refuse(line4, code, reason);
+  }
+  function cut(line4, shape2, fields) {
+    const [id, ...args] = fields;
+    expect(id && name.test(id), line4, "Expected a blank name");
+    const axes = {
+      DISC: "DT",
+      RECT: "XYRT",
+      ELLIPSE: "XYT"
+    }[shape2];
+    const join = shape2 === "RECT" && args.length === 5 ? args.pop() : null;
+    expect(!join || [
+      "JOIN+X",
+      "JOIN-X"
+    ].includes(join), line4, "Unknown mating end");
+    expect(args.length === axes.length, line4, "Expected " + axes);
+    const exact = {
+      r: null
+    };
+    for (const [i, letter] of [
+      ...axes
+    ].entries()) {
+      exact[letter.toLowerCase()] = number(line4, args[i], letter);
+    }
+    if (shape2 === "DISC") exact.x = exact.y = exact.d;
+    const x = value(parse(exact.x)), y = value(parse(exact.y)), t = value(parse(exact.t));
+    const r = exact.r && value(parse(exact.r));
+    const X = parse(exact.x), Y = parse(exact.y), T = parse(exact.t);
+    let radius2 = times(X, half), reading = x / 2;
+    if (shape2 === "RECT") {
+      radius2 = parse(exact.r);
+      reading = r;
+      check(line4, compare(radius2, times(X, half)) <= 0n && compare(radius2, times(Y, half)) <= 0n, 2 * r <= Math.min(x, y), "Corners do not fit " + id);
+    }
+    if (shape2 === "ELLIPSE") {
+      check(line4, compare(X, Y) >= 0n, x >= y, "Long axis must run along X");
+      radius2 = ratio(Y.p * Y.p * X.q, 2n * Y.q * Y.q * X.p);
+      reading = y / x * y / 2;
+    }
+    const minimum = t * limits.radiusPerThickness;
+    check(line4, compare(radius2, times(T, half)) >= 0n, reading >= minimum, id + " radius " + reading + " mm below " + minimum + " mm");
+    return {
+      id,
+      shape: shape2,
+      x,
+      y,
+      t,
+      r,
+      exact,
+      join,
+      radius: reading,
+      minimum,
+      features: {
+        centre: [
+          0,
+          0,
+          0
+        ]
+      }
+    };
+  }
+  function finish(line4, part, width2) {
+    const { x, y, t, exact } = part;
+    const w = value(parse(width2));
+    check(line4, compare(parse(width2), times(parse(exact.t), half)) < 0n, 2 * w < t, "Bevels consume the entire side of " + part.id);
+    expect(w < part.radius && x / 2 - w < x / 2 && y / 2 - w < y / 2 && t / 2 - w < t / 2, line4, "Cannot resolve the inset on " + part.id, "cut-review");
+    part.w = w;
+    exact.w = width2;
+    part.features.knee = [
+      x / 2 - w,
+      0,
+      -t / 2
+    ];
+    part.faces = {
+      top: {
+        z: t / 2,
+        inset: w
+      },
+      underside: {
+        z: -t / 2,
+        inset: w
+      }
+    };
+  }
+  function register(line4, fields, pieces) {
+    const [east, to, west, dx, dy, dz] = fields;
+    expect(fields.length === 6 && to === "TO", line4, "Expected REGISTER moving TO fixed X Y Z");
+    const a = pieces.get(west), b = pieces.get(east);
+    expect(pieces.size === 2 && a?.join === "JOIN+X" && b?.join === "JOIN-X", line4, "Need two opposing square ends", "joint-rejected");
+    for (const key of [
+      "y",
+      "r",
+      "t"
+    ]) {
+      check(line4, compare(parse(a.exact[key]), parse(b.exact[key])) === 0n, a[key] === b[key], "Mismatch in " + key.toUpperCase(), "joint-rejected");
+    }
+    const offset = [
+      dx,
+      dy,
+      dz
+    ].map((word, i) => parse(number(line4, word, "XYZ"[i], true)));
+    const required = times(plus(parse(a.exact.x), parse(b.exact.x)), half);
+    const [x, y, z] = offset.map(value);
+    check(line4, compare(offset[0], required) === 0n && offset[1].p === 0n && offset[2].p === 0n, x === (a.x + b.x) / 2 && y === 0 && z === 0, "Require a full side at X" + value(required) + " Y0 Z0", "joint-rejected");
+    return {
+      members: [
+        west,
+        east
+      ],
+      offset: [
+        x,
+        y,
+        z
+      ],
+      exactOffset: [
+        dx,
+        dy,
+        dz
+      ].map((word) => word.slice(1))
+    };
+  }
+  function fuse(line4, fields, pieces, registration) {
+    const [west, east, as, id] = fields;
+    expect(registration && registration.members[0] === west && registration.members[1] === east, line4, "Register the named pair first", "joint-rejected");
+    expect(fields.length === 4 && as === "AS" && name.test(id) && !pieces.has(id), line4, "Name a new assembly with AS");
+    const a = pieces.get(west), b = pieces.get(east);
+    const centre = [
+      (b.x - a.x) / 2,
+      0,
+      0
+    ];
+    return {
+      ...registration,
+      id,
+      centre,
+      contactArea: a.y * a.t,
+      seamX: a.x / 2,
+      x: a.x + b.x,
+      y: a.y,
+      t: a.t,
+      r: a.r,
+      exposed: [
+        "top",
+        "underside",
+        "outer rim"
+      ]
+    };
+  }
+  function finishJoint(line4, joint, pieces, width2) {
+    const [west, east] = joint.members.map((id) => pieces.get(id));
+    finish(line4, west, width2);
+    finish(line4, east, width2);
+    for (const piece of [
+      west,
+      east
+    ]) {
+      for (const face of Object.values(piece.faces)) {
+        face.untrimmed = piece.join.slice(4);
+      }
+      if (piece === west) delete piece.features.knee;
+      piece.memberOf = joint.id;
+    }
+    const { x, y, r } = joint;
+    const w = west.w;
+    joint.w = w;
+    joint.paintArea = (x - 2 * w) * (y - 2 * w) - (4 - Math.PI) * (r - w) ** 2;
+    joint.flatSeamSpan = y - 2 * w;
+    joint.faces = {
+      top: {
+        z: joint.t / 2,
+        inset: w
+      },
+      underside: {
+        z: -joint.t / 2,
+        inset: w
+      }
+    };
+  }
+  function readTicket(text2, { shop = false } = {}) {
+    expect(typeof text2 === "string" && text2.length <= 65536, "JOB", "Expected up to 65536 characters");
+    const rows = text2.trim().split(/\r?\n/).map((row) => row.trim().split(/\s+/));
+    const [header, units, stock2, ...body] = rows;
+    expect(header.length === 2 && header[0] === "JOB" && name.test(header[1]), "JOB", "Expected JOB name");
+    expect(units?.join(" ") === "UNITS MM", "UNITS", "Expected UNITS MM");
+    expect(stock2?.join(" ") === "STOCK PURE", "STOCK", "Expected STOCK PURE");
+    const pieces = /* @__PURE__ */ new Map();
+    let registration = null, joint = null, status = null, previous2 = -1;
+    for (const [line4, op, ...fields] of body) {
+      expect(/^N\d{1,9}$/.test(line4) && +line4.slice(1) > previous2, line4, "Expected increasing N numbers");
+      previous2 = +line4.slice(1);
+      if (op === "RELEASE") {
+        expect(!fields.length && status === "inspected" && shop === true, line4, "Only the shop may release an inspected order", "release-refused");
+        status = "released";
+        continue;
+      }
+      expect(!status, line4, "Order closed after inspection");
+      if ([
+        "DISC",
+        "RECT",
+        "ELLIPSE"
+      ].includes(op)) {
+        expect(!registration && !pieces.has(fields[0]), line4, "Duplicate name or cut after registration");
+        const part = cut(line4, op, fields);
+        pieces.set(part.id, part);
+      } else if (op === "REGISTER") {
+        expect(!registration, line4, "Only one registration", "joint-rejected");
+        registration = register(line4, fields, pieces);
+      } else if (op === "FUSE") {
+        expect(!joint, line4, "Already fused", "joint-rejected");
+        joint = fuse(line4, fields, pieces, registration);
+      } else if (op === "BEVEL") {
+        const [id, width2, angle2] = fields;
+        expect(fields.length === 3 && angle2 === "A45", line4, "Expected BEVEL name W width A45");
+        const w = number(line4, width2, "W");
+        if (joint && id === joint.id) {
+          expect(!joint.w, line4, "Already beveled");
+          finishJoint(line4, joint, pieces, w);
+        } else {
+          const part = pieces.get(id);
+          expect(part && !part.w, line4, "Unknown or finished blank " + id);
+          expect(!part.join, line4, "Fuse the square ends before beveling", "joint-rejected");
+          finish(line4, part, w);
+        }
+      } else if (op === "INSPECT") {
+        expect(!fields.length && pieces.size, line4, "Expected INSPECT after cuts");
+        for (const part of pieces.values()) {
+          expect(!part.join || joint, line4, "Exposed square end on " + part.id, "joint-rejected");
+          expect(part.w, line4, "Missing bevel on " + (joint?.id ?? part.id));
+        }
+        status = "inspected";
+      } else refuse(line4, "unsupported", "Unknown operation " + op);
+    }
+    expect(status, "EOF", "Missing INSPECT");
+    return {
+      job: header[1],
+      status,
+      stock: "PURE",
+      units: "MM",
+      parts: Object.fromEntries(pieces),
+      joint
+    };
+  }
+
   // ../machine-shop/work/gauges.mjs
-  function positive(name, value2) {
-    if (!Number.isFinite(value2) || value2 <= 0) throw new RangeError(name + " must be finite and positive");
+  function positive(name2, value2) {
+    if (!Number.isFinite(value2) || value2 <= 0) throw new RangeError(name2 + " must be finite and positive");
   }
   function blanks(stock2, limits2) {
     const { thickness, bevel, discDiameter, bedLength, bedWidth, corner, lipLength, firstWidth, lipWidth } = stock2;
@@ -502,7 +887,7 @@
       firstWidth,
       lipWidth
     };
-    for (const [name, value2] of Object.entries(dimensions)) positive(name, value2);
+    for (const [name2, value2] of Object.entries(dimensions)) positive(name2, value2);
     positive("Bend limit", limits2.radiusPerThickness);
     if (2 * bevel >= thickness) throw new RangeError("The bevels consume the entire side");
     if (2 * corner > Math.min(bedLength, bedWidth)) throw new RangeError("Corners do not fit the bed");
@@ -600,24 +985,6 @@
       rise3 - x * s2 + z * c2
     ]);
   }
-
-  // ../machine-shop/work/trial.mjs
-  var stock = {
-    thickness: 2,
-    bevel: 0.15,
-    discDiameter: 48,
-    bedLength: 160,
-    bedWidth: 80,
-    corner: 8,
-    lipLength: 120,
-    firstWidth: 12,
-    lipWidth: 24
-  };
-  var limits = {
-    radiusPerThickness: 0.5,
-    clearance: 0.5
-  };
-  var rise = 3;
 
   // ../ocean-science/trials/shutter.matte
   var shutter_default = "matte 1\nface proof front\nwindow 800 800\n\n# The empty strip between the bars is still glass.\npigment black reflect 0 0 0 transmit 0 0 0\nlasso stop box 300 800 0\nfill ink solid black\nedge hard sharp\nlay stop ink hard at -250 0\nlay stop ink hard at 250 0\n";
@@ -751,7 +1118,7 @@
       }
     }
   }
-  function parse(source) {
+  function parse2(source) {
     if (typeof source !== "string") throw new TypeError("source must be a string");
     if (source.length > MAX_SOURCE) {
       const start = source.slice(0, MAX_SOURCE).split("\n");
@@ -809,19 +1176,19 @@
     const fills = /* @__PURE__ */ new Map();
     const edges = /* @__PURE__ */ new Map();
     const marks = [];
-    function unique(name, line4, column) {
+    function unique(name2, line4, column) {
       if ([
         pigments,
         lassos,
         fills,
         edges
-      ].some((group) => group.has(name))) {
-        fail(line4, column, `name ${name} is already declared or reserved`);
+      ].some((group) => group.has(name2))) {
+        fail(line4, column, `name ${name2} is already declared or reserved`);
       }
     }
-    function pigment(name, line4, column) {
-      const value2 = pigments.get(name);
-      if (!value2) fail(line4, column, `unknown earlier pigment ${name}`);
+    function pigment(name2, line4, column) {
+      const value2 = pigments.get(name2);
+      if (!value2) fail(line4, column, `unknown earlier pigment ${name2}`);
       return value2;
     }
     function take(lineEntry, n2, description) {
@@ -835,8 +1202,8 @@
       const command = tokens[0].text;
       if (command === "pigment") {
         take(entry, 10, "pigment declaration");
-        const name = readName(tokens[1], line4, "pigment name");
-        unique(name, line4, tokens[1].column);
+        const name2 = readName(tokens[1], line4, "pigment name");
+        unique(name2, line4, tokens[1].column);
         if (tokens[2].text !== "reflect") fail(line4, tokens[2].column, "expected reflect");
         if (tokens[6].text !== "transmit") fail(line4, tokens[6].column, "expected transmit");
         const reflect = tokens.slice(3, 6).map((t) => readNumber(t, line4, "reflectance fraction"));
@@ -864,8 +1231,8 @@
             fail(line4, tokens[7 + i].column, "reflectance plus transmittance must be at most 1 per band");
           }
         }
-        pigments.set(name, {
-          name,
+        pigments.set(name2, {
+          name: name2,
           reflect,
           transmit
         });
@@ -875,15 +1242,15 @@
         if (tokens.length < 4) {
           fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete lasso declaration");
         }
-        const name = readName(tokens[1], line4, "lasso name");
-        unique(name, line4, tokens[1].column);
+        const name2 = readName(tokens[1], line4, "lasso name");
+        unique(name2, line4, tokens[1].column);
         const shape2 = tokens[2].text;
         if (shape2 === "disc") {
           take(entry, 4, "disc lasso");
           const radius2 = readNumber(tokens[3], line4, "radius");
           if (!(radius2 > 0)) fail(line4, tokens[3].column, "disc radius must be positive");
-          lassos.set(name, {
-            name,
+          lassos.set(name2, {
+            name: name2,
             kind: "disc",
             radius: radius2
           });
@@ -897,8 +1264,8 @@
           if (radius2 < 0 || radius2 > Math.min(boxWidth, boxHeight) / 2) {
             fail(line4, tokens[5].column, "corner radius must be between 0 and half the shorter side");
           }
-          lassos.set(name, {
-            name,
+          lassos.set(name2, {
+            name: name2,
             kind: "box",
             width: boxWidth,
             height: boxHeight,
@@ -922,8 +1289,8 @@
             ]);
           }
           validatePolygon(points, line4, tokens[2].column);
-          lassos.set(name, {
-            name,
+          lassos.set(name2, {
+            name: name2,
             kind: "polygon",
             points
           });
@@ -936,13 +1303,13 @@
         if (tokens.length < 4) {
           fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete fill declaration");
         }
-        const name = readName(tokens[1], line4, "fill name");
-        unique(name, line4, tokens[1].column);
+        const name2 = readName(tokens[1], line4, "fill name");
+        unique(name2, line4, tokens[1].column);
         const type = tokens[2].text;
         if (type === "solid") {
           take(entry, 4, "solid fill");
-          fills.set(name, {
-            name,
+          fills.set(name2, {
+            name: name2,
             kind: "solid",
             p: pigment(readName(tokens[3], line4, "pigment name"), line4, tokens[3].column)
           });
@@ -955,8 +1322,8 @@
           const angle2 = readNumber(tokens[7], line4, "band angle");
           if (!(period > 0)) fail(line4, tokens[5].column, "band period must be positive");
           if (!(duty > 0 && duty < 1)) fail(line4, tokens[6].column, "band duty must be between 0 and 1");
-          fills.set(name, {
-            name,
+          fills.set(name2, {
+            name: name2,
             kind: "bands",
             p,
             q,
@@ -971,8 +1338,8 @@
           const span2 = readNumber(tokens[5], line4, "wash span");
           const angle2 = readNumber(tokens[6], line4, "wash angle");
           if (!(span2 > 0)) fail(line4, tokens[5].column, "wash span must be positive");
-          fills.set(name, {
-            name,
+          fills.set(name2, {
+            name: name2,
             kind: "wash",
             p,
             q,
@@ -988,21 +1355,21 @@
         if (tokens.length < 3) {
           fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete edge declaration");
         }
-        const name = readName(tokens[1], line4, "edge name");
-        unique(name, line4, tokens[1].column);
+        const name2 = readName(tokens[1], line4, "edge name");
+        unique(name2, line4, tokens[1].column);
         const type = tokens[2].text;
         if (type === "sharp") {
           take(entry, 3, "sharp edge");
-          edges.set(name, {
-            name,
+          edges.set(name2, {
+            name: name2,
             kind: "sharp"
           });
         } else if (type === "feather") {
           take(entry, 4, "feather edge");
           const edgeWidth = readNumber(tokens[3], line4, "feather width");
           if (!(edgeWidth > 0)) fail(line4, tokens[3].column, "feather width must be positive");
-          edges.set(name, {
-            name,
+          edges.set(name2, {
+            name: name2,
             kind: "feather",
             width: edgeWidth
           });
@@ -1011,8 +1378,8 @@
           const edgeWidth = readNumber(tokens[3], line4, "rim width");
           const p = pigment(readName(tokens[4], line4, "pigment name"), line4, tokens[4].column);
           if (!(edgeWidth > 0)) fail(line4, tokens[3].column, "rim width must be positive");
-          edges.set(name, {
-            name,
+          edges.set(name2, {
+            name: name2,
             kind: "rim",
             width: edgeWidth,
             p
@@ -1246,7 +1613,7 @@
     }
   }
   function compile(source) {
-    const { version, face, width: width2, height: height2, marks } = parse(source);
+    const { version, face, width: width2, height: height2, marks } = parse2(source);
     const layers = marks.map(prepare);
     const halfW = width2 / 2, halfH = height2 / 2;
     const n2 = 32;
@@ -1401,12 +1768,12 @@
     const [end, ...b] = rows[i];
     return a.map((v, j) => v + (b[j] - v) * (t - start) / (end - start));
   }
-  function check(t, s2) {
+  function check2(t, s2) {
     if (!Number.isFinite(t) || t < 0 || t > 30) throw new RangeError("Use 0 to 30 \xB0C");
     if (s2 !== 0 && s2 !== salt) throw new RangeError("Use 0 or 35 g/kg");
   }
   function liquid(t, s2 = salt) {
-    check(t, s2);
+    check2(t, s2);
     const [density2, nu] = interpolate(s2 === 0 ? fresh : sea, t);
     const [zero, low, high] = interpolate(tension, t);
     return {
@@ -1416,7 +1783,7 @@
     };
   }
   function index(t, s2, nm) {
-    check(t, s2);
+    check2(t, s2);
     if (!Number.isFinite(nm) || nm < 400 || nm > 700) throw new RangeError("Use 400 to 700 nm");
     return 1.31405 + (1779e-7 - 105e-8 * t + 16e-9 * t * t) * s2 - 202e-8 * t * t + (15.868 + 0.01155 * s2 - 423e-5 * t) / nm - 4382 / nm ** 2 + 1145500 / nm ** 3;
   }
@@ -1574,7 +1941,7 @@
   ];
   var median = 0.05;
   var relative = (nm) => Math.exp(0.0135 * (440 - nm));
-  function sample(name, salts, a440) {
+  function sample(name2, salts, a440) {
     const bands2 = water.map(({ nm, absorption, scattering }) => {
       const out = scattering * (salts === 0 ? 1 : 1.3);
       const dissolved = a440 * relative(nm);
@@ -1587,7 +1954,7 @@
       };
     });
     return {
-      name,
+      name: name2,
       salts,
       a440,
       bands: bands2
@@ -1792,12 +2159,12 @@
   function support(face) {
     const { corner, thickness, bevel } = stock;
     const lengthMm = face.width + 2 * corner, widthMm = face.height + 2 * corner;
-    const check3 = blanks({
+    const check4 = blanks({
       ...stock,
       bedLength: lengthMm,
       bedWidth: widthMm
     }, limits).bed;
-    if (check3.reason !== "pass" || !(corner > bevel)) throw new Error("Check the paint window");
+    if (check4.reason !== "pass" || !(corner > bevel)) throw new Error("Check the paint window");
     return {
       shape: "RECT",
       lengthMm,
@@ -1811,33 +2178,41 @@
   }
   function supports({ d, slide }) {
     const card = support(studio.receiver), shutter2 = support(studio.slit);
+    const delivery = readTicket(ticket({
+      glass: {
+        card,
+        shutter: shutter2
+      }
+    }));
+    const { SHUTTER, CARD } = delivery.parts;
     const cos = 1 / Math.hypot(1, tilt), sin = tilt * cos;
-    const shallow = stop * 1e3 - (shutter2.lengthMm / 2 + slide) * sin;
-    const deep = shallow + shutter2.lengthMm * sin + shutter2.thicknessMm * cos;
+    const shallow = stop * 1e3 - (SHUTTER.x / 2 + slide) * sin;
+    const deep = shallow + SHUTTER.x * sin + SHUTTER.t * cos;
     const front2 = bottom * 1e3 + d;
     const bounds = {
       betweenMm: front2 - deep,
       underTroughMm: shallow - waves[3].amplitude * 1e3,
-      aboveFloorMm: 1e3 - front2 - card.thicknessMm
+      aboveFloorMm: 1e3 - front2 - CARD.t
     };
     const requiredMm = limits.clearance;
     const accepted = Object.values(bounds).every((v) => v >= requiredMm);
     return {
       card,
       shutter: shutter2,
+      delivery,
       bounds,
       requiredMm,
       accepted
     };
   }
-  function dimension(order, number) {
-    if (order === void 0) return String(number);
-    const parts = /^(\d+)(?:\.(\d+))?$/.exec(String(number));
+  function dimension(order, number2) {
+    if (order === void 0) return String(number2);
+    const parts = /^(\d+)(?:\.(\d+))?$/.exec(String(number2));
     if (parts) {
       const [p, q = "1"] = order.split("/");
       const tail = parts[2] ?? "";
       if (BigInt(parts[1] + tail) * BigInt(q) === BigInt(p) * 10n ** BigInt(tail.length)) {
-        return String(number);
+        return String(number2);
       }
     }
     return order;
@@ -1858,109 +2233,19 @@
     function add(words) {
       rows.push("N0" + (rows.length - 2) + "0 " + words);
     }
-    for (const [name, part] of Object.entries(pair)) {
+    for (const [name2, part] of Object.entries(pair)) {
       const radius2 = part.shape === "RECT" ? " R" + part.cornerMm : "";
-      const cut = name === "lip" ? job?.order : void 0;
-      const x = dimension(cut?.length, part.lengthMm);
-      const y = dimension(cut?.width, part.widthMm);
-      add(part.shape + " " + name.toUpperCase() + " X" + x + " Y" + y + radius2 + " T" + part.thicknessMm);
+      const cut2 = name2 === "lip" ? job?.order : void 0;
+      const x = dimension(cut2?.length, part.lengthMm);
+      const y = dimension(cut2?.width, part.widthMm);
+      add(part.shape + " " + name2.toUpperCase() + " X" + x + " Y" + y + radius2 + " T" + part.thicknessMm);
     }
-    for (const [name, part] of Object.entries(pair)) {
-      const bevel = dimension(name === "lip" ? job?.order?.bevel : void 0, part.bevelMm);
-      add("BEVEL " + name.toUpperCase() + " W" + bevel + " A45");
+    for (const [name2, part] of Object.entries(pair)) {
+      const bevel = dimension(name2 === "lip" ? job?.order?.bevel : void 0, part.bevelMm);
+      add("BEVEL " + name2.toUpperCase() + " W" + bevel + " A45");
     }
     add("INSPECT");
     return rows.join("\n") + "\n";
-  }
-
-  // work/brocot.mjs
-  function ratio(p, q = 1n) {
-    if (q <= 0n) throw new RangeError("The denominator must be positive");
-    let a = p < 0n ? -p : p, b = q;
-    while (b) [a, b] = [
-      b,
-      a % b
-    ];
-    return {
-      p: p / a,
-      q: q / a
-    };
-  }
-  function read(token) {
-    if (!/^[+-]?\d+(\/\d+)?$/.test(token)) throw new SyntaxError("Expected an integer or fraction");
-    const [n2, d = "1"] = token.split("/");
-    return ratio(BigInt(n2), BigInt(d));
-  }
-  var show = ({ p, q }) => q === 1n ? String(p) : p + "/" + q;
-  var times = (a, b) => ratio(a.p * b.p, a.q * b.q);
-  var plus = (a, b) => ratio(a.p * b.q + b.p * a.q, a.q * b.q);
-  function value({ p, q }) {
-    const x = Number(p) / Number(q);
-    if (!Number.isFinite(x) || p !== 0n && x === 0) {
-      throw new RangeError("Wheel reading exceeds numerical precision");
-    }
-    return x;
-  }
-  var cross = (a, b) => a.p * b.q - b.p * a.q;
-  var step = (a, b, k) => ({
-    p: a.p + k * b.p,
-    q: a.q + k * b.q
-  });
-  function between(lower, upper) {
-    const low = read(lower), high = read(upper);
-    let left = ratio(0n), right = ratio(1n);
-    if (low.p < 0n || high.p > high.q || cross(high, low) <= 0n) {
-      throw new RangeError("Choose a nonempty interval of reductions between 0 and 1");
-    }
-    const path = [];
-    while (true) {
-      const middle = step(left, right, 1n);
-      if (cross(middle, low) <= 0n) {
-        const count = cross(low, left) / cross(right, low);
-        left = step(left, right, count);
-        path.push("R" + count);
-      } else if (cross(middle, high) >= 0n) {
-        const count = cross(right, high) / cross(high, left);
-        right = step(right, left, count);
-        path.push("L" + count);
-      } else {
-        return {
-          bounds: [
-            show(low),
-            show(high)
-          ],
-          parents: [
-            show(left),
-            show(right)
-          ],
-          path,
-          pick: show(middle)
-        };
-      }
-    }
-  }
-  function reduction([low, high]) {
-    if (![
-      low,
-      high
-    ].every(Number.isFinite)) throw new RangeError("Expected finite measurements");
-    const scale = 1e9;
-    const l = Math.max(0, Math.floor(low * scale) + 1);
-    const h = Math.min(scale, Math.ceil(high * scale) - 1);
-    const result = {
-      measured: [
-        low,
-        high
-      ]
-    };
-    if (l >= h) return {
-      ...result,
-      pick: null
-    };
-    return {
-      ...result,
-      ...between(l + "/" + scale, h + "/" + scale)
-    };
   }
 
   // work/train.mjs
@@ -2038,14 +2323,14 @@
       }
       at++;
       const shafts = /* @__PURE__ */ new Map(), outputs = /* @__PURE__ */ new Map(), used = /* @__PURE__ */ new Set();
-      const shaft = (name, train, gain2) => {
-        if (!/^[a-z][a-z0-9_-]*$/.test(name) || shafts.has(name)) {
+      const shaft = (name2, train, gain2) => {
+        if (!/^[a-z][a-z0-9_-]*$/.test(name2) || shafts.has(name2)) {
           throw new SyntaxError("Expected a new lower-case shaft name");
         }
-        shafts.set(name, {
+        shafts.set(name2, {
           train: [
             ...train,
-            name
+            name2
           ],
           gain: gain2
         });
@@ -2071,14 +2356,14 @@
           shaft(tokens[1], train, gain2);
         } else {
           const tokens = is("PARK") ? take("PARK <guide>") : take("DRIVE <guide> FROM <shaft>" + (lines[at].words.length === 4 ? "" : " RATIO <ratio>"));
-          const name = tokens[1];
-          if (!jig.guides.includes(name)) throw new SyntaxError("Unknown guide " + name);
-          if (outputs.has(name)) throw new SyntaxError("Guide already assigned " + name);
+          const name2 = tokens[1];
+          if (!jig.guides.includes(name2)) throw new SyntaxError("Unknown guide " + name2);
+          if (outputs.has(name2)) throw new SyntaxError("Guide already assigned " + name2);
           const link = is("PARK") ? {
             train: [],
             gain: ratio(0n)
           } : coupling(tokens);
-          outputs.set(name, link);
+          outputs.set(name2, link);
           for (const driver of link.train) used.add(driver);
         }
         at++;
@@ -2086,8 +2371,8 @@
       for (const guide of jig.guides) {
         if (!outputs.has(guide)) throw new SyntaxError("Drive or park " + guide);
       }
-      for (const name of shafts.keys()) {
-        if (!used.has(name)) throw new SyntaxError("Unconnected shaft " + name);
+      for (const name2 of shafts.keys()) {
+        if (!used.has(name2)) throw new SyntaxError("Unconnected shaft " + name2);
       }
       let turns = ratio(0n);
       do {
@@ -2119,7 +2404,7 @@
     }
   }
   function resolve(job) {
-    const mm = (name) => value(read(job.guides[name].travel));
+    const mm = (name2) => value(read(job.guides[name2].travel));
     if (job.board === "rings") {
       return {
         d: mm("card.depth"),
@@ -2218,7 +2503,7 @@
   function travel(d, side = 0, slide = 0) {
     if (!(Number.isFinite(d) && d >= 0 && d <= 60 && Number.isFinite(side) && Math.abs(side) <= 25 && Number.isFinite(slide) && Math.abs(slide) <= 60)) throw new RangeError("Travel outside the two-ring bench");
   }
-  function check2(quality) {
+  function check3(quality) {
     if (![
       preview,
       print
@@ -2258,7 +2543,7 @@
     });
   }
   function surfaces(turns, quality) {
-    check2(quality);
+    check3(quality);
     return shutter(launch(3, turns), 1 / 125, quality.samples).map(surface);
   }
   function shutterRange(d, side, quality = preview) {
@@ -2381,9 +2666,9 @@
 
   // work/shelf.mjs
   var toleranceMm = 1e-10;
-  function finitePositive(name, value2) {
+  function finitePositive(name2, value2) {
     if (!Number.isFinite(value2) || value2 <= 0) {
-      throw new RangeError(`${name} must be finite and positive`);
+      throw new RangeError(`${name2} must be finite and positive`);
     }
   }
   function localSection(length2, bevel) {
@@ -2412,16 +2697,16 @@
     const thresholdRadiusMm = Math.max(minimumRadiusMm, bevel);
     const radiusToleranceMm = 1e-12;
     try {
-      const cut = blanks(candidate, limits).lip;
+      const cut2 = blanks(candidate, limits).lip;
       return {
-        accepted: cut.reason === "pass",
-        reason: cut.reason,
-        radiusMm: cut.radius,
+        accepted: cut2.reason === "pass",
+        reason: cut2.reason,
+        radiusMm: cut2.radius,
         minimumRadiusMm,
         minimumWidthMm: Math.sqrt(2 * length2 * thresholdRadiusMm),
         minimumWidthInclusive: minimumRadiusMm > bevel,
-        borderline: Math.abs(cut.radius - thresholdRadiusMm) <= radiusToleranceMm,
-        reviewRequired: Math.abs(cut.radius - thresholdRadiusMm) <= radiusToleranceMm,
+        borderline: Math.abs(cut2.radius - thresholdRadiusMm) <= radiusToleranceMm,
+        reviewRequired: Math.abs(cut2.radius - thresholdRadiusMm) <= radiusToleranceMm,
         radiusToleranceMm
       };
     } catch (error) {
@@ -2438,18 +2723,18 @@
       };
     }
   }
-  function checkOrder(cut, order) {
+  function checkOrder(cut2, order) {
     const l = read(order.length), w = read(order.width), b = read(order.bevel);
     const numerator = w.p * w.p * l.q;
     const denominator = 2n * l.p * w.q * w.q;
-    const allowed = w.p * l.q <= l.p * w.q && 2n * b.p < BigInt(stock.thickness) * b.q && numerator >= BigInt(cut.minimumRadiusMm) * denominator && numerator * b.q > b.p * denominator;
-    if (allowed === cut.accepted) return {
-      ...cut,
+    const allowed = w.p * l.q <= l.p * w.q && 2n * b.p < BigInt(stock.thickness) * b.q && numerator >= BigInt(cut2.minimumRadiusMm) * denominator && numerator * b.q > b.p * denominator;
+    if (allowed === cut2.accepted) return {
+      ...cut2,
       reviewRequired: false
     };
     return {
-      ...cut,
-      shopReading: cut.reason,
+      ...cut2,
+      shopReading: cut2.reason,
       orderPasses: allowed,
       accepted: false,
       reason: "Stock dimensions and shop reading disagree",
@@ -2482,13 +2767,69 @@
     if (!Number.isFinite(reserve) || reserve < 0) {
       throw new RangeError("reserve must be finite and nonnegative");
     }
+    const request = {
+      stock: "PURE",
+      bed: {
+        shape: "RECT",
+        lengthMm: stock.bedLength,
+        widthMm: stock.bedWidth,
+        cornerMm: stock.corner,
+        thicknessMm: stock.thickness,
+        bevelMm: stock.bevel
+      },
+      lip: {
+        shape: "ELLIPSE",
+        lengthMm: length2,
+        widthMm: width2,
+        thicknessMm: stock.thickness,
+        bevelMm: bevel
+      },
+      limits: {
+        bendRadiusMm: stock.thickness * limits.radiusPerThickness,
+        gapMm: limits.clearance
+      },
+      requestedReserveMm: reserve,
+      degrees
+    };
+    let delivery;
+    if (order) {
+      const paper2 = ticket({
+        job: {
+          order
+        },
+        shop: {
+          request
+        }
+      });
+      try {
+        delivery = readTicket(paper2);
+        const lip = delivery.parts.LIP;
+        length2 = lip.x;
+        width2 = lip.y;
+        bevel = lip.w;
+      } catch (error) {
+        if (!error.code) throw error;
+        delivery = {
+          status: error.code,
+          line: error.line,
+          reason: error.message
+        };
+      }
+    }
     const measured = cutReading(length2, width2, bevel);
-    const cut = order ? checkOrder(measured, order) : measured;
+    const cut2 = order ? checkOrder(measured, order) : measured;
+    if (delivery && !delivery.parts && (cut2.accepted || delivery.status === "cut-review")) {
+      cut2.accepted = false;
+      cut2.reviewRequired = true;
+      cut2.reason = delivery.reason;
+    }
     const hingeXmm = stock.lipLength / 2 - stock.bevel;
-    const localKneeXmm = length2 / 2 - bevel;
-    const h = stock.thickness / 2;
+    const knee = delivery?.parts?.LIP.features.knee;
+    const localKneeXmm = knee ? knee[0] : length2 / 2 - bevel;
+    const h = knee ? -knee[2] : stock.thickness / 2;
+    const bedTop = delivery?.parts?.BED.faces.top.z ?? stock.thickness / 2;
     const targetGapMm = limits.clearance + reserve;
-    const hingeZmm = h + targetGapMm;
+    const hingeZmm = bedTop + targetGapMm;
     const angle2 = degrees * Math.PI / 180;
     const sin = Math.sin(angle2), cos = Math.cos(angle2);
     const centerXmm = hingeXmm - localKneeXmm * cos + h * sin;
@@ -2505,9 +2846,9 @@
     const lipLocal = localSection(length2, bevel);
     const lipWorld = transformed(lipLocal, centerXmm, centerZmm, degrees);
     const bedWorld = section(stock.bedLength, stock, 0, 0);
-    const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - h : null;
+    const trueGap = supported && cut2.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - bedTop : null;
     const marginMm = trueGap === null ? null : trueGap - limits.clearance;
-    const status = !cut.accepted && cut.reviewRequired ? "cut-review" : !cut.accepted ? "cut-rejected" : !supported ? "unsupported" : trueGap < -toleranceMm ? "overlap" : trueGap <= toleranceMm ? "touch" : trueGap + toleranceMm < limits.clearance ? "reserve-short" : "pass";
+    const status = !cut2.accepted && cut2.reviewRequired ? "cut-review" : !cut2.accepted ? "cut-rejected" : !supported ? "unsupported" : trueGap < -toleranceMm ? "overlap" : trueGap <= toleranceMm ? "touch" : trueGap + toleranceMm < limits.clearance ? "reserve-short" : "pass";
     const naiveResult = domain ? measure(stock, limits, rise, degrees) : null;
     const localKnee = [
       localKneeXmm,
@@ -2522,32 +2863,10 @@
       -h
     ];
     return {
-      request: {
-        stock: "PURE",
-        bed: {
-          shape: "RECT",
-          lengthMm: stock.bedLength,
-          widthMm: stock.bedWidth,
-          cornerMm: stock.corner,
-          thicknessMm: stock.thickness,
-          bevelMm: stock.bevel
-        },
-        lip: {
-          shape: "ELLIPSE",
-          lengthMm: length2,
-          widthMm: width2,
-          thicknessMm: stock.thickness,
-          bevelMm: bevel
-        },
-        limits: {
-          bendRadiusMm: stock.thickness * limits.radiusPerThickness,
-          gapMm: limits.clearance
-        },
-        requestedReserveMm: reserve,
-        degrees
-      },
+      request,
+      delivery,
       status,
-      cut,
+      cut: cut2,
       gauge: {
         supported,
         domain: {
@@ -2570,16 +2889,16 @@
         targetHeightAboveBedTopMm: targetGapMm,
         localKneeMm: localKnee,
         otherLocalKneeMm: leftKnee,
-        worldMm: cut.accepted ? rightWorldKnee : null
+        worldMm: cut2.accepted ? rightWorldKnee : null
       },
-      placement: cut.accepted ? placement : null,
+      placement: cut2.accepted ? placement : null,
       gap: {
         minimumMm: trueGap,
         requiredMm: limits.clearance,
         reserveMarginMm: marginMm,
         toleranceMm
       },
-      vertices: cut.accepted ? {
+      vertices: cut2.accepted ? {
         lipLocal,
         lipWorld,
         bedWorld
@@ -2613,22 +2932,22 @@
       ...result,
       reason: "No usable shutter reduction with this first gear."
     };
-    const { name, turns, pitch } = job.wheel;
+    const { name: name2, turns, pitch } = job.wheel;
     const depth2 = job.guides["card.depth"].gain;
     const drive = (guide, gear) => {
       const gain2 = show(times(read(depth2), read(gear)));
-      return "DRIVE " + guide + " FROM " + name + (gain2 === "1" ? "" : " RATIO " + gain2);
+      return "DRIVE " + guide + " FROM " + name2 + (gain2 === "1" ? "" : " RATIO " + gain2);
     };
     const order = [
       "SET 1",
       "BOARD rings",
       "HOLD right WITHIN " + job.tolerance + "px",
       "",
-      "WHEEL " + name + " PITCH " + pitch + "mm",
+      "WHEEL " + name2 + " PITCH " + pitch + "mm",
       drive("card.depth", "1"),
       drive("card.outward", outward.pick),
       drive("shutter.along", shutter2.pick),
-      "ADVANCE " + name + " " + turns,
+      "ADVANCE " + name2 + " " + turns,
       "LOCK",
       ""
     ].join("\n");
@@ -2717,10 +3036,10 @@
   var title = (x, text2) => label(x, 39, text2, 26, ink, 'font-family="Georgia,serif"');
   var poly = (pts, fill = pale) => '<polygon points="' + pts.join(" ") + '" stroke="' + green + '" stroke-width="1.6" fill="' + fill + '"/>';
   var box = (x, y, w, h, fill, stroke = ink, r = 0) => '<rect x="' + n(x) + '" y="' + n(y) + '" width="' + n(w) + '" height="' + n(h) + '" rx="' + n(r) + '" fill="' + fill + '" stroke="' + stroke + '"/>';
-  function sheet(name, desc, parts) {
+  function sheet(name2, desc, parts) {
     return [
       '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img">',
-      "<title>" + name + "</title><desc>" + desc + "</desc>",
+      "<title>" + name2 + "</title><desc>" + desc + "</desc>",
       box(0, 0, 1080, 520, paper, "none"),
       '<g font-family="system-ui,sans-serif">',
       line2("510,22", "510,498", "#c5d1c7", 1),
@@ -2784,23 +3103,23 @@
     return sheet("How the two marks are hung", "Plan of two painted sheets and elevation of the wet window. The shaded bars leave a clear slot. Rust dots mark the ends of the sight lines.", parts);
   }
   function hinged({ shop, travel: travel2 }) {
-    const { cut, request, hinge, vertices, gap, gauge, naive } = shop;
+    const { cut: cut2, request, hinge, vertices, gap, gauge, naive } = shop;
     const { bed, lip } = request;
     const parts = [
       title(30, "Shop plan"),
       title(541, "At the bevel"),
       label(32, 72, "Ellipse  \xB7  " + n(lip.lengthMm) + " \xD7 " + n(lip.widthMm) + " mm"),
-      label(32, 225, "Tip radius   " + (cut.radiusMm === null ? "\u2014" : n(cut.radiusMm) + " mm"), 17, cut.accepted ? green : orange),
-      label(277, 225, "Limit   " + n(cut.minimumRadiusMm) + " mm", 17),
+      label(32, 225, "Tip radius   " + (cut2.radiusMm === null ? "\u2014" : n(cut2.radiusMm) + " mm"), 17, cut2.accepted ? green : orange),
+      label(277, 225, "Limit   " + n(cut2.minimumRadiusMm) + " mm", 17),
       line2("32,248", "477,248", old, 1)
     ];
     const s2 = Math.min(408 / lip.lengthMm, 112 / lip.widthMm);
-    parts.push('<ellipse cx="254" cy="145" rx="' + n(s2 * lip.lengthMm / 2) + '" ry="' + n(s2 * lip.widthMm / 2) + '" fill="' + pale + '" stroke="' + (cut.accepted ? green : orange) + '" stroke-width="2"/>', dash("37,145", "471,145"), mark(P(254 + s2 * lip.lengthMm / 2, 145), 4, orange));
+    parts.push('<ellipse cx="254" cy="145" rx="' + n(s2 * lip.lengthMm / 2) + '" ry="' + n(s2 * lip.widthMm / 2) + '" fill="' + pale + '" stroke="' + (cut2.accepted ? green : orange) + '" stroke-width="2"/>', dash("37,145", "471,145"), mark(P(254 + s2 * lip.lengthMm / 2, 145), 4, orange));
     if (gap.minimumMm === null) {
-      const reason = !cut.accepted ? "Cut held for inspection" : "Beyond the gauge";
-      parts.push(label(32, 292, reason, 21, orange), label(32, 323, "No clearance reading."), label(542, 90, !cut.accepted ? "Check the radius, thickness and bevel." : gauge.domain.inRange ? "Check the footprint over the bed." : "The hinge test covers 0\xB0 to 45\xB0.", 18), label(542, 124, "The shop must clear the part before we hang it."));
-      if (cut.reason === "bend") {
-        parts.push(label(32, 372, "Required width    \u221A(2 \xD7 length \xD7 radius)", 16), label(32, 413, cut.minimumWidthMm.toFixed(6) + "\u2026 mm", 25, green));
+      const reason = !cut2.accepted ? "Cut held for inspection" : "Beyond the gauge";
+      parts.push(label(32, 292, reason, 21, orange), label(32, 323, "No clearance reading."), label(542, 90, !cut2.accepted ? "Check the radius, thickness and bevel." : gauge.domain.inRange ? "Check the footprint over the bed." : "The hinge test covers 0\xB0 to 45\xB0.", 18), label(542, 124, "The shop must clear the part before we hang it."));
+      if (cut2.reason === "bend") {
+        parts.push(label(32, 372, "Required width    \u221A(2 \xD7 length \xD7 radius)", 16), label(32, 413, cut2.minimumWidthMm.toFixed(6) + "\u2026 mm", 25, green));
       }
       return sheet("Shelf inspection", reason, parts);
     }
@@ -2940,31 +3259,31 @@
     line3("Above the floor \u2265 " + dec(glass2.bounds.aboveFloorMm) + " mm");
   }
   function shelf2({ shop, travel: travel2 }) {
-    const { cut, gap, placement, naive, gauge } = shop;
+    const { cut: cut2, gap, placement, naive, gauge } = shop;
     put("question", "What happens to the water gap when the shop sends back a longer piece of glass?");
     put(
       "status",
-      shop.status === "pass" ? "The knee holds its mark" : !cut.accepted ? cut.reviewRequired ? "Cut held for review" : "Cut rejected" : "Clearance unresolved"
+      shop.status === "pass" ? "The knee holds its mark" : !cut2.accepted ? cut2.reviewRequired ? "Cut held for review" : "Cut rejected" : "Clearance unresolved"
     );
-    readout("Tip radius", dec(cut.radiusMm) + " mm");
+    readout("Tip radius", dec(cut2.radiusMm) + " mm");
     readout("Dip", dec(travel2.degrees) + "\xB0");
     readout("Measured gap", gap.minimumMm === null ? "Unresolved" : dec(gap.minimumMm) + " mm");
     put(
       "finding",
       gap.minimumMm === null ? "No clearance issued. The drawing records the inspection." : "The original centre pivot at this angle leaves " + dec(naive.gapMm) + " mm. The hinge carries the new blank by the same point on its bevel."
     );
-    put("heading", !cut.accepted ? "Before hanging the lip" : "Where the centre went");
+    put("heading", !cut2.accepted ? "Before hanging the lip" : "Where the centre went");
     put(
       "compare",
-      !cut.accepted ? cut.reason === "bend" ? "This lip needs a width of at least " + cut.minimumWidthMm.toFixed(6) + "\u2026 mm. Try 16 mm in the order." : "Shop finding \xB7 " + cut.reason : !gauge.supported ? "The gauge needs a tilt from 0\xB0 to 45\xB0 and a footprint inside the flat part of the bed." : "The knee stays over its registration. The centre is now " + signed(placement.centerXmm) + " mm from the bed centre horizontally and " + dec(placement.centerZmm) + " mm above it."
+      !cut2.accepted ? cut2.reason === "bend" ? "This lip needs a width of at least " + cut2.minimumWidthMm.toFixed(6) + "\u2026 mm. Try 16 mm in the order." : "Shop finding \xB7 " + cut2.reason : !gauge.supported ? "The gauge needs a tilt from 0\xB0 to 45\xB0 and a footprint inside the flat part of the bed." : "The knee stays over its registration. The centre is now " + signed(placement.centerXmm) + " mm from the bed centre horizontally and " + dec(placement.centerZmm) + " mm above it."
     );
     put(
       "advice",
-      cut.reviewRequired ? "The exact order and the numerical shop gauge disagree. Hold for a finer reading." : "The virtual pivot is at the junction of the underside and the right bevel. The bed and the lip are separate pieces. The water allowance applies to this trial only."
+      cut2.reviewRequired ? "The exact order and the numerical shop gauge disagree. Hold for a finer reading." : "The virtual pivot is at the junction of the underside and the right bevel. The bed and the lip are separate pieces. The water allowance applies to this trial only."
     );
     line3("Required water gap  " + gap.requiredMm + " mm");
     line3("Additional reserve  " + travel2.reserve + " mm");
-    line3("Shop limit on tip radius  " + cut.minimumRadiusMm + " mm");
+    line3("Shop limit on tip radius  " + cut2.minimumRadiusMm + " mm");
     proposal = void 0;
   }
   function inspectOrder() {
@@ -2999,11 +3318,11 @@
       note(error.message, true);
     }
   }
-  function load(name) {
+  function load(name2) {
     previous = null;
-    trial = name;
-    for (const b of tabs) b.setAttribute("aria-pressed", String(b.dataset.name === name));
-    text.value = orders[name].trimEnd();
+    trial = name2;
+    for (const b of tabs) b.setAttribute("aria-pressed", String(b.dataset.name === name2));
+    text.value = orders[name2].trimEnd();
     inspectOrder();
   }
   for (const b of tabs) b.onclick = () => load(b.dataset.name);

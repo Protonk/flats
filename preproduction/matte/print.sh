@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+case "$*" in
+  "") permissions=-W=plates ;;
+  --check) permissions=-R=plates ;;
+  *) echo "Usage: sh print.sh [--check]" >&2
+     exit 2 ;;
+esac
+deno bundle --quiet --no-remote --no-npm --format iife --platform browser work/bench.mjs |
+  deno run -R=work/bench.html,trials "$permissions" print.mjs "$@"

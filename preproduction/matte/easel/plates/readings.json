@@ -1,0 +1,1480 @@
+{
+  "drawing": "960 × 540, 10 and 2.5 drawing pixels/mm on near and far",
+  "sampling": "2 × 2 cell centres per pixel. Notes sampled once per 4 × 4 drawing pixels.",
+  "readings": {
+    "garden-B": {
+      "board": "garden-B",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X108 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          0,
+          0,
+          11
+        ],
+        "marks": 103,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 51,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Follow the pale return past the tooth",
+          "on": "far",
+          "samples": 526,
+          "outside": 0,
+          "screen": {
+            "clear": 417,
+            "mixed": 0,
+            "opaque": 109
+          },
+          "last": {
+            "sand": 500,
+            "terrace": 20,
+            "slash": 4,
+            "grain": 2
+          },
+          "radiusMm": 5.2,
+          "pathMm": [
+            [
+              -3.2,
+              2.4
+            ],
+            [
+              20.8,
+              0
+            ],
+            [
+              44.4,
+              -12.8
+            ],
+            [
+              32.4,
+              -24.8
+            ],
+            [
+              5.6,
+              -35.6
+            ],
+            [
+              -20,
+              -39.6
+            ]
+          ]
+        },
+        {
+          "title": "Keep the weight above the bend",
+          "on": "near",
+          "samples": 2982,
+          "outside": 0,
+          "screen": {
+            "clear": 25,
+            "mixed": 51,
+            "opaque": 2906
+          },
+          "last": {
+            "canopy": 2850,
+            "fold": 51,
+            "branch": 26,
+            "(bare)": 25,
+            "pad": 14,
+            "pip": 9,
+            "thread": 5,
+            "seed": 2
+          },
+          "radiusMm": 3.6,
+          "pathMm": [
+            [
+              -32.4,
+              15
+            ],
+            [
+              -8.5,
+              16.1
+            ],
+            [
+              12.4,
+              19.3
+            ],
+            [
+              27.6,
+              22.3
+            ]
+          ]
+        },
+        {
+          "title": "Let the point interrupt the sand",
+          "on": "near",
+          "samples": 190,
+          "outside": 0,
+          "screen": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 190
+          },
+          "last": {
+            "canopy": 179,
+            "pad": 10,
+            "seed": 1
+          },
+          "radiusMm": 1.2,
+          "pathMm": [
+            [
+              -3.5,
+              -3.9
+            ],
+            [
+              2.8,
+              -3
+            ],
+            [
+              7,
+              -1.7
+            ]
+          ]
+        },
+        {
+          "title": "A little water between tables",
+          "on": "far",
+          "samples": 250,
+          "outside": 0,
+          "screen": {
+            "clear": 250,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "water": 239,
+            "stalk": 11
+          },
+          "radiusMm": 7.2,
+          "pathMm": [
+            [
+              69.6,
+              2
+            ],
+            [
+              88.8,
+              -5.2
+            ],
+            [
+              100.4,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "cathedral-A": {
+      "board": "cathedral-A",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X108 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          0,
+          0,
+          11
+        ],
+        "marks": 97,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 46,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Join the gallery to the vault",
+          "on": "near",
+          "samples": 251,
+          "outside": 0,
+          "screen": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 251
+          },
+          "last": {
+            "skirting": 200,
+            "gallery": 40,
+            "bar": 10,
+            "scratch": 1
+          },
+          "radiusMm": 1.1,
+          "pathMm": [
+            [
+              -11.7,
+              1
+            ],
+            [
+              -3.5,
+              3.9
+            ],
+            [
+              3.9,
+              6.2
+            ]
+          ]
+        },
+        {
+          "title": "Leave a long drop below the tip",
+          "on": "far",
+          "samples": 965,
+          "outside": 0,
+          "screen": {
+            "clear": 965,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 952,
+            "spire": 13
+          },
+          "radiusMm": 10.4,
+          "pathMm": [
+            [
+              28,
+              13.6
+            ],
+            [
+              8.8,
+              -12.8
+            ],
+            [
+              -12,
+              -44.4
+            ],
+            [
+              -6,
+              -75.6
+            ]
+          ]
+        },
+        {
+          "title": "Keep the high cut of blue",
+          "on": "far",
+          "samples": 875,
+          "outside": 0,
+          "screen": {
+            "clear": 875,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 782,
+            "apse": 69,
+            "windowlight": 15,
+            "vault": 6,
+            "spike": 3
+          },
+          "radiusMm": 8.8,
+          "pathMm": [
+            [
+              164,
+              91.6
+            ],
+            [
+              156.8,
+              61.2
+            ],
+            [
+              135.2,
+              37.2
+            ],
+            [
+              116.8,
+              -8.8
+            ]
+          ]
+        },
+        {
+          "title": "A foothold in the dark",
+          "on": "near",
+          "samples": 1341,
+          "outside": 0,
+          "screen": {
+            "clear": 11,
+            "mixed": 0,
+            "opaque": 1330
+          },
+          "last": {
+            "cutwater": 474,
+            "skirting": 439,
+            "gallery": 385,
+            "rosette": 14,
+            "(bare)": 11,
+            "pupil": 8,
+            "bar": 4,
+            "bead": 4,
+            "scratch": 2
+          },
+          "radiusMm": 3,
+          "pathMm": [
+            [
+              -40.8,
+              -15.9
+            ],
+            [
+              -25.9,
+              -13.9
+            ],
+            [
+              -11.2,
+              -20.6
+            ]
+          ]
+        }
+      ]
+    },
+    "precipice-A": {
+      "board": "precipice-A",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X108 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          0,
+          0,
+          11
+        ],
+        "marks": 93,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 28,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Weight on the last ledge",
+          "on": "near",
+          "samples": 770,
+          "outside": 0,
+          "screen": {
+            "clear": 1,
+            "mixed": 0,
+            "opaque": 769
+          },
+          "last": {
+            "promontory": 541,
+            "cliff": 207,
+            "ribbon": 15,
+            "bud": 5,
+            "dot": 1,
+            "(bare)": 1
+          },
+          "radiusMm": 1.5,
+          "pathMm": [
+            [
+              -33.8,
+              -12.2
+            ],
+            [
+              -18.5,
+              -9.5
+            ],
+            [
+              -5.7,
+              -7.6
+            ],
+            [
+              4.7,
+              -7.1
+            ]
+          ]
+        },
+        {
+          "title": "Step down to the small tip",
+          "on": "far",
+          "samples": 424,
+          "outside": 0,
+          "screen": {
+            "clear": 424,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "crest": 193,
+            "steps": 165,
+            "sea": 31,
+            "spur": 14,
+            "skerry": 12,
+            "flank": 5,
+            "star": 4
+          },
+          "radiusMm": 4.4,
+          "pathMm": [
+            [
+              -61.2,
+              -7.2
+            ],
+            [
+              -22,
+              -0.8
+            ],
+            [
+              28.4,
+              8.8
+            ],
+            [
+              52,
+              13.6
+            ]
+          ]
+        },
+        {
+          "title": "Blue right to the edge",
+          "on": "far",
+          "samples": 1319,
+          "outside": 0,
+          "screen": {
+            "clear": 1319,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 1319
+          },
+          "radiusMm": 12.8,
+          "pathMm": [
+            [
+              106.4,
+              -52.8
+            ],
+            [
+              131.6,
+              2.4
+            ],
+            [
+              171.6,
+              12.8
+            ],
+            [
+              186.4,
+              14.4
+            ]
+          ]
+        },
+        {
+          "title": "Keep an opening to the bottom",
+          "on": "far",
+          "samples": 911,
+          "outside": 0,
+          "screen": {
+            "clear": 911,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 911
+          },
+          "radiusMm": 10.4,
+          "pathMm": [
+            [
+              78,
+              -2.8
+            ],
+            [
+              56,
+              -40.8
+            ],
+            [
+              49.6,
+              -92.4
+            ]
+          ]
+        }
+      ]
+    },
+    "precipice-B": {
+      "board": "precipice-B",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X108 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          0,
+          0,
+          11
+        ],
+        "marks": 93,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 29,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Weight on the last ledge",
+          "on": "near",
+          "samples": 770,
+          "outside": 0,
+          "screen": {
+            "clear": 1,
+            "mixed": 0,
+            "opaque": 769
+          },
+          "last": {
+            "promontory": 541,
+            "cliff": 207,
+            "ribbon": 15,
+            "bud": 5,
+            "dot": 1,
+            "(bare)": 1
+          },
+          "radiusMm": 1.5,
+          "pathMm": [
+            [
+              -33.8,
+              -12.2
+            ],
+            [
+              -18.5,
+              -9.5
+            ],
+            [
+              -5.7,
+              -7.6
+            ],
+            [
+              4.7,
+              -7.1
+            ]
+          ]
+        },
+        {
+          "title": "Step down to the small tip",
+          "on": "far",
+          "samples": 424,
+          "outside": 0,
+          "screen": {
+            "clear": 424,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "crest": 193,
+            "steps": 165,
+            "sea": 31,
+            "spur": 14,
+            "skerry": 12,
+            "flank": 5,
+            "star": 4
+          },
+          "radiusMm": 4.4,
+          "pathMm": [
+            [
+              -61.2,
+              -7.2
+            ],
+            [
+              -22,
+              -0.8
+            ],
+            [
+              28.4,
+              8.8
+            ],
+            [
+              52,
+              13.6
+            ]
+          ]
+        },
+        {
+          "title": "A pale wall behind the passage",
+          "on": "far",
+          "samples": 1319,
+          "outside": 0,
+          "screen": {
+            "clear": 1319,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "shoulder": 1319
+          },
+          "radiusMm": 12.8,
+          "pathMm": [
+            [
+              106.4,
+              -52.8
+            ],
+            [
+              131.6,
+              2.4
+            ],
+            [
+              171.6,
+              12.8
+            ],
+            [
+              186.4,
+              14.4
+            ]
+          ]
+        },
+        {
+          "title": "Keep an opening to the bottom",
+          "on": "far",
+          "samples": 911,
+          "outside": 0,
+          "screen": {
+            "clear": 911,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 911
+          },
+          "radiusMm": 10.4,
+          "pathMm": [
+            [
+              78,
+              -2.8
+            ],
+            [
+              56,
+              -40.8
+            ],
+            [
+              49.6,
+              -92.4
+            ]
+          ]
+        }
+      ]
+    },
+    "longer": {
+      "board": "garden-B",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X116 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          -4,
+          0,
+          11
+        ],
+        "marks": 103,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 51,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Follow the pale return past the tooth",
+          "on": "far",
+          "samples": 526,
+          "outside": 0,
+          "screen": {
+            "clear": 464,
+            "mixed": 0,
+            "opaque": 62
+          },
+          "last": {
+            "sand": 500,
+            "terrace": 20,
+            "slash": 4,
+            "grain": 2
+          },
+          "radiusMm": 5.2,
+          "pathMm": [
+            [
+              -3.2,
+              2.4
+            ],
+            [
+              20.8,
+              0
+            ],
+            [
+              44.4,
+              -12.8
+            ],
+            [
+              32.4,
+              -24.8
+            ],
+            [
+              5.6,
+              -35.6
+            ],
+            [
+              -20,
+              -39.6
+            ]
+          ]
+        },
+        {
+          "title": "Keep the weight above the bend",
+          "on": "near",
+          "samples": 2982,
+          "outside": 0,
+          "screen": {
+            "clear": 130,
+            "mixed": 109,
+            "opaque": 2743
+          },
+          "last": {
+            "canopy": 2682,
+            "(bare)": 130,
+            "fold": 109,
+            "branch": 30,
+            "pad": 14,
+            "pip": 9,
+            "thread": 5,
+            "seed": 3
+          },
+          "radiusMm": 3.6,
+          "pathMm": [
+            [
+              -28.4,
+              15
+            ],
+            [
+              -4.5,
+              16.1
+            ],
+            [
+              16.4,
+              19.3
+            ],
+            [
+              31.6,
+              22.3
+            ]
+          ]
+        },
+        {
+          "title": "Let the point interrupt the sand",
+          "on": "near",
+          "samples": 190,
+          "outside": 0,
+          "screen": {
+            "clear": 82,
+            "mixed": 0,
+            "opaque": 108
+          },
+          "last": {
+            "canopy": 105,
+            "(bare)": 82,
+            "pad": 3
+          },
+          "radiusMm": 1.2,
+          "pathMm": [
+            [
+              0.5,
+              -3.9
+            ],
+            [
+              6.8,
+              -3
+            ],
+            [
+              11,
+              -1.7
+            ]
+          ]
+        },
+        {
+          "title": "A little water between tables",
+          "on": "far",
+          "samples": 250,
+          "outside": 0,
+          "screen": {
+            "clear": 250,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "water": 239,
+            "stalk": 11
+          },
+          "radiusMm": 7.2,
+          "pathMm": [
+            [
+              69.6,
+              2
+            ],
+            [
+              88.8,
+              -5.2
+            ],
+            [
+              100.4,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "rubbed": {
+      "board": "garden-B",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X116 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          -4,
+          0,
+          11
+        ],
+        "marks": 114,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 51,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Follow the pale return past the tooth",
+          "on": "far",
+          "samples": 526,
+          "outside": 0,
+          "screen": {
+            "clear": 439,
+            "mixed": 0,
+            "opaque": 87
+          },
+          "last": {
+            "sand": 500,
+            "terrace": 20,
+            "slash": 4,
+            "grain": 2
+          },
+          "radiusMm": 5.2,
+          "pathMm": [
+            [
+              -3.2,
+              2.4
+            ],
+            [
+              20.8,
+              0
+            ],
+            [
+              44.4,
+              -12.8
+            ],
+            [
+              32.4,
+              -24.8
+            ],
+            [
+              5.6,
+              -35.6
+            ],
+            [
+              -20,
+              -39.6
+            ]
+          ]
+        },
+        {
+          "title": "Keep the weight above the bend",
+          "on": "near",
+          "samples": 2982,
+          "outside": 0,
+          "screen": {
+            "clear": 130,
+            "mixed": 109,
+            "opaque": 2743
+          },
+          "last": {
+            "canopy": 2682,
+            "(bare)": 130,
+            "fold": 109,
+            "branch": 30,
+            "pad": 14,
+            "pip": 9,
+            "thread": 5,
+            "seed": 3
+          },
+          "radiusMm": 3.6,
+          "pathMm": [
+            [
+              -28.4,
+              15
+            ],
+            [
+              -4.5,
+              16.1
+            ],
+            [
+              16.4,
+              19.3
+            ],
+            [
+              31.6,
+              22.3
+            ]
+          ]
+        },
+        {
+          "title": "Let the point interrupt the sand",
+          "on": "near",
+          "samples": 190,
+          "outside": 0,
+          "screen": {
+            "clear": 4,
+            "mixed": 0,
+            "opaque": 186
+          },
+          "last": {
+            "dab1": 183,
+            "(bare)": 4,
+            "pad": 2,
+            "canopy": 1
+          },
+          "radiusMm": 1.2,
+          "pathMm": [
+            [
+              0.5,
+              -3.9
+            ],
+            [
+              6.8,
+              -3
+            ],
+            [
+              11,
+              -1.7
+            ]
+          ]
+        },
+        {
+          "title": "A little water between tables",
+          "on": "far",
+          "samples": 250,
+          "outside": 0,
+          "screen": {
+            "clear": 250,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "water": 239,
+            "stalk": 11
+          },
+          "radiusMm": 7.2,
+          "pathMm": [
+            [
+              69.6,
+              2
+            ],
+            [
+              88.8,
+              -5.2
+            ],
+            [
+              100.4,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "tooth": {
+      "board": "garden-B",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X116 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          -4,
+          0,
+          11
+        ],
+        "marks": 115,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 51,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Follow the pale return past the tooth",
+          "on": "far",
+          "samples": 526,
+          "outside": 0,
+          "screen": {
+            "clear": 445,
+            "mixed": 1,
+            "opaque": 80
+          },
+          "last": {
+            "sand": 500,
+            "terrace": 20,
+            "slash": 4,
+            "grain": 2
+          },
+          "radiusMm": 5.2,
+          "pathMm": [
+            [
+              -3.2,
+              2.4
+            ],
+            [
+              20.8,
+              0
+            ],
+            [
+              44.4,
+              -12.8
+            ],
+            [
+              32.4,
+              -24.8
+            ],
+            [
+              5.6,
+              -35.6
+            ],
+            [
+              -20,
+              -39.6
+            ]
+          ]
+        },
+        {
+          "title": "Keep the weight above the bend",
+          "on": "near",
+          "samples": 2982,
+          "outside": 0,
+          "screen": {
+            "clear": 130,
+            "mixed": 109,
+            "opaque": 2743
+          },
+          "last": {
+            "canopy": 2682,
+            "(bare)": 130,
+            "fold": 109,
+            "branch": 30,
+            "pad": 14,
+            "pip": 9,
+            "thread": 5,
+            "seed": 3
+          },
+          "radiusMm": 3.6,
+          "pathMm": [
+            [
+              -28.4,
+              15
+            ],
+            [
+              -4.5,
+              16.1
+            ],
+            [
+              16.4,
+              19.3
+            ],
+            [
+              31.6,
+              22.3
+            ]
+          ]
+        },
+        {
+          "title": "Let the point interrupt the sand",
+          "on": "near",
+          "samples": 190,
+          "outside": 0,
+          "screen": {
+            "clear": 49,
+            "mixed": 2,
+            "opaque": 139
+          },
+          "last": {
+            "spur": 62,
+            "canopy": 56,
+            "(bare)": 49,
+            "pad": 14,
+            "pip": 7,
+            "seed": 2
+          },
+          "radiusMm": 1.2,
+          "pathMm": [
+            [
+              0.5,
+              -3.9
+            ],
+            [
+              6.8,
+              -3
+            ],
+            [
+              11,
+              -1.7
+            ]
+          ]
+        },
+        {
+          "title": "A little water between tables",
+          "on": "far",
+          "samples": 250,
+          "outside": 0,
+          "screen": {
+            "clear": 250,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "water": 239,
+            "stalk": 11
+          },
+          "radiusMm": 7.2,
+          "pathMm": [
+            [
+              69.6,
+              2
+            ],
+            [
+              88.8,
+              -5.2
+            ],
+            [
+              100.4,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "quieter": {
+      "board": "cathedral-A",
+      "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X108 Y66 R3 T2\nN020 RECT FAR X408 Y240 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+      "gapMm": 8,
+      "near": {
+        "stop": [
+          53.85,
+          0,
+          10
+        ],
+        "centreMm": [
+          0,
+          0,
+          11
+        ],
+        "marks": 97,
+        "windowMm": [
+          100,
+          58
+        ]
+      },
+      "far": {
+        "stop": [
+          203.85,
+          0,
+          0
+        ],
+        "centreMm": [
+          0,
+          0,
+          1
+        ],
+        "marks": 46,
+        "windowMm": [
+          400,
+          232
+        ]
+      },
+      "notes": [
+        {
+          "title": "Join the gallery to the vault",
+          "on": "near",
+          "samples": 251,
+          "outside": 0,
+          "screen": {
+            "clear": 0,
+            "mixed": 0,
+            "opaque": 251
+          },
+          "last": {
+            "skirting": 200,
+            "gallery": 40,
+            "bar": 10,
+            "scratch": 1
+          },
+          "radiusMm": 1.1,
+          "pathMm": [
+            [
+              -11.7,
+              1
+            ],
+            [
+              -3.5,
+              3.9
+            ],
+            [
+              3.9,
+              6.2
+            ]
+          ]
+        },
+        {
+          "title": "Leave a long drop below the tip",
+          "on": "far",
+          "samples": 965,
+          "outside": 0,
+          "screen": {
+            "clear": 965,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 952,
+            "spire": 13
+          },
+          "radiusMm": 10.4,
+          "pathMm": [
+            [
+              28,
+              13.6
+            ],
+            [
+              8.8,
+              -12.8
+            ],
+            [
+              -12,
+              -44.4
+            ],
+            [
+              -6,
+              -75.6
+            ]
+          ]
+        },
+        {
+          "title": "Keep the high cut of blue",
+          "on": "far",
+          "samples": 875,
+          "outside": 0,
+          "screen": {
+            "clear": 875,
+            "mixed": 0,
+            "opaque": 0
+          },
+          "last": {
+            "sea": 782,
+            "apse": 69,
+            "windowlight": 15,
+            "vault": 6,
+            "spike": 3
+          },
+          "radiusMm": 8.8,
+          "pathMm": [
+            [
+              164,
+              91.6
+            ],
+            [
+              156.8,
+              61.2
+            ],
+            [
+              135.2,
+              37.2
+            ],
+            [
+              116.8,
+              -8.8
+            ]
+          ]
+        },
+        {
+          "title": "A foothold in the dark",
+          "on": "near",
+          "samples": 1341,
+          "outside": 0,
+          "screen": {
+            "clear": 11,
+            "mixed": 0,
+            "opaque": 1330
+          },
+          "last": {
+            "cutwater": 474,
+            "skirting": 439,
+            "gallery": 385,
+            "rosette": 14,
+            "(bare)": 11,
+            "pupil": 8,
+            "bar": 4,
+            "bead": 4,
+            "scratch": 2
+          },
+          "radiusMm": 3,
+          "pathMm": [
+            [
+              -40.8,
+              -15.9
+            ],
+            [
+              -25.9,
+              -13.9
+            ],
+            [
+              -11.2,
+              -20.6
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "refusal": {
+    "ticket": "JOB EASEL\nUNITS MM\nSTOCK PURE\nN010 RECT NEAR X108 Y66 R3 T2\nN020 RECT FAR X401 Y233 R3 T2\nN030 BEVEL NEAR W0.15 A45\nN040 BEVEL FAR W0.15 A45\nN050 INSPECT\n",
+    "reason": "Cannot certify the full paint window inside the bevel on FAR"
+  }
+}

@@ -6,7 +6,7 @@ import { drawing } from "./drawing.mjs";
 import { bracket } from "./bracket.mjs";
 import { ticket } from "./stock.mjs";
 
-function photo(take) {
+export function photo(take) {
   const { w, h, rgba } = photograph(take);
   const pixels = new Uint8Array((1 + w * 3) * h);
   let j = 0;

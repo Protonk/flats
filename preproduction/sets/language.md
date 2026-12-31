@@ -146,6 +146,13 @@ its [proposed vocabulary](../machine-shop/language.md). It has no
 machine authority. The shop gauges read the same local dimensions.
 No CNC interpreter is involved.
 
+Keep the setting with the ticket. [Spoiled](trials/spoiled.set) and
+[corrected](trials/rings.set) ask for identical stock. In a private
+print `order.set` is what we inspected and `proposed.set` is a suggestion.
+In the checked-in book the orders live in [trials](trials/), and these
+proposals share [one copy](trials/rings.set). Substituting the proposal
+for the original would lose the failed exposure.
+
 A passing inspection or successful fit returns 0. A valid trial that
 misses a demand, a refused cut, an unsupported inspection or a failed
 fit returns 1. A bad instruction, invalid travel, wrong command or file

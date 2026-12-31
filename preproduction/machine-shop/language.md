@@ -14,11 +14,11 @@ N050 INSPECT
 N060 RELEASE
 ```
 
-Each blank has its own origin at the center of the stock. X and Y span the face. Read them as full dimensions in millimetres. T measures thickness along Z. BED has corners of radius 8 mm. Both pieces get a bevel 0.15 mm wide at 45 degrees.
+Each blank has its own origin at the center of the stock. X and Y span the face. Read them as full dimensions in millimetres. T measures thickness along Z. BED has corners of radius 8 mm. W measures the inset on the broad face. At 45 degrees the bevel takes 0.15 mm from each adjoining surface.
 
 Order a DISC, an ELLIPSE or a RECT with rounded corners. BEVEL eases both rims. The glass stays rigid and impermeable. A named rigid registration can bring pieces together within one assembly. FUSE requires an explicit request and a shared patch of positive area under our proposed joining rule. Separate pieces need positive clearance.
 
-INSPECT checks the work before RELEASE. The trial tools have their own settings for clearance and curvature. Those numbers belong to the trial. We reserve FROST for a later choice of sides.
+Here INSPECT and RELEASE concern two loose blanks. Their later arrangement on the set belongs to the [clearance exercise](measurement.md). Its radius and water-gap limits are trial settings. For a joint the intended order is register, fuse, then bevel the exposed edges. We reserve FROST for a later choice of sides.
 
 That is the entire proposed vocabulary. Every operation names its work. No inherited coordinates, holes, cutouts, relief, arbitrary paths, meshes, Boolean subtraction, loops or macros. World placement, paint and budget belong elsewhere.
 

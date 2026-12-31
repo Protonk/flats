@@ -2,8 +2,7 @@
 
 *Three scenes from a coral reef.*
 
-Between two painted branches there is a little opening. You can see through
-it. Sunlight gets through it. Water has to go all the way round the glass.
+A little ways under water, between two painterly branches, you can just see vermilion tendrils bewitch a keyhole through which the sun itself may descend, but the water must wind all the way round the glass.
 
 [Garden, The Cathedral and A Precipice](production/brief.md) are three
 proposed views from inside that arrangement. The camera, the paintings,

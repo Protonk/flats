@@ -7,7 +7,11 @@ rectangles with R2 outer corners. WEST is centered at the origin. EAST is
 registered at `(40,0,0)` in WEST coordinates. Their square ends meet along
 `x=20` from `y=−12` to `12` and from `z=−1` to `1`. The shared rectangular
 patch is 24 × 2 mm, so its area is 48 mm². The panel's ideal outer envelope
-is 80 × 24 × 2 mm.
+is 80 × 24 × 2 mm. The extremes are X−20 and X60. Their midpoint
+is X20 in WEST coordinates. The first return gave the offset from
+the seam instead. Registering the painter's 2 mm stroke exposed
+the mistake. On a 36 mm WEST with the same EAST the centre is
+still X20, but the buried joint is at X18.
 
 The specified order fuses the square ends before beveling the exposed outer
 rims. At the middle of the seam the section is still the full 2 mm through

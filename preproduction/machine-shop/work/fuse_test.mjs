@@ -21,7 +21,9 @@ Deno.test("only the outer perimeter is eased after fusion", () => {
   assert.ok(Math.abs(joint.paintArea - (79.7 * 23.7 - (4 - Math.PI) * 1.85 ** 2)) < 1e-10);
   const unequal = panel.replace("WEST X40", "WEST X36").replace("WEST X40", "WEST X76/2");
   const shifted = readTicket(unequal).joint;
-  assert.deepEqual(shifted.centre, [2, 0, 0]);
+  assert.deepEqual(shifted.centre, [20, 0, 0]);
+  assert.equal(shifted.centre[0] - shifted.x / 2, -18);
+  assert.equal(shifted.centre[0] + shifted.x / 2, 58);
   assert.deepEqual(shifted.offset, [38, 0, 0]);
   assert.equal(shifted.exactOffset[0], "76/2");
   assert.equal(shifted.seamX, 18);

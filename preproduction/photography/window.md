@@ -116,3 +116,12 @@ With `A_PULSO` pointing at that checkout, run from the flats root.
 proof="$PWD/preproduction/photography/work/Window.lean"
 (cd "$A_PULSO" && lake env lean "$proof")
 ```
+
+## A ray for Sets
+
+The [port](work/port.mjs) hands the next department the point on the
+outer window and two slopes in water, per millimetre of depth. That
+lets a sloping face supply its own crossing. [Extend those rays](work/port_test.mjs)
+to the two original distances to check the convention against this camera.
+Both focus settings, three gate positions and 64 pupil points agree
+within 0.0000000001 mm in each transverse coordinate.

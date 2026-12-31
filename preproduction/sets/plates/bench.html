@@ -754,7 +754,7 @@
     expect(fields.length === 4 && as === "AS" && name.test(id) && !pieces.has(id), line4, "Name a new assembly with AS");
     const a = pieces.get(west), b = pieces.get(east);
     const centre = [
-      (b.x - a.x) / 2,
+      b.x / 2,
       0,
       0
     ];

@@ -163,3 +163,20 @@ Keep a margin around nearly touching vertices and marks close to a
 sample point. A legal feature can be too small to survive printing.
 
 [Reader](work/parse.mjs) · [Sampler](work/paint.mjs) · [Trial dial](trials/iris.matte)
+
+## Registering a real face
+
+For a shop proof, [register](work/register.mjs) a program against the
+freshly inspected [ticket](../machine-shop/language.md). Use the exact
+upper-case ID. Front means the top broad face, back the underside. Both
+use the same axes. Give the joined panel one centred window spanning the
+buried seam. Its origin is the panel centre in the first member's frame.
+The original member faces remain available for inspection.
+
+The entire window must fit. Add the bevel to both half-spans before
+testing the corner against the original outline. That expanded rectangle
+contains a bevel-radius disc around every point of the window. This
+conservative test can turn down a usable painting. A refusal leaves
+the source intact. Repainting a clear interval leaves all the stock
+underneath. The [tests](work/register_test.mjs) take a stroke over
+the join and an asymmetric mark around to the back.

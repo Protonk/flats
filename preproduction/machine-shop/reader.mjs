@@ -195,7 +195,8 @@ function fuse(line, fields, pieces, registration) {
     "Name a new assembly with AS",
   );
   const a = pieces.get(west), b = pieces.get(east);
-  const centre = [(b.x - a.x) / 2, 0, 0];
+  // WEST stays at zero. The envelope runs from −a.x/2 to a.x/2 + b.x.
+  const centre = [b.x / 2, 0, 0];
   return {
     ...registration,
     id,

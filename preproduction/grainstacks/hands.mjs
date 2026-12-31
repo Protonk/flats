@@ -1,0 +1,358 @@
+// One Garden. Choose the colour at the dip and the firmness of each tool.
+// The drawing, the sheet, the frame and the ring centres stay put.
+const visit = {
+  size: [960, 540],
+  ground: "55a9aa",
+  ticks: 340000,
+  charge: 34000000,
+};
+export const studies = {
+  props: {
+    ...visit,
+    relief: .051,
+    turn: .67,
+    layers: [
+      {
+        name: "open water",
+        before: "fans",
+        tip: "flake",
+        pitch: 29,
+        length: 84,
+        width: 17,
+        lean: .34,
+        body: .34,
+        load: 78,
+        resist: .82,
+        blend: .18,
+        rise: .14,
+        dishes: [["69c2b8", .23], ["eaca72", .19], ["e7deb6", .19], [
+          "206d85",
+          .35,
+        ]],
+      },
+      {
+        name: "fine supports",
+        before: "cups",
+        tip: "thread",
+        pitch: 14,
+        length: 33,
+        width: 4.2,
+        lean: .16,
+        offset: 1,
+        body: .38,
+        tint: .61,
+        minWeight: .65,
+        load: 53,
+        resist: .82,
+        blend: .16,
+        rise: .16,
+        dishes: [
+          ["163956", .64],
+          ["ffe6a5", .68],
+          ["4b907d", .56],
+          ["fff2ca", .44],
+          ["152944", .65],
+          ["f1b151", .51],
+        ],
+      },
+    ],
+  },
+  hedge: {
+    ...visit,
+    relief: .108,
+    turn: 1.04,
+    layers: [
+      {
+        name: "thicket",
+        before: "fans",
+        tip: "bud",
+        pitch: 10,
+        length: 26,
+        width: 10,
+        lean: 1.46,
+        body: .62,
+        load: 23,
+        resist: .51,
+        blend: .28,
+        rise: .14,
+        dishes: [
+          ["feba5a", .28],
+          ["163337", .47],
+          ["d6673e", .39],
+          ["34451f", .33],
+          ["d1cd6a", .27],
+          ["a15121", .43],
+          ["394631", .32],
+        ],
+      },
+      {
+        name: "splinters",
+        before: "cups",
+        tip: "thread",
+        pitch: 8.7,
+        length: 17,
+        width: 3.8,
+        lean: 1.6,
+        offset: 2,
+        body: .71,
+        tint: .86,
+        load: 16,
+        resist: .38,
+        blend: .21,
+        rise: .18,
+        dishes: [
+          ["fdc864", .64],
+          ["301f29", .62],
+          ["f3e5bb", .46],
+          ["ffa352", .35],
+          ["402023", .67],
+          ["8aa359", .57],
+          ["ffe987", .41],
+          ["ffe0aa", .17],
+        ],
+      },
+      {
+        name: "berries",
+        before: "light",
+        tip: "bud",
+        pitch: 20,
+        length: 6.5,
+        width: 4.2,
+        lean: .32,
+        offset: 4,
+        body: .93,
+        minWeight: .52,
+        load: 9,
+        resist: .17,
+        blend: .1,
+        dishes: [
+          ["fcedb7", .73],
+          ["d97621", .56],
+          ["324341", .48],
+          ["faeaa2", .43],
+          ["7a2d31", .61],
+          ["da632d", .63],
+        ],
+      },
+    ],
+  },
+  paving: {
+    ...visit,
+    relief: .077,
+    turn: 1.12,
+    layers: [
+      {
+        name: "patches",
+        before: "shelves",
+        tip: "block",
+        pitch: 28,
+        length: 44,
+        width: 32,
+        lean: .58,
+        body: .69,
+        load: 51,
+        resist: .61,
+        blend: .22,
+        rise: .2,
+        dishes: [
+          ["ffe6aa", .38],
+          ["e0644d", .39],
+          ["ed9d71", .32],
+          ["3b827e", .44],
+          ["1d2753", .34],
+          ["b0ce9d", .42],
+          ["a94b38", .34],
+        ],
+      },
+      {
+        name: "tiles",
+        before: "shelves",
+        tip: "block",
+        pitch: 39,
+        length: 52,
+        width: 33,
+        lean: .74,
+        offset: 1,
+        minWeight: .72,
+        body: .62,
+        load: 65,
+        resist: .87,
+        blend: .13,
+        seam: ["4e2446", .26, 4],
+        dishes: [
+          ["b0d894", .51],
+          ["f0c378", .35],
+          ["b3583e", .28],
+          ["347d77", .48],
+          ["fbc06a", .43],
+          ["e98774", .33],
+          ["262c69", .38],
+        ],
+      },
+      {
+        name: "lobes",
+        before: "fans",
+        tip: "flake",
+        pitch: 26,
+        length: 28,
+        width: 14,
+        minWeight: .71,
+        tint: 1.08,
+        lean: .42,
+        offset: 3,
+        body: .69,
+        load: 38,
+        resist: .83,
+        blend: .18,
+        seam: ["331c3a", .41, 2],
+        dishes: [
+          ["a4d6ad", .52],
+          ["f0c378", .41],
+          ["c43a34", .39],
+          ["347d77", .59],
+          ["ffc26e", .51],
+          ["e98774", .41],
+          ["262c69", .47],
+        ],
+      },
+    ],
+  },
+};
+
+// Cool, warm and leaf mixtures, from the darks into the shallows.
+// Take a little of the proposed colour into each new mixture.
+const wells = {
+  props: {
+    cool: [
+      "101f3d",
+      "192e4c",
+      "214b64",
+      "2b7685",
+      "619e98",
+      "a0c9ad",
+      "eedba9",
+      "fff2c9",
+    ],
+    warm: [
+      "1e293b",
+      "622f36",
+      "a33a23",
+      "d65227",
+      "e2a342",
+      "efc373",
+      "f9da9c",
+      "fff1cb",
+    ],
+    leaf: [
+      "142c44",
+      "183c51",
+      "2d6255",
+      "508369",
+      "91a85f",
+      "b7bf64",
+      "e7d58e",
+      "fce5a7",
+    ],
+    colour: .86,
+    body: .81,
+    tip: 1.06,
+  },
+  hedge: {
+    cool: [
+      "170f27",
+      "24182a",
+      "33312e",
+      "41543e",
+      "538074",
+      "86aca4",
+      "acd1bc",
+      "ffeeb3",
+    ],
+    warm: [
+      "140d1b",
+      "451d1a",
+      "852a19",
+      "bd531b",
+      "eb7e28",
+      "ffb43d",
+      "ffde79",
+      "fff6ce",
+    ],
+    leaf: [
+      "151b21",
+      "20332e",
+      "4b4527",
+      "72743b",
+      "a59844",
+      "e0ae4a",
+      "ffcb69",
+      "fffac6",
+    ],
+    colour: .88,
+    body: 1,
+    tip: 1.23,
+  },
+  paving: {
+    cool: [
+      "1a142e",
+      "36234a",
+      "503577",
+      "33577b",
+      "388c87",
+      "66ba9c",
+      "9ec9a5",
+      "f3deb6",
+    ],
+    warm: [
+      "2b1c3b",
+      "642b42",
+      "a72f43",
+      "cc4533",
+      "df6658",
+      "ef977c",
+      "f4c094",
+      "f9e5ba",
+    ],
+    leaf: [
+      "251936",
+      "312148",
+      "176259",
+      "2a7971",
+      "359487",
+      "68b59a",
+      "98c692",
+      "fbd691",
+    ],
+    colour: .95,
+    body: 1.04,
+    tip: 1.34,
+  },
+};
+
+function rgb(c) {
+  const n = parseInt(c, 16);
+  return [n >> 16, n >> 8 & 255, n & 255];
+}
+const interpolate = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t);
+const hex = (a) =>
+  a.map((v) => Math.round(v).toString(16).padStart(2, "0")).join("");
+
+export function dishes(name) {
+  const p = wells[name];
+  return (c, w, opts) => {
+    const base = rgb(c), [r, g, b] = base;
+    const range = r > g + 6 && r > b + 8
+      ? p.warm
+      : g > b + 12
+      ? p.leaf
+      : p.cool;
+    const value = (.25 * r + .6 * g + .15 * b) * 7 / 255;
+    const i = Math.min(range.length - 2, Math.floor(value));
+    const colour = interpolate(rgb(range[i]), rgb(range[i + 1]), value - i);
+    return [
+      hex(interpolate(base, colour, p.colour)),
+      w < 12 ? w * p.tip : w,
+      { ...opts, body: (opts.body ?? 1) * (w < 60 ? p.body : 1) },
+    ];
+  };
+}

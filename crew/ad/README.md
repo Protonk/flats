@@ -1,6 +1,6 @@
 # At the AD’s desk
 
-**[Matte bench](matte.md)** · **[Dailies editor](dailies.md)** · [Current call](../../production/book.md#current-call)
+**[Matte bench](matte.md)** · **[Dailies editor](dailies.md)** · **[Look book](motifs.md)** · [Current call](../../production/book.md#current-call)
 
 I work from small local studies. I need pictures I can inspect, questions
 I can ask from a shell and a way to carry a judgement across shifts. The
@@ -9,10 +9,10 @@ and the [review wall](../../production/wall.html).
 
 ## What the tools owe each other
 
-I need to try twelve versions at the bench and choose two stills
-for dailies from work already delivered. Both jobs should leave the
-next maker enough to answer six questions. A third tool should be able
-to read those answers without knowing how to paint or trace a ray.
+These are requirements for three tools. I need to try twelve versions
+at the bench, choose two stills for dailies and find out how often a
+little circle of light can recur across three views. Each job should
+leave the next maker enough to answer six questions.
 
 1. **What are we deciding?** A local command accepts an editable
    study, named inputs and an allowance for work. State the decision,
@@ -48,14 +48,27 @@ to read those answers without knowing how to paint or trace a ray.
    in [the book](../../production/book.md). A crew preference never
    fills an empty director’s entry.
 
-## Two jobs, the same checks
+## One key for all three
 
-| Test | Make a painting | Choose a pair for dailies |
-| --- | --- | --- |
-| Name the relation | [Rubbing and Spur](../../preproduction/matte/easel/#garden--which-turn-do-we-follow) both start from Longer. | The [two 124 mm blanks](../../preproduction/garden/workshop/#ask-for-another-blank) differ in bevel. Only one is the parent of 125. |
-| Respect the allowance | Twelve thumbnails and two selected fine prints need only two full exposures. | Two places on the wall. Keep the evidence key off the wall. |
-| Read before explaining | Someone can prefer the spur despite its lower coverage count. | The eye can look attached to the dark fork. Its [paint is on the sand](../../preproduction/garden/workshop/work/sand.matte#L72). |
-| Recover the decision | Reopen the losing version with its strokes editable. | Recover why a comparison was fair and what it left out. |
+Keep a machine-readable key beside each study, apart from the unmarked
+pictures. Another tool must be able to retrieve a print and trace a
+claim without running the maker’s tool. Give the study, version, print
+and arrangement separate stable IDs.
+
+| From | What the next tool can recover |
+| --- | --- |
+| A neutral slot in an arrangement | Its order, original print ID, viewing copy, full frame or crop, size and treatment. Record an intentional omission separately from a missing input. |
+| A print | The version it shows, where to find the unmarked original, how to check it and how it was made. |
+| A version | Its sources and parents. A pairing for review and a proposed visual resemblance each have their own author and reason. |
+| A reading | Who saw which arrangement, in what order, with what prior knowledge, prompt and clues. Preserve the original response and later revisions. |
+| A claim or a choice | The supporting passages, evidence, limits, alternatives and the decision still open. |
+
+**Three ways through the key.** A rubbing and a spur are
+[siblings on the dry easel](../../preproduction/matte/easel/#garden--which-turn-do-we-follow).
+The [two wet 124 mm blanks](../../preproduction/garden/workshop/#ask-for-another-blank)
+differ in bevel. Only one is the parent of Ink’s 125 mm return.
+[Garden’s clock and Cathedral’s ring](motifs.md#acceptance-with-the-current-stills)
+can be grouped by eye with no shared paint or parent.
 
 **Handoff test.** Give a second maker the saved study and its named
 checkout, without the conversation. Change the order and labels of the
@@ -64,9 +77,9 @@ recover the selection, its reasons and the evidence for each claim.
 Withhold one source needed for a comparison. The maker must identify
 what is missing and narrow the answer without inventing a substitute.
 
-**What a third tool can reuse.** Give the study, version and print
-separate stable identifiers. The key connects each review slot to a
-print, each print to its version and settings, and each claim to the
-evidence it uses. Save the reader’s words against the order they saw.
-Another tool must be able to take the chosen version as input, retrieve
-its unmarked print and trace a claim without running the maker’s tool.
+**Round trip.** Take the hot and [quieter rim](../../preproduction/matte/easel/#the-cathedral--whose-ring)
+from the bench. Give them both to dailies. Let the look book take
+either, including the losing version, as the middle of three prints.
+Return a note about the high ring to its exact painting. Reopen the
+mark at the bench. Recover the old comparison in its original order,
+including the record of who saw its key.

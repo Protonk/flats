@@ -9,13 +9,21 @@ it. Sunlight gets through it. Water has to go all the way round the glass.
 proposed views from inside that arrangement. The camera, the paintings,
 the sun and the sky are fixed. [Only water moves in the picture](workshop/commission.md#what-moves).
 
+## What's next?
+
+Read [the current call](production/book.md#current-call) and
+[the production plan](production/PLAN.md). We open with Ink trying
+to keep a tank of water still and Paint putting six drawings on the
+wall. There's a second of film to watch before looking at the drawings.
+Can somebody else take a note from the director tonight and bring
+back both versions of a drawing tomorrow?
+
+## Around the studio
+
 [Preproduction](preproduction/) opens with three possible seats and
 [a storyboard for an arch](preproduction/storyboards.md#the-arch).
 [Notes on a production loop](Notes%20on%20a%20production%20loop.md)
 follows a drawing to the shop and back.
-[Before the first week of dailies](production/PLAN.md) proposes which
-work to call for first. The [production book](production/book.md)
-keeps two different shadows that came with the same shop ticket.
 [A photograph of a hole](preproduction/photography/) shows how a lens
 can see past a painted branch.
 The [machine shop](preproduction/machine-shop/) measures the water gap

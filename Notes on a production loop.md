@@ -4,6 +4,11 @@ Start with something we would like somebody to notice. Perhaps the
 eye can get under the nearest table of coral just far enough to see
 a path across the sand.
 
+For [the opening calls](production/PLAN.md), put the three views
+beside one another. Take one note from the director. Give the drawing
+and the note to a second maker overnight. Keep the two versions
+together. This trip to the shop starts with the one the director keeps.
+
 Keep a [blocking book](preproduction/storyboards.md) for the shot.
 It wants four things.
 

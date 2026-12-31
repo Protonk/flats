@@ -1,5 +1,5 @@
 import { field } from "../photography/work/camera.mjs";
-import { index, liquid, ripple, salt, seats } from "./work/fills.mjs";
+import { index, inventory, liquid, ripple, salt, seats } from "./work/fills.mjs";
 import { crossover, median, samples, transmit } from "./work/light.mjs";
 
 function measure(args) {
@@ -9,7 +9,9 @@ function measure(args) {
   const [down = 0.9, back = 1.6, a440 = median] = args.map(Number);
   const readings = samples(a440).map((f) => ({ ...f, rays: transmit(f, down, back) }));
 
-  console.log("Sea salts", salt, "g/kg · 1 atm · linear interpolation · 0 °C at the cold limit");
+  console.log("Clean reference solution · grams in one kilogram");
+  console.log(Object.entries(inventory()).map(([k, g]) => k + " " + g.toFixed(3)).join(" · "));
+  console.log("\nSea salts", salt, "g/kg · 1 atm · linear interpolation · 0 °C at the cold limit");
   for (const { name, celsius: t } of seats) {
     const { density, viscosity, tension } = liquid(t);
     const { phaseSpeed, halfLife } = ripple(t);

@@ -8,6 +8,17 @@ export const seats = [
 
 export const salt = 35;
 
+// Inventory of one kg of clean reference solution. TEOS-10 table D.3 gives
+// mass fractions of the solute, so scale by the salt mass, not the total mass.
+export function inventory() {
+  const chloride = salt * 0.5503396;
+  const sodium = salt * 0.3065958;
+  const sulfate = salt * 0.0771319;
+  const magnesium = salt * 0.0365055;
+  const other = salt - (chloride + sodium + sulfate + magnesium);
+  return { water: 1000 - salt, chloride, sodium, sulfate, magnesium, other };
+}
+
 // MIT 2017 tables at 1 atm, pp. 21, 3 and 8 (printed numbers).
 // Rows: °C, density in kg/m³, kinematic viscosity in 10⁻⁷ m²/s.
 // Only the two actual columns used in the comparison.

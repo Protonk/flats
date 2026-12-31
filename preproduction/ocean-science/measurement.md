@@ -3,6 +3,22 @@
 First change the properties of the liquid. Then keep the paths fixed
 and count what comes back by the direct route.
 
+## One kilogram
+
+Use the relative proportions of [Reference-Composition seawater, TEOS-10
+table D.3, p. 144](https://teos-10.org/pubs/gsw/pdf/TEOS-10_Manual.pdf#page=154).
+Choose 965 g of water and 35 g of dissolved material. Apply column $W_j$
+to those 35 g. That gives about 19.262 g chloride, 10.731 g sodium,
+2.700 g sulfate, 1.278 g magnesium and 1.030 g of the remaining solutes.
+Those are shares of the dissolved mass at the reference convention
+(25 °C and 101325 Pa). Use the bulk properties below at each temperature.
+We do not follow individual ions, chemical equilibria or gases.
+
+Keep the salinity scale on a field record. [Practical Salinity 35
+corresponds to Reference Salinity 35.16504 g/kg](https://www.teos-10.org/pubs/gsw/pdf/SR_from_SP.pdf).
+Our working 35 g/kg is a round mass choice. The reef trial adds an
+optical coefficient. It supplies no measurement of organic mass.
+
 ## A crest and a sight line
 
 | At 35 g/kg | Density, kg/m³ | Kinematic viscosity, mm²/s | Surface tension, mN/m | Index at 546.1 nm | Horizontal field |

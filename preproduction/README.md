@@ -37,6 +37,15 @@ all three scenes.
 glass. A change of 0.05° costs us the clearance we wanted. The
 [inspection bench](machine-shop/inspection/bench.html) lets us try again.
 
+## Ocean science
+
+[![Three free waves, three seconds after a push. The coldest one retains the least height.](ocean-science/plates/ripples.svg)](ocean-science/)
+
+[Three waters](ocean-science/) takes temperatures from Heron Reef,
+Rothera Point and Monterey Bay. Try the [same painted card](ocean-science/plates/bench.html)
+through fresh water, clean seawater and a third fill with some of the
+reef dissolved in it.
+
 ## Printing the mood boards
 
 The [catalogue](sources/references.json) holds the credits and reuse terms.

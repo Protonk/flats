@@ -1,11 +1,22 @@
 import assert from "node:assert/strict";
 import { field } from "../../photography/work/camera.mjs";
-import { index, liquid, ripple, seats } from "./fills.mjs";
+import { index, inventory, liquid, ripple, seats } from "./fills.mjs";
 import { crossover, median, samples, transmit } from "./light.mjs";
 
 function close(x, y, tolerance = 1e-12) {
   assert.ok(Math.abs(x - y) < tolerance, x + " differs from " + y);
 }
+
+Deno.test("reference composition · solute shares scaled to a kilogram of solution", () => {
+  const { water, chloride, sodium, sulfate, magnesium, other } = inventory();
+  assert.equal(water, 965);
+  close(chloride, 19.261886);
+  close(sodium, 10.730853);
+  close(sulfate, 2.6996165);
+  close(magnesium, 1.2776925);
+  close(other, 1.029952);
+  close(water + chloride + sodium + sulfate + magnesium + other, 1000);
+});
 
 Deno.test("MIT table entries, midpoint in salinity and interpolation in temperature", () => {
   close(liquid(0).density, 1028);

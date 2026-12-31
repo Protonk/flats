@@ -53,10 +53,10 @@ into the view. The [meter](measurement.md) isolates the water loss.
 | [The Cathedral](../cathedral/) | 0 °C | Open water near Rothera, Antarctic Peninsula |
 | [A Precipice](../precipice/) | 12.5 °C | Ten metres down in northern Monterey Bay |
 
-Start all three at **35 g of sea salts per kg of solution**, at one
+Start all three at **[35 g of sea salts per kg of solution](measurement.md#one-kilogram)**, at one
 atmosphere for the material properties. Hold the temperature uniform.
 Use clean seawater as the common starting point. Keep a freshwater control
-and a second saltwater trial with measured dissolved absorption for Garden.
+and a second saltwater trial based on measured dissolved absorption for Garden.
 The amount of that absorption in the pictures is open.
 
 These are choices for a production. The places lend us temperatures.
@@ -73,7 +73,7 @@ wide. Begin with the same five crests, 0.1 mm above the mean. The
 Use the time slider below the cards to compare the three waters. This
 second calculation is independent of the first.
 
-In the [first calculation](measurement.md#a-crest-and-a-sight-line), a
+In the [wave calculation](measurement.md#a-crest-and-a-sight-line), a
 20 mm ripple goes almost as fast in Garden as in The Cathedral. Left
 alone it takes twice as long to lose half its height in Garden. Watch
 the last fine lines of light after a push. Whether the difference
@@ -98,7 +98,9 @@ PDF p. 59](https://www.bas.ac.uk/wp-content/uploads/2024/11/Initial-Environmenta
 describes water from −1.8 °C in winter to +0.5 °C in summer and great
 variation in ice cover. Choose 0 °C inside that range, at the cold end of
 the [MIT property tables](https://web.mit.edu/seawater/). Salt water at
-this concentration is still liquid there. Its [freezing point](https://www.teos-10.org/gsw/html/gsw_t_freezing_poly.html)
+this concentration is still liquid there. Seawater typically freezes
+[near −1.9 °C](https://oceanservice.noaa.gov/facts/oceanfreeze.html).
+The [freezing point](https://www.teos-10.org/gsw/html/gsw_t_freezing_poly.html)
 depends on salinity, pressure and dissolved air. Leave the sea open.
 An ice ceiling would change both the incoming light and the free surface
 that divides it between the two landings.
@@ -125,4 +127,4 @@ sh preproduction/ocean-science/print.sh --check
 deno test preproduction/ocean-science/work
 ```
 
-[Three seats](../) · [Commission](../../workshop/commission.md#what-fills-the-set)
+[Ocean science handoff](HANDOFF.md) · [Three seats](../) · [Commission](../../workshop/commission.md#what-fills-the-set)

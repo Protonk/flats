@@ -27,7 +27,7 @@ Deno.test("linear power before sRGB · count the inks lost to rounding on the sh
   const channels = (hex) => hex.slice(1).match(/../g).map((v) => parseInt(v, 16));
   const deltas = Object.keys(fresh).map((key) => {
     const ref = channels(fresh[key]);
-    return Math.max(...channels(sea[key]).map((x, i) => Math.abs(x - ref[i])));
+    return channels(sea[key]).reduce((sum, x, i) => sum + Math.abs(x - ref[i]), 0);
   });
   assert.equal(deltas.length, 12);
   assert.equal(deltas.filter((x) => x === 0).length, 8);

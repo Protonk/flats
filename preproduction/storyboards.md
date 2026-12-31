@@ -54,6 +54,14 @@ At the chosen seat compare a sharp foreground, a soft foreground and a
 view sharp all the way back. Keep the lighting the same. Compare exposures
 separately. Which choice makes the nearest object look small enough to pick up?
 
+## Ocean science
+
+Write the [fill](ocean-science/#the-first-fills) on the plan. Pick a mark
+on each painting. Measure the water along each ray from the surface to
+the mark and back to the camera window. Put those pairs of distances
+through the [same card](ocean-science/). Can we still recognize the two
+patches of vermilion as parts of one arch?
+
 ## Keeping the pictures
 
 Three pictures may eventually stand together. One shows what we want,

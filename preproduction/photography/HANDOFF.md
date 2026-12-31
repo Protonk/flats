@@ -4,13 +4,15 @@ Open [the three stills](README.md) side by side at full size. Read the
 [exposure record](window.md) and run its small tests. The fixed seat,
 two paintings and bright disc are a reusable target. We have two of the
 four proposed cameras on it. The third still is a change of focus.
-All three final reef compositions remain open.
+The director likes Garden B, The Cathedral A and both Precipice
+drawings as broad views. Their [dry paintings](../matte/easel/)
+borrow the fourfold scale difference of the [drawings](../seats.md).
+The easel spacing supplies no focus distance or lens choice.
 
-The [six drawings](../seats.md) share a 60° point-eye framing.
-The [Garden proof](../garden/workshop/) borrows this bench's wet
-window for an overhead close-up. A cut changes which mark we see
-through the pupil. Take the low section through the same port next.
-Keep any loss of reach, even if the far table disappears altogether.
+The [overhead Garden proof](../garden/workshop/) borrows this
+bench's wet window. A cut changes which mark we see through the
+pupil. When the low section is called, try the two distances to the
+obstruction before changing the lens. Keep any loss of reach.
 
 ## Camera tests
 

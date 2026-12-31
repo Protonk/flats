@@ -1,72 +1,68 @@
-# The still workshop
+# The still workshop · Matte
 
-**Make pictures, send them to the shop, draw them again.** We have
-time to learn how to build these three views. Start with the
-[current call](book.md#current-call) and the [review wall](wall.html).
-A workshop order can go out while all three production seats are open.
-
-The [commission](../workshop/commission.md) gives us a distant aim.
-Keep a dark print, a small opening that goes missing and a far wall the
-camera cannot reach. What we can give up varies with the picture. A dim
-print can come back tomorrow. A bad cut goes back to the machinist.
+**Stay with the paintings.** Read [the call](book.md#current-call)
+and put [the four drawings beside their dry proofs](../preproduction/matte/easel/).
+Garden B, The Cathedral A and both Precipices give us the broad framing.
+The [commission](../workshop/commission.md) leaves room for a more
+ambitious picture. A dim print, a short reach or a lost passage can
+come back for another look. The director's allowance varies by picture.
 
 ## The next exchange
 
-**Paint · storyboards.** Enlarge the bend in [Garden](../preproduction/garden/seats/01.md).
-The [overhead proof](../preproduction/garden/workshop/) showed a fork
-trading an apricot eye for a chalk stroke. Try the problem from below
-the table. Draw a section through the eye, an edge of paint and a
-landing on the sand. Try two distances to the obstruction before
-changing the lens. The proof's scale needn't serve the low view.
+Bring one question to the [matte table](../preproduction/matte/easel/plates/table.html).
+For instance, can the end of Garden's spur stay quiet enough for us to
+follow the sand? Keep the two long versions at hand. A point of colour,
+a clear cut or a new note about the sand are all possible answers.
 
-**Ink · machine shop.** Take one of those sections back to the
-[inspection bench](../preproduction/machine-shop/). Ask where the
-paint window runs off the face. Bring back the requested cut, the
-first refusal and a usable alternative if there is one. Include
-the exact dimensions, named bearing and actual available face.
-Inspect the whole clear margin. Try the awkward edge first.
-
-**Sets connects the desks.** Hang each return from the same physical
-feature. Lock the wheel. Check water, sightlines and light separately.
-When the gauge can't follow a skew edge, keep the two closest candidates
-and the unresolved question. Add a mechanism only when a drawing
-requires it. Use [the blocking book](../preproduction/sets/) to
-rehearse a return, and [the carrier](../preproduction/sets/carrier/)
-to catch an adjustment made in the wrong order.
-
-Swap the drawing and the shop return for a fresh reading. One maker
-should be able to recover a version from the order, the paint and the
-seat alone. Take disagreements back to a section or an unmarked print.
-Run expensive proofs in turn on the shared Mac.
+1. **Paint · Storyboards.** Give the painter a broad stroke, an intended
+   sheet and something worth seeing. Try a gap as well as a mass. Keep
+   the source drawing. The pencil can be approximate and the painter
+   can disagree with the edge. [Start with a brush note](../preproduction/storyboards.md#brush-notes).
+2. **Ink · Sets.** Read the order and the [two fixed stops](../preproduction/sets/easel/).
+   Return the actual face, paint window, margin and separation. Use the
+   [existing shop](../preproduction/machine-shop/HANDOFF.md). A new cut
+   carries the old paintings first. Check both ends and the other marks.
+   The drawing has no authority to move a blank.
+3. **Matte · a maker from either crew.** Pick the point on both faces.
+   Offer one change in the [local painting](../preproduction/matte/language.md),
+   or send a note back if the mass itself wants redrawing. The rubbing
+   can help start a stroke. Keep a freehand alternative. If the paint
+   window runs short, let Sets see the exposed strip.
+4. **Swap readers.** Give the order to the other crew. Rebuild the
+   still and read it before seeing the guide. A maker may answer with
+   a different fill, a change to the other sheet, a request for stock
+   or a drawing with the note moved. Keep each reply beside its parent.
+   A sample count has no artistic veto.
 
 ## At wrap
 
-1. Put the unmarked stills together. Let somebody describe the view
-   before showing the measurements. Record whose reading it was.
-2. Show what was drawn, what the shop returned and what the camera
-   could see. Keep the rejected construction. Name what was gained,
-   what was lost and which observation is still a guess.
-3. The director can ask to keep, change or set aside any passage.
-   Enter the actual words, drawing ID and next maker in [the book](book.md).
-   If a note comes, let another maker try that change from the written
-   record. Return parent and revision together. Leave an absent note open.
+Bring the drawing, the unmarked pair of prints, the two paint sources
+and the returned order. Show the brush notes and measurements after
+the first reading. Keep the specific loss in the picture. Record the
+reader, any actual director's words, the parent and the next owner in
+[the book](book.md). Let another maker recover the same order before
+trying the next change. No fixed quota of acceptable losses applies.
 
-Keep all three studies available. In [The Cathedral](../preproduction/cathedral/seats/01.md)
-look again at the blue above the ledge. In [A Precipice](../preproduction/precipice/seats/01.md)
-try a paler shoulder and see how much open water it appears to take
-away. Give each its own seat and glass.
+For the director the question is which passage deserves a change, if
+any. A Precipice can keep both answers. A colour trial leaves the
+production seat, scale and lighting open.
 
-## After the drawing
+## Experiments kept in the departments
 
-| Department | Next question for a still |
+| Department | Available when called |
 | --- | --- |
-| [Photography](../preproduction/photography/HANDOFF.md) | Which part of the path survives the whole pupil through the real opening? |
-| [Sets](../preproduction/sets/PLAN.md) | Can the same bearing serve a second return when one part is skew? |
-| [Machine shop](../preproduction/machine-shop/HANDOFF.md) | Can we measure the gap beyond the centre section? |
-| [Matte](../preproduction/matte/PLAN.md) | How much bleed will the available face take near a bevel? |
-| [Civil Engineering](../preproduction/civil-engineering/PLAN.md) | Can a bank outside the view stay out of the light too? |
-| [Lighting](../preproduction/lighting/PLAN.md) | Under a diffuse sky, what changes when the opening is painted shut? |
-| [Ocean Science](../preproduction/ocean-science/PLAN.md) | How much colour makes the two journeys through one fill at the proposed distances? |
+| [Matte](../preproduction/matte/PLAN.md) | Compare an edge under fast and fine sampling. A single wire can disappear. |
+| [Sets](../preproduction/sets/PLAN.md) | Keep a physical section of Garden at two distances for later. |
+| [Machine shop](../preproduction/machine-shop/HANDOFF.md) | Inspect skew edges when the drawing needs them. |
+| [Photography](../preproduction/photography/HANDOFF.md) | Read the whole pupil through a wet port. |
+| [Lighting](../preproduction/lighting/PLAN.md) | Compare a steady sky with the opening clear and painted shut. |
+| [Civil Engineering](../preproduction/civil-engineering/PLAN.md) | Take an unseen bank out of the light as well. |
+| [Ocean Science](../preproduction/ocean-science/PLAN.md) | Measure colour on the two paths when a section gives us distances. |
+
+The [first review wall](wall.html) keeps the six alternatives and the
+overhead proof. The [earlier plan](https://github.com/Protonk/flats/blob/b0726bf73c8872fcc21254f0855a612774532474/production/PLAN.md)
+records the proposed low section. No new shot, lens test or mechanical
+adjustment is booked.
 
 ## Later, when the water is called
 

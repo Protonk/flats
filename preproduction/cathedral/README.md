@@ -8,10 +8,10 @@ Try the height of a gallery partway up a great hall. A ledge close to the
 eye cuts off our view of the floor. The wall across the passage continues
 well above us.
 
-Let a dark overhang on the near sheet meet the curve of a recess on the
-far one. Raise the eye until a sliver of blue breaks the join. In which
-view do we feel there is more room above our heads? What tells us how
-far we could fall?
+**Use A for the broad framing.** In [the painting](../matte/easel/plates/cathedral-A.png)
+the gallery meets the vault and a little bright ring holds the eye.
+Try the [quieter rim](../matte/easel/plates/quieter.png) before looking
+down. The gallery tip stays put. Keep B to see what raising the eye did.
 
 There is a possible [piece of architecture to discover in the dark](../storyboards.md#the-arch).
 The two ends of the arch might be a long way apart on the set.

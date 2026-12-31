@@ -1,5 +1,9 @@
 # Six seats · 01
 
+**Framing references.** Take Garden B, The Cathedral A and both versions
+of A Precipice to [Matte](matte/easel/). The remaining two views
+keep the change of eye height visible. These are drawing dimensions.
+
 | A | B |
 | --- | --- |
 | **Garden** | **Garden** |

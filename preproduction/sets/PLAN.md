@@ -1,10 +1,15 @@
 # Plan for Sets
 
-**Bring the underside into view.** The first [Garden proof](../garden/workshop/)
-used an overhead eye. A longer piece gave us the chalk stroke and took
-away the apricot eye. Put both marks in a low section for the
-[next exchange](../../production/PLAN.md#the-next-exchange).
-Keep all [three pairs](../seats.md) available.
+**Hold the stops while Matte works.** On the [drawing easel](easel/)
+all four framings have been hung and inspected. A longer NEAR moved
+the whole painting left by 4 mm. It uncovered the last 20 drawing
+pixels on the right. Keep both [local replies](../matte/easel/) and
+their exposed edge. If more bleed is wanted, check the full window
+including its corners before asking the painter to extend anything.
+
+The low section through the [overhead Garden problem](../garden/workshop/)
+can wait. The [current exchange](../../production/PLAN.md#the-next-exchange)
+uses the same stops and the existing reader.
 
 The two [Set 1 boards](language.md) now send their orders through
 [the shop reader](../machine-shop/language.md). The [carrier](carrier/)
@@ -13,7 +18,7 @@ It can exchange the order of a feed and a turn in a centre section.
 The fixture is a worked construction. A general assembly reader,
 continuous clearance and a view from the gallery remain open.
 
-## Walk one drawing through the shop
+## When a physical section is called
 
 1. Put a drawing beside its alternative. Try the chief ray and the whole
    pupil through [Photography's window](../photography/). Record the

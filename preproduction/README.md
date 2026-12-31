@@ -15,13 +15,17 @@ From left to right, [Cushion Pine at Aoyama](https://www.metmuseum.org/art/colle
 and [Kajikazawa in Kai Province](https://www.metmuseum.org/art/collection/search/39800).
 The Metropolitan Museum of Art, [Open Access](https://www.metmuseum.org/hubs/open-access).
 
-Each print opens a mood board. All three camera positions are open.
-See [the six drawings together](seats.md) and the [two openings we
-closed by mistake](failed-seats.md). The [storyboard](storyboards.md)
-takes a mark from the drawing into the shop.
-On the [review wall](../production/wall.html), compare the drawings
-with [four cuts of the shelf](garden/workshop/) from Garden.
-The [commission](../workshop/commission.md) describes the pictures we have in mind.
+Each print opens a mood board. The director likes the broad shapes
+of Garden B, The Cathedral A and either Precipice. Compare their
+[first paintings](matte/easel/) or open the [matte table](matte/easel/plates/table.html)
+offline. Leave a [brush note](storyboards.md#brush-notes) on a drawing
+and see where it falls on either face. Production camera positions
+remain open.
+
+The [first wall](../production/wall.html) keeps [all six drawings](seats.md)
+and [four cuts of the shelf](garden/workshop/). Keep [the two openings
+we closed by mistake](failed-seats.md). The [commission](../workshop/commission.md)
+describes the pictures we have in mind.
 
 ## Photography
 

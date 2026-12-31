@@ -115,10 +115,17 @@ With the screw fixed, the new setting leaves water in the middle section.
 Let the screw turn with the hinge and we drive straight into the glass.
 Keep both sections. Neither trial establishes clearance across the width.
 
+## At the matte table
+
+The [two fixed stops](easel/) hold a pair of parallel blanks for
+[Matte](../matte/easel/). Try the longer near plate. The painted
+point travels left with the rest of the face. The opening at the
+right grows even when the painter brings the point back.
+
 ## Working here
 
 [Set 1 language and tools](language.md) · [Measurements](measurement.md) ·
 [Plan for Sets](PLAN.md) · [Notes on a production loop](../../Notes%20on%20a%20production%20loop.md)
 
-The two Set 1 boards and the carrier are test constructions. The Garden seat and its
-production paintings are still open.
+The Set 1 boards, carrier and easel are workshop constructions. Garden B
+gives us the broad view. Its full-scale setting is open.

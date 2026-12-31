@@ -8,8 +8,10 @@ There is no commissioned basin, moving surface, driver or flow result.
 ## Before the water
 
 The future [empty tank](../ocean-science/PLAN.md#experiment-ii--release-a-wave)
-starts with a level bed. Take a workshop blocking study from above
-and from the side. Place one bank outside both the view and the light.
+starts with a level bed. The [dry easel](../sets/easel/) gives no
+tank dimensions. When a physical section is called, take a blocking
+study from above and from the side. Place one bank outside both the
+view and the light.
 
 1. **Survey one seat.** Take the [chosen camera](../photography/bench.md),
    actual port and [two broad sheets](../storyboards.md#blocking).

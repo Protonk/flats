@@ -1,5 +1,14 @@
 # The matte department
 
+**[Open the matte table](easel/plates/table.html)** from the checkout
+or download the file. Use it to put a [broad request](../storyboards.md#brush-notes)
+beside either painting, find a stroke, or try a different cut.
+[The eight dry studies](easel/) keep the drawings beside the replies.
+[The overhead Garden study](../garden/workshop/) puts other paint
+on a tilted shelf and uses a wet window.
+
+## Single faces and coloured shadows
+
 What color is the shadow of an orange circle?
 
 | Reflected | Transmitted | On sand |
@@ -14,8 +23,7 @@ than red at (−23, 22) mm. The purple comb below turns pink. The little pale do
 across the right end of the green stroke go dark.
 
 These are calculations under a steady white lamp. We invented the
-pigments to try out the tools. No water, lens or moving light yet.
-The two studies belong to the paint room. The branch is still unpainted.
+pigments to try out the tools. Both trials leave out water, the lens and changes in the light.
 
 ## Try the proofing table
 
@@ -83,5 +91,3 @@ byte. Omit `--check` to reprint them from the [trials](trials/),
 source and print beside any deliberate change to a study.
 
 [Plan for the department](PLAN.md) · [Three seats](../)
-
-[Paint on the returned glass](../garden/workshop/) follows a branch and two marks on sand through four cuts.

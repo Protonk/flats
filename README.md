@@ -9,31 +9,34 @@ it. Sunlight gets through it. Water has to go all the way round the glass.
 proposed views from inside that arrangement. The camera, the paintings,
 the sun and the sky are fixed. [Only water moves in the picture](workshop/commission.md#what-moves).
 
-## In the still workshop
+## On the matte table
 
-| [First shelf](preproduction/garden/workshop/plates/shelf.png) | [Replacement](preproduction/garden/workshop/plates/returned.png) |
+| Garden B | The Cathedral A |
 | --- | --- |
-| ![Little apricot eye at the bend in the sand](preproduction/garden/workshop/plates/shelf.png) | ![A stroke of chalk where the fork was](preproduction/garden/workshop/plates/returned.png) |
+| [![The last bend](preproduction/matte/easel/plates/garden-B.png)](preproduction/garden/) | [![The broken vault](preproduction/matte/easel/plates/cathedral-A.png)](preproduction/cathedral/) |
+| **A Precipice A** | **A Precipice B** |
+| [![Water to the right edge](preproduction/matte/easel/plates/precipice-A.png)](preproduction/precipice/) | [![A wall beyond the steps](preproduction/matte/easel/plates/precipice-B.png)](preproduction/precipice/) |
 
-[Two good cuts](preproduction/garden/workshop/) of the same kind of
-glass. What did the longer one cost us?
+**[Open the matte table](preproduction/matte/easel/plates/table.html)**
+locally or download the single file. Pick a point in a drawing to
+find the brush that touched it. Leave a rough note across the sand.
+Try the same two paintings on another cut of glass.
 
-[Open the review wall](production/wall.html) locally or download that
-single file to compare the six drawings and turn through the four
-cuts of the shelf. [The drawing notes](preproduction/seats.md) give
-the seats and editable originals.
+These are [dry studies](preproduction/matte/easel/) of the director's
+preferred shapes. See how the painters answered a note about a bright
+ring. A Precipice keeps both versions. A single stroke separates them.
 
-Paint sends a passage to Ink in the [machine shop](preproduction/machine-shop/language.md).
-Sets hangs the returned glass. Keep the dark picture too.
-[The book](production/book.md#current-call) records what came back.
-[The plan](production/PLAN.md) sets the next exchange.
+[The book](production/book.md#current-call) records the call.
+[The plan](production/PLAN.md) sets the next exchange. The first
+[review wall](production/wall.html) keeps all six drawings and four
+cuts of the [overhead Garden study](preproduction/garden/workshop/).
 
 ## Around the studio
 
 [Preproduction](preproduction/) opens with three possible seats and
 [a storyboard for an arch](preproduction/storyboards.md#the-arch).
 [Notes on a production loop](Notes%20on%20a%20production%20loop.md)
-follows a drawing to the shop and back.
+follows a brush note to the painter and back.
 [A photograph of a hole](preproduction/photography/) shows how a lens
 can see past a painted branch.
 The [machine shop](preproduction/machine-shop/) measures the water gap

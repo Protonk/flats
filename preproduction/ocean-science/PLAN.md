@@ -1,8 +1,8 @@
 # Plan for Ocean Science
 
-**For the still workshop**, lend the painters the [three fills](README.md)
-and measure two paths when the low section has distances. The
-[shared plan](../../production/PLAN.md) parks the tank. When water is
+The [painted blue](../matte/easel/) belongs to the far sheet. Keep
+the [three fills](README.md) ready for a section with real distances.
+Measure both paths then. The [shared plan](../../production/PLAN.md) parks the tank. When water is
 called, start Experiment II with a level-bed quiet run and an
 independent restart. There is no wave delivery date.
 

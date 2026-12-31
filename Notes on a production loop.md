@@ -1,34 +1,46 @@
-# A drawing to the shop and back
+# A drawing to the painter and back
 
-Take a little gesture in the [drawing](preproduction/garden/seats/01.md).
-The sand doubles back on itself under a table. Could somebody follow it
-with a finger? Make it almost disappear.
+[The sand](preproduction/garden/seats/01.md) doubles back under a
+table. Could somebody follow it with a finger? Try it on the
+[matte table](preproduction/matte/easel/plates/table.html). Leave
+a broad pencil line there.
 
-Paint keeps two sheets. Ink needs a plan, an elevation, a guess at the
-scale and a reason for the size of the clear margin. The two departments
-can borrow a passage before the director settles on a seat.
+A story artist can ask for more sand. A painter could extend the
+sand on the far sheet, take a bite out of the near one or keep the
+interruption and ask for a different turn. Sets could show us what
+would happen if we needed a bigger piece of glass. Each has a
+different original to alter.
 
-1. **Draw.** Name a mark on each sheet. Follow a sightline and a light
-   path separately. An opening can pass both, either or neither. Any
-   clear glass between the strokes still gets in the way of the water.
-2. **Construct.** [Sets](preproduction/sets/) gives the sheets bearings,
-   guides and pivots. Keep the wheel zero, pitch, signed turns and ratios.
-   Ask what range the marks allow and let [Brocot](preproduction/sets/setting.md)
-   find a simple ratio inside it. Keep the rejected neighbours.
-3. **Order.** Give the [shop](preproduction/machine-shop/language.md) a
-   numbered request in local dimensions. Specify a joint explicitly.
-   Keep the setting with the ticket. Two different shadows came with
-   identical requests for glass.
-4. **Hang it again.** Take the returned features back to the same
-   bearings. Fit the [paint windows](preproduction/matte/language.md#registering-a-real-face).
-   Inspect the water gap and say where a lower bound is all we have.
-   Keep the solid fixed when comparing paint and light.
-5. **Look.** At the [first workshop](preproduction/garden/workshop/)
-   a replacement kept the gap to a fraction of a millimetre and took
-   a little painted eye out of the picture. That might be a price
-   worth paying. Bring the still as well as the inspection.
+| To change | Work on | What stays put |
+| --- | --- | --- |
+| The rough intention | The [brush note](preproduction/garden/seats/B.notes.json) | Both paintings and the work on the bench |
+| What the face can carry | The [order](preproduction/sets/easel/home.ticket) | The stops and both local paintings |
+| How it looks | [Near](preproduction/garden/work/near.matte) or [far](preproduction/garden/work/far.matte) | The other face, stock, bearings and drawing |
 
-Keep each version, including the miss, in [the book](production/book.md).
-Pass the written record to another maker. Rebuilding the same thing
-is the first test. A new drawing in response to something the director
-noticed is the next.
+Try each change separately. Keep the original and the miss.
+On the [long blank](preproduction/matte/easel/plates/longer.png)
+the tooth retreats. A [rubbing](preproduction/matte/easel/plates/rubbed.png)
+covers most of the pencilled area. A [painted spur](preproduction/matte/easel/plates/tooth.png)
+leaves more sand around the end. Look at the right edge too. It
+still needs attention in both replies.
+
+Put the guide away. Ask another maker to recover the print from the
+order. What do they see first? Let them mark up the drawing again.
+Give the director the two versions before asking whether the passage
+should change. Keep the maker's reading and the director's decision
+separate in [the book](production/book.md).
+
+## When the picture needs a section
+
+Take a plan and elevation to [Sets](preproduction/sets/). Keep the
+bearing, wheel zero, pitch, signed turns and ratios. Ask what range
+the marks allow and let [Brocot](preproduction/sets/setting.md) find
+a simple ratio. Keep the rejected neighbours. Read the [shop's actual
+return](preproduction/machine-shop/language.md) and hang it again.
+
+Trace the view, the light and the gap for water separately. A clear
+stroke still has glass behind it. Two settings of the same cut can
+cast different shadows. The [overhead study](preproduction/garden/workshop/)
+shows how another millimetre can recover a mark and lose the light on
+it. Keep that problem for a physical set. The dry drawing gives us
+no distance through water.

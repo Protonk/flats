@@ -8,9 +8,11 @@ cuts and one kind of joined panel in local coordinates.
 
 The [Garden return](../garden/workshop/) uses both loose blanks.
 A 16 mm wide lip clears the bend gauge and fails the painter's window.
-For the [next exchange](../../production/PLAN.md#the-next-exchange)
-inspect the low section and report any edge beyond the available gauges.
-Keep [both worked orders](trials/) and the first refusal.
+For the [dry table](../sets/easel/), keep the two cuts and the
+[tight corners](../sets/easel/refused.ticket). The shop passes the
+stock. Matte refuses the drawing window. Either desk can return the
+work. The current [exchange](../../production/PLAN.md#the-next-exchange)
+uses these operations as they stand. Keep [both earlier orders](trials/).
 
 ## Shop experiments
 

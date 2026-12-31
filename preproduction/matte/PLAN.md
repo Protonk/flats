@@ -1,16 +1,26 @@
 # Plan for the matte department
 
-[Two workshop paintings](../garden/workshop/) are now registered to
-real returns. Keep the [window checks](language.md#registering-a-real-face),
-the asymmetric back-face test and the stroke across the joint.
-The [six drawings](../seats.md) remain independent of this exercise.
-No production painting has been chosen.
+**Work on the [matte table](easel/plates/table.html).** We have
+[three pairs of paintings](easel/) for the four framing references.
+The [window checks](language.md#registering-a-real-face) cover the
+returned stock. Keep the independent sources, the rounded corner
+refusal, the asymmetric back-face test and the stroke across the joint.
+
+## Another visit to a painting
+
+Trade one broad [brush note](../storyboards.md#brush-notes) with
+Storyboards. Try an answer on the other sheet. Can clearing the near
+coat give us what a new far stroke would cost? Keep the first print,
+the brushwork and the loss together. Let a second maker read the pair
+and write back. The [current call](../../production/book.md#current-call)
+keeps the director's framing preferences separate from crew trials.
+
+A narrow wire on the Cathedral print disappears under one-point
+sampling. Keep it as a control. Compare the fast and fine readings
+before changing a stroke. The older dial and currents remain available
+for a measurement independent of these drawings.
 
 ## Printing trials
-
-**The next test plate is a single slit crossing a painted line.** A viewer
-should be able to tell which sheet owns the line. The light calculation
-should say how much of it survives the crossing.
 
 1. **Find the smallest opening we can trust in a print.** Isolate a
    single slot from the dial over the seam on the sand. Try clear,
@@ -30,8 +40,8 @@ should say how much of it survives the crossing.
    crossing a panel off centre. Repainting the clear margin must
    leave the solid and the water gap unchanged.
 
-3. **Put two broad paintings in one shot.** Start from a
-   [blocking drawing](../storyboards.md#blocking). Ask the foreground
+3. **When the light is called, try a shadow.** Start from a
+   [physical section](../storyboards.md#blocking). Ask the foreground
    to hide something the sun can still reach. Try the chalk and apricot
    pair from [ocean science](../ocean-science/PLAN.md#work-on-the-fills) at two
    distances. Match bands by wavelength and convert millimetres to

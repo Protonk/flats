@@ -3,6 +3,23 @@
 The mood board collects things we have seen. The storyboard asks what
 someone could discover from one seat in our own picture.
 
+## Brush notes
+
+[Garden B](garden/seats/B.notes.json), [The Cathedral A](cathedral/seats/A.notes.json)
+and A Precipice [A](precipice/seats/A.notes.json) and [B](precipice/seats/B.notes.json)
+are the current field-of-view references. Use the
+[matte table](matte/easel/plates/table.html) to say where something
+might go. Make a broad mark in the 960 × 540 drawing, name what you
+hope to see there and which sheet might carry it. Include an opening
+as readily as a mass. For example, try following the sand with a
+brush 26 pixels wide.
+
+Keep this note editable beside the drawing. Sets can send back an
+awkward edge. A painter can give up part of the passage or lift colour
+from the other sheet. Return the [paired prints](matte/easel/) and
+a new note if the composition wants changing. Let someone look before
+showing the pencil line. Record the reader and what caught their eye.
+
 ## Finding the seat
 
 [Six seats](seats.md) puts all three pairs on the wall. Each has a near
@@ -26,13 +43,12 @@ look at the unmarked pictures first. Record any note in [the book](../production
 A second maker can then work from the drawings and the note. Keep both
 versions and describe what changed, including any loss.
 
-More pairs can follow if the seat needs work. Try changing the distance
-to the nearest obstruction, then looking across an edge and almost
-along it. Give each comparison its own question.
+Keep both Precipices in play. Changing the far coat is enough to try
+the wall. Leave a new distance or camera for a later call.
 
 ## Blocking
 
-Enlarge one passage for a shop study. Four or five values from black to white
+When a physical section is called, enlarge one passage for a shop study. Four or five values from black to white
 should do. Start with two broad painted sheets. Draw each separately,
 then put the two together. A plan seen from above and an elevation seen
 from the side should let us find the camera, the sun direction, the
@@ -100,10 +116,11 @@ exposure. Can we tell which print has lost the light?
 
 ## Keeping the pictures
 
-Give [Sets](sets/) the marks we care about and say what can give.
-Record the [order](sets/language.md) with the drawing. Bring the
-plan, elevation and photograph back after the shop returns the
-glass. The [production loop](../Notes%20on%20a%20production%20loop.md)
+For a dry exchange save the full order from the [matte table](matte/easel/).
+Keep the brush note, both paintings and the shop ticket together.
+For a wet section give [Sets](sets/) the marks we care about and say
+what can give. Record the [setting](sets/language.md) and bring back
+plan, elevation and photograph. The [production loop](../Notes%20on%20a%20production%20loop.md)
 can go round again.
 
 Three pictures may eventually stand together. One shows what we want,
@@ -111,7 +128,7 @@ another what we can arrange with glass and paint, and the third what we
 observed when we let the water run. The caption tells us which we are
 looking at.
 
-The proposed collections within each scene are `mood/`, `seats/`, `blocking/`,
-`light/` and `photography/`. Each grows as it gets plates to show.
-`work/` holds the editable selections and drawings behind them. A plate
-can travel with its figure number, caption and source credits.
+Each scene keeps its references in `mood/`, drawings and brush notes
+in `seats/`, and editable sheets and paintings in `work/`. The shared
+[dry proofs](matte/easel/plates/) travel together. Keep each figure
+number, caption and source credit with its plate.

@@ -1,10 +1,11 @@
 # Plan for Lighting
 
-[Garden's overhead study](../garden/workshop/) takes a local diffuse
-allowance and one angled ray. Keep the dim print. In the [next
-section](../../production/PLAN.md#the-next-exchange) trace light
-from a steady sky to the sand, then compare the same setup with the
-opening painted shut. Carry the measured loss back to the drawing.
+The [matte table](../matte/easel/) gives each coat flat unit light.
+Reading through the near coat there says nothing about a shadow.
+[Garden's overhead study](../garden/workshop/) used a local diffuse
+allowance and one angled ray. Keep the dim print. When a physical
+section is called, trace light from a steady sky to the sand and
+compare the same setup with the opening painted shut.
 
 ## Reflector trial
 
@@ -51,7 +52,7 @@ demonstrated that a viewer will notice it.
 
 ## One view worth lighting
 
-When Sets has a first pair, take the [blocking](../storyboards.md#blocking)
+When a wet set is called, take the [blocking](../storyboards.md#blocking)
 from the chosen seat and name one mark on each painting. Show the
 sun, sky, glass, water level, camera window and actual light paths
 in section. Check the [water gaps](../machine-shop/) and extend the

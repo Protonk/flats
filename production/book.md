@@ -2,27 +2,92 @@
 
 ## Current call
 
-**31 December 2026 · Still workshop 01 is on the wall.** Open the
-[review wall](wall.html) locally or download the single file. The
-[plan](PLAN.md) keeps Ink in the shop and Paint on storyboards.
-All three production seats remain open.
+**31 December 2026 · Matte table 02.** Open the [offline table](../preproduction/matte/easel/plates/table.html)
+locally or download the one file. [The four drawings and their returns](../preproduction/matte/easel/)
+are also available side by side. The [plan](PLAN.md) keeps the next
+exchange at the table.
+
+> I like Garden B, Precipice A or B, and Cathedral A. Those are nice overall shapes to work with for the field of view.
+
+Use these as broad framing references. Keep both Precipices. The
+director called for Matte to work with storyboards and set design.
+The low Garden section, camera trials, tank and screening are set aside.
+No production lens, distances, colour scheme or finished edges have
+been chosen. The director's earlier allowance still stands.
 
 > I'm prepared to tolerate a lot and a variable lot.
 
-The director is happy to begin with dim, diffusely lit sets and a camera
-with limited reach. Keep the differences visible. No single acceptable
-loss applies to every picture.
+Dim, diffusely lit sets and a camera with limited reach are welcome.
 
 | Owner | Delivered | Next |
 | --- | --- | --- |
-| Paint · Sol and Luna | [Garden 01](../preproduction/garden/seats/01.md), [The Cathedral 01](../preproduction/cathedral/seats/01.md), [A Precipice 01](../preproduction/precipice/seats/01.md) | Draw the low passage from two distances |
-| Ink · Sol and Luna | [Two orders](../preproduction/machine-shop/trials/), [working reader](../preproduction/machine-shop/language.md), [bridge](../preproduction/machine-shop/inspection/bridge.svg) | Inspect the tightest edge and the paint allowance in that section |
-| Sets with both crews | [Garden proof](../preproduction/garden/workshop/), [two other sections](../preproduction/sets/carrier/) | Rehang a fresh return by the same feature and inspect the whole blank |
-| Director | The general allowance above | Which passage is worth another drawing, and what change would you like to see? |
+| Paint · Sol and Luna | [Six paintings](../preproduction/matte/easel/#the-originals), [brush notes](../preproduction/storyboards.md#brush-notes) and a quieter ring | Read one passage and try a reply on the other sheet |
+| Ink · Sol and Luna | [Registered pair and refusal](../preproduction/sets/easel/), [tracing check](../preproduction/matte/easel/tracing.md) and an independent replay | Rehang the same faces, report the margins and give the unmarked print a fresh reading |
+| Matte with both crews | [Eight stills](../preproduction/matte/easel/plates/), [two replies](../preproduction/matte/easel/returns.mjs) to a recut and a [portable order](../preproduction/matte/easel/#give-the-saved-order-to-another-maker) | Keep parent and reply together. Return a note about the drawing if the paint cannot settle it |
+| Director | The broad shapes above | Which passage, if any, wants changing after seeing the paint? |
 
-No director's choice or specific revision is recorded. The crews can keep
-making specimens. The previous call for a tank and a card screening has
-been set aside. No first impression of the film has been collected.
+## Matte table 02 · 31 December 2026
+
+**Storyboards.** Paint Luna located the path and its interruption,
+the weight of the vault and the opening past the last step. Codex laid
+four broad pencil strokes on each of the four drawings. They can be
+moved or ignored independently of the paintings. Paint Sol painted
+both faces for each place. The A and B Precipices share every stroke
+except the far shoulder. Its gain in depth is an open question. The
+lower passage narrows and the pale wall draws attention from the steps.
+
+**Setting.** Ink Sol hung the blanks by their returned knees. Ink
+Luna checked the drawing scales. Paint Sol took a fresh look at the
+registration. All the dry studies have the same 8 mm separation.
+One [tight ticket](../preproduction/sets/easel/refused.ticket) passed
+the cutting bench and failed the painter's window at a rounded corner.
+It has no print. The easel uses fixed stops and the existing shop
+reader. These drawing scales give no camera position.
+
+**Garden B.** The dark bank costs us some of the first sweep of sand.
+A longer blank carries everything near 40 drawing pixels left. Codex
+tried two replies to the same note on that blank. Read the
+[paired counts](../preproduction/matte/easel/#garden--which-turn-do-we-follow)
+after looking at the [rubbing](../preproduction/matte/easel/plates/rubbed.png)
+and [spur](../preproduction/matte/easel/plates/tooth.png).
+Ink Sol could follow the sand farther with the rubbing. The spur
+sharpened the turn but its beads drew the eye back. Both crews
+flagged the vertical cutoff 20 pixels from the right edge. The
+paint window ends there in every long version. Both replies leave
+it exposed. A local repaint cannot move the window.
+
+**The Cathedral A.** The gallery loses some separation from the vault.
+Ink Sol first noticed [the hot ring](../preproduction/matte/easel/plates/cathedral-A.png).
+Paint Luna could see the ring and initially missed which coat owned
+it. A reading at (466, 182) found it on the far face. Paint Luna
+changed only that rim. Codex recovered [the quieter trial](../preproduction/matte/easel/plates/quieter.png)
+byte for byte at one sample per pixel, then printed both at four.
+The pale centre still caught Ink Sol's eye. The blue below the tip
+came sooner. Widening the opening was a separate crew suggestion,
+left untried. Neither suggestion came from the director.
+
+**Handoff.** WebKit at widths 1360 and 390 loaded the offline table.
+Tried all eight versions, source selection and refusals, a new brush
+note, lifting paint, undo, redo, saving and reopening. Ink Luna
+independently printed that saved order. The replay PNG and first
+record matched byte for byte on the same Mac. We disagreed over
+whose transmission was being counted. A probe of the last dab found
+clear paint on NEAR over an opaque terrace on FAR. The [new readings](../preproduction/matte/easel/plates/readings.json)
+name both coats. The saved-order [test](../preproduction/matte/easel/notes_test.mjs)
+keeps the fifth stroke. Of 400 samples, 397 are clear on NEAR.
+All 400 are opaque on FAR. The revised replay kept the PNG unchanged.
+
+**Receipt.** From the root, `sh production/check.sh` passed 142 tests,
+the drawing and department checks, the eight stills, readings and
+both offline reviews. The final eight-print check took 9.23 seconds
+with 105,349,120 bytes peak resident memory.
+Crew time was unmeasured. With `A_PULSO` pointing to the built
+[dependency](../sources/mathematics.md#a-pulso), `sh production/check-lean.sh`
+checked five files. The two relevant proofs cover passive paint and
+the tracing identities. The [grid counts](../preproduction/matte/easel/#read-a-stroke)
+are measurements. A fine green wire disappears in the fast preview.
+The dry proofs use independent flat illumination on each face.
+Wet optics, shadows and visitor readings are open.
 
 ## Still workshop 01 · 31 December 2026
 

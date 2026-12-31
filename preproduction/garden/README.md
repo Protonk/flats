@@ -7,10 +7,10 @@
 The eye is down among the tables. We can see the underside of the nearest
 one. The next one has a skyline.
 
-In the first pair of views, let a dark shelf cut across a pale floor.
-Lower the eye until the sand almost closes up between them. Then come
-back up just far enough for the eye to follow a path through the gap.
-Which view makes the shelf seem bigger?
+**Use B for the broad framing.** In the [first painted pair](../matte/easel/plates/garden-B.png)
+the dark bank takes a bite out of the sand. Try a [round end](../matte/easel/plates/rubbed.png)
+and a [painted spur](../matte/easel/plates/tooth.png) on the same
+longer piece. Which way does the sand bend now?
 
 The sand has a second job. A passing band of light ought to be able to
 pick out several unrelated objects and still have somewhere quiet to land.

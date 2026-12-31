@@ -166,6 +166,12 @@ sample point. A legal feature can be too small to survive printing.
 
 ## Registering a real face
 
+The [matte table](easel/) handles two paintings at once. A board note
+stays outside the language. The painter can take it onto either face
+once, as a disc lasso and a series of local `lay` lines. Try a clear
+stroke over the near shape to expose far paint. Rehang the same file
+on new stock to see the stroke travel with its face.
+
 For a shop proof, [register](work/register.mjs) a program against the
 freshly inspected [ticket](../machine-shop/language.md). Use the exact
 upper-case ID. Front means the top broad face, back the underside. Both

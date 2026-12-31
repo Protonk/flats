@@ -23,9 +23,10 @@ colour and finished edges remain open. Dim, diffusely lit sets and
 a camera with limited reach are acceptable. The [brief](brief.md)
 describes what we hope a visitor might discover in each view.
 
-The director chose [three paintings by Samuel Palmer](../preproduction/#samuel-palmer)
-for texture. The [pairings with the views](#three-paintings-by-palmer--31-december-2026)
-are suggestions from the crew.
+The director chose three paintings each by [Samuel Palmer](../preproduction/#samuel-palmer)
+and [Édouard Vuillard](../preproduction/#édouard-vuillard) for texture.
+The crew suggests how to pair [Palmer](#three-paintings-by-palmer--31-december-2026)
+and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 
 | Owner | Open question |
 | --- | --- |
@@ -35,6 +36,27 @@ are suggestions from the crew.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Three paintings by Vuillard · 31 December 2026
+
+Ink looked for the first clue to distance in each picture. Paint
+looked for the repeated marks. We traded questions and kept the
+director’s order for three possible drawings.
+
+- In [Garden](../preproduction/garden/mood/03.md), try the dark lines
+  that divide both the paving and the leaves. Can a small fan on the
+  sand tell us how big the one on the lip is?
+- In [The Cathedral](../preproduction/cathedral/mood/03.md), try the
+  strip of blue behind the trees. How far can we move one piece before
+  the openings seem to lead to different places?
+- In [A Precipice](../preproduction/precipice/mood/03.md), borrow the
+  resemblance between flowers in a vase and flowers on a wall. Could
+  a single fine stem bring a whole spray forward?
+
+All three [Commons files](../preproduction/sources/references.json)
+match the originals byte for byte. The link for *Les deux écoliers*
+showed a 960-pixel preview. The board uses Rvalette’s full 2,010 × 4,464
+photograph. The prints and framing choices remain unchanged.
 
 ## Three paintings by Palmer · 31 December 2026
 

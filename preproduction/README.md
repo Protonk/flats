@@ -35,6 +35,29 @@ and [*A Bay Scene*, Aberdeen Art Gallery](https://commons.wikimedia.org/wiki/Fil
 All three images come from Wikimedia Commons. Each board gives the
 source and reuse terms.
 
+## Édouard Vuillard
+
+| [The Chestnuts](garden/mood/03.md) | [Les deux écoliers](cathedral/mood/03.md) | [La musique](precipice/mood/03.md) |
+| --- | --- | --- |
+| [![A street seen from above through broad green leaves](sources/vuillard-the-chestnuts.jpg)](garden/mood/03.md) | [![Two boys under the trees with a pale blue band beyond the trunks](sources/vuillard-les-deux-ecoliers.jpg)](cathedral/mood/03.md) | [![A bouquet on the piano meets the flowers on the wallpaper](sources/vuillard-interior-1896.jpg)](precipice/mood/03.md) |
+| Find the head between the leaves. | Follow the blue across the trees. | Find a flower you could pick. |
+
+**Figure 3.** Which things are close together? A head and a leaf
+can be much the same size. A line of blue can run behind a whole
+grove. Two flowers can touch across the width of a room.
+
+Vuillard painted the [design for a Tiffany window](https://dma.org/art/collection/object/5333315)
+in 1894–95. The lines for the lead also draw the street. In
+[*Les deux écoliers*, 1894](https://fine-arts-museum.be/fr/la-collection/edouard-vuillard-les-deux-ecoliers)
+the trunks divide the view. For [*La musique*, 1896](https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/personnages-dans-un-interieur-la-musique),
+the Petit Palais describes a room laid out in parallel planes and
+a way of painting borrowed from the theatre.
+
+The [photograph of *Les deux écoliers*](https://commons.wikimedia.org/wiki/File:Edouard_Vuillard-Les_deux_%C3%A9coliers.jpg)
+is by Rvalette, reproduced unchanged under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Each board links to the original on Wikimedia Commons.
+
 ## From reference to drawing
 
 Each picture above opens a mood board. Compare the [six drawings](seats.md)

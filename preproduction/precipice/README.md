@@ -4,6 +4,7 @@
 
 - [Mood board 1 · What holds the blue open?](mood/01.md)
 - [Mood board 2 · How far away is that sail?](mood/02.md)
+- [Mood board 3 · Which flowers belong to the wall?](mood/03.md)
 
 [Compare the two drawings](seats/01.md) · [All six drawings](../seats.md)
 

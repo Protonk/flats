@@ -4,6 +4,7 @@
 
 - [Mood board 1 · How much room under a table?](mood/01.md)
 - [Mood board 2 · Where did the rail go?](mood/02.md)
+- [Mood board 3 · How big is a leaf?](mood/03.md)
 
 [Compare the two viewpoints](seats/01.md) · [All six drawings](../seats.md)
 

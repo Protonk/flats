@@ -19,6 +19,18 @@ Each print opens a mood board. All three camera positions are open.
 The [storyboard studies](storyboards.md) begin with the view before the water moves.
 The [commission](../workshop/commission.md) describes the pictures we have in mind.
 
+## Photography
+
+| Pinhole | f/10 · focus on the sand |
+| --- | --- |
+| [![A sharp branch across two pale lines of sand](photography/plates/pinhole.png)](photography/) | [![A point of light appears against the soft branch](photography/plates/sand.png)](photography/) |
+
+[A photograph of a hole](photography/) tests whether a dot of light can
+get past a branch. The [camera bench](photography/bench.md) is common to
+all three scenes.
+
+## Printing the mood boards
+
 The [catalogue](sources/references.json) holds the credits and reuse terms.
 [The printer](tools/print_mood.py) combines them with each scene’s
 editable selections in `work/`. From the repository root,

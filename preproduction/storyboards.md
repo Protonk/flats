@@ -41,6 +41,11 @@ and we have no evidence yet that the water will oblige.
 
 ## Photography
 
+In [A photograph of a hole](photography/), the ray from the center of
+the pupil meets a painted branch. A ray from farther out slips past it.
+Where two shapes nearly meet, draw both paths through the camera window.
+Mark the distances to the nearest edge and to the subject in the plan.
+
 At the chosen seat compare a sharp foreground, a soft foreground and a
 view sharp all the way back. Keep the lighting the same. Compare exposures
 separately. Which choice makes the nearest object look small enough to pick up?

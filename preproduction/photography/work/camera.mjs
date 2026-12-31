@@ -16,7 +16,7 @@ export const pupilRadius = focal / (2 * fNumber);
 export const focus = (depth) => airGap + glass / glassIndex + depth / waterIndex;
 
 // Snell at parallel faces. Convert a transverse air slope to slope in medium n.
-function ratio(n, slopeSquared) {
+export function ratio(n, slopeSquared) {
   return 1 / Math.sqrt(n * n + (n * n - 1) * slopeSquared);
 }
 

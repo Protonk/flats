@@ -1,0 +1,59 @@
+matte 1
+face proof front
+window 480 320
+
+# Sounding card. Two tongues of sand seen across the tide line.
+pigment chalk reflect .94 .94 .94 transmit 0 0 0
+pigment apricot reflect .97 .352 .133 transmit 0 0 0
+pigment kelp reflect .009 .052 .049 transmit 0 0 0
+pigment bottle reflect .019 .139 .116 transmit 0 0 0
+pigment ink reflect .003 .018 .026 transmit 0 0 0
+pigment mint reflect .19 .57 .42 transmit 0 0 0
+pigment brass reflect .81 .53 .16 transmit 0 0 0
+fill ground wash kelp bottle 235 75
+fill white solid chalk
+fill fruit solid apricot
+fill shadow solid ink
+fill foam solid mint
+fill metal solid brass
+fill ruling bands ink bottle 3 .54 68
+edge cut sharp
+edge key rim 1.25 ink
+edge line rim .95 mint
+edge bright rim .85 brass
+
+lasso page box 480 320 0
+lasso bank box 296 62 31
+lasso passage box 270 42 21
+lasso pool box 146 15 7.5
+lasso curl box 105 6 3
+lasso channel box 80 2 1
+lasso tick box .85 3 0
+lasso major box 1.3 7 0
+lasso hub disc 5
+lasso pin disc 2
+lasso bead disc 1.3
+
+lay page ground cut at 0 0
+lay bank ruling line at -23 41 turn 5
+lay bank shadow bright at 23 -41 turn 5
+lay passage white key at -18 35
+lay passage fruit key at 18 -35
+
+# Two hooked ends and a pair of shoals outside the readings.
+lay pool ground cut at -133 54 turn 8
+lay pool ground cut at 133 -54 turn 8
+lay curl foam cut at -115 65 turn 8
+lay curl metal cut at 115 -65 turn 8
+lay channel shadow cut at -128 64 turn 8
+lay channel shadow cut at 128 -64 turn 8
+lay hub shadow bright at 97 35
+lay hub shadow line at -97 -35
+lay pin metal cut at 97 35
+lay pin foam cut at -97 -35
+
+# A 5 mm comb with a longer tooth every 25 mm.
+lay tick foam cut at -100 0 row 41 5 0
+lay major white cut at -100 0 row 9 25 0
+lay bead metal cut at 0 7
+lay bead white cut at 0 -7

@@ -1,12 +1,22 @@
-# The first crossing
+# Before the first crossing
 
-Start with [one paddle stroke and a strip of sunlight crossing painted sand](../experiments/attribution.md). Send the light through a gap in an inclined painting. Measure the water going round the glass. Would anything we did to the flow at that edge be visible on the sand? Find out before painting a colony.
+First compare [three seats](../preproduction/) and see how much two large
+mattes can do in each. A foreground and a background ought to give us
+plenty to argue about. Keep the early pictures, even if they come out dark,
+greenish and washed out, with very little pattern in the light. A cheap
+tourist camera looking into the shallows would be an encouraging first result.
+
+Once we have a view worth lighting, [one paddle stroke and a strip of sunlight
+crossing painted sand](../experiments/attribution.md) could tell us something.
+Send the light through a gap in an inclined painting. Measure the water going
+round the glass. Would anything we did to the flow at that edge be visible
+on the sand?
 
 ## What the three views would share
 
 | Choice | Consequence |
 | --- | --- |
-| One arrangement, two descriptions | The solid outline stops water. The painted pattern admits light. Check that the sheets fit in three dimensions even where the eye sees a single continuous surface. Begin with invisible clear glass. |
+| One arrangement, two descriptions | The solid outline stops water. The painted pattern admits light. Check that the sheets fit in three dimensions even where the eye sees a single continuous surface. An invisible support is a useful early approximation. |
 | Fixed eye, changing light paths | [Save the surfaces behind each pixel in order](../sources/graphics.md). Recompute where the waves send sunlight and which holes it gets through. Bending the return path can invalidate that list. |
 | Water resolved through depth | Start with [a vertical section](../sources/water.md) for a controlled comparison. A browser model using a few layers might be affordable. An inclined sheet can split a single column into disconnected parts. Reserve a fully three-dimensional comparison for possible leaks and flow around the sides. |
 | Light and stored energy | Carry wavelength and power on both journeys. Begin with direct light at fixed exposure. Test a colored bounce before spending [the afterglow allowance](../sources/light.md). Each addition needs a way to turn it off in a comparison. |
@@ -20,10 +30,19 @@ Borrow [Freeboard’s private copy](../sources/mathematics.md). Park the origina
 
 Replay from the same instant with a different delay or placement. Removing a machine leaves a wake. Discarding the copy and resuming the parked original leaves none. Begin locally with a privately shared world file. A hosted workshop would need access control. A query string on a public page would invite everyone.
 
-## The answers that change the order
+## What the first drawings can settle
 
-1. **Can a distant edge stay perfectly still?** If it must swim a little, first measure how much a plausible salt gradient can shift the view through a slit. Otherwise begin with [the moving sunlight](../experiments/attribution.md).
-2. **May the visitor ever catch the glass?** A glint at an unexpected edge would be a lovely admission. It would also put thickness, pairs of reflections and grazing angles into the first optical experiment.
-3. **What scale feels right?** A tabletop garden and a reef large enough to swim across can fit the same frame. Pick a crossing time or a familiar length and we can test the other. If the reds require another scale, record that departure.
-4. **Should the sand look pink beside a pink colony even at rest?** If only the passing light should reveal the pink, include a changing reflection from the coral in [the first sand comparison](../studies/sand.md). If a dark passage should remember that visit for a minute, bring the energy store forward too.
-5. **Would an interesting wake that stays invisible be a satisfactory first result?** If so, start with a finite plate in three dimensions and compare forces and flow around its rim. If the first result must carry the eye, the little strip of sand has the better claim.
+**Scale.** Garden could be a little diorama three feet below the surface.
+That is a trial depth. The ambition is forty feet tall on the screen.
+Compare the amount hidden by the foreground and the effect of focus before
+committing to dimensions. Keep the [consequences for waves and color](../sources/water.md#making-garden-smaller)
+with any scale we try.
+
+**Glass.** The visitor may catch sight of an unpainted edge. Eventually try
+[highly transparent glass](../sources/light.md#through-the-opening) with
+thickness and rounded edges. The painted face stays flat. Record where we
+let clear glass pass light unchanged in the meantime.
+
+**Open questions.** Let the light tell us whether distant outlines will
+appear to move. Try the [pink beside the sand](../studies/sand.md) both at
+rest and under passing light. Neither effect is promised.

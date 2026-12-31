@@ -11,7 +11,7 @@ the sun are fixed. Only water moves.
 
 [Preproduction](preproduction/) opens with three possible seats and
 [a storyboard for an arch](preproduction/storyboards.md#the-arch).
-The [first water experiment](experiments/attribution.md) is still a proposal.
+The [first water experiment](workshop/choices.md) is still a proposal.
 There is no running scene yet.
 
 The [film comparisons](sources/cinema.md) include the real shadows of

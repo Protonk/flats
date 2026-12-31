@@ -1,0 +1,575 @@
+{
+  "units": "mm",
+  "rig": {
+    "portZ": 16,
+    "filmWidth": 36,
+    "sunX": 0.55,
+    "sunY": -0.25,
+    "diffuse": 0.76,
+    "gain": 0.47
+  },
+  "sampling": "960 × 540, 4 × 4 film points, two pupil rays each. Sparse control 2 × 2.",
+  "cuts": {
+    "shelf": {
+      "order": "SET 1\nBOARD shelf\nORDER lip LENGTH 120mm WIDTH 24mm BEVEL 3/20mm\nRESERVE 1/20mm\n\nWHEEL dip PITCH 1/720turn\nDRIVE lip.hinge FROM dip\nADVANCE dip 1\nLOCK\n",
+      "request": "JOB SHELF\nUNITS MM\nSTOCK PURE\nN010 RECT BED X160 Y80 R8 T2\nN020 ELLIPSE LIP X120 Y24 T2\nN030 BEVEL BED W0.15 A45\nN040 BEVEL LIP W0.15 A45\nN050 INSPECT\n",
+      "delivery": {
+        "job": "SHELF",
+        "status": "inspected",
+        "stock": "PURE",
+        "units": "MM",
+        "parts": {
+          "BED": {
+            "id": "BED",
+            "shape": "RECT",
+            "x": 160,
+            "y": 80,
+            "t": 2,
+            "r": 8,
+            "exact": {
+              "r": "8",
+              "x": "160",
+              "y": "80",
+              "t": "2",
+              "w": "0.15"
+            },
+            "join": null,
+            "radius": 8,
+            "minimum": 1,
+            "features": {
+              "centre": [
+                0,
+                0,
+                0
+              ],
+              "knee": [
+                79.85,
+                0,
+                -1
+              ]
+            },
+            "w": 0.15,
+            "faces": {
+              "top": {
+                "z": 1,
+                "inset": 0.15
+              },
+              "underside": {
+                "z": -1,
+                "inset": 0.15
+              }
+            }
+          },
+          "LIP": {
+            "id": "LIP",
+            "shape": "ELLIPSE",
+            "x": 120,
+            "y": 24,
+            "t": 2,
+            "r": null,
+            "exact": {
+              "r": null,
+              "x": "120",
+              "y": "24",
+              "t": "2",
+              "w": "0.15"
+            },
+            "join": null,
+            "radius": 2.4000000000000004,
+            "minimum": 1,
+            "features": {
+              "centre": [
+                0,
+                0,
+                0
+              ],
+              "knee": [
+                59.85,
+                0,
+                -1
+              ]
+            },
+            "w": 0.15,
+            "faces": {
+              "top": {
+                "z": 1,
+                "inset": 0.15
+              },
+              "underside": {
+                "z": -1,
+                "inset": 0.15
+              }
+            }
+          }
+        },
+        "joint": null
+      },
+      "gap": {
+        "minimumMm": 0.5500000000000003,
+        "requiredMm": 0.5,
+        "reserveMarginMm": 0.050000000000000266,
+        "toleranceMm": 1e-10
+      },
+      "hinge": {
+        "fixedXmm": 59.85,
+        "targetHeightAboveBedTopMm": 0.55,
+        "localKneeMm": [
+          59.85,
+          -1
+        ],
+        "otherLocalKneeMm": [
+          -59.85,
+          -1
+        ],
+        "worldMm": [
+          59.85,
+          1.5500000000000003
+        ]
+      },
+      "eyeFilmX": -2.62,
+      "apricot": {
+        "centre": {
+          "cap": {
+            "x": -1.8375590476211414,
+            "y": 0,
+            "z": 2.0883186738371045
+          },
+          "bed": [
+            -1.9019419595090485,
+            0
+          ],
+          "shadow": {
+            "x": -2.50610028621648,
+            "y": 0.27353818067195834,
+            "z": 2.0941527226878334
+          },
+          "lastUpper": "clear",
+          "lastLower": "point",
+          "through": 1,
+          "toSand": 1,
+          "linear": [
+            0.47,
+            0.46059999999999995,
+            0.376
+          ]
+        },
+        "count": 4096,
+        "seen": 4096,
+        "mean": [
+          0.46742108154299167,
+          0.45772159423833164,
+          0.37413652343748177
+        ]
+      },
+      "chalkFilmX": 0,
+      "chalk": {
+        "centre": {
+          "cap": {
+            "x": -0.0022789913863547895,
+            "y": 0,
+            "z": 2.072303037276914
+          },
+          "bed": [
+            0,
+            0
+          ],
+          "shadow": {
+            "x": -0.5949126287221915,
+            "y": 0.26936866893766387,
+            "z": 2.0774746757506555
+          },
+          "lastUpper": "branch",
+          "lastLower": "tick",
+          "through": 0,
+          "toSand": 1,
+          "linear": [
+            0.0030547797584128253,
+            0.01715243051481629,
+            0.019502283687091507
+          ]
+        },
+        "count": 4096,
+        "seen": 0,
+        "mean": [
+          0.0030547791495437286,
+          0.017152423411343466,
+          0.01950227617770585
+        ]
+      }
+    },
+    "long": {
+      "order": "SET 1\nBOARD shelf\nORDER lip LENGTH 124mm WIDTH 24mm BEVEL 3/20mm\nRESERVE 1/20mm\n\nWHEEL dip PITCH 1/720turn\nDRIVE lip.hinge FROM dip\nADVANCE dip 1\nLOCK\n",
+      "request": "JOB SHELF\nUNITS MM\nSTOCK PURE\nN010 RECT BED X160 Y80 R8 T2\nN020 ELLIPSE LIP X124 Y24 T2\nN030 BEVEL BED W0.15 A45\nN040 BEVEL LIP W0.15 A45\nN050 INSPECT\n",
+      "delivery": {
+        "job": "SHELF",
+        "status": "inspected",
+        "stock": "PURE",
+        "units": "MM",
+        "parts": {
+          "BED": {
+            "id": "BED",
+            "shape": "RECT",
+            "x": 160,
+            "y": 80,
+            "t": 2,
+            "r": 8,
+            "exact": {
+              "r": "8",
+              "x": "160",
+              "y": "80",
+              "t": "2",
+              "w": "0.15"
+            },
+            "join": null,
+            "radius": 8,
+            "minimum": 1,
+            "features": {
+              "centre": [
+                0,
+                0,
+                0
+              ],
+              "knee": [
+                79.85,
+                0,
+                -1
+              ]
+            },
+            "w": 0.15,
+            "faces": {
+              "top": {
+                "z": 1,
+                "inset": 0.15
+              },
+              "underside": {
+                "z": -1,
+                "inset": 0.15
+              }
+            }
+          },
+          "LIP": {
+            "id": "LIP",
+            "shape": "ELLIPSE",
+            "x": 124,
+            "y": 24,
+            "t": 2,
+            "r": null,
+            "exact": {
+              "r": null,
+              "x": "124",
+              "y": "24",
+              "t": "2",
+              "w": "0.15"
+            },
+            "join": null,
+            "radius": 2.32258064516129,
+            "minimum": 1,
+            "features": {
+              "centre": [
+                0,
+                0,
+                0
+              ],
+              "knee": [
+                61.85,
+                0,
+                -1
+              ]
+            },
+            "w": 0.15,
+            "faces": {
+              "top": {
+                "z": 1,
+                "inset": 0.15
+              },
+              "underside": {
+                "z": -1,
+                "inset": 0.15
+              }
+            }
+          }
+        },
+        "joint": null
+      },
+      "gap": {
+        "minimumMm": 0.5500000000000003,
+        "requiredMm": 0.5,
+        "reserveMarginMm": 0.050000000000000266,
+        "toleranceMm": 1e-10
+      },
+      "hinge": {
+        "fixedXmm": 59.85,
+        "targetHeightAboveBedTopMm": 0.55,
+        "localKneeMm": [
+          61.85,
+          -1
+        ],
+        "otherLocalKneeMm": [
+          -61.85,
+          -1
+        ],
+        "worldMm": [
+          59.85,
+          1.5500000000000003
+        ]
+      },
+      "eyeFilmX": -2.62,
+      "apricot": {
+        "centre": {
+          "cap": {
+            "x": 0.16244095237885858,
+            "y": 0,
+            "z": 2.0883186738371045
+          },
+          "bed": [
+            -1.9019419595090485,
+            0
+          ],
+          "shadow": {
+            "x": -0.5061002862164798,
+            "y": 0.27353818067195834,
+            "z": 2.0941527226878334
+          },
+          "lastUpper": "branch",
+          "lastLower": "point",
+          "through": 0,
+          "toSand": 1,
+          "linear": [
+            0.0030706982836303507,
+            0.01733814664235409,
+            0.019698612164774323
+          ]
+        },
+        "count": 4096,
+        "seen": 0,
+        "mean": [
+          0.003070803035902332,
+          0.017339368752193853,
+          0.01969990410946212
+        ]
+      },
+      "chalkFilmX": 0,
+      "chalk": {
+        "centre": {
+          "cap": {
+            "x": 1.9977210086136452,
+            "y": 0,
+            "z": 2.072303037276914
+          },
+          "bed": [
+            0,
+            0
+          ],
+          "shadow": {
+            "x": 1.4050873712778085,
+            "y": 0.26936866893766387,
+            "z": 2.0774746757506555
+          },
+          "lastUpper": "clear",
+          "lastLower": "tick",
+          "through": 1,
+          "toSand": 1,
+          "linear": [
+            0.47,
+            0.46059999999999995,
+            0.376
+          ]
+        },
+        "count": 4096,
+        "seen": 4096,
+        "mean": [
+          0.4700000000000235,
+          0.46060000000005147,
+          0.37599999999998085
+        ]
+      }
+    },
+    "returned": {
+      "order": "SET 1\nBOARD shelf\nORDER lip LENGTH 124mm WIDTH 24mm BEVEL 1/4mm\nRESERVE 1/20mm\n\nWHEEL dip PITCH 1/720turn\nDRIVE lip.hinge FROM dip\nADVANCE dip 1\nLOCK\n",
+      "request": "JOB SHELF\nUNITS MM\nSTOCK PURE\nN010 RECT BED X160 Y80 R8 T2\nN020 ELLIPSE LIP X124 Y24 T2\nN030 BEVEL BED W0.15 A45\nN040 BEVEL LIP W0.25 A45\nN050 INSPECT\n",
+      "delivery": {
+        "job": "SHELF",
+        "status": "inspected",
+        "stock": "PURE",
+        "units": "MM",
+        "parts": {
+          "BED": {
+            "id": "BED",
+            "shape": "RECT",
+            "x": 160,
+            "y": 80,
+            "t": 2,
+            "r": 8,
+            "exact": {
+              "r": "8",
+              "x": "160",
+              "y": "80",
+              "t": "2",
+              "w": "0.15"
+            },
+            "join": null,
+            "radius": 8,
+            "minimum": 1,
+            "features": {
+              "centre": [
+                0,
+                0,
+                0
+              ],
+              "knee": [
+                79.85,
+                0,
+                -1
+              ]
+            },
+            "w": 0.15,
+            "faces": {
+              "top": {
+                "z": 1,
+                "inset": 0.15
+              },
+              "underside": {
+                "z": -1,
+                "inset": 0.15
+              }
+            }
+          },
+          "LIP": {
+            "id": "LIP",
+            "shape": "ELLIPSE",
+            "x": 124,
+            "y": 24,
+            "t": 2,
+            "r": null,
+            "exact": {
+              "r": null,
+              "x": "124",
+              "y": "24",
+              "t": "2",
+              "w": "0.25"
+            },
+            "join": null,
+            "radius": 2.32258064516129,
+            "minimum": 1,
+            "features": {
+              "centre": [
+                0,
+                0,
+                0
+              ],
+              "knee": [
+                61.75,
+                0,
+                -1
+              ]
+            },
+            "w": 0.25,
+            "faces": {
+              "top": {
+                "z": 1,
+                "inset": 0.25
+              },
+              "underside": {
+                "z": -1,
+                "inset": 0.25
+              }
+            }
+          }
+        },
+        "joint": null
+      },
+      "gap": {
+        "minimumMm": 0.5500000000000003,
+        "requiredMm": 0.5,
+        "reserveMarginMm": 0.050000000000000266,
+        "toleranceMm": 1e-10
+      },
+      "hinge": {
+        "fixedXmm": 59.85,
+        "targetHeightAboveBedTopMm": 0.55,
+        "localKneeMm": [
+          61.75,
+          -1
+        ],
+        "otherLocalKneeMm": [
+          -61.75,
+          -1
+        ],
+        "worldMm": [
+          59.85,
+          1.5500000000000003
+        ]
+      },
+      "eyeFilmX": -2.62,
+      "apricot": {
+        "centre": {
+          "cap": {
+            "x": 0.06244095237885716,
+            "y": 0,
+            "z": 2.0883186738371045
+          },
+          "bed": [
+            -1.9019419595090485,
+            0
+          ],
+          "shadow": {
+            "x": -0.6061002862164813,
+            "y": 0.27353818067195834,
+            "z": 2.0941527226878334
+          },
+          "lastUpper": "branch",
+          "lastLower": "point",
+          "through": 0,
+          "toSand": 1,
+          "linear": [
+            0.003061034289791077,
+            0.01722540004756256,
+            0.019579422907423275
+          ]
+        },
+        "count": 4096,
+        "seen": 0,
+        "mean": [
+          0.0030611390420630475,
+          0.017226622157402376,
+          0.019580714852110947
+        ]
+      },
+      "chalkFilmX": 0,
+      "chalk": {
+        "centre": {
+          "cap": {
+            "x": 1.8977210086136438,
+            "y": 0,
+            "z": 2.072303037276914
+          },
+          "bed": [
+            0,
+            0
+          ],
+          "shadow": {
+            "x": 1.305087371277807,
+            "y": 0.26936866893766387,
+            "z": 2.0774746757506555
+          },
+          "lastUpper": "clear",
+          "lastLower": "tick",
+          "through": 1,
+          "toSand": 1,
+          "linear": [
+            0.47,
+            0.46059999999999995,
+            0.376
+          ]
+        },
+        "count": 4096,
+        "seen": 4096,
+        "mean": [
+          0.4700000000000235,
+          0.46060000000005147,
+          0.37599999999998085
+        ]
+      }
+    }
+  }
+}

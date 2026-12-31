@@ -19,3 +19,6 @@ Whether a pink neighbor colors it at rest is [a question for the paint](../../st
 Start in [warm lagoon water](../ocean-science/#the-first-fills). Look at
 the same apricot on two tables. How far can the second one be before
 we would mix the paint differently?
+
+[The workshop](workshop/) borrows the bend in the sand. One replacement
+shelf gives us a chalk stroke and takes away an apricot eye.

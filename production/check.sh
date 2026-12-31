@@ -11,4 +11,4 @@ for department in machine-shop matte ocean-science civil-engineering lighting se
 do
   sh "preproduction/$department/print.sh" --check
 done
-deno run -R=preproduction/sets/plates production/estimate.mjs
+sh preproduction/garden/workshop/check.sh

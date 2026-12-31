@@ -75,6 +75,22 @@ Deno.test("uniform scaling preserves the cut and placement verdicts", () => {
   }
 });
 
+Deno.test("the live bench can reach every recommended lift in one adjustment", () => {
+  for (let i = 0; i <= 100; i++) {
+    for (let z = 2800; z <= 3600; z++) {
+      const angle = i / 100;
+      const reading = measure(stock, limits, z / 1000, angle);
+      if (reading.state === "pass") {
+        assert.equal(reading.suggestedLift, 0);
+        continue;
+      }
+      const height = Number((z / 1000 + reading.suggestedLift).toFixed(3));
+      assert.ok(height <= 3.6);
+      assert.equal(measure(stock, limits, height, angle).state, "pass");
+    }
+  }
+});
+
 Deno.test("refuse impossible blanks and setups beyond this gauge", () => {
   for (
     const edit of [

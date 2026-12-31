@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<title>Water under the lip</title>
+<defs>
+  <linearGradient id="glass" x2="0.35" y2="1">
+    <stop stop-color="#a1ece0" stop-opacity=".39"/>
+    <stop offset=".56" stop-color="#529f9a" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#8dd0bf" stop-opacity=".32"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 24 V0 H24" stroke="#305357" stroke-width="1" fill="none"/>
+  </pattern>
+  <style>
+    text { font-family: Menlo, "DejaVu Sans Mono", monospace }
+    .glass { fill: url(#glass); stroke: #b9e8dc; stroke-width: 1.6 }
+    .title { font-family: Georgia, "DejaVu Serif", serif; font-size: 46px; fill: #f2f4e7 }
+  </style>
+</defs>
+<rect width="1200" height="760" fill="#0d282e"/>
+<text x="48" y="46" text-anchor="start" font-size="17" fill="#82e0c4">FLATS   /   MACHINE SHOP     02</text>
+<text x="1152" y="46" text-anchor="end" font-size="17" fill="#a8c9c4">PURE     /     MILLIMETRES</text>
+<text class="title" x="46" y="108">Water under the lip</text>
+<text x="1152" y="105" text-anchor="end" font-size="20" fill="#f2f4e7">Required gap  0.5</text>
+<path d="M48 142 L1152 142" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<text x="102" y="188" text-anchor="start" font-size="18" fill="#f2f4e7">LIP   /   0.50°</text>
+<text x="1098" y="188" text-anchor="end" font-size="18" fill="#f2f4e7">Centers  3 apart</text>
+<polygon class="glass" points="102,240.0463 102.9338,239.1125 1097.0662,239.1125 1098,240.0463 1098,250.6287 1097.0662,251.5625 102.9338,251.5625 102,250.6287"/>
+<polygon class="glass" points="226.5604,218.1121 227.5023,217.1865 972.6064,223.6889 973.532,224.6308 973.4396,235.2129 972.4977,236.1385 227.3936,229.6361 226.468,228.6942"/>
+<path d="M600 175 L600 285" fill="none" stroke="#a8c9c4" stroke-dasharray="7 7"/>
+<circle cx="972.4977411353294" cy="236.13847557719552" r="22" fill="none" stroke="#ffae7d" stroke-width="2"/>
+<text x="102" y="291" text-anchor="start" font-size="17" fill="#a8c9c4">BED</text>
+<text x="1098" y="291" text-anchor="end" font-size="17" fill="#a8c9c4">Section through Y = 0</text>
+<text x="48" y="345" text-anchor="start" font-size="24" fill="#f2f4e7">0.00°</text>
+
+<text x="306" y="345" text-anchor="end" font-size="17" fill="#82e0c4">PASS</text>
+<clipPath id="tip0"><rect x="48" y="367" width="258" height="219"/></clipPath>
+<g clip-path="url(#tip0)"><rect x="48" y="367" width="258" height="219" fill="url(#grid)"/>
+<polygon class="glass" points="-20716.59,567.41 -20694.18,545 3165,545 3187.41,567.41 3187.41,821.39 3165,843.8 -20694.18,843.8 -20716.59,821.39"/><polygon class="glass" points="-17728.59,119.21 -17706.18,96.8 177,96.8 199.41,119.21 199.41,373.19 177,395.6 -17706.18,395.6 -17728.59,373.19"/><path d="M48 470.3 L306 470.3" fill="none" stroke="#f8db83" stroke-dasharray="6 5"/><path d="M177 545 V395.6" stroke="#82e0c4" stroke-width="3"/><circle cx="177" cy="395.6" r="4.5" fill="#82e0c4"/><circle cx="177" cy="545" r="4.5" fill="#82e0c4"/>
+</g><rect x="48" y="367" width="258" height="219" fill="none" stroke="#507479"/>
+<text x="48" y="634" text-anchor="start" font-size="27" fill="#82e0c4">1.0000 mm</text>
+<text x="48" y="671" text-anchor="start" font-size="18" fill="#a8c9c4">X  59.8500</text>
+<text x="330" y="345" text-anchor="start" font-size="24" fill="#f2f4e7">0.45°</text>
+
+<text x="588" y="345" text-anchor="end" font-size="17" fill="#82e0c4">PASS</text>
+<clipPath id="tip1"><rect x="330" y="367" width="258" height="219"/></clipPath>
+<g clip-path="url(#tip1)"><rect x="330" y="367" width="258" height="219" fill="url(#grid)"/>
+<polygon class="glass" points="-20434.59,567.41 -20412.18,545 3447,545 3469.41,567.41 3469.41,821.39 3447,843.8 -20412.18,843.8 -20434.59,821.39"/><polygon class="glass" points="-17445.3162,48.8115 -17422.7308,26.5782 459.8976,167.031 482.1309,189.6163 480.1362,443.5885 457.5508,465.8218 -17425.0776,325.369 -17447.3109,302.7837"/><path d="M330 470.3 L588 470.3" fill="none" stroke="#f8db83" stroke-dasharray="6 5"/><path d="M457.5508 545 V465.8218" stroke="#82e0c4" stroke-width="3"/><circle cx="457.5508" cy="465.8218" r="4.5" fill="#82e0c4"/><circle cx="457.5508" cy="545" r="4.5" fill="#82e0c4"/>
+</g><rect x="330" y="367" width="258" height="219" fill="none" stroke="#507479"/>
+<text x="330" y="634" text-anchor="start" font-size="27" fill="#82e0c4">0.5300 mm</text>
+<text x="330" y="671" text-anchor="start" font-size="18" fill="#a8c9c4">X  59.8403</text>
+<text x="612" y="345" text-anchor="start" font-size="24" fill="#f2f4e7">0.50°</text>
+
+<text x="870" y="345" text-anchor="end" font-size="17" fill="#ffae7d">SHORT</text>
+<clipPath id="tip2"><rect x="612" y="367" width="258" height="219"/></clipPath>
+<g clip-path="url(#tip2)"><rect x="612" y="367" width="258" height="219" fill="url(#grid)"/>
+<polygon class="glass" points="-20152.59,567.41 -20130.18,545 3729,545 3751.41,567.41 3751.41,821.39 3729,843.8 -20130.18,843.8 -20152.59,821.39"/><polygon class="glass" points="-17163.1405,40.9902 -17140.5358,18.7766 741.9633,174.8348 764.1769,197.4395 761.9605,451.4098 739.3558,473.6234 -17143.1433,317.5652 -17165.3569,294.9605"/><path d="M612 470.3 L870 470.3" fill="none" stroke="#f8db83" stroke-dasharray="6 5"/><path d="M739.3558 545 V473.6234" stroke="#ffae7d" stroke-width="3"/><circle cx="739.3558" cy="473.6234" r="4.5" fill="#ffae7d"/><circle cx="739.3558" cy="545" r="4.5" fill="#ffae7d"/>
+</g><rect x="612" y="367" width="258" height="219" fill="none" stroke="#507479"/>
+<text x="612" y="634" text-anchor="start" font-size="27" fill="#ffae7d">0.4778 mm</text>
+<text x="612" y="671" text-anchor="start" font-size="18" fill="#a8c9c4">X  59.8390</text>
+<text x="894" y="345" text-anchor="start" font-size="24" fill="#f2f4e7">1.00°</text>
+
+<text x="1152" y="345" text-anchor="end" font-size="17" fill="#ffae7d">OVERLAP</text>
+<clipPath id="tip3"><rect x="894" y="367" width="258" height="219"/></clipPath>
+<g clip-path="url(#tip3)"><rect x="894" y="367" width="258" height="219" fill="url(#grid)"/>
+<polygon class="glass" points="-19870.59,567.41 -19848.18,545 4011,545 4033.41,567.41 4033.41,821.39 4011,843.8 -19848.18,843.8 -19870.59,821.39"/><polygon class="glass" points="-16879.0085,-37.214 -16856.2108,-59.2295 1024.2455,252.875 1046.261,275.6727 1041.8285,529.614 1019.0308,551.6295 -16861.4255,239.525 -16883.441,216.7273"/><path d="M894 470.3 L1152 470.3" fill="none" stroke="#f8db83" stroke-dasharray="6 5"/><path d="M1019.0308 545 V551.6295" stroke="#ffae7d" stroke-width="3"/><circle cx="1019.0308" cy="551.6295" r="4.5" fill="#ffae7d"/><circle cx="1019.0308" cy="545" r="4.5" fill="#ffae7d"/>
+</g><rect x="894" y="367" width="258" height="219" fill="none" stroke="#507479"/>
+<text x="894" y="634" text-anchor="start" font-size="27" fill="#ffae7d">-0.0444 mm</text>
+<text x="894" y="671" text-anchor="start" font-size="18" fill="#a8c9c4">X  59.8234</text>
+<path d="M48 705 L1152 705" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<path d="M48 733 L89 733" fill="none" stroke="#f8db83" stroke-dasharray="6 5"/>
+<text x="103" y="739" text-anchor="start" font-size="17" fill="#a8c9c4">Minimum gap above bed</text>
+<text x="1152" y="739" text-anchor="end" font-size="17" fill="#a8c9c4">Fixed detail scale    ×24.0</text>
+</svg>

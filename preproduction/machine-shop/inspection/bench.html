@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water under the lip · Flats machine shop</title>
+<style>
+  * { box-sizing: border-box }
+  body { background: #061b20; color: #e6f2ec; margin: 0; font: 16px/1.45 system-ui, sans-serif }
+  main { width: min(100%, 1120px); margin: auto; padding: 1rem }
+  form { display: grid; grid-template-columns: 1fr 1fr auto; gap: .75rem 2rem; align-items: center }
+  output, p { font-variant-numeric: tabular-nums }
+  output { color: #82e0c4; float: right }
+  input { display: block; accent-color: #82e0c4; width: 100%; height: 1.6rem; margin: .35rem 0 0 }
+  button { cursor: pointer; font: inherit; font-size: .9rem; background: transparent; color: #d0e5df;
+    border: 1px solid #56817e; padding: .6rem .9rem; border-radius: 4px }
+  #lift { color: #0d282e; background: #82e0c4; border-color: transparent; min-width: 10rem }
+  #lift:disabled { color: #9bbebb; background: #234247; cursor: default }
+  #reading { margin: .65rem 0 1rem }
+  #drawing { overflow: auto }
+  svg { display: block; width: 100%; height: auto; min-width: 720px }
+  footer { color: #a8c9c4; margin-top: .75rem; font-size: .9rem }
+  @media(max-width: 840px) { form { grid-template-columns: 1fr } }
+</style>
+<main>
+  <form aria-label="Inspection setup">
+    <label>Trial tilt <output id="angle" for="tilt"></output>
+      <input id="tilt" type="range" min="0" max="1" step="0.01" value="0.50">
+    </label>
+    <label>Center height <output id="height" for="rise"></output>
+      <input id="rise" type="range" min="2.8" max="3.6" step="0.001" value="3">
+    </label>
+    <div>
+      <button type="button" id="lift" disabled>Raise lip</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+  </form>
+  <p aria-live="polite" id="reading"></p>
+  <div id="drawing" role="img" aria-label="Elevation and four sections through the lower bevel. Trial tilt is third.">
+    <noscript>Enable JavaScript for live readings or open clearance.svg for the four reference placements.</noscript>
+  </div>
+  <footer>The tilt control moves the underlined third specimen. Height changes all four.
+    Use the arrow keys for fine adjustments. Raising the lip changes the trial here only.</footer>
+</main>
+<script>
+(() => {
+  // work/trial.mjs
+  var stock = {
+    thickness: 2,
+    bevel: 0.15,
+    discDiameter: 48,
+    bedLength: 160,
+    bedWidth: 80,
+    corner: 8,
+    lipLength: 120,
+    firstWidth: 12,
+    lipWidth: 24
+  };
+  var limits = {
+    radiusPerThickness: 0.5,
+    clearance: 0.5
+  };
+  var rise = 3;
+  var tilts = [
+    0,
+    0.45,
+    0.5,
+    1
+  ];
+
+  // work/gauges.mjs
+  function positive(name, value) {
+    if (!Number.isFinite(value) || value <= 0) throw new RangeError(name + " must be finite and positive");
+  }
+  function blanks(stock2, limits2) {
+    const { thickness, bevel, discDiameter, bedLength, bedWidth, corner, lipLength, firstWidth, lipWidth } = stock2;
+    const dimensions = {
+      thickness,
+      bevel,
+      discDiameter,
+      bedLength,
+      bedWidth,
+      corner,
+      lipLength,
+      firstWidth,
+      lipWidth
+    };
+    for (const [name, value] of Object.entries(dimensions)) positive(name, value);
+    positive("Bend limit", limits2.radiusPerThickness);
+    if (2 * bevel >= thickness) throw new RangeError("The bevels consume the entire side");
+    if (2 * corner > Math.min(bedLength, bedWidth)) throw new RangeError("Corners do not fit the bed");
+    if (Math.max(firstWidth, lipWidth) > lipLength) throw new RangeError("The long axis must run along X");
+    function read(radius) {
+      const minimum = thickness * limits2.radiusPerThickness;
+      const reason = radius <= bevel ? "bevel" : radius < minimum ? "bend" : "pass";
+      return {
+        radius,
+        minimum,
+        reason
+      };
+    }
+    const tip = (width) => read(width / lipLength * width / 2);
+    return {
+      disc: read(discDiameter / 2),
+      bed: read(corner),
+      first: tip(firstWidth),
+      lip: tip(lipWidth)
+    };
+  }
+  function measure(stock2, limits2, rise2, degrees) {
+    const { thickness, bevel, bedLength, bedWidth, corner, lipLength, lipWidth } = stock2;
+    const { bed, lip } = blanks(stock2, limits2);
+    if (bed.reason !== "pass" || lip.reason !== "pass") {
+      throw new RangeError("Inspect the bed and lip blanks before setting them up");
+    }
+    positive("Water gap", limits2.clearance);
+    positive("Center height", rise2);
+    if (!Number.isFinite(degrees) || degrees < 0 || degrees > 45) {
+      throw new RangeError("The tilt gauge covers 0 through 45 degrees");
+    }
+    const a = lipLength / 2, h = thickness / 2;
+    if (a + h > bedLength / 2 - corner || lipWidth / 2 > bedWidth / 2 - bevel) {
+      throw new RangeError("The lip may extend beyond the flat part of the bed");
+    }
+    const angle = degrees * Math.PI / 180;
+    const s = Math.sin(angle), c = Math.cos(angle);
+    const x = (a - bevel) * c - h * s;
+    const gapAt = (height2) => height2 - h - (a - bevel) * s - h * c;
+    const gap = gapAt(rise2);
+    const state = gap < 0 ? "overlap" : gap === 0 ? "touch" : gap < limits2.clearance ? "short" : "pass";
+    const lift2 = Math.max(0, limits2.clearance - gap);
+    let microns = Math.floor(lift2 * 1e3);
+    if (gapAt(rise2 + microns / 1e3) < limits2.clearance) microns++;
+    return {
+      degrees,
+      rise: rise2,
+      x,
+      gap,
+      state,
+      lift: lift2,
+      suggestedLift: microns / 1e3
+    };
+  }
+  function section(length, stock2, rise2, degrees) {
+    const a = length / 2, h = stock2.thickness / 2, w = stock2.bevel;
+    const angle = degrees * Math.PI / 180;
+    const s = Math.sin(angle), c = Math.cos(angle);
+    return [
+      [
+        -a,
+        h - w
+      ],
+      [
+        -a + w,
+        h
+      ],
+      [
+        a - w,
+        h
+      ],
+      [
+        a,
+        h - w
+      ],
+      [
+        a,
+        -h + w
+      ],
+      [
+        a - w,
+        -h
+      ],
+      [
+        -a + w,
+        -h
+      ],
+      [
+        -a,
+        -h + w
+      ]
+    ].map(([x, z]) => [
+      x * c + z * s,
+      rise2 - x * s + z * c
+    ]);
+  }
+
+  // work/draw.mjs
+  var pale = "#f2f4e7";
+  var faint = "#a8c9c4";
+  var sea = "#82e0c4";
+  var rust = "#ffae7d";
+  var fmt = (n) => Number(n.toFixed(4));
+  var rule = (x1, y1, x2, y2, color = "#406064", dash = "") => `<path d="M${x1} ${y1} L${x2} ${y2}" fill="none" stroke="${color}" stroke-dasharray="${dash || "none"}"/>`;
+  var text = (x, y, str, size = 18, color = faint, anchor = "start") => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" fill="${color}">${str}</text>`;
+  var spot = (x, y, r, color) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}"/>`;
+  function sheet(number, title, note, body) {
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<title>${title}</title>
+<defs>
+  <linearGradient id="glass" x2="0.35" y2="1">
+    <stop stop-color="#a1ece0" stop-opacity=".39"/>
+    <stop offset=".56" stop-color="#529f9a" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#8dd0bf" stop-opacity=".32"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 24 V0 H24" stroke="#305357" stroke-width="1" fill="none"/>
+  </pattern>
+  <style>
+    text { font-family: Menlo, "DejaVu Sans Mono", monospace }
+    .glass { fill: url(#glass); stroke: #b9e8dc; stroke-width: 1.6 }
+    .title { font-family: Georgia, "DejaVu Serif", serif; font-size: 46px; fill: ${pale} }
+  </style>
+</defs>
+<rect width="1200" height="760" fill="#0d282e"/>
+${text(48, 46, "FLATS   /   MACHINE SHOP     " + number, 17, sea)}
+${text(1152, 46, "PURE     /     MILLIMETRES", 17, faint, "end")}
+<text class="title" x="46" y="108">${title}</text>
+${text(1152, 105, note, 20, pale, "end")}
+${rule(48, 142, 1152, 142)}
+${body}
+</svg>
+`;
+  }
+  function windowAt(id, x, y, width, height2, contents) {
+    return `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${width}" height="${height2}"/></clipPath>
+<g clip-path="url(#${id})"><rect x="${x}" y="${y}" width="${width}" height="${height2}" fill="url(#grid)"/>
+${contents}
+</g><rect x="${x}" y="${y}" width="${width}" height="${height2}" fill="none" stroke="#507479"/>`;
+  }
+  function profile(length, stock2, rise2, degrees, x0, z0, scale) {
+    const points = section(length, stock2, rise2, degrees).map(([x, z]) => fmt(x0 + x * scale) + "," + fmt(z0 - z * scale)).join(" ");
+    return `<polygon class="glass" points="${points}"/>`;
+  }
+  function clearance(stock2, limits2, rise2, tilts2, live = false) {
+    const { bedLength, lipLength, thickness, bevel } = stock2;
+    const trials = tilts2.map((degrees) => measure(stock2, limits2, rise2, degrees));
+    const lead = trials[2];
+    const k = 996 / bedLength;
+    const z0 = 236 + rise2 * k / 2;
+    const color = (r) => r.state === "pass" ? sea : rust;
+    const scale = live ? 16 * k : Math.min(24 * k, 158 / Math.max(limits2.clearance, ...trials.map((r) => r.gap)), 32 / Math.max(0, ...trials.map((r) => -r.gap)));
+    function detail(reading, i) {
+      const { x, gap, degrees, state } = reading, ink = color(reading);
+      const center = 177 + i * 282;
+      const origin = center - (lipLength / 2 - bevel) * scale;
+      const zero = 545 + thickness * scale / 2;
+      const point = fmt(origin + x * scale), level = fmt(545 - gap * scale);
+      const dash = 545 - limits2.clearance * scale;
+      const left = center - 129;
+      return `${text(left, 345, degrees.toFixed(2) + "\xB0", 24, pale)}
+${live && i === 2 ? rule(left, 355, left + 258, 355, sea) : ""}
+${text(left + 258, 345, state.toUpperCase(), 17, ink, "end")}
+${windowAt("tip" + i, left, 367, 258, 219, profile(bedLength, stock2, 0, 0, origin, zero, scale) + profile(lipLength, stock2, rise2, degrees, origin, zero, scale) + rule(left, dash, left + 258, dash, "#f8db83", "6 5") + `<path d="M${point} 545 V${level}" stroke="${ink}" stroke-width="3"/>` + spot(point, level, 4.5, ink) + spot(point, 545, 4.5, ink))}
+${text(left, 634, gap.toFixed(4) + " mm", 27, ink)}
+${text(left, 671, "X  " + x.toFixed(4), 18)}`;
+    }
+    return sheet("02", "Water under the lip", "Required gap  " + limits2.clearance, `${text(102, 188, "LIP   /   " + lead.degrees.toFixed(2) + "\xB0", 18, pale)}
+${text(1098, 188, "Centers  " + rise2 + " apart", 18, pale, "end")}
+${profile(bedLength, stock2, 0, 0, 600, z0, k)}
+${profile(lipLength, stock2, rise2, lead.degrees, 600, z0, k)}
+${rule(600, 175, 600, 285, faint, "7 7")}
+<circle cx="${600 + lead.x * k}" cy="${z0 - (thickness / 2 + lead.gap) * k}" r="22" fill="none" stroke="${color(lead)}" stroke-width="2"/>
+${text(102, 291, "BED", 17)}
+${text(1098, 291, "Section through Y = 0", 17, faint, "end")}
+${trials.map(detail).join("\n")}
+${rule(48, 705, 1152, 705)}
+${rule(48, 733, 89, 733, "#f8db83", "6 5")}
+${text(103, 739, "Minimum gap above bed", 17)}
+${text(1152, 739, "Fixed detail scale    \xD7" + (scale / k).toFixed(1), 17, faint, "end")}`);
+  }
+
+  // work/bench.mjs
+  var get = (id) => document.getElementById(id);
+  var tilt = get("tilt");
+  var height = get("rise");
+  var lift = get("lift");
+  function refresh() {
+    const angle = tilt.valueAsNumber, z = height.valueAsNumber;
+    const angles = [...tilts];
+    angles[2] = angle;
+    const { state, gap, suggestedLift } = measure(stock, limits, z, angle);
+    get("angle").textContent = angle.toFixed(2) + "\xB0";
+    get("height").textContent = z.toFixed(3) + " mm";
+    get("reading").textContent = `Trial   \xB7   ${state.toUpperCase()}   \xB7   signed gap ${gap.toFixed(6)} mm`;
+    lift.textContent = suggestedLift ? `Raise by ${suggestedLift.toFixed(3)} mm` : "Gap meets limit";
+    lift.disabled = !suggestedLift;
+    get("drawing").innerHTML = clearance(stock, limits, z, angles, true);
+  }
+  tilt.oninput = height.oninput = refresh;
+  lift.onclick = () => {
+    const z = height.valueAsNumber;
+    const { suggestedLift } = measure(stock, limits, z, tilt.valueAsNumber);
+    height.value = (z + suggestedLift).toFixed(3);
+    refresh();
+  };
+  get("reset").onclick = () => {
+    tilt.value = tilts[2];
+    height.value = rise;
+    refresh();
+  };
+  get("reset").onclick();
+})();
+</script>
+</html>

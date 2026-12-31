@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<title>The turn at the tip</title>
+<defs>
+  <linearGradient id="glass" x2="0.35" y2="1">
+    <stop stop-color="#a1ece0" stop-opacity=".39"/>
+    <stop offset=".56" stop-color="#529f9a" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#8dd0bf" stop-opacity=".32"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 24 V0 H24" stroke="#305357" stroke-width="1" fill="none"/>
+  </pattern>
+  <style>
+    text { font-family: Menlo, "DejaVu Sans Mono", monospace }
+    .glass { fill: url(#glass); stroke: #b9e8dc; stroke-width: 1.6 }
+    .title { font-family: Georgia, "DejaVu Serif", serif; font-size: 46px; fill: #f2f4e7 }
+  </style>
+</defs>
+<rect width="1200" height="760" fill="#0d282e"/>
+<text x="48" y="46" text-anchor="start" font-size="17" fill="#82e0c4">FLATS   /   MACHINE SHOP     01</text>
+<text x="1152" y="46" text-anchor="end" font-size="17" fill="#a8c9c4">PURE     /     MILLIMETRES</text>
+<text class="title" x="46" y="108">The turn at the tip</text>
+<text x="1152" y="105" text-anchor="end" font-size="20" fill="#f2f4e7">Minimum outline radius  1</text>
+<path d="M48 142 L1152 142" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<path d="M470 170 L470 701" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<path d="M48 427 L435 427" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<path d="M514 427 L1152 427" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<text x="48" y="188" text-anchor="start" font-size="20" fill="#f2f4e7">BED   160 × 80</text>
+<text x="435" y="188" text-anchor="end" font-size="18" fill="#82e0c4">R8  PASS</text>
+<rect class="glass" x="63" y="220" width="356" height="178" rx="17.8"/>
+<path d="M52 309 L430 309" fill="none" stroke="#a8c9c4" stroke-dasharray="7 7"/>
+<path d="M233 309 L249 309" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/><path d="M241 301 L241 317" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/>
+<text x="48" y="476" text-anchor="start" font-size="19" fill="#f2f4e7">DISC  Ø48</text>
+<text x="261" y="476" text-anchor="start" font-size="19" fill="#f2f4e7">EDGE   45°</text>
+<circle class="glass" cx="132" cy="579" r="53.400000000000006"/>
+<path d="M124 579 L140 579" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/><path d="M132 571 L132 587" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/>
+<clipPath id="rim"><rect x="260" y="497" width="175" height="164"/></clipPath>
+<g clip-path="url(#rim)"><rect x="260" y="497" width="175" height="164" fill="url(#grid)"/>
+<polygon class="glass" points="-9043,528.85 -9034.15,520 388.15,520 397,528.85 397,629.15 388.15,638 -9034.15,638 -9043,629.15"/>
+</g><rect x="260" y="497" width="175" height="164" fill="none" stroke="#507479"/>
+<text x="48" y="692" text-anchor="start" font-size="18" fill="#82e0c4">R24  PASS</text>
+<text x="261" y="692" text-anchor="start" font-size="18" fill="#a8c9c4">Leg  0.15</text>
+<text x="514" y="188" text-anchor="start" font-size="20" fill="#f2f4e7">FIRST   120 × 12</text>
+<text x="1152" y="188" text-anchor="end" font-size="18" fill="#ffae7d">REJECT</text>
+<ellipse class="glass" cx="695" cy="287" rx="177" ry="17.700000000000003"/>
+<path d="M507 287 L883 287" fill="none" stroke="#a8c9c4" stroke-dasharray="7 7"/>
+<path d="M687 287 L703 287" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/><path d="M695 279 L695 295" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/>
+<clipPath id="FIRST"><rect x="931" y="212" width="221" height="150"/></clipPath>
+<g clip-path="url(#FIRST)"><rect x="931" y="212" width="221" height="150" fill="url(#grid)"/>
+<ellipse class="glass" cx="65.99999999999977" cy="287" rx="1062.0000000000002" ry="106.20000000000002"/><circle cx="1117.38" cy="287" r="10.620000000000003" fill="none" stroke="#ffae7d" stroke-width="2"/><path d="M1117.38 287 L1128 287" fill="none" stroke="#ffae7d" stroke-dasharray="none"/><circle cx="1117.38" cy="287" r="3" fill="#ffae7d"/>
+</g><rect x="931" y="212" width="221" height="150" fill="none" stroke="#507479"/>
+<text x="514" y="397" text-anchor="start" font-size="19" fill="#ffae7d">Tip radius  0.6</text>
+<text x="1152" y="397" text-anchor="end" font-size="16" fill="#a8c9c4">×6</text>
+<text x="514" y="479" text-anchor="start" font-size="20" fill="#f2f4e7">LIP   120 × 24</text>
+<text x="1152" y="479" text-anchor="end" font-size="18" fill="#82e0c4">PASS</text>
+<ellipse class="glass" cx="695" cy="578" rx="177" ry="35.400000000000006"/>
+<path d="M507 578 L883 578" fill="none" stroke="#a8c9c4" stroke-dasharray="7 7"/>
+<path d="M687 578 L703 578" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/><path d="M695 570 L695 586" fill="none" stroke="#f2f4e7" stroke-dasharray="none"/>
+<clipPath id="LIP"><rect x="931" y="503" width="221" height="150"/></clipPath>
+<g clip-path="url(#LIP)"><rect x="931" y="503" width="221" height="150" fill="url(#grid)"/>
+<ellipse class="glass" cx="65.99999999999977" cy="578" rx="1062.0000000000002" ry="212.40000000000003"/><circle cx="1085.52" cy="578" r="42.48000000000001" fill="none" stroke="#82e0c4" stroke-width="2"/><path d="M1085.52 578 L1128 578" fill="none" stroke="#82e0c4" stroke-dasharray="none"/><circle cx="1085.52" cy="578" r="3" fill="#82e0c4"/>
+</g><rect x="931" y="503" width="221" height="150" fill="none" stroke="#507479"/>
+<text x="514" y="688" text-anchor="start" font-size="19" fill="#82e0c4">Tip radius  2.4</text>
+<text x="1152" y="688" text-anchor="end" font-size="16" fill="#a8c9c4">×6</text>
+<path d="M48 714 L1152 714" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<text x="48" y="743" text-anchor="start" font-size="16" fill="#a8c9c4">Stock  2 mm</text>
+<text x="1152" y="743" text-anchor="end" font-size="16" fill="#a8c9c4">Circles at right show local curvature.</text>
+</svg>

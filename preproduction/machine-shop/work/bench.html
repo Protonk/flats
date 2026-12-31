@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water under the lip · Flats machine shop</title>
+<style>
+  * { box-sizing: border-box }
+  body { background: #061b20; color: #e6f2ec; margin: 0; font: 16px/1.45 system-ui, sans-serif }
+  main { width: min(100%, 1120px); margin: auto; padding: 1rem }
+  form { display: grid; grid-template-columns: 1fr 1fr auto; gap: .75rem 2rem; align-items: center }
+  output, p { font-variant-numeric: tabular-nums }
+  output { color: #82e0c4; float: right }
+  input { display: block; accent-color: #82e0c4; width: 100%; height: 1.6rem; margin: .35rem 0 0 }
+  button { cursor: pointer; font: inherit; font-size: .9rem; background: transparent; color: #d0e5df;
+    border: 1px solid #56817e; padding: .6rem .9rem; border-radius: 4px }
+  #lift { color: #0d282e; background: #82e0c4; border-color: transparent; min-width: 10rem }
+  #lift:disabled { color: #9bbebb; background: #234247; cursor: default }
+  #reading { margin: .65rem 0 1rem }
+  #drawing { overflow: auto }
+  svg { display: block; width: 100%; height: auto; min-width: 720px }
+  footer { color: #a8c9c4; margin-top: .75rem; font-size: .9rem }
+  @media(max-width: 840px) { form { grid-template-columns: 1fr } }
+</style>
+<main>
+  <form aria-label="Inspection setup">
+    <label>Trial tilt <output id="angle" for="tilt"></output>
+      <input id="tilt" type="range" min="0" max="1" step="0.01" value="0.50">
+    </label>
+    <label>Center height <output id="height" for="rise"></output>
+      <input id="rise" type="range" min="2.8" max="3.6" step="0.001" value="3">
+    </label>
+    <div>
+      <button type="button" id="lift" disabled>Raise lip</button>
+      <button type="button" id="reset">Reset</button>
+    </div>
+  </form>
+  <p aria-live="polite" id="reading"></p>
+  <div id="drawing" role="img" aria-label="Elevation and four sections through the lower bevel. Trial tilt is third.">
+    <noscript>Enable JavaScript for live readings or open clearance.svg for the four reference placements.</noscript>
+  </div>
+  <footer>The tilt control moves the underlined third specimen. Height changes all four.
+    Use the arrow keys for fine adjustments. Raising the lip changes the trial here only.</footer>
+</main>
+<script type="module" src="bench.mjs"></script>
+</html>

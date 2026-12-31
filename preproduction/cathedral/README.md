@@ -1,6 +1,9 @@
 # The Cathedral
 
-*High and tall.*  [Mood board 1 · Where the roof goes](mood/01.md)
+*High and tall.*
+
+- [Mood board 1 · Where the roof goes](mood/01.md)
+- [Mood board 2 · A chapel built by a hermit crab](mood/02.md)
 
 [Compare the two viewpoints](seats/01.md) · [All six drawings](../seats.md)
 

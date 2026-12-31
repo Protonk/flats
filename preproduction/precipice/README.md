@@ -1,6 +1,9 @@
 # A Precipice
 
-*Long and deep.*  [Mood board 1 · What holds the blue open?](mood/01.md)
+*Long and deep.*
+
+- [Mood board 1 · What holds the blue open?](mood/01.md)
+- [Mood board 2 · How far away is that sail?](mood/02.md)
 
 [Compare the two drawings](seats/01.md) · [All six drawings](../seats.md)
 

@@ -23,6 +23,10 @@ colour and finished edges remain open. Dim, diffusely lit sets and
 a camera with limited reach are acceptable. The [brief](brief.md)
 describes what we hope a visitor might discover in each view.
 
+The director chose [three paintings by Samuel Palmer](../preproduction/#samuel-palmer)
+for texture. The [pairings with the views](#three-paintings-by-palmer--31-december-2026)
+are suggestions from the crew.
+
 | Owner | Open question |
 | --- | --- |
 | Director | Which passage, if any, deserves a closer study? The crew proposes [the bend in Garden B](#the-bend-in-garden-b--31-december-2026). |
@@ -31,6 +35,28 @@ describes what we hope a visitor might discover in each view.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Three paintings by Palmer · 31 December 2026
+
+> the chapel built by a hermit could be a chapel built by a hermit crab
+
+The director’s suggestion gives us a measure for a small arch. Leave
+room for a borrowed shell and see what that does to the scale of the
+vault. The builder can stay out of sight.
+
+Ink followed the lines through the paintings. Paint looked for the
+marks that interrupt them. When we swapped, we noticed how
+[the rail](../preproduction/garden/mood/02.md) disappears in pieces,
+[one arch](../preproduction/cathedral/mood/02.md) helps us see its
+neighbour and [the sail](../preproduction/precipice/mood/02.md) has
+a little clear water to itself. Any of the three could help with
+the bend in Garden. The new boards suggest drawings we could try.
+The dry paintings are unchanged.
+
+The [catalogue](../preproduction/sources/references.json) records the
+Commons sources and credits. All three JPEGs match the original files
+byte for byte. At 500 × 226 pixels, *A Bay Scene* lets us judge the
+spacing of the marks. We cannot tell how Palmer made each stroke.
 
 ## Camera audition · 31 December 2026
 

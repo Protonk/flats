@@ -2,6 +2,8 @@
 
 How different can three views feel within the same frame?
 
+## Katsushika Hokusai
+
 | [Garden](garden/) | [The Cathedral](cathedral/) | [A Precipice](precipice/) |
 | --- | --- | --- |
 | [![Pine canopy on slender props](sources/DP141084.jpg)](garden/mood/01.md) | [![Tree dividing the slopes of Fuji](sources/DP141065.jpg)](cathedral/mood/01.md) | [![Rock projecting over rapids](sources/DP141085.jpg)](precipice/mood/01.md) |
@@ -15,7 +17,27 @@ From left to right, [Cushion Pine at Aoyama](https://www.metmuseum.org/art/colle
 and [Kajikazawa in Kai Province](https://www.metmuseum.org/art/collection/search/39800).
 The Metropolitan Museum of Art, [Open Access](https://www.metmuseum.org/hubs/open-access).
 
-Each print opens a mood board. Compare the [six drawings](seats.md)
+## Samuel Palmer
+
+| [The Lane Side](garden/mood/02.md) | [La Vocatella](cathedral/mood/02.md) | [A Bay Scene](precipice/mood/02.md) |
+| --- | --- | --- |
+| [![Leaves spill across a crooked rail above a pale lane](sources/palmer-the-lane-side.jpg)](garden/mood/02.md) | [![Two dark arches above a spray of blue and rust](sources/palmer-la-vocatella.jpg)](cathedral/mood/02.md) | [![A tiny sail between two wooded headlands](sources/palmer-a-bay-scene.jpg)](precipice/mood/02.md) |
+| Follow the rail through the hedge. | Cover the clear arch. | Cover the sail. |
+
+**Figure 2.** Where does the detail stop? In the lane, leaves spill
+over the fence. Under the chapel a spray of branches reaches almost
+to the crown of one arch. In the bay the broken colour leaves a
+narrow stretch of water to the sail alone.
+
+Samuel Palmer, [*The Lane Side*, 1835](https://www.sothebys.com/en/buy/auction/2023/old-master-and-19th-century-paintings-day-auction-part-i/the-lane-side),
+[*La Vocatella*, dated 1844](https://www.christies.com/en/lot/lot-6491738)
+and [*A Bay Scene*, Aberdeen Art Gallery](https://commons.wikimedia.org/wiki/File:A_Bay_Scene_-_Samuel_Palmer_-_ABDAG004080.jpg).
+All three images come from Wikimedia Commons. Each board gives the
+source and reuse terms.
+
+## From reference to drawing
+
+Each picture above opens a mood board. Compare the [six drawings](seats.md)
 and the [dry paintings](matte/easel/). For the framing choices and open
 questions see [current work](../production/book.md#current-work).
 Open the [matte table](matte/easel/plates/table.html) locally.

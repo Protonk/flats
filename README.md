@@ -34,8 +34,10 @@ the editable work and notes. **Save picture** gives you an unmarked
 image. Undo history ends when you close the file.
 
 [Current work and decisions](production/book.md#current-work) ·
-[How the AD, Ink and Paint work together](production/PLAN.md#the-next-exchange) ·
-[AD tool requirements](crew/ad/) · [Project checks](production/PLAN.md#checks)
+[Review instructions](production/PLAN.md#the-next-exchange) ·
+[Crew](crew/) · [AD tool requirements](crew/ad/) ·
+[Light meter requirements](crew/cinematographer/light-meter.md) ·
+[Project checks](production/PLAN.md#checks)
 
 ## Studies
 

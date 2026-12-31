@@ -7,8 +7,9 @@
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
 locally. See the [review instructions](PLAN.md#the-next-exchange)
-for how to save and share a change. [Deferred work](PLAN.md#deferred-work)
-includes the low Garden view, camera trials, the tank and screenings.
+for how to save and share a change. The [light meter requirements](../crew/cinematographer/light-meter.md)
+use existing stills. [Deferred work](PLAN.md#deferred-work) includes
+the viewfinder, low Garden view, camera trials, tank and screenings.
 
 **Director’s decisions**
 
@@ -25,9 +26,51 @@ describes what we hope a visitor might discover in each view.
 | --- | --- |
 | Director | Which passage, if any, would you change after seeing the paint? |
 | [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
-| [Cinematographer (proposed)](#the-gallery-edge--31-december-2026) | How little of the blue behind the gallery would we need to keep the vault close and still suggest depth? |
+| [Cinematographer](../crew/cinematographer/) | How little blue at [the gallery edge](#the-gallery-edge--31-december-2026) would keep the vault close and still suggest depth? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Light meter · 31 December 2026
+
+The director asked for the [cinematographer’s meter](../crew/cinematographer/light-meter.md)
+and put the viewfinder on hold. Ink and Paint exchanged the Garden
+and Lighting examples. The [crew key](../crew/#shared-key) now gives
+each measurement an identity separate from the print. These are
+requirements. The checks below used the existing makers’ tools at
+`9145028`. No paintings or camera settings changed.
+
+**The Cathedral.** The [quieter rim](../crew/cinematographer/light-meter.md#the-cathedral)
+lost red contrast against its dark interior. The blue difference
+reversed sign. The pale spark stayed the same. Checked the four
+samples against each saved pixel, then reversed the subtraction.
+Whether the gallery draws the eye sooner remains open.
+
+**Garden.** [Following the canopy](../crew/cinematographer/light-meter.md#following-a-mark-in-garden-b)
+across the dry recut preserved the reading. Holding the drawing
+point exposed sand instead. Replayed the [eight overhead probes](../crew/cinematographer/light-meter.md#garden-from-above).
+With the illumination fields withheld we could still compare sight
+and linear red.
+
+**Lighting.** In [Reflector](../crew/cinematographer/light-meter.md#pink-rock-and-reflector)
+the black control belongs with the quarter turn. Using the level-water
+print instead would change the surface too. The project checks passed,
+including 142 tests. Crew time was unmeasured.
+
+**Two proposals for the director of photography.** A camera substitution
+test would ask which differences survive a change of focus. A common
+print test would ask whether one photographic treatment can serve all
+three waters. [Photography](../preproduction/photography/HANDOFF.md)
+supplies the camera and lens models. The director’s choice of tool
+is open.
+
+In Photography’s existing [pinhole](../preproduction/photography/plates/pinhole.png)
+and [branch focus](../preproduction/photography/plates/branch.png)
+prints the four central pixels all read 17 51 52. At (364, 240)
+they differ, 57 113 108 and 118 144 124 respectively. These are
+encoded values read from the 720 × 480 PNGs, counting from zero at
+top left. [Sand focus](../preproduction/photography/plates/sand.png)
+changes the setting on the same ideal lens. The [exposure record](../preproduction/photography/window.md)
+distinguishes these prints from a measurement at the optical axis.
 
 ## The gallery edge · 31 December 2026
 
@@ -61,7 +104,7 @@ The director’s choice remains open.
 
 Ink and Paint reviewed the [matte bench](../crew/ad/matte.md),
 [dailies editor](../crew/ad/dailies.md) and [look book](../crew/ad/motifs.md).
-The [shared requirements](../crew/ad/#one-key-for-all-three) describe
+The [shared requirements](../crew/#shared-key) describe
 how to trace a reading to its print. The three tools are proposals.
 
 **Missing print test.** The [review page](wall.html) contains a copy

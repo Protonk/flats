@@ -79,8 +79,10 @@ outside the meter.
 7. **Check the control.** Compare actual inputs, including returned
    glass, paint, water state, illumination, camera, exposure, sampling
    and output treatment. Separate the intervention from its consequences.
-   A source switch must leave the other source weights alone. Retain
-   mixed comparisons for judgement and identify which extra change
+   A source switch must leave the other source weights alone. Check
+   that contributions at the same stage add to the stated total
+   within the recorded precision. Report any unexplained remainder.
+   Retain mixed comparisons for judgement and name the change that
    prevents attribution. Ask for the smallest missing control.
 8. **Leave an inspectable result.** Return a short answer, a table
    and a machine-readable record. From any cell recover the request,
@@ -122,6 +124,22 @@ At the [gallery edge](../../production/book.md#the-gallery-edge--31-december-202
 recover full transmission through NEAR at three of the four drawing
 samples in pixel (515, 195) in both prints. Leave cast shadow and pupil
 readings unavailable. Measuring the whole opening requires a larger patch.
+
+### Following a mark in Garden B
+
+Give the [dry probe](../../preproduction/matte/easel/trace.mjs)
+the [first order](../../preproduction/matte/easel/studies.mjs) and
+[Longer](../../preproduction/matte/easel/returns.mjs). Start at
+drawing point (565, 283). Ask for the same reading two ways.
+
+- **Follow the paint.** The [canopy](../../preproduction/garden/work/near.matte#L42)
+  at (8.5, −1.3) mm on NEAR moves to (525, 283) on the drawing.
+  Its linear red stays about 0.00561.
+- **Hold the point.** At (565, 283) the near coat now passes the
+  sand on FAR. Linear red rises to about 0.82994. Both faces kept
+  their unit illumination. The change comes from which paint we see.
+
+Keep these two dry orders separate from the overhead study below.
 
 ### Garden from above
 
@@ -170,7 +188,8 @@ precede the switches and cover larger surfaces.
   the reflection and goes from 11 2 4 to 0 0 0. Direct light there
   is zero in both. The camera still sees the painted stripe on the
   rose. Substitute **still** (13 2 5) and flag the extra change to
-  level water. It cannot isolate the reflected path.
+  level water. It cannot isolate the reflected path. The change to
+  zero supports subtraction. A finite stop difference is undefined.
 - **sun, sky, day.** On the separate card at (0, 35) mm the green
   linear readings 0.29360291 and 0.06245151 sum to 0.35605442 at
   the recorded precision. The encoded readings are 147, 71 and 161.

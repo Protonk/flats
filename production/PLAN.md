@@ -26,6 +26,13 @@ quiet the five lights at its tip? Use the [existing prints](../preproduction/mat
 where they answer the question. The [AD guide](../crew/ad/) covers
 manual review and requirements for future tools.
 
+**Cinematographer.** Name a passage to bring out or hold back and a
+neighbouring detail you would protect. Compare the unmarked pictures
+before reading the paint. Use the [guide](../crew/cinematographer/)
+to check a point against its surroundings. Give the AD your preference,
+the loss you would accept and the evidence separately from the prints.
+The [light meter](../crew/cinematographer/light-meter.md) is a proposal.
+
 **Paint.** Keep a [brush note](../preproduction/storyboards.md#brush-notes)
 on the drawing and [paint](../preproduction/matte/language.md) on the
 chosen face in local millimetres. A request for more sand on the far
@@ -72,7 +79,8 @@ checks distinct.
 
 ## Deferred work
 
-The low Garden view, lens comparisons, tank and screenings are on hold.
+The viewfinder, low Garden view, lens comparisons, tank and screenings
+are on hold.
 The [overhead study](../preproduction/garden/overhead/) and the
 [earlier motion test](book.md#rings-01--31-december-2026) are references.
 Neither establishes how water will move in a reef.

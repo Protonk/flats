@@ -17,12 +17,13 @@ def figure(number, ref, observation):
     title = ref["title"]
     image = ref["image"]
     lines = []
-    if ref["reuse"] == "CC0":
+    if ref["reuse"] in ("CC0", "Public domain"):
         name = ref["file"]
         if Path(name).name != name or not (SOURCES / name).is_file():
             raise FileNotFoundError(name)
         lines.append(f'[![{ref["alt"]}](../../sources/{name})]({image})')
-        links = f'[Museum record]({ref["source"]}) · [CC0]({ref["terms"]})'
+        label = ref.get("source_label", "Museum record")
+        links = f'[{label}]({ref["source"]}) · [{ref["reuse"]}]({ref["terms"]})'
     elif ref["reuse"] == "link only":
         links = f"[Open image]({image})"
         if "source" in ref:

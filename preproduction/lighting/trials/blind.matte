@@ -1,0 +1,12 @@
+matte 1
+face blind front
+window 800 800
+
+# Between 34 and 46 mm along the tilted face the glass stays clear.
+pigment black reflect 0 0 0 transmit 0 0 0
+fill ink solid black
+edge hard sharp
+lasso near box 434 800 0
+lasso far box 354 800 0
+lay near ink hard at -183 0
+lay far ink hard at 223 0

@@ -1,0 +1,43 @@
+matte 1
+face sand front
+window 480 320
+
+# The pale run between two shoals. Leave the sounding at (-8,0) bare.
+pigment lime reflect .88 .88 .88 transmit 0 0 0
+pigment silt reflect .57 .67 .54 transmit 0 0 0
+pigment jade reflect .16 .42 .31 transmit 0 0 0
+pigment deep reflect .012 .092 .079 transmit 0 0 0
+pigment ochre reflect .81 .49 .12 transmit 0 0 0
+fill pale solid lime
+fill soft solid silt
+fill green solid jade
+fill dark solid deep
+fill gilt solid ochre
+edge cut sharp
+edge lip rim 3 lime
+
+lasso floor box 480 320 0
+lasso bar box 194 60 30
+lasso bank box 115 33 16.5
+lasso dash box 48 10 5
+lasso stone disc 13
+lasso bit disc 5
+
+lay floor pale cut at 0 0
+lay bar soft cut at -142 89 turn 19
+lay bank green lip at -129 79 turn 19
+lay bank dark cut at -162 86 turn 19
+lay dash pale cut at -122 76 turn 19
+lay stone gilt lip at -64 73
+lay bit green cut at -43 82
+lay bar soft cut at -39 -102 turn 24
+lay bank pale cut at -67 -80 turn 24
+lay bank green cut at 4 -86 turn 24
+lay dash dark cut at -10 -88 turn 24
+lay dash soft cut at -119 -19 turn 24
+lay stone dark cut at -89 -8
+lay bit gilt cut at -73 6
+lay bit soft cut at -58 9
+lay stone green lip at -23 37
+lay bit dark cut at -7 26
+lay bit gilt cut at -31 -25

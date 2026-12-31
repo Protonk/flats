@@ -1,0 +1,39 @@
+matte 1
+face rose front
+window 260 320
+
+# A rose cut across the upper part of a pink stone.
+pigment rose reflect .94 .12 .23 transmit 0 0 0
+pigment coral reflect .99 .29 .21 transmit 0 0 0
+pigment shell reflect .98 .62 .42 transmit 0 0 0
+pigment lake reflect .47 .022 .071 transmit 0 0 0
+pigment claret reflect .16 .009 .051 transmit 0 0 0
+pigment brass reflect .91 .51 .095 transmit 0 0 0
+fill pink solid rose
+fill warm solid coral
+fill peach solid shell
+fill red solid lake
+fill wine solid claret
+fill gold solid brass
+edge cut sharp
+edge lip rim 3 rose
+
+lasso ground box 260 320 0
+lasso oval box 170 76 38
+lasso petal box 96 41 20.5
+lasso curl box 67 19 9.5
+lasso bud disc 11
+lasso seed disc 5
+
+lay ground pink cut at 0 0
+lay oval red cut at -7 51 turn 23
+lay petal warm lip at -44 51 turn -23
+lay petal warm lip at -13 19 turn 20
+lay curl peach cut at -39 51 turn -23
+lay curl wine cut at -7 24 turn 20
+lay bud gold lip at -47 21
+lay seed wine cut at -32 9
+lay seed red cut at -65 13
+lay petal red cut at 71 -67 turn 23
+lay curl warm cut at 66 -61 turn 23
+lay bud gold cut at 111 -46

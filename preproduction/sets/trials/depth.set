@@ -1,0 +1,10 @@
+SET 1
+BOARD rings
+HOLD right WITHIN 1/4px
+
+WHEEL retreat PITCH 8mm
+DRIVE card.depth FROM retreat
+PARK card.outward
+PARK shutter.along
+ADVANCE retreat 3
+LOCK

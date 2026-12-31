@@ -1,0 +1,63 @@
+import assert from "node:assert/strict";
+import { orders } from "./orders.mjs";
+import { fit, inspect } from "./book.mjs";
+import { supports, ticket } from "./stock.mjs";
+import { gateRange } from "./rings.mjs";
+
+Deno.test("measure the loss before and after fitting, without quietly fitting the order", () => {
+  const spare = inspect(orders.depth).report, bad = inspect(orders.spoiled).report;
+  assert.equal(spare.status, "missed-mark");
+  assert.equal(bad.status, "missed-light");
+  assert.ok(bad.readings[0].left > .5);
+  assert.equal(bad.travel.slide, 0);
+  assert.deepEqual(bad.fit.outward.parents, ["2/9", "1/4"]);
+  assert.deepEqual(bad.fit.shutter.parents, ["0", "1/3"]);
+  assert.equal(bad.fit.order, orders.rings);
+  assert.equal(spare.fit.order, orders.rings);
+  const fitted = inspect(bad.fit.order).report;
+  assert.equal(fitted.status, "pass");
+  assert.equal(fitted.readings[0].left, 0);
+  assert.equal(fitted.readings[1].right, 0);
+  assert.ok(fitted.miss.left < -21);
+  assert.equal(ticket(fitted), ticket(bad));
+  assert.equal(ticket(fitted), ticket(inspect(orders.home).report));
+});
+
+Deno.test("respect non-unit depth gearing and refuse an empty request", () => {
+  const nested = orders.depth.replace(
+    "DRIVE card.depth FROM retreat",
+    "GEAR transfer FROM retreat RATIO -1/2\nDRIVE card.depth FROM transfer",
+  ).replace("retreat 3", "retreat -6");
+  const proposal = fit(nested);
+  assert.deepEqual(inspect(proposal.order).report.travel, inspect(orders.rings).report.travel);
+  assert.equal(fit(orders.home).order, undefined);
+  assert.equal(fit(orders.depth.replace("1/4px", "0px")).order, undefined);
+  assert.throws(() => gateRange(24, 200));
+  assert.throws(() => fit(orders.shelf));
+});
+
+Deno.test("all three glass allowances stay positive at the extreme guides", () => {
+  for (const d of [0, 60]) {
+    for (const slide of [-60, 60]) {
+      const { card, shutter, accepted, bounds } = supports({ d, slide });
+      assert.equal(card.lengthMm, 496);
+      assert.equal(shutter.lengthMm, 816);
+      assert.ok(accepted && Math.min(...Object.values(bounds)) > 8);
+    }
+  }
+});
+
+Deno.test("reorder the stock and hang it again by the same knee", () => {
+  const first = inspect(orders.shelf).report, other = inspect(orders.returned).report;
+  const bad = inspect(orders.rejected).report;
+  assert.equal(bad.status, "cut-rejected");
+  assert.equal(bad.shop.placement, null);
+  assert.equal(first.status, "pass");
+  assert.equal(other.status, "pass");
+  assert.ok(other.shop.placement.shiftXmm < -1.88);
+  assert.ok(Math.abs(first.shop.gap.minimumMm - other.shop.gap.minimumMm) < 1e-12);
+  assert.notEqual(ticket(first), ticket(other));
+  assert.ok(ticket(other).includes("W0.25 A45"));
+  assert.doesNotMatch(ticket(other), /WHEEL|RELEASE|DRIVE/);
+  assert.equal(ticket(first), ticket(inspect(orders.shelf.replace("dip 1", "dip 2")).report));
+});

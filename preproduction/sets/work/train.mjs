@@ -44,7 +44,7 @@ export function lock(source) {
     at++;
     const job = { board };
     if (board === "rings") {
-      const tolerance = amount(take("HOLD right WITHIN <error>")[3], "px");
+      const tolerance = amount(take("HOLD right WITHIN <error>")[3], "px", true);
       job.tolerance = show(tolerance);
     } else {
       const order = take("ORDER lip LENGTH <length> WIDTH <width> BEVEL <bevel>");

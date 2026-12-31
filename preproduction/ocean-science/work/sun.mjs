@@ -61,7 +61,7 @@ export function spread(bins, left, right, power) {
   return power * (((lo - a) + (b - hi)) / (b - a));
 }
 
-function cast(points, source, mask, band, account, count) {
+function cast(points, source, mask, band, account, count, depthOfCard, centre) {
   const { n, extinction } = bands[band];
   const { bins } = account;
   const dx = span / (points.length - 1), scale = bins.length / width;
@@ -90,7 +90,8 @@ function cast(points, source, mask, band, account, count) {
     const loss = extinction * Math.sqrt(1 + q * q);
     const u = Math.exp(-loss * (height + depth));
     const after = clear(right.upper);
-    let p = before, a = left.land, b = right.land;
+    let p = before, a = left.land + (depthOfCard - bottom) * left.q - centre,
+      b = right.land + (depthOfCard - bottom) * right.q - centre;
     // Split the linear bundle at a painted edge. The clipped light
     // occupies only the corresponding part of the landing interval.
     if (before !== after) {
@@ -109,7 +110,7 @@ function cast(points, source, mask, band, account, count) {
         a += f * (b - a);
       }
     }
-    const v = Math.exp(-loss * (bottom - depth));
+    const v = Math.exp(-loss * (depthOfCard - depth));
     // Crossing.lean, one_bundle_balance. Keep the lost terms independent
     // of both the measured sum of bins and the clipped tail.
     account.incident += incoming;
@@ -132,7 +133,10 @@ function cast(points, source, mask, band, account, count) {
 }
 
 // Equal-weight snapshots. No wave formula, date, driver or camera here.
-export function expose(surfaces, mask, { cells = 2600, disc = 17, bins = 960 } = {}) {
+export function expose(surfaces, mask, { cells = 2600, disc = 17, bins = 960, depthOfCard = bottom, centre = 0 } = {}) {
+  if (!Number.isFinite(depthOfCard) || depthOfCard < bottom || !Number.isFinite(centre)) {
+    throw new RangeError("Use a finite card centre and the original depth or deeper, in metres");
+  }
   if (
     !Array.isArray(surfaces) || !surfaces.length ||
     !Number.isSafeInteger(cells) || cells < 4 || !Number.isSafeInteger(bins) || bins < 1
@@ -154,7 +158,7 @@ export function expose(surfaces, mask, { cells = 2600, disc = 17, bins = 960 } =
   for (const at of surfaces) {
     const points = Array.from({ length: cells + 1 }, (_, i) => at(i * (span / cells) - span / 2));
     for (const source of sources) {
-      records.forEach((record, k) => cast(points, source, mask, k, record, surfaces.length));
+      records.forEach((record, k) => cast(points, source, mask, k, record, surfaces.length, depthOfCard, centre));
     }
   }
   for (const r of records) {

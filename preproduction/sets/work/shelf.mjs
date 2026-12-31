@@ -1,0 +1,181 @@
+import { blanks, measure, section } from "../../machine-shop/work/gauges.mjs";
+import { limits, rise as centeredRise, stock } from "../../machine-shop/work/trial.mjs";
+
+const toleranceMm = 1e-10;
+
+function finitePositive(name, value) {
+  if (!Number.isFinite(value) || value <= 0) {
+    throw new RangeError(`${name} must be finite and positive`);
+  }
+}
+
+function localSection(length, bevel) {
+  return section(length, { ...stock, bevel }, 0, 0);
+}
+
+function transformed(points, centerX, centerZ, degrees) {
+  const angle = degrees * Math.PI / 180;
+  const sin = Math.sin(angle), cos = Math.cos(angle);
+  return points.map(([x, z]) => [centerX + x * cos + z * sin, centerZ - x * sin + z * cos]);
+}
+
+function cutReading(length, width, bevel) {
+  const candidate = { ...stock, lipLength: length, lipWidth: width, firstWidth: width, bevel };
+  const minimumRadiusMm = stock.thickness * limits.radiusPerThickness;
+  const thresholdRadiusMm = Math.max(minimumRadiusMm, bevel);
+  const radiusToleranceMm = 1e-12;
+  try {
+    const cut = blanks(candidate, limits).lip;
+    return {
+      accepted: cut.reason === "pass",
+      reason: cut.reason,
+      radiusMm: cut.radius,
+      minimumRadiusMm,
+      minimumWidthMm: Math.sqrt(2 * length * thresholdRadiusMm),
+      minimumWidthInclusive: minimumRadiusMm > bevel,
+      borderline: Math.abs(cut.radius - thresholdRadiusMm) <= radiusToleranceMm,
+      reviewRequired: Math.abs(cut.radius - thresholdRadiusMm) <= radiusToleranceMm,
+      radiusToleranceMm,
+    };
+  } catch (error) {
+    return {
+      accepted: false,
+      reason: error.message,
+      radiusMm: null,
+      minimumRadiusMm,
+      minimumWidthMm: Math.sqrt(2 * length * thresholdRadiusMm),
+      minimumWidthInclusive: minimumRadiusMm > bevel,
+      borderline: false,
+      reviewRequired: false,
+      radiusToleranceMm,
+    };
+  }
+}
+
+function footprint(length, width, centerX) {
+  const a = length / 2, h = stock.thickness / 2;
+  const bedBevel = stock.bevel;
+  const halfX = stock.bedLength / 2 - stock.corner - bedBevel;
+  const halfY = stock.bedWidth / 2 - stock.corner - bedBevel;
+  const reachX = Math.abs(centerX) + a + h;
+  const reachY = width / 2;
+  return {
+    supported: reachX <= halfX && reachY <= halfY,
+    conservative: true,
+    reachXmm: reachX,
+    reachYmm: reachY,
+    limitXmm: halfX,
+    limitYmm: halfY,
+    marginXmm: halfX - reachX,
+    marginYmm: halfY - reachY,
+  };
+}
+
+/** A shop-backed hinged placement. All dimensions and returned points are mm. */
+export function shelf({ degrees, width = 24, length = 120, bevel = 0.15, reserve = 0.05 }) {
+  finitePositive("lip width", width);
+  finitePositive("lip length", length);
+  finitePositive("lip bevel", bevel);
+  if (!Number.isFinite(degrees)) throw new RangeError("degrees must be finite");
+  if (!Number.isFinite(reserve) || reserve < 0) {
+    throw new RangeError("reserve must be finite and nonnegative");
+  }
+
+  const cut = cutReading(length, width, bevel);
+  const hingeXmm = stock.lipLength / 2 - stock.bevel;
+  const localKneeXmm = length / 2 - bevel;
+  const h = stock.thickness / 2;
+  const targetGapMm = limits.clearance + reserve;
+  const hingeZmm = h + targetGapMm;
+  const angle = degrees * Math.PI / 180;
+  const sin = Math.sin(angle), cos = Math.cos(angle);
+  const centerXmm = hingeXmm - localKneeXmm * cos + h * sin;
+  const centerZmm = hingeZmm + localKneeXmm * sin + h * cos;
+  const placement = {
+    centerXmm,
+    centerZmm,
+    shiftXmm: centerXmm,
+    shiftZmm: centerZmm - centeredRise,
+  };
+  const foot = footprint(length, width, centerXmm);
+  const domain = degrees >= 0 && degrees <= 45;
+  const supported = domain && foot.supported;
+  const lipLocal = localSection(length, bevel);
+  const lipWorld = transformed(lipLocal, centerXmm, centerZmm, degrees);
+  const bedWorld = section(stock.bedLength, stock, 0, 0);
+  const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - h : null;
+  const marginMm = trueGap === null ? null : trueGap - limits.clearance;
+  const status = !cut.accepted
+    ? "cut-rejected"
+    : !supported
+    ? "unsupported"
+    : trueGap < -toleranceMm
+    ? "overlap"
+    : trueGap <= toleranceMm
+    ? "touch"
+    : trueGap + toleranceMm < limits.clearance
+    ? "reserve-short"
+    : "pass";
+
+  const naiveResult = domain ? measure(stock, limits, centeredRise, degrees) : null;
+  const localKnee = [localKneeXmm, -h];
+  const rightWorldKnee = [
+    centerXmm + localKneeXmm * cos - h * sin,
+    centerZmm - localKneeXmm * sin - h * cos,
+  ];
+  const leftKnee = [-localKneeXmm, -h];
+
+  return {
+    request: {
+      stock: "PURE",
+      bed: {
+        shape: "RECT",
+        lengthMm: stock.bedLength,
+        widthMm: stock.bedWidth,
+        cornerMm: stock.corner,
+        thicknessMm: stock.thickness,
+        bevelMm: stock.bevel,
+      },
+      lip: {
+        shape: "ELLIPSE",
+        lengthMm: length,
+        widthMm: width,
+        thicknessMm: stock.thickness,
+        bevelMm: bevel,
+      },
+      limits: { bendRadiusMm: stock.thickness * limits.radiusPerThickness, gapMm: limits.clearance },
+      requestedReserveMm: reserve,
+      degrees,
+    },
+    status,
+    cut,
+    gauge: {
+      supported,
+      domain: { minimumDegrees: 0, maximumDegrees: 45, inRange: domain },
+      footprint: foot,
+      toleranceMm,
+    },
+    naive: {
+      stock: "original machine-shop trial lip",
+      riseMm: centeredRise,
+      xMm: naiveResult?.x ?? null,
+      gapMm: naiveResult?.gap ?? null,
+      state: naiveResult?.state ?? "unsupported",
+    },
+    hinge: {
+      fixedXmm: hingeXmm,
+      targetHeightAboveBedTopMm: targetGapMm,
+      localKneeMm: localKnee,
+      otherLocalKneeMm: leftKnee,
+      worldMm: cut.accepted ? rightWorldKnee : null,
+    },
+    placement: cut.accepted ? placement : null,
+    gap: {
+      minimumMm: trueGap,
+      requiredMm: limits.clearance,
+      reserveMarginMm: marginMm,
+      toleranceMm,
+    },
+    vertices: cut.accepted ? { lipLocal, lipWorld, bedWorld } : null,
+  };
+}

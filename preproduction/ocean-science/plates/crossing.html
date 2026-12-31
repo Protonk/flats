@@ -763,7 +763,7 @@
     }
     return power * ((lo - a + (b - hi)) / (b - a));
   }
-  function cast(points, source, mask, band, account, count) {
+  function cast(points, source, mask, band, account, count, depthOfCard, centre) {
     const { n, extinction } = bands[band];
     const { bins } = account;
     const dx = span / (points.length - 1), scale = bins.length / width;
@@ -791,7 +791,7 @@
       const loss = extinction * Math.sqrt(1 + q * q);
       const u = Math.exp(-loss * (height + depth2));
       const after = clear(right.upper);
-      let p = before, a = left.land, b = right.land;
+      let p = before, a = left.land + (depthOfCard - bottom) * left.q - centre, b = right.land + (depthOfCard - bottom) * right.q - centre;
       if (before !== after) {
         let lo = 0, hi = 1;
         for (let j = 0; j < 32; j++) {
@@ -808,7 +808,7 @@
           a += f * (b - a);
         }
       }
-      const v = Math.exp(-loss * (bottom - depth2));
+      const v = Math.exp(-loss * (depthOfCard - depth2));
       account.incident += incoming;
       account.reflected += bounced;
       account.first += w * (1 - u);
@@ -822,7 +822,10 @@
       left = right;
     }
   }
-  function expose(surfaces, mask, { cells = 2600, disc = 17, bins = 960 } = {}) {
+  function expose(surfaces, mask, { cells = 2600, disc = 17, bins = 960, depthOfCard = bottom, centre = 0 } = {}) {
+    if (!Number.isFinite(depthOfCard) || depthOfCard < bottom || !Number.isFinite(centre)) {
+      throw new RangeError("Use a finite card centre and the original depth or deeper, in metres");
+    }
     if (!Array.isArray(surfaces) || !surfaces.length || !Number.isSafeInteger(cells) || cells < 4 || !Number.isSafeInteger(bins) || bins < 1) {
       throw new RangeError("Use at least one surface, four input cells and one output bin");
     }
@@ -843,7 +846,7 @@
         length: cells + 1
       }, (_, i) => at(i * (span / cells) - span / 2));
       for (const source of sources) {
-        records.forEach((record, k) => cast(points, source, mask, k, record, surfaces.length));
+        records.forEach((record, k) => cast(points, source, mask, k, record, surfaces.length, depthOfCard, centre));
       }
     }
     for (const r of records) {

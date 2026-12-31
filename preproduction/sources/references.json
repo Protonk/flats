@@ -1,0 +1,82 @@
+{
+  "aoyama": {
+    "title": "Cushion Pine at Aoyama",
+    "credit": "Katsushika Hokusai, Thirty-six Views of Mount Fuji, ca. 1830–32. The Metropolitan Museum of Art, Henry L. Phillips Collection, Bequest of Henry L. Phillips, 1939, JP2985",
+    "source": "https://www.metmuseum.org/art/collection/search/56388",
+    "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141084.jpg",
+    "verified": "2026-12-30",
+    "reuse": "CC0",
+    "terms": "https://www.metmuseum.org/hubs/open-access",
+    "file": "DP141084.jpg",
+    "alt": "A dense green pine canopy rises from left to right on dozens of slender props. Fuji is visible beyond it."
+  },
+  "mishima": {
+    "title": "Mishima Pass in Kai Province",
+    "credit": "Katsushika Hokusai, Thirty-six Views of Mount Fuji, ca. 1830–32. The Metropolitan Museum of Art, Henry L. Phillips Collection, Bequest of Henry L. Phillips, 1939, JP2970",
+    "source": "https://www.metmuseum.org/art/collection/search/56346",
+    "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141065.jpg",
+    "verified": "2026-12-30",
+    "reuse": "CC0",
+    "terms": "https://www.metmuseum.org/hubs/open-access",
+    "file": "DP141065.jpg",
+    "alt": "A tree trunk runs out of the top of the print, dividing the slopes of Fuji. Travelers stretch their arms around its base."
+  },
+  "kajikazawa": {
+    "title": "Kajikazawa in Kai Province",
+    "credit": "Katsushika Hokusai, Thirty-six Views of Mount Fuji, ca. 1830–32. The Metropolitan Museum of Art, Henry L. Phillips Collection, Bequest of Henry L. Phillips, 1939, JP2986",
+    "source": "https://www.metmuseum.org/art/collection/search/39800",
+    "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP141085.jpg",
+    "verified": "2026-12-30",
+    "reuse": "CC0",
+    "terms": "https://www.metmuseum.org/hubs/open-access",
+    "file": "DP141085.jpg",
+    "alt": "On a projecting rock a fisherman bends over his lines. The crest of Fuji hangs above a broad pale interval."
+  },
+  "coral-capers": {
+    "title": "Coral Capers",
+    "credit": "Rare, Donkey Kong Country, SNES, 1994. Super Mario Wiki, Coral Capers SNES.png, uploaded by Wildgoosespeeder",
+    "source": "https://www.mariowiki.com/File:Coral_Capers_SNES.png",
+    "image": "https://mario.wiki.gallery/images/4/4c/Coral_Capers_SNES.png",
+    "verified": "2026-12-30",
+    "reuse": "link only"
+  },
+  "sand": {
+    "title": "Shimmering Expanse, cave entrance",
+    "credit": "Blizzard, World of Warcraft: Cataclysm, 2010. Vashj’ir, 4Fansites gallery, screenshot 2184",
+    "source": "https://wow.4fansites.de/karte_vashjir_schimmernde_weiten.php#Screenshots",
+    "image": "https://wow.4fansites.de/screenshots/original/2184.jpg",
+    "verified": "2026-12-30",
+    "reuse": "link only"
+  },
+  "departure": {
+    "title": "The departure",
+    "credit": "Alfred Hitchcock, The Lady Vanishes, 1938. ReelStreets, second capture, ladva-2",
+    "source": "https://www.reelstreets.com/films/lady-vanishes-the/",
+    "image": "https://www.reelstreets.com/wp-content/uploads/2022/10/ladva-2.jpg",
+    "verified": "2026-12-30",
+    "reuse": "link only"
+  },
+  "columns": {
+    "title": "Shimmering Expanse, columns",
+    "credit": "Blizzard, World of Warcraft: Cataclysm, 2010. Vashj’ir, 4Fansites gallery, screenshot 2191",
+    "source": "https://wow.4fansites.de/karte_vashjir_schimmernde_weiten.php#Screenshots",
+    "image": "https://wow.4fansites.de/screenshots/original/2191.jpg",
+    "verified": "2026-12-30",
+    "reuse": "link only"
+  },
+  "swamp": {
+    "title": "Dagobah, the crash landing",
+    "credit": "Harrison Ellenshaw, ILM, The Empire Strikes Back, 1980. Matte with front projection, reproduced in Lucas Seastrom’s Lucasfilm retrospective, 26 May 2020, §3",
+    "source": "https://www.starwars.com/news/empire-at-40-5-amazing-matte-paintings-from-star-wars-the-empire-strikes-back",
+    "image": "https://lumiere-a.akamaihd.net/v1/images/image_b28162a6.jpeg",
+    "verified": "2026-12-30",
+    "reuse": "link only"
+  },
+  "breach": {
+    "title": "The Abyssal Breach",
+    "credit": "Blizzard, World of Warcraft: Cataclysm, 2010. Vashj’ir, Abyssal Depths. Wowhead screenshot 377409",
+    "image": "https://wow.zamimg.com/uploads/screenshots/normal/377409-vashjir-the-abyssal-breach-in-the-abyssal-depths.jpg",
+    "verified": "2026-12-30",
+    "reuse": "link only"
+  }
+}

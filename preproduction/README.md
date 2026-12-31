@@ -1,6 +1,6 @@
-# Three seats
+# Studies for three views
 
-One shot apiece. How different can three views feel in much the same shape of frame?
+How different can three views feel within the same frame?
 
 | [Garden](garden/) | [The Cathedral](cathedral/) | [A Precipice](precipice/) |
 | --- | --- | --- |
@@ -15,17 +15,18 @@ From left to right, [Cushion Pine at Aoyama](https://www.metmuseum.org/art/colle
 and [Kajikazawa in Kai Province](https://www.metmuseum.org/art/collection/search/39800).
 The Metropolitan Museum of Art, [Open Access](https://www.metmuseum.org/hubs/open-access).
 
-Each print opens a mood board. The director likes the broad shapes
-of Garden B, The Cathedral A and either Precipice. Compare their
-[first paintings](matte/easel/) or open the [matte table](matte/easel/plates/table.html)
-offline. Leave a [brush note](storyboards.md#brush-notes) on a drawing
-and see where it falls on either face. Production camera positions
-remain open.
+Each print opens a mood board. Compare the [six drawings](seats.md)
+and the [dry paintings](matte/easel/). For the framing choices and open
+questions see [current work](../production/book.md#current-work).
+Open the [matte table](matte/easel/plates/table.html) locally.
+Draw a [brush note](storyboards.md#brush-notes) on either image.
+The note stays with the drawing when you change the glass or paint.
 
-The [first wall](../production/wall.html) keeps [all six drawings](seats.md)
-and [four cuts of the shelf](garden/workshop/). Keep [the two openings
-we closed by mistake](failed-seats.md). The [commission](../workshop/commission.md)
-describes the pictures we have in mind.
+The [earlier comparisons](../production/wall.html) include four versions
+of the [overhead Garden study](garden/workshop/). In two of the
+[early layouts](failed-seats.md) a change of viewpoint closed an
+opening by mistake. The [commission](../workshop/commission.md)
+describes the intended pictures.
 
 ## Photography
 
@@ -72,7 +73,7 @@ reef dissolved in it.
 
 ## Civil Engineering
 
-[![Three basin plans seen from above, with the stage marked on each](civil-engineering/work/basins.svg)](civil-engineering/)
+[![Three basin plans seen from above, with the scenery marked on each](civil-engineering/work/basins.svg)](civil-engineering/)
 
 [Off the edge of the frame](civil-engineering/) tests how far a bank
 has to move before it stops stealing light. Try **1290** on the
@@ -96,9 +97,9 @@ light coming off the sand.
 | --- | --- |
 | [![Both rings in the light](sets/plates/spoiled/quarter.png)](sets/) | [![The ring at the left end of the apricot has gone dark](sets/plates/rings/quarter.png)](sets/) |
 
-[The blocking book](sets/) carries a painting three turns away from
+[A placement test](sets/) moves a painting three turns away from
 the camera. One gear keeps the brass dot on its mark. What happened
-to the shadow? Open the [text bench](sets/plates/bench.html) and try
+to the shadow? Open the [order editor](sets/plates/bench.html) and try
 the second gear. Then see how [the shop's shelf](sets/#hang-it-by-the-bevel)
 hangs on its new hinge.
 

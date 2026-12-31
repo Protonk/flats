@@ -1,9 +1,8 @@
 # The AD’s matte bench · requirements
 
 **Can I quiet the five lights on the end of Garden’s tooth and still
-feel the turn of the sand?** I want to spend an afternoon trying
-answers, pick one to work from and leave enough behind for someone
-else to disagree tomorrow.
+feel the turn of the sand?** Keep the working choice and the alternatives
+so another painter can challenge it.
 
 | [Longer glass](../../preproduction/matte/easel/plates/longer.png) | [Rubbing](../../preproduction/matte/easel/plates/rubbed.png) | [Painted spur](../../preproduction/matte/easel/plates/tooth.png) |
 | --- | --- | --- |
@@ -15,8 +14,7 @@ painting. My views are files I can inspect. The director keeps the
 [matte table](../../preproduction/matte/easel/plates/table.html).
 The [common requirements](README.md) apply throughout.
 
-These are acceptance requirements for a tool we want. The linked prints
-and point readings are controls available today.
+Use the linked prints and point readings as controls.
 
 ## Draw
 

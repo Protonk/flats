@@ -1,49 +1,48 @@
 # Production book
 
-## Current call
+<a name="current-call"></a>
 
-**31 December 2026 · Matte table 02.** Open the [offline table](../preproduction/matte/easel/plates/table.html)
-locally or download the one file. [The four drawings and their returns](../preproduction/matte/easel/)
-are also available side by side. The [plan](PLAN.md) keeps the next
-exchange at the table.
+## Current work
+
+**31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
+or [open the matte table](../preproduction/matte/easel/plates/table.html)
+locally. See the [review instructions](PLAN.md#the-next-exchange)
+for how to save and share a change. [Deferred work](PLAN.md#deferred-work)
+includes the low Garden view, camera trials, the tank and screenings.
+
+**Director’s decisions**
 
 > I like Garden B, Precipice A or B, and Cathedral A. Those are nice overall shapes to work with for the field of view.
 
-Use these as broad framing references. Keep both Precipices. The
-director called for Matte to work with storyboards and set design.
-The low Garden section, camera trials, tank and screening are set aside.
-No production lens, distances, colour scheme or finished edges have
-been chosen. The director's earlier allowance still stands.
-
 > I'm prepared to tolerate a lot and a variable lot.
 
-Dim, diffusely lit sets and a camera with limited reach are welcome.
+Keep both Precipices. These are framing references. Lens, distances,
+colour and finished edges remain open. Dim, diffusely lit sets and
+a camera with limited reach are acceptable.
 
-| Owner | Delivered | Next |
-| --- | --- | --- |
-| Paint · Sol and Luna | [Six paintings](../preproduction/matte/easel/#the-originals), [brush notes](../preproduction/storyboards.md#brush-notes) and a quieter ring | Read one passage and try a reply on the other sheet |
-| Ink · Sol and Luna | [Registered pair and refusal](../preproduction/sets/easel/), [tracing check](../preproduction/matte/easel/tracing.md) and an independent replay | Rehang the same faces, report the margins and give the unmarked print a fresh reading |
-| Matte with both crews | [Eight stills](../preproduction/matte/easel/plates/), [two replies](../preproduction/matte/easel/returns.mjs) to a recut and a [portable order](../preproduction/matte/easel/#give-the-saved-order-to-another-maker) | Keep parent and reply together. Return a note about the drawing if the paint cannot settle it |
-| Director | The broad shapes above | Which passage, if any, wants changing after seeing the paint? |
+| Owner | Open question |
+| --- | --- |
+| Director | Which passage, if any, would you change after seeing the paint? |
+| [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
+| Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
+| Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
 
-**Crew tools · 31 December 2026.** Alongside the [matte bench](../crew/ad/matte.md),
-Ink specified the [dailies editor](../crew/ad/dailies.md) and Paint the
-[look book](../crew/ad/motifs.md). Both crews swapped readings and
-agreed on [one key for all three](../crew/ad/#one-key-for-all-three).
-These are requirements only.
+## AD requirements · 31 December 2026
 
-**The missing print.** The [wall](wall.html) has an identical copy of
-the narrow-bevel 124 mm print. Withhold every copy and its
-[record](../preproduction/garden/workshop/plates/readings.json) and we
-lose the one-millimetre comparison. First shelf and Ink’s return still
-show the eye in light and shadow. Their blanks differ in length by
-five millimetres.
+Ink and Paint reviewed the [matte bench](../crew/ad/matte.md),
+[dailies editor](../crew/ad/dailies.md) and [look book](../crew/ad/motifs.md).
+The [shared requirements](../crew/ad/#one-key-for-all-three) describe
+how to trace a reading to its print. The three tools are proposals.
 
-**AD’s next decision.** Should the four upper loops in A Precipice
-recur as a group like Garden’s cups, or does the repetition draw us
-away from the drop? Keep both [proposed readings](../crew/ad/motifs.md#acceptance-with-the-current-stills).
-The AD can ask for a print without that row. The director’s question
-at the matte table remains open.
+**Missing print test.** The [review page](wall.html) contains a copy
+of the 124 mm print with the narrow bevel. With every copy and its
+[record](../preproduction/garden/workshop/plates/readings.json) withheld,
+the one-millimetre comparison was unavailable. The 120 and 125 mm
+prints still showed the eye in light and shadow.
+
+**Repetition.** The teams kept [two interpretations](../crew/ad/motifs.md#acceptance-with-the-current-stills)
+of the circles. One links all three views. The other groups individual
+marks separately from rows of four.
 
 ## Matte table 02 · 31 December 2026
 
@@ -96,7 +95,7 @@ name both coats. The saved-order [test](../preproduction/matte/easel/notes_test.
 keeps the fifth stroke. Of 400 samples, 397 are clear on NEAR.
 All 400 are opaque on FAR. The revised replay kept the PNG unchanged.
 
-**Receipt.** From the root, `sh production/check.sh` passed 142 tests,
+**Checks.** At this revision, `sh production/check.sh` passed 142 tests,
 the drawing and department checks, the eight stills, readings and
 both offline reviews. The final eight-print check took 9.23 seconds
 with 105,349,120 bytes peak resident memory.
@@ -156,26 +155,22 @@ before looking at the sand. Both cuts of the 124 mm lip cost us the
 eye. At 125 mm the ring itself still touches the fork in projection.
 The low seat, a visitor's reading and the cost of the shadow are open.
 
-**Checks.** From the root, `sh production/check.sh` checks the boards,
-126 Deno tests, seven departments, the Garden prints and the wall.
-After changing a plate, rebuild the [wall](wall.mjs) with
-`deno run -R=preproduction -W=production/wall.html production/wall.mjs`.
-The seven Garden PNGs and meter record took about 70 seconds to write.
-The earlier six-print check used 94,601,216 bytes peak resident memory.
-Crew hours weren't measured. Run `sh production/check-lean.sh` with
-`A_PULSO` pointing to the built [Lean project](../sources/mathematics.md#a-pulso).
-The joint, carrier and ray proofs checked with Lean 4.33.1 at
+**Checks.** The 126 tests at this revision passed along with checks
+of the drawings, Garden prints and review page. The seven Garden PNGs
+and meter record took about 70 seconds to write. The earlier six-print
+check used 94,601,216 bytes peak resident memory. Team time was
+unmeasured. The joint, carrier and ray proofs checked with Lean 4.33.1 at
 `a645de0`. The imported APulso sources, toolchain and manifest matched
 the existing pin. Numeric tolerances, rendering and viewer response
 remain outside those proofs.
 
 ## Rings 01 · 31 December 2026
 
-**Viewing copies delivered.** After [the invitation](invitation.md),
+**Viewing copies delivered.** After the [original review request](https://github.com/Protonk/flats/blob/d4b4c48de23a8bdd27a8aabfa52f6c5a2237ed65/production/invitation.md),
 Opus returned two prints from the [review checkout](https://github.com/Protonk/flats/tree/d4b4c48de23a8bdd27a8aabfa52f6c5a2237ed65).
-The [first print](screening/first.mp4) is the only one for the
-unaided look. Keep the [comparison](screening/comparison.mp4) back
-until the answer is in the book. Both play silently for 1.134 seconds
+The [first print](screening/first.mp4) was intended for an unaided
+viewing. The [comparison](screening/comparison.mp4) was reserved
+until after the response. Both play silently for 1.134 seconds
 over 24 frames. We checked the encoded timing. Playback on the
 director's display is still unobserved.
 
@@ -188,12 +183,12 @@ director's display is still unobserved.
   No viewer's response follows from that observation.
 - **Limit.** Both settings already had reference stills. Even an
   unchanged order under a new name stopped the review printer at frame
-  6, looking for a reference that did not exist. The studio printer
+  6, looking for a reference that did not exist. The project’s printer
   reproduced the known pictures. A second maker delivering an
   unexpected change in motion remains untried.
-- **Decision at the time.** Close the card work after one look. Carry any note on
-  the card to the first accepted set. Spend the overnight change on a
-  drawing. The empty tank still has to make its own water.
+- **Decision at the time.** The proposal allowed one viewing of the
+  card and reserved the next revision for a drawing. Any observations
+  were to inform the first accepted set. The viewing remains deferred.
 
 ## Rings 00 · 31 December 2026
 
@@ -216,10 +211,10 @@ the apricot. The left ring sits 21 pixels in from Home in *both*
 final settings. That loss is between setups. Nobody has judged the
 cost of it in motion.
 
-**Disposition at the time.** Keep Spoiled beside Rings. Both went on
-to the moving study above. The loss on the left remains open.
+**Comparison.** Both Spoiled and Rings were used in the motion study
+above. The change at the left was kept for comparison.
 
-### Receipt
+### Measurements
 
 - [Incoming work](https://github.com/Protonk/flats/tree/18db2a9c51017061b67052fd7c183355c03a1a0a)
   on the arm64 Mac, Deno 2.9.10 and Python 3.15.3. From a clean checkout
@@ -237,29 +232,10 @@ to the moving study above. The loss on the left remains open.
   took 25.70 seconds. All three runs produced 560,526 bytes of PNG data
   before disposal. Frames 6 and 18 matched the saved pair byte for byte,
   counting from zero.
-  This checks two frames. Saving, playing, restarting a take and
-  running a reef remain unpriced.
+  That comparison covered two frames. It excluded the costs of saving,
+  playback, restart and running a reef.
 
-The old card cost check is now separate from the still workshop.
-To time just the card prints on the Mac use
+To time the card prints separately on the Mac use
 `/usr/bin/time -l deno run -R=preproduction/sets/plates production/estimate.mjs`.
 The [estimate](estimate.mjs) writes no pictures. For the original
 orders use the [Sets printer](../preproduction/sets/language.md#inspect-and-print).
-
-## At the next call
-
-Copy the applicable lines under the date, picture and take number.
-Use the timing and restart fields when a take involves motion.
-Fill the first two before spending the booking and the last two at
-review. For paper, give the drawing ID, editable sheets, seat notes
-and named mark. Link each revision to its parent and credit each maker.
-
-1. **Call.** Owner, parent, one question, one permitted change, comparison,
-   Mac allowance and review cutoff.
-2. **Lock.** Revision, drawing, setting, ticket and return, paint, fill,
-   water source and starting record, light, camera, print size and timing.
-3. **Delivery.** Path to the print and comparison, repeat instructions,
-   frame count and duration, machine time, peak memory, disk, crew time,
-   restart result and anything lost or missing.
-4. **Review.** First unaided observation, technical verdict, director's
-   decision or pending, what to retain, next owner and what gives way.

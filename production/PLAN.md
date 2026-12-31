@@ -1,81 +1,95 @@
-# The still workshop · Matte
+# Reviewing the paintings
 
-**Stay with the paintings.** Read [the call](book.md#current-call)
-and put [the four drawings beside their dry proofs](../preproduction/matte/easel/).
-Garden B, The Cathedral A and both Precipices give us the broad framing.
-The [commission](../workshop/commission.md) leaves room for a more
-ambitious picture. A dim print, a short reach or a lost passage can
-come back for another look. The director's allowance varies by picture.
+Start with [current work](book.md#current-work). Keep the comparison
+on the [drawings and dry paintings](../preproduction/matte/easel/).
+Either team can propose a variation. Keep the original available.
+A dim result, a short reach or a lost detail can be acceptable in
+one picture and worth revisiting in another.
 
 ## The next exchange
 
-Bring one question to the [matte table](../preproduction/matte/easel/plates/table.html).
-For instance, can the end of Garden's spur stay quiet enough for us to
-follow the sand? Keep the two long versions at hand. A point of colour,
-a clear cut or a new note about the sand are all possible answers.
+**Director.** Open the [matte table](../preproduction/matte/easel/plates/table.html)
+locally. Look at the unmarked version first. To point out a passage,
+choose **Draw a note**, drag on either image, name the change and choose
+**Keep note**. You can also describe the passage and leave the drawing
+to Paint. Keeping both versions is an option.
 
-1. **Paint · Storyboards.** Give the painter a broad stroke, an intended
-   sheet and something worth seeing. Try a gap as well as a mass. Keep
-   the source drawing. The pencil can be approximate and the painter
-   can disagree with the edge. [Start with a brush note](../preproduction/storyboards.md#brush-notes).
-2. **Ink · Sets.** Read the order and the [two fixed stops](../preproduction/sets/easel/).
-   Return the actual face, paint window, margin and separation. Use the
-   [existing shop](../preproduction/machine-shop/HANDOFF.md). A new cut
-   carries the old paintings first. Check both ends and the other marks.
-   The drawing has no authority to move a blank.
-3. **Matte · a maker from either crew.** Pick the point on both faces.
-   Offer one change in the [local painting](../preproduction/matte/language.md),
-   or send a note back if the mass itself wants redrawing. The rubbing
-   can help start a stroke. Keep a freehand alternative. If the paint
-   window runs short, let Sets see the exposed strip.
-4. **Swap readers.** Give the order to the other crew. Rebuild the
-   still and read it before seeing the guide. A maker may answer with
-   a different fill, a change to the other sheet, a request for stock
-   or a drawing with the note moved. Keep each reply beside its parent.
-   A sample count has no artistic veto.
+Use **Save order** for the editable sources and notes. Restore them
+with **Open order**. For a single unmarked image of both faces, choose
+**Together**, **Fine print**, then **Save picture**. Save before closing
+the file. Each drawing’s undo history lasts only for this session.
 
-## At wrap
+**Assistant director (AD).** Choose one question for the comparison.
+Identify the starting version, the proposed change and what must stay
+fixed. For example, can we follow the sand past Garden’s spur if we
+quiet the five lights at its tip? Use the [existing prints](../preproduction/matte/easel/plates/)
+where they answer the question. The [AD guide](../crew/ad/) covers
+manual review and requirements for future tools.
 
-Bring the drawing, the unmarked pair of prints, the two paint sources
-and the returned order. Show the brush notes and measurements after
-the first reading. Keep the specific loss in the picture. Record the
-reader, any actual director's words, the parent and the next owner in
-[the book](book.md). Let another maker recover the same order before
-trying the next change. No fixed quota of acceptable losses applies.
+**Paint.** Keep a [brush note](../preproduction/storyboards.md#brush-notes)
+on the drawing and [paint](../preproduction/matte/language.md) on the
+chosen face in local millimetres. A request for more sand on the far
+sheet can be answered by lifting paint on the near one. If the shape
+needs redrawing, send the note back with the unmarked comparison.
 
-For the director the question is which passage deserves a change, if
-any. A Precipice can keep both answers. A colour trial leaves the
-production seat, scale and lighting open.
+**Ink.** Check the [order and registration](../preproduction/sets/easel/).
+For a change of glass, use the [shop’s return](../preproduction/machine-shop/language.md)
+at the fixed stops. Inspect the corners, both margins and the gap.
+Show the unchanged paint on the new glass before any repaint. Keep a
+refused order with its reason. Report any exposed strip to Sets.
 
-## Experiments kept in the departments
+## Review
 
-| Department | Available when called |
+1. Save each order and its unmarked picture separately. Have the other
+   team [reproduce the order](../preproduction/matte/easel/#give-the-saved-order-to-another-maker).
+   Bring the drawing, original, variation and both paint sources.
+2. Ask where the reader looked first. Record the response and anything
+   they had already seen. Then show guides, close details and readings.
+   Separate what the reader noticed from what the samples establish.
+3. Record the comparison in the [production book](book.md). Include
+   the parent, revision, makers, changed inputs, settings, files,
+   checks and costs. State what improved, what was lost, what remains
+   uncertain and who owns the next decision. Keep team preferences
+   separate from the director’s words. Update the summary at the top.
+
+## Checks
+
+From the repository root, run `sh production/check.sh` with Python 3
+and Deno. It compares generated files with their sources, runs lint
+and tests, and checks the offline pages. It leaves saved work intact.
+Edit the sources and regenerate affected outputs before checking again.
+
+| If you change | Rebuild with |
 | --- | --- |
-| [Matte](../preproduction/matte/PLAN.md) | Compare an edge under fast and fine sampling. A single wire can disappear. |
-| [Sets](../preproduction/sets/PLAN.md) | Keep a physical section of Garden at two distances for later. |
-| [Machine shop](../preproduction/machine-shop/HANDOFF.md) | Inspect skew edges when the drawing needs them. |
-| [Photography](../preproduction/photography/HANDOFF.md) | Read the whole pupil through a wet port. |
-| [Lighting](../preproduction/lighting/PLAN.md) | Compare a steady sky with the opening clear and painted shut. |
-| [Civil Engineering](../preproduction/civil-engineering/PLAN.md) | Take an unseen bank out of the light as well. |
-| [Ocean Science](../preproduction/ocean-science/PLAN.md) | Measure colour on the two paths when a section gives us distances. |
+| Reference selections | `python3 preproduction/tools/print_mood.py` |
+| Drawing sheets | `python3 preproduction/tools/seats.py`, then rebuild the table and review page |
+| Dry paintings, notes, glass tickets or the matte table | `sh preproduction/matte/easel/print.sh` |
+| Images embedded in the review page or its template | `deno run -R=preproduction -W=production/wall.html production/wall.mjs` |
 
-The [first review wall](wall.html) keeps the six alternatives and the
-overhead proof. The [earlier plan](https://github.com/Protonk/flats/blob/b0726bf73c8872fcc21254f0855a612774532474/production/PLAN.md)
-records the proposed low section. No new shot, lens test or mechanical
-adjustment is booked.
+For proof work set `A_PULSO` to the built [a-pulso checkout](../sources/mathematics.md#a-pulso)
+and run `sh production/check-lean.sh`. Keep the proof and numerical
+checks distinct.
 
-## Later, when the water is called
+## Deferred work
 
-The [tank programme](../preproduction/ocean-science/PLAN.md#experiment-ii--release-a-wave)
-is parked. Start with a level undriven tank, a quiet run or its first
-failure, then an independent restart before a wave. Keep the viewing
-samples separate from the recoverable state. Eventually compare the
-same recorded water over two hidden floors in the optical calculation.
-The terrain can change the picture only through the water.
+The low Garden view, lens comparisons, tank and screenings are on hold.
+The [overhead study](../preproduction/garden/workshop/) and the
+[earlier motion test](book.md#rings-01--31-december-2026) are references.
+Neither establishes how water will move in a reef.
 
-Keep the [card rehearsal](book.md#rings-01--31-december-2026) intact.
-No screening or new motion print is due. The earlier
-[two-call schedule](https://github.com/Protonk/flats/blob/30c2745388da9eea2bc8c109b18feb20c74a2fac/production/PLAN.md)
-keeps the proposed blind screening and the cost and recovery trials
-for dailies. A prescribed wave on a known card leaves the price and
-replay of a reef open.
+- For a physical section, consult [Sets](../preproduction/sets/PLAN.md),
+  [the machine shop](../preproduction/machine-shop/HANDOFF.md) and
+  [Photography](../preproduction/photography/HANDOFF.md) about distances,
+  clearance and focus. Use [Matte](../preproduction/matte/PLAN.md) and
+  [Lighting](../preproduction/lighting/PLAN.md) for the paint and shadow tests.
+- For the [tank](../preproduction/ocean-science/PLAN.md#experiment-ii--release-a-wave),
+  start with still water over a level bed. Record a quiet run or its
+  first failure. Have someone else restart it before introducing a wave.
+  Keep the restart state separate from viewing samples. Compare the
+  same water over [two hidden floors](../preproduction/civil-engineering/PLAN.md)
+  in the optical calculation. Terrain can change a pixel only through
+  the water.
+- For a motion comparison, keep the initial state, exposure and timing,
+  restart result, frame count, duration and costs with the files.
+  The [earlier proposal](https://github.com/Protonk/flats/blob/30c2745388da9eea2bc8c109b18feb20c74a2fac/production/PLAN.md)
+  describes an unaided viewing and a separate test of reproduction costs.

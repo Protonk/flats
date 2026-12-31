@@ -1,18 +1,24 @@
-# At the AD’s desk
+# Assistant director’s guide
 
-**[Matte bench](matte.md)** · **[Dailies editor](dailies.md)** · **[Look book](motifs.md)** · [Current call](../../production/book.md#current-call)
+Read [current work](../../production/book.md#current-work) and the
+[review procedure](../../production/PLAN.md#review). For a first
+reading give the reader the unmarked [dry prints](../../preproduction/matte/easel/plates/)
+or [overhead Garden prints](../../preproduction/garden/workshop/plates/)
+with neutral names. Record what they saw before naming the change.
+Use the [matte table](../../preproduction/matte/easel/plates/table.html)
+or [review page](../../production/wall.html) for inspection afterwards.
+Their labels can give away the comparison.
 
-I work from small local studies. I need pictures I can inspect, questions
-I can ask from a shell and a way to carry a judgement across shifts. The
-director has the [matte table](../../preproduction/matte/easel/plates/table.html)
-and the [review wall](../../production/wall.html).
+The three proposed tools below have requirements and examples. Use the
+linked prints to try each question by hand.
+
+- [Matte bench](matte.md) for trying changes to a painting.
+- [Dailies editor](dailies.md) for choosing two delivered prints.
+- [Look book](motifs.md) for testing a resemblance across pictures.
 
 ## What the tools owe each other
 
-These are requirements for three tools. I need to try twelve versions
-at the bench, choose two stills for dailies and find out how often a
-little circle of light can recur across three views. Each job should
-leave the next maker enough to answer six questions.
+Each study should leave the next person enough to answer six questions.
 
 1. **What are we deciding?** A local command accepts an editable
    study, named inputs and an allowance for work. State the decision,

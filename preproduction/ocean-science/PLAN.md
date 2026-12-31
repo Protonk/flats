@@ -1,13 +1,8 @@
 # Plan for Ocean Science
 
-The [painted blue](../matte/easel/) belongs to the far sheet. Keep
-the [three fills](README.md) ready for a section with real distances.
-Measure both paths then. The [shared plan](../../production/PLAN.md) parks the tank. When water is
-called, start Experiment II with a level-bed quiet run and an
-independent restart. There is no wave delivery date.
-
-The [first photograph](crossing.md) shows what a prescribed surface
-can do. We have yet to make that surface with water.
+The [tank experiments are deferred](../../production/PLAN.md#deferred-work).
+The blue in the [dry paintings](../matte/easel/) comes from paint.
+The [three fills](README.md) need actual path lengths for a colour comparison.
 
 ## What to keep across experiments
 
@@ -36,28 +31,23 @@ can do. We have yet to make that surface with water.
 
 ## Experiment I · Photograph a wave
 
-**First attempt made.** [Light through a slot](crossing.md) has flat
-water and three prescribed waves, two real paint programs, one
-underwater eye, a power balance and an exposure. Its phase pair
-can restart a sinusoid. It carries no fluid history or count of turns.
-
-Keep the original prints. Follow one fixed strip back to **all** its
-feeding intervals through one complete passage. Change the entry grid
+Use the [prescribed wave](crossing.md) as a reference. Follow one
+fixed strip back to **all** its feeding intervals through one passage. Change the entry grid
 origin and check a finite patch against a second, dense ray calculation.
 Find the weakest ripple that still registers with a finite pupil, an
 exposure and the same gain. Ask for a blind comparison of the two quiet
-frames. Carry a failure forward. The empty tank can start independently
-when the [tank programme](../../production/PLAN.md#later-when-the-water-is-called) resumes.
+frames. Keep failed comparisons. These refinements are independent
+of the empty tank experiment.
 
 ## Experiment II · Release a wave
 
-**First delivery.** Start with one uniform fill over a level bed in
+**Still water and restart.** Start with one uniform fill over a level bed in
 a vertical section, without scenery or a drive. Begin with a
 depth-resolved reference using small-amplitude free-surface potential
 flow. Advance from rest. Record the fill, depth, initial state, elapsed
 duration and any change at the surface and through the depth. Save a
 restart between readings. Give another operator the record and repeat
-instructions through [the book](../../production/book.md#current-call).
+instructions through [the book](../../production/book.md#current-work).
 Compare the resumed run with the uninterrupted one.
 
 **Then release a wave.** In a separate run release a single mode

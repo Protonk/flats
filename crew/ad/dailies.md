@@ -6,7 +6,7 @@ show how much light we lost on it I need another. I want to catch that
 before I invite anyone in.
 
 The editor takes delivered stills and makes a selection for one reading
-at wrap. I work through a local Deno library and a shell command under
+at review. I work through a local Deno library and a shell command under
 the [common requirements](README.md). The director can see the two
 unmarked prints on their own. The [first review wall](../../production/wall.html)
 is a source of pictures and an example of an **informed** viewing.
@@ -34,7 +34,7 @@ These are requirements. The pictures and records below already exist.
    from what moved as a consequence. Show extra changes and unknowns.
    Check the parent separately. A fair companion can be an older
    ancestor or a sibling.
-4. **Let me argue for the cut.** Nominate a pair and write one sentence
+4. **Let me argue for the selection.** Nominate a pair and write one sentence
    it can support. Keep the strongest rival, the reason to leave it
    out and the question it would answer better. Swap one slot and show
    which claims I lose. Allow a mixed comparison for taste. If I
@@ -65,29 +65,29 @@ These are requirements. The pictures and records below already exist.
    their explanation and keep the original impression intact. An
    unanswered invitation stays unanswered.
 
-## Leave an edit another maker can challenge
+## Leave a selection another maker can challenge
 
 8. **Account for every place.** Return the ordered selection and an
    account of the alternatives considered, including why each stayed
    out. Identify copies of the same print. Preserve distinct orders
    even if their pixels agree. Report the files read, copies made and
    any work skipped or refused. No missing print triggers a render.
-9. **Keep the argument with the cut.** In a short note and a
+9. **Keep the argument with the selection.** In a short note and a
    machine-readable record, connect each sentence to the slots,
    records and regions that support it. Identify what remains open.
    Keep the reader’s judgement, my working pick or tie, any dissent,
    the loss I would accept, the next owner and the question for the
-   director. The [book](../../production/book.md#current-call) holds
+   director. The [book](../../production/book.md#current-work) holds
    the director’s decisions.
 10. **Recover or revise.** From the saved brief and key, recover the
     same pair and order after someone renames and rearranges the
     incoming files. Verify the links to the originals. Flag a changed
-    file behind an old name. A different cut gets a separate key and
+    file behind an old name. A different selection gets a separate key and
     its own readings. Let another study take the selection, either
     still or the excluded rival by ID, with the history of what each
     reader saw, without opening the wall.
 
-## Acceptance at wrap
+## Acceptance at review
 
 Use the [overhead Garden study](../../preproduction/garden/workshop/)
 and its [record](../../preproduction/garden/workshop/plates/readings.json).

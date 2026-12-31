@@ -17,18 +17,19 @@ different original to alter.
 | What the face can carry | The [order](preproduction/sets/easel/home.ticket) | The stops and both local paintings |
 | How it looks | [Near](preproduction/garden/work/near.matte) or [far](preproduction/garden/work/far.matte) | The other face, stock, bearings and drawing |
 
-Try each change separately. Keep the original and the miss.
+Try each change separately. Keep the original and the unsuccessful versions.
 On the [long blank](preproduction/matte/easel/plates/longer.png)
 the tooth retreats. A [rubbing](preproduction/matte/easel/plates/rubbed.png)
 covers most of the pencilled area. A [painted spur](preproduction/matte/easel/plates/tooth.png)
-leaves more sand around the end. Look at the right edge too. It
-still needs attention in both replies.
+leaves more sand around the end. Look at the right edge too. The near
+paint window ends 20 pixels short in both revisions.
 
 Put the guide away. Ask another maker to recover the print from the
 order. What do they see first? Let them mark up the drawing again.
 Give the director the two versions before asking whether the passage
 should change. Keep the maker's reading and the director's decision
-separate in [the book](production/book.md).
+separate in the [production book](production/book.md#current-work).
+The [review instructions](production/PLAN.md#review) describe what to save.
 
 ## When the picture needs a section
 

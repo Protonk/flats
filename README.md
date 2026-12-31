@@ -9,7 +9,7 @@ it. Sunlight gets through it. Water has to go all the way round the glass.
 proposed views from inside that arrangement. The camera, the paintings,
 the sun and the sky are fixed. [Only water moves in the picture](workshop/commission.md#what-moves).
 
-## On the matte table
+## The paintings
 
 | Garden B | The Cathedral A |
 | --- | --- |
@@ -17,46 +17,39 @@ the sun and the sky are fixed. [Only water moves in the picture](workshop/commis
 | **A Precipice A** | **A Precipice B** |
 | [![Water to the right edge](preproduction/matte/easel/plates/precipice-A.png)](preproduction/precipice/) | [![A wall beyond the steps](preproduction/matte/easel/plates/precipice-B.png)](preproduction/precipice/) |
 
-**[Open the matte table](preproduction/matte/easel/plates/table.html)**
-locally or download the single file. Pick a point in a drawing to
-find the brush that touched it. Leave a rough note across the sand.
-Try the same two paintings on another cut of glass.
+[Compare the drawings with the dry paintings](preproduction/matte/easel/).
+One pale stroke separates the two views of A Precipice. In The Cathedral
+look at the light above the ledge, then try the quieter rim. In Garden
+follow the sand as far as you can.
 
-These are [dry studies](preproduction/matte/easel/) of the director's
-preferred shapes. See how the painters answered a note about a bright
-ring. A Precipice keeps both versions. A single stroke separates them.
+## Review a painting
 
-[The book](production/book.md#current-call) records the call.
-[The plan](production/PLAN.md) sets the next exchange. The first
-[review wall](production/wall.html) keeps all six drawings and four
-cuts of the [overhead Garden study](preproduction/garden/workshop/).
+Download [the matte table](preproduction/matte/easel/plates/table.html)
+and open the HTML file locally. It works offline. Look at the picture
+before picking a point to see the strokes beneath it.
 
-## Around the studio
+To suggest a change, choose **Draw a note**, mark either image, give
+the note a name and choose **Keep note**. Use **Save order** to keep
+the editable work and notes. **Save picture** gives you an unmarked
+image. Undo history ends when you close the file.
 
-[Preproduction](preproduction/) opens with three possible seats and
-[a storyboard for an arch](preproduction/storyboards.md#the-arch).
-[Notes on a production loop](Notes%20on%20a%20production%20loop.md)
-follows a brush note to the painter and back.
-[A photograph of a hole](preproduction/photography/) shows how a lens
-can see past a painted branch.
-The [machine shop](preproduction/machine-shop/) measures the water gap
-between two pieces of bare glass.
-The [matte department](preproduction/matte/) paints an orange disc
-and follows its olive shadow down to the sand.
-[Ocean science](preproduction/ocean-science/) compares three temperatures
-and measures how much of an apricot mark gets back to the camera.
-[Civil Engineering](preproduction/civil-engineering/) finds a bank
-the camera can't see that still steals light from the picture.
-[Lighting](preproduction/lighting/) tries to light the sand with a
-pink rock. Keep an eye on the sand when the sun can only reach the rock.
-[Sets](preproduction/sets/) moves a painting three turns away from
-the eye. Two gears keep a dot on its mark and recover a lost shadow.
+[Current work and decisions](production/book.md#current-work) ·
+[How the AD, Ink and Paint work together](production/PLAN.md#the-next-exchange) ·
+[AD tool requirements](crew/ad/) · [Project checks](production/PLAN.md#checks)
 
-[Experiment I · Photograph a wave](preproduction/ocean-science/crossing.md)
-follows sunlight from a prescribed ripple through two painted sheets
-to one fixed eye. The [first tank](preproduction/ocean-science/PLAN.md)
-and [paddle stroke](experiments/attribution.md) are still ahead.
-There is no running reef scene yet.
+## Studies
+
+- [Three views](preproduction/) collects the visual references, drawings
+  and experiments. The [storyboard for an arch](preproduction/storyboards.md#the-arch)
+  asks how light might reveal the shape of a room.
+- [A drawing to the painter and back](Notes%20on%20a%20production%20loop.md)
+  follows a change to Garden. The [earlier comparisons](production/wall.html)
+  show six drawings and a separate [overhead study](preproduction/garden/workshop/)
+  of how glass placement affects sight and shadow.
+- [Photograph a wave](preproduction/ocean-science/crossing.md) follows
+  sunlight through two painted sheets. The ripple is prescribed.
+  [Did the water do it?](experiments/attribution.md) describes how to
+  test the effect of a paddle stroke.
 
 The [film comparisons](sources/cinema.md) include the real shadows of
 painted clouds on a painted planet. A [visit to two underwater worlds](sources/reefs.md)

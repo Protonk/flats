@@ -1,18 +1,14 @@
-# Before the first crossing
+# Decisions about water and light
 
-First compare [three seats](../preproduction/) and see how much two large
-mattes can do in each. A foreground and a background ought to give us
-plenty to argue about. Keep the early pictures, even if they come out dark,
-greenish and washed out, with very little pattern in the light. A cheap
-tourist camera looking into the shallows would be an encouraging first result.
+The [painted views](../preproduction/matte/easel/) show what two
+sheets can do under flat light. A dark, greenish, washed-out picture
+with little pattern in the light can still be a useful result.
 
-[Experiment I](../preproduction/ocean-science/crossing.md) starts with
-two test paintings and a prescribed wave. Once we have a view worth
-lighting, [one paddle stroke and a strip of sunlight
-crossing painted sand](../experiments/attribution.md) could tell us something.
-Send the light through a gap in an inclined painting. Measure the water going
-round the glass. Would anything we did to the flow at that edge be visible
-on the sand?
+[Experiment I](../preproduction/ocean-science/crossing.md) uses a
+prescribed wave. A [paddle experiment](../experiments/attribution.md)
+would test whether water flowing round the glass changes the light
+on the sand. See [the production plan](../production/PLAN.md#deferred-work)
+for when this work applies.
 
 ## What the three views would share
 

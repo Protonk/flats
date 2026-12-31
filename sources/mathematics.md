@@ -1,6 +1,7 @@
 # Mathematics of a push and a reading
 
-The committed local trees matched public `main` on 30 December 2026. This is a source inspection. No dependency has been installed or built here.
+The source review on 30 December 2026 compared local trees with public `main`.
+The [Lean checks](../production/PLAN.md#checks) use a separately built copy of a-pulso.
 
 ## A pulso
 

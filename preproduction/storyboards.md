@@ -1,18 +1,19 @@
 # One shot, several drawings
 
 The mood board collects things we have seen. The storyboard asks what
-someone could discover from one seat in our own picture.
+someone could discover from one viewpoint in our own picture.
 
 ## Brush notes
 
-[Garden B](garden/seats/B.notes.json), [The Cathedral A](cathedral/seats/A.notes.json)
-and A Precipice [A](precipice/seats/A.notes.json) and [B](precipice/seats/B.notes.json)
-are the current field-of-view references. Use the
+See the notes for [Garden B](garden/seats/B.notes.json), [The Cathedral A](cathedral/seats/A.notes.json)
+and A Precipice [A](precipice/seats/A.notes.json) and [B](precipice/seats/B.notes.json).
+Use the
 [matte table](matte/easel/plates/table.html) to say where something
-might go. Make a broad mark in the 960 × 540 drawing, name what you
-hope to see there and which sheet might carry it. Include an opening
-as readily as a mass. For example, try following the sand with a
-brush 26 pixels wide.
+might go. Choose **Draw a note** and mark either image. Name
+what you hope to see and which sheet might carry it. An opening
+can be as important as a mass. In Garden B, set **Radius** to 13 px
+for a 26-pixel stroke along the sand. Choose **Keep note** to attach
+it to the 960 × 540 drawing.
 
 Keep this note editable beside the drawing. Sets can send back an
 awkward edge. A painter can give up part of the passage or lift colour
@@ -20,9 +21,9 @@ from the other sheet. Return the [paired prints](matte/easel/) and
 a new note if the composition wants changing. Let someone look before
 showing the pencil line. Record the reader and what caught their eye.
 
-## Finding the seat
+## Comparing viewpoints
 
-[Six seats](seats.md) puts all three pairs on the wall. Each has a near
+Compare all [six framing studies](seats.md). Each has a near
 sheet and a far sheet. The same frame and point eye serve all six drawings.
 Keep a mark on the far sheet in mind as you move between A and B.
 
@@ -38,18 +39,19 @@ Check which side of that edge owns the opening.
 
 Keep the editable sheets in each scene's `work/`. Give the pair an ID
 in `seats/` and credit its maker. Keep the eye, aim, field and guessed
-dimensions with the plates. At [review](../production/PLAN.md#at-wrap)
+dimensions with the plates. At [review](../production/PLAN.md#review)
 look at the unmarked pictures first. Record any note in [the book](../production/book.md).
 A second maker can then work from the drawings and the note. Keep both
 versions and describe what changed, including any loss.
 
-Keep both Precipices in play. Changing the far coat is enough to try
-the wall. Leave a new distance or camera for a later call.
+Both Precipices share a viewpoint. The pale wall is a change to the
+far painting. It tells us nothing about the actual distance to a wall.
 
 ## Blocking
 
-When a physical section is called, enlarge one passage for a shop study. Four or five values from black to white
-should do. Start with two broad painted sheets. Draw each separately,
+The studies below are options for [later work](../production/PLAN.md#deferred-work).
+For a physical section, enlarge one passage. Use four or five values
+from black to white. Start with two broad painted sheets. Draw each separately,
 then put the two together. A plan seen from above and an elevation seen
 from the side should let us find the camera, the sun direction, the
 edges of the glass and the holes in the paint.

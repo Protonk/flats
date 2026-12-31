@@ -1,0 +1,63 @@
+# Three views
+
+A flat can stand in for a whole landscape. A reef flat is a place in the sea.
+Here the painted scenery is itself underwater. Its presence should matter to the water.
+
+## Garden
+
+Abundant sunlight in the shallows. Overlapping tables of coral, an outrageous amount
+of work on the nearest one. Lemon, pink, apricot, turquoise, a few passages
+of purple. Spend the green carefully so the reds keep their force.
+Leave small reaches of pale painted sand between the tables. Let the sand
+pick up enough color from its neighbors that it takes some looking to find
+a white mark.
+
+Can the same passing concentration of sunlight pick out eight or nine
+unrelated things? For a moment the eye should put them together.
+
+## The Cathedral
+
+A narrow route between two walls. Arches in front of recesses, overhangs
+with a little space behind them. Ultramarine, vermilion, electric greens
+and nearly absolute black. Give the light several ways in. Let a single
+opening divide a patch of light between two landings.
+
+What would someone who stayed five minutes know about the shape of this
+place that they couldn't have guessed in the first thirty seconds?
+
+## A Precipice
+
+One enormously rich vertical face. Beside it, enough blue to lose the bottom.
+How close can another immense object come to disappearing before the blue
+starts to look occupied? Could a shadow enter from outside the picture
+and leave us guessing what cast it?
+
+## What stays put
+
+Each support is a rigid plane of simple outline. Discs, ellipses and generously
+rounded rectangles can be any size and sit at any physically possible angle.
+The water meets the whole support. The paint determines what light makes it
+through. Every lasso, its fill and their join have a procedural description.
+The sand has the same construction. No relief, shaped cutouts following
+branches or motion of the supports. All three views share those rules.
+
+There should be something of a city seen from an arriving aircraft at night
+in the daylight here. Recognize a neighborhood by the way its lights come on.
+Allow the paint absorption, transmission, reflection, scattering and prompt
+fluorescence. Consider a very small allowance of afterglow in neon blue,
+yellow, green, orange, red and purple. Give any stored light a history.
+
+Fix the camera and sun. No fish, anemones, waving plants, bubbles, drifting
+specks or visible beams in the early work. The motion comes from water.
+Machines outside the frame may drive it. Give the ocean room on every side
+of the picture.
+
+## The visit
+
+Each view should admit a visitor directly, in silence, with no furniture,
+controls, movement on entry or response to pointing or scrolling. Respect
+reduced motion with a still and a small way to start and stop. Leave time to
+the calculation. There is no appointment to keep with a spectator.
+
+Offer the curious a separate way into the studies. Reserve interventions
+for invited experiments on private copies of a world.

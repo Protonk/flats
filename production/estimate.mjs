@@ -1,4 +1,4 @@
-// Cost the proposed rings booking with the actual printer. No take is saved.
+// Time the original card study. This check saves no frames and plays no film.
 import assert from "node:assert/strict";
 import { print } from "../preproduction/ocean-science/work/trial.mjs";
 import { orders } from "../preproduction/sets/work/orders.mjs";

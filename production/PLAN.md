@@ -1,124 +1,122 @@
 # Before the first week of dailies
 
-*Producer's proposal · 31 December 2026*
+**Start the empty tank and put six drawings on the wall.** Ink gets
+first use of the Mac. Paint makes one pair of two-sheet silhouettes
+for each of the three views. We have the film for one short screening.
+The director's first change goes to a drawing.
 
-**Give the tank first call on the Mac. Give editorial one rehearsal.**
-In [one still](../preproduction/sets/plates/rings/quarter.png) sunlight
-finds a little ring on the right. In [another](../preproduction/sets/plates/rings/three-quarter.png)
-it finds one on the left. At speed will we follow the light? I'd spend
-one booking finding out while we still have two rings to worry about
-and no coral to repaint.
+Read [the current call](book.md#current-call) for what's been delivered
+and whose decision is pending. This plan sets the order of work. The
+department plans below keep the longer lists. The [commission](../workshop/commission.md)
+is three silent, continuous views of a reef. Only water moves.
 
-The [commission](../workshop/commission.md) is three silent, continuous
-views. Only the water moves. A daily earns its keep if seeing it changes
-what we choose to spend time on tomorrow. Even a shot in which nobody
-saw anything happen can do that.
+## Call 1 · Still water and three pairs
 
-## What we can call for today
+One Mac, two crews, one ten-minute review at wrap. The producer books
+the return of the machine and the review time at call. Run heavy jobs
+in turn. Count crew time separately.
 
-We have three [reference boards](../preproduction/), a [written proposal
-for an arch](../preproduction/storyboards.md#the-arch) and **no chosen
-seat, built reef or running tank**. The seven departments draw on the
-same two crews. Their local plans keep the backlog.
+**Ink** starts [Experiment II](../preproduction/ocean-science/PLAN.md#experiment-ii--release-a-wave)
+with an empty, level tank. First show that water at rest stays at rest.
+Save a starting record, a later reading and instructions another
+operator can follow. Keep the water needed to restart the tank and
+the readings needed to print a picture distinct. Bring the quiet run
+or the first failure to wrap. The wave can wait.
 
-| Department | In hand | First delivery to the picture | Can wait |
-| --- | --- | --- | --- |
-| [Ocean Science](../preproduction/ocean-science/PLAN.md) | Three proposed fills and a moving light test with prescribed waves | Release one wave in an empty tank, stop and bring it back | A sea that keeps going all afternoon |
-| [Photography](../preproduction/photography/HANDOFF.md) | One target, two cameras and a change of focus | Lend the window and compare foregrounds at the proposed seats | The full lens comparison |
-| [Matte](../preproduction/matte/PLAN.md) | Test cards and shadow prints | Two silhouettes, then paintings fitted to the returned glass | Branch detail |
-| [Sets](../preproduction/sets/PLAN.md) | Two test setups, including a shelf rehung on replacement stock | One repeatable setting, its marks and the loss we agree to live with | A system for every possible assembly |
-| [Machine shop](../preproduction/machine-shop/HANDOFF.md) | Three profiles, inspections and paper tickets | Return two separate pieces that can be hung and checked | Joints and a ticket reader |
-| [Civil Engineering](../preproduction/civil-engineering/PLAN.md) | A bank that spoils the picture even out of sight | Clear the view and the light for one seat | Shaping all three floors |
-| [Lighting](../preproduction/lighting/PLAN.md) | Two rings trading sunlight in a pair of stills | The same daylight on the returned set and a comparison with the opening painted shut | Chasing the pink reflection |
+**Paint** puts the artist and editor on [the six drawings](../preproduction/storyboards.md#finding-the-seat).
+Use the same rectangle throughout. Each A/B pair asks one question
+with a near sheet and a far sheet. Keep the editable sheets and the
+seat notes with each pair. Credit the maker so someone else can take
+the note overnight.
 
-### Corrections to the call sheet
+| Pair | What changes in B | What we want to see |
+| --- | --- | --- |
+| [Garden](../preproduction/garden/) | Raise the low eye just enough to open a path under the table | Does the shelf still feel enormous? |
+| [The Cathedral](../preproduction/cathedral/) | Raise the gallery eye until blue parts the overhang and recess | Can we feel both height and a drop? |
+| [A Precipice](../preproduction/precipice/) | Keep the glancing view and add a pale shoulder in the distance | Does it deepen the blue or close it off? |
 
-The [production book](book.md) keeps the failed setting with the
-successful one. **The shop ticket is identical.** Filing by ticket, or
-replacing an order with the suggested fix, would lose the failure.
-The corrected setup still costs 21 pixels on the left compared with
-home. Nobody has accepted that loss. The [inspection](../Notes%20on%20a%20production%20loop.md)
-also distinguishes a guaranteed clearance from finding the closest
-points on the glass.
+With just two tries per view a weak pair may undersell a good seat.
+Keep the losing drawings. Garden is cheap to sketch, but the director
+chooses among all three.
 
-The [moving bench](../preproduction/ocean-science/crossing.md#take-it-apart)
-lets us linger over a wave. Its speed depends on the display.
-On this Mac [24 card exposures](book.md#receipt) at 720 × 480
-took **16–26 seconds** to make and encode across three runs. Two frames
-matched the old prints each time. We still need a timed screening copy and a
-price for a second of reef.
+### At wrap
 
-## The first bookings
+1. **One minute for the film.** Play [the first print](screening/first.mp4)
+   once at full screen with the title hidden. Before showing drawings,
+   readings or comparisons, ask **“Where did you look?”** Write down the
+   first answer. If the director knows the stills, try a fresh viewer.
+   If nobody is fresh, record that and carry on with the drawings.
+2. **Put the answer to work.** If the eye followed the broad edge, try
+   protecting a mark along the path of a big shadow in each view. If
+   the small exchange read, a mark away from the edge is in contention.
+   One second tells us little about what someone might discover in the
+   fourth minute. Stop there. We have [both prints](book.md#rings-01--31-december-2026).
+   Spend no further session on a player, a card retake or another first look.
+3. **Give the drawings the rest of the review.** Show all three pairs
+   together. The director names one drawing, one mark to protect, a
+   loss we can accept and **one change**. Paint enters the words,
+   the drawing ID and the next maker in [the book](book.md). File any
+   card suggestion for the first accepted set. If the director hasn't
+   chosen, leave the question open. Ink can keep working.
 
-**One Mac, two crews, one review at wrap.** I'd try these allowances.
-Run heavy jobs in turn. At call the producer books the return of the
-Mac and the time of review. Count crew time separately. A cheap print
-can still cost the editor a day.
+## Call 2 · Can the note survive the night?
 
-1. **First call.** Ink starts building the empty tank. Protect its
-   first machine session each day until a second operator can restart
-   one released wave and compare it with still water. Meanwhile Paint's
-   editor gets one session to save a numbered sequence and prepare
-   silent playback with pause and frame advance. Dry-run the handoff
-   with existing stills. Paint's artist
-   starts [six thumbnails per view](../preproduction/storyboards.md)
-   in the same rectangle.
-2. **Next call, if the player works.** The rings can go ahead without
-   the tank. After Ink's session, allow Paint five minutes on the Mac
-   for the corrected order, a fresh reprint and at most one repair for
-   a delivery fault. Play one prescribed passage once, 24 exposures in
-   1.13 seconds, about 47 ms apiece on screen. Check every frame on
-   the reprint. At cutoff bring the print or the failure and return
-   the Mac. A second booking needs a new decision.
-3. **Look first.** Ask a fresh viewer where their eye went. Can they
-   describe the exchange right to left before seeing the spoiled stills?
-   If they followed the broad black edge instead, try a larger shape in
-   the drawings. A missing frame, a drifting card or a different reprint
-   goes back to editorial. A sound, uneventful take goes to the director.
-4. **Choose one view when all three are up.** Compare the path under
-   [Garden](../preproduction/garden/), the height of [The Cathedral](../preproduction/cathedral/)
-   and the open blue of [A Precipice](../preproduction/precipice/).
-   The director chooses. In a tie I'd recommend Garden. Two paper
-   silhouettes can tell us whether the path reads before we order any
-   glass. Keep the other drawings and the reason each lost.
-5. **Commission one still.** Choose a mark to protect and a sacrifice.
-   Paint takes [the drawing to Sets](../Notes%20on%20a%20production%20loop.md).
-   Ink checks what the shop can supply. If it accepts the order, Sets
-   rehangs the returned glass. Check the water gaps, sight lines and
-   shadows. Paint photographs it under fixed daylight. A refusal or
-   miss goes back to the drawing or the mechanism. Lock the actual
-   still with the director.
+Give someone who didn't draw the selected view the editable originals
+and the written record. Without a private briefing, make only the
+requested change. Show parent and revision side by side at the next
+wrap. Report what held, what improved and what we lost. The director
+can keep either, ask for a revision or shelve the view. Record the
+decision. Only an accepted drawing goes to [Sets](../preproduction/sets/PLAN.md)
+with its seat, named mark and allowed sacrifice.
+
+Ink keeps first use of the Mac. Have a second operator recover the
+quiet run. When it holds, work toward releasing and restarting one
+wave. **No wave is due on Call 2.** The two crews can finish at
+different times.
+
+## After the drawing
+
+[Walk one still through the shop](../Notes%20on%20a%20production%20loop.md).
+Each department gets a specific request before spending time on its
+own next experiment.
+
+| Department | Request for the first view | Can wait |
+| --- | --- | --- |
+| [Photography](../preproduction/photography/HANDOFF.md) | Check the chosen foreground through the wet window | Full lens comparison |
+| [Sets](../preproduction/sets/PLAN.md) | Hang two pieces by named features and recover the setting | General assembly reader |
+| [Machine shop](../preproduction/machine-shop/HANDOFF.md) | Inspect two separate blanks and report what can be supplied | Joints and a ticket reader |
+| [Matte](../preproduction/matte/PLAN.md) | Register two broad paintings to the returned faces | Branch detail |
+| [Civil Engineering](../preproduction/civil-engineering/PLAN.md) | Clear the view and the light for one seat | Shaping all three floors |
+| [Lighting](../preproduction/lighting/PLAN.md) | Fixed daylight and a comparison with the opening painted shut | Chasing the pink reflection |
+| [Ocean Science](../preproduction/ocean-science/PLAN.md) | After the empty tank, a repeatable passage around the accepted supports | An afternoon at sea |
+
+Rehang the returned glass. Inspect the water gaps, sight lines and
+shadows. Send a miss back to the drawing or the mechanism. Lock the
+resulting still with the director. When the water is ready, check
+that changing the hidden floor under the same recorded water leaves
+the picture alone. Keep camera, exposure, sun and sky fixed.
 
 ## When to start calling for motion every day
 
-Bring the two jobs together. Allow for a second stage of tank work
-with the accepted glass in place. Ink supplies a repeatable passage
-around both sheets and checks that changing the hidden floor under
-the same recorded water leaves the picture alone. Paint exposes that
-passage as hung and with just the opening painted shut. Keep the
-camera, exposure, sun and sky fixed. If one delivery is late, keep
-the other locked. A prescribed wave can never stand in for this run.
+We've reproduced two known settings of a test card under a prescribed
+wave. We still owe the director an unexpected change in motion.
+Time a short reef sample on the Mac. Set an allowance per second of
+picture that leaves room to reprint before review. Use the same
+allowance across all three views. Shorten the trial if necessary and
+preserve the speed of the water.
 
-**Try two consecutive calls before promising a run.** Time a short
-sample on the Mac and set an allowance per second of picture that
-leaves room to reprint before review. Apply it equally to all three
-views. Shorten the trial if it won't fit. Keep the speed of the water.
+Try two consecutive working days on one view.
 
-- On the first call, deliver the passage and comparison. Show the
-  uninterrupted print first. Ask for one change worth another day.
-- Next call, have a different operator recover yesterday's take from
-  [the book](book.md#at-the-next-call) before making that change.
-  New glass or placement reopens inspection and water. Changing only
-  the paint lets us reuse the saved passage. Keep both versions.
+1. Deliver the uninterrupted passage around the actual glass, then
+   the same passage with just the opening painted shut. Take one
+   fresh direction at wrap.
+2. A different operator recovers yesterday's take from the book,
+   executes that direction and brings both versions back. New glass
+   or placement reopens inspection and water. Changing only the paint
+   lets us reuse the saved passage.
 
-Reserve ten minutes at wrap. Paint records what someone saw and whether
-the whole take played in order and reproduced. The director keeps,
-revises or shelves the take. The producer names tomorrow's owner and
-the job that gives way. Pending a decision, hold new scene spending.
-Start daily work on one view when both calls make review on budget
-and replay cleanly. If we miss, repair the handoff and try again.
-
-Keep inputs, rejected settings, comparison stills and decisions.
-Hold full takes locally through independent replay. Long uninterrupted
-browser play, a quiet entrance and a still for reduced motion belong
-to a separate release review.
+Start daily work when both reviews happen on budget and the takes
+replay cleanly. If we miss, repair the handoff and try again. Keep
+inputs, rejected settings, comparisons and decisions. Hold full takes
+locally through independent replay. Long uninterrupted browser play,
+a quiet entrance and a still for reduced motion belong to release review.

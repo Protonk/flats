@@ -1,9 +1,47 @@
 # Production book
 
-Use one entry per take. Number the retake and name its parent. Keep the
-earlier entry, even for a refusal at the shop. A good inspection can
-still make a poor picture. The [production plan](PLAN.md) proposes
-the next bookings.
+## Current call
+
+**31 December 2026 · Call 1 is open.** [The plan](PLAN.md) sets the work.
+Paint keeps this entry current. File the completed call below it when
+the booking changes. Keep the old drawings, refusals and decisions.
+
+| Owner | Due | Last recorded result |
+| --- | --- | --- |
+| Ink | Empty tank at rest, with a record a second operator can read | No tank yet |
+| Paint | Garden A/B, Cathedral A/B, Precipice A/B | Three [mood boards](../preproduction/), no seat drawings yet |
+| Paint at wrap | One unaided observation, then all six drawings together | [First print](screening/first.mp4) ready. No first impression recorded |
+| Director | Name the drawing, a mark to protect, what can give and one change overnight | Open. No seat or shop order approved |
+
+At wrap add links to the work and name the second maker. Quote the
+note as given. If the decision is pending, say so and leave the
+revision open. Use [the entry below](#at-the-next-call) for the details.
+
+## Rings 01 · 31 December 2026
+
+**Viewing copies delivered.** After [the invitation](invitation.md),
+Opus returned two prints from the [review checkout](https://github.com/Protonk/flats/tree/d4b4c48de23a8bdd27a8aabfa52f6c5a2237ed65).
+The [first print](screening/first.mp4) is the only one for the
+unaided look. Keep the [comparison](screening/comparison.mp4) back
+until the answer is in the book. Both play silently for 1.134 seconds
+over 24 frames. We checked the encoded timing. Playback on the
+director's display is still unobserved.
+
+- **Parent.** Rings 00 below. Same card, sun, eye, exposure and saved
+  passage of a prescribed wave. The comparison puts Rings on the left
+  and Spoiled on the right. Only the setting of the upper sheet differs.
+- **Check.** All 48 source frames and their readings matched independent
+  prints from the two orders. The MP4s are compressed viewing copies.
+  The two stills leave out an overlap when both marks catch light.
+  No viewer's response follows from that observation.
+- **Limit.** Both settings already had reference stills. Even an
+  unchanged order under a new name stopped the review printer at frame
+  6, looking for a reference that did not exist. The studio printer
+  reproduced the known pictures. A second maker delivering an
+  unexpected change in motion remains untried.
+- **Decision.** Close the card work after one look. Carry any note on
+  the card to the first accepted set. Spend the overnight change on a
+  drawing. The empty tank still has to make its own water.
 
 ## Rings 00 · 31 December 2026
 
@@ -26,8 +64,8 @@ the apricot. The left ring sits 21 pixels in from Home in *both*
 final settings. That loss is between setups. Nobody has judged the
 cost of it in motion.
 
-**Disposition.** Keep Spoiled beside Rings. Offer Rings for a single
-rehearsal. No motion print, screening or director's approval yet.
+**Disposition at the time.** Keep Spoiled beside Rings. Both went on
+to the moving study above. The loss on the left remains open.
 
 ### Receipt
 
@@ -51,15 +89,18 @@ rehearsal. No motion print, screening or director's approval yet.
   running a reef remain unpriced.
 
 Run `sh production/check.sh` from the root for the departments followed
-by the cost check. To time just the booking on the Mac use
+by the cost check. It leaves the viewing copies alone. To time just
+the card prints on the Mac use
 `/usr/bin/time -l deno run -R=preproduction/sets/plates production/estimate.mjs`.
 The [estimate](estimate.mjs) writes no pictures. For the original
 orders use the [Sets printer](../preproduction/sets/language.md#inspect-and-print).
 
 ## At the next call
 
-Copy these lines under the date, picture and take number. Fill the first
-two before spending the booking and the last two at review.
+Copy the applicable lines under the date, picture and take number.
+Fill the first two before spending the booking and the last two at
+review. For paper, give the drawing ID, editable sheets, seat notes
+and named mark. Link each revision to its parent and credit each maker.
 
 1. **Call.** Owner, parent, one question, one permitted change, comparison,
    Mac allowance and review cutoff.

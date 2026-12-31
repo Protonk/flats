@@ -12,3 +12,4 @@ do
   sh "preproduction/$department/print.sh" --check
 done
 sh preproduction/garden/workshop/check.sh
+deno run -R=preproduction,production/wall.html production/wall.mjs --check

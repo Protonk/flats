@@ -50,6 +50,11 @@ as an extra air gap. The d-line index and Abbe number constrain dispersion.
 They leave the full spectral curve undetermined. The tables also leave
 clear diameters and housing geometry unspecified.
 
+As a transcription check, [a parallel ray through the four faces](work/camera_test.mjs)
+gives an effective focal length of 31.989 mm in the small-angle limit.
+That agrees with the nominal 32 mm. This check is insensitive to the
+aspherical corrections and says nothing about sharpness near the corners.
+
 ## A window in front of the lens
 
 In [Nikon's account of the W Nikkor 35 mm f/2.5](https://imaging.nikon.com/imaging/information/story/0008/),

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 674" font-family="monospace" font-size="15" fill="#153847">
+ <rect width="840" height="674" fill="#faf4e6"/>
+ <path d="M420 26V608M28 620H812" stroke="#c6c3b6"/>
+ <g transform="translate(28 0)">
+ <text y="44" font-size="24" font-family="Georgia,serif">The Cathedral</text>
+ <text y="72">RECESS  /  VAULT</text>
+ <g transform="translate(190 134) scale(3.4)">
+ <polygon points="-47.8,0 47.8,0 48,-0.19999999999999996 48,-2.8 47.8,-3 -47.8,-3 -48,-2.8 -48,-0.19999999999999996" fill="#194655"/>
+ <polygon points="0,68.7 0,-3 -0.15000000000000002,-3.1499999999999986 -1.85,-3.1499999999999986 -2,-3 -2,68.7 -1.85,68.85 -0.15000000000000002,68.85" fill="#edb893"/>
+ <polygon points="6,74.7 6,3 5.85,2.8500000000000014 4.15,2.8500000000000014 4,3 4,74.7 4.15,74.85 5.85,74.85" fill="#00857d"/>
+ <path d="M0 3H47.8" stroke="#194655" stroke-width=".4"/>
+ <circle cx="6" cy="3" r="1.25" fill="#ffda65"/>
+ <circle cx="0" cy="-3" r="1.25" fill="#ac4824"/>
+ </g>
+ <path d="M215 388.49h31" stroke="#00857d"/>
+ <text x="251" y="393.49">74.85 mm</text>
+ <text y="575" fill="#ac4824">Flush intrusion  ·  0.15 mm</text>
+ <text y="600">Packed section gap  ·  2.85 mm</text>
+ </g>
+ <g transform="translate(448 0)">
+ <text y="44" font-size="24" font-family="Georgia,serif">A Precipice</text>
+ <text y="72">LEDGE  /  SHOULDER</text>
+ <g transform="translate(190 134) scale(3.4)">
+ <polygon points="-41.75,0 41.75,0 42,-0.25 42,-3.75 41.75,-4 -41.75,-4 -42,-3.75 -42,-0.25" fill="#194655"/>
+ <polygon points="0,105.6 0,-2 -0.19999999999999996,-2.200000000000003 -2.8,-2.200000000000003 -3,-2 -3,105.6 -2.8,105.8 -0.19999999999999996,105.8" fill="#edb893"/>
+ <polygon points="6,111.6 6,4 5.8,3.799999999999997 3.2,3.799999999999997 3,4 3,111.6 3.2,111.8 5.8,111.8" fill="#00857d"/>
+ <path d="M0 4H41.75" stroke="#194655" stroke-width=".4"/>
+ <circle cx="6" cy="4" r="1.25" fill="#ffda65"/>
+ <circle cx="0" cy="-2" r="1.25" fill="#ac4824"/>
+ </g>
+ <path d="M215 514.12h31" stroke="#00857d"/>
+ <text x="251" y="519.12">111.8 mm</text>
+ <text y="575" fill="#ac4824">Flush intrusion  ·  0.20 mm</text>
+ <text y="600">Packed section gap  ·  3.80 mm</text>
+ </g>
+ <text x="28" y="652" fill="#00857d">● Fixed screw</text>
+ <text x="250" y="652" fill="#ac4824">● Turning screw</text>
+ <text x="536" y="652">One turn · shared scale</text>
+</svg>

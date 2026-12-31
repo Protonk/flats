@@ -1,0 +1,215 @@
+{
+  "job": {
+    "board": "rings",
+    "tolerance": "1/4",
+    "wheel": {
+      "name": "retreat",
+      "turns": "3",
+      "unit": "mm",
+      "pitch": "8"
+    },
+    "guides": {
+      "card.depth": {
+        "train": [
+          "retreat"
+        ],
+        "gain": "1",
+        "travel": "24"
+      },
+      "card.outward": {
+        "train": [],
+        "gain": "0",
+        "travel": "0"
+      },
+      "shutter.along": {
+        "train": [],
+        "gain": "0",
+        "travel": "0"
+      }
+    }
+  },
+  "glass": {
+    "card": {
+      "shape": "RECT",
+      "lengthMm": 496,
+      "widthMm": 336,
+      "cornerMm": 8,
+      "thicknessMm": 2,
+      "bevelMm": 0.15,
+      "paintLengthMm": 480,
+      "paintWidthMm": 320
+    },
+    "shutter": {
+      "shape": "RECT",
+      "lengthMm": 816,
+      "widthMm": 816,
+      "cornerMm": 8,
+      "thicknessMm": 2,
+      "bevelMm": 0.15,
+      "paintLengthMm": 800,
+      "paintWidthMm": 800
+    },
+    "bounds": {
+      "betweenMm": 751.181928006,
+      "underTroughMm": 19.1515435119,
+      "aboveFloorMm": 74
+    },
+    "requiredMm": 0.5,
+    "accepted": true
+  },
+  "status": "missed-mark",
+  "travel": {
+    "d": 24,
+    "side": 0,
+    "slide": 0,
+    "tolerance": 0.25
+  },
+  "miss": {
+    "left": -10.4967525124,
+    "right": -10.4967525124
+  },
+  "held": false,
+  "exchange": true,
+  "limits": [
+    -1.22183181917,
+    1.46058653175
+  ],
+  "readings": [
+    {
+      "degrees": 90,
+      "left": 0,
+      "right": 0.932632051503,
+      "power": [
+        {
+          "nm": 640,
+          "incident": 0.52,
+          "reflected": 0.0108185693694,
+          "first": 0.0155699812001,
+          "blocked": 0.306459641934,
+          "second": 0.0424038463832,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.144747961113,
+          "residual": -8.02691246804e-14
+        },
+        {
+          "nm": 550,
+          "incident": 0.52,
+          "reflected": 0.0109759620707,
+          "first": 0.00295668926091,
+          "blocked": 0.314184198863,
+          "second": 0.00902296135363,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.182860188451,
+          "residual": -1.06248343457e-13
+        },
+        {
+          "nm": 440,
+          "incident": 0.52,
+          "reflected": 0.0112952564488,
+          "first": 0.000578728938951,
+          "blocked": 0.315458952534,
+          "second": 0.00180457895489,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.190862483124,
+          "residual": -8.78186412478e-14
+        }
+      ]
+    },
+    {
+      "degrees": 270,
+      "left": 0.933550285204,
+      "right": 0,
+      "power": [
+        {
+          "nm": 640,
+          "incident": 0.52,
+          "reflected": 0.0108185693694,
+          "first": 0.0156578222001,
+          "blocked": 0.306873925913,
+          "second": 0.0422901690771,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.14435951344,
+          "residual": -8.83737527602e-14
+        },
+        {
+          "nm": 550,
+          "incident": 0.52,
+          "reflected": 0.0109759620707,
+          "first": 0.00297537980512,
+          "blocked": 0.314662472811,
+          "second": 0.00899951776921,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.182386667544,
+          "residual": -7.8492767841e-14
+        },
+        {
+          "nm": 440,
+          "incident": 0.52,
+          "reflected": 0.0112952564488,
+          "first": 0.000582477979608,
+          "blocked": 0.315956407262,
+          "second": 0.00179986541548,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.190365992894,
+          "residual": -9.65894031424e-14
+        }
+      ]
+    }
+  ],
+  "fit": {
+    "outward": {
+      "measured": [
+        0.223046719391,
+        0.233895741734
+      ],
+      "bounds": [
+        "697021/3125000",
+        "233895741/1000000000"
+      ],
+      "parents": [
+        "2/9",
+        "1/4"
+      ],
+      "path": [
+        "L3",
+        "R2"
+      ],
+      "pick": "3/13"
+    },
+    "shutter": {
+      "measured": [
+        0.167859388415,
+        0.279990125339
+      ],
+      "bounds": [
+        "167859389/1000000000",
+        "2239921/8000000"
+      ],
+      "parents": [
+        "0",
+        "1/3"
+      ],
+      "path": [
+        "L2"
+      ],
+      "pick": "1/4"
+    },
+    "limits": [
+      4.02862532195,
+      6.71976300814
+    ],
+    "order": "SET 1\nBOARD rings\nHOLD right WITHIN 1/4px\n\nWHEEL retreat PITCH 8mm\nDRIVE card.depth FROM retreat\nDRIVE card.outward FROM retreat RATIO 3/13\nDRIVE shutter.along FROM retreat RATIO 1/4\nADVANCE retreat 3\nLOCK\n"
+  },
+  "quality": {
+    "cells": 5200,
+    "disc": 65,
+    "bins": 960,
+    "samples": 8
+  }
+}

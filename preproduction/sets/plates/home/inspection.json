@@ -1,0 +1,178 @@
+{
+  "job": {
+    "board": "rings",
+    "tolerance": "1/4",
+    "wheel": {
+      "name": "retreat",
+      "turns": "0",
+      "unit": "mm",
+      "pitch": "8"
+    },
+    "guides": {
+      "card.depth": {
+        "train": [
+          "retreat"
+        ],
+        "gain": "1",
+        "travel": "0"
+      },
+      "card.outward": {
+        "train": [
+          "retreat"
+        ],
+        "gain": "3/13",
+        "travel": "0"
+      },
+      "shutter.along": {
+        "train": [
+          "retreat"
+        ],
+        "gain": "1/4",
+        "travel": "0"
+      }
+    }
+  },
+  "glass": {
+    "card": {
+      "shape": "RECT",
+      "lengthMm": 496,
+      "widthMm": 336,
+      "cornerMm": 8,
+      "thicknessMm": 2,
+      "bevelMm": 0.15,
+      "paintLengthMm": 480,
+      "paintWidthMm": 320
+    },
+    "shutter": {
+      "shape": "RECT",
+      "lengthMm": 816,
+      "widthMm": 816,
+      "cornerMm": 8,
+      "thicknessMm": 2,
+      "bevelMm": 0.15,
+      "paintLengthMm": 800,
+      "paintWidthMm": 800
+    },
+    "bounds": {
+      "betweenMm": 727.181928006,
+      "underTroughMm": 19.1515435119,
+      "aboveFloorMm": 98
+    },
+    "requiredMm": 0.5,
+    "accepted": true
+  },
+  "status": "pass",
+  "travel": {
+    "d": 0,
+    "side": 0,
+    "slide": 0,
+    "tolerance": 0.25
+  },
+  "miss": {
+    "left": 0,
+    "right": 0
+  },
+  "held": true,
+  "exchange": true,
+  "limits": [
+    -1.12632368149,
+    1.36212301869
+  ],
+  "readings": [
+    {
+      "degrees": 90,
+      "left": 0,
+      "right": 0.933807936645,
+      "power": [
+        {
+          "nm": 640,
+          "incident": 0.52,
+          "reflected": 0.0108185693694,
+          "first": 0.0155699812001,
+          "blocked": 0.306459641934,
+          "second": 0.0413166127146,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.145835194782,
+          "residual": -8.02691246804e-14
+        },
+        {
+          "nm": 550,
+          "incident": 0.52,
+          "reflected": 0.0109759620707,
+          "first": 0.00295668926091,
+          "blocked": 0.314184198863,
+          "second": 0.00876625679238,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.183116893013,
+          "residual": -1.06026298852e-13
+        },
+        {
+          "nm": 440,
+          "incident": 0.52,
+          "reflected": 0.0112952564488,
+          "first": 0.000578728938951,
+          "blocked": 0.315458952534,
+          "second": 0.00175225846852,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.19091480361,
+          "residual": -8.75965966429e-14
+        }
+      ]
+    },
+    {
+      "degrees": 270,
+      "left": 0.934702710473,
+      "right": 0,
+      "power": [
+        {
+          "nm": 640,
+          "incident": 0.52,
+          "reflected": 0.0108185693694,
+          "first": 0.0156578222001,
+          "blocked": 0.306873925913,
+          "second": 0.0412058531202,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.145443829397,
+          "residual": -8.69304628281e-14
+        },
+        {
+          "nm": 550,
+          "incident": 0.52,
+          "reflected": 0.0109759620707,
+          "first": 0.00297537980512,
+          "blocked": 0.314662472811,
+          "second": 0.00874347794976,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.182642707363,
+          "residual": -7.87148124459e-14
+        },
+        {
+          "nm": 440,
+          "incident": 0.52,
+          "reflected": 0.0112952564488,
+          "first": 0.000582477979608,
+          "blocked": 0.315956407262,
+          "second": 0.00174768103009,
+          "reversed": 0,
+          "miss": 0,
+          "arrived": 0.190418177279,
+          "residual": -9.67004254449e-14
+        }
+      ]
+    }
+  ],
+  "fit": {
+    "reason": "Advance the depth screw to measure a reduction."
+  },
+  "quality": {
+    "cells": 5200,
+    "disc": 65,
+    "bins": 960,
+    "samples": 8
+  }
+}

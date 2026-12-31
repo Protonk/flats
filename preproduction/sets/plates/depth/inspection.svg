@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img">
+<title>How the two marks are hung</title><desc>Plan of two painted sheets and elevation of the wet window. The shaded bars leave a clear slot. Rust dots mark the ends of the sight lines.</desc>
+<rect x="0" y="0" width="1080" height="520" rx="0" fill="#f8f5eb" stroke="none"/>
+<g font-family="system-ui,sans-serif">
+<path d="M510,22L510,498" stroke="#c5d1c7" stroke-width="1" />
+<text x="28" y="39" fill="#153e40" font-size="26" font-family="Georgia,serif">Plan</text>
+<text x="539" y="39" fill="#153e40" font-size="26" font-family="Georgia,serif">Elevation</text>
+<text x="295" y="38" fill="#153e40" font-size="15" >Looking down · mm</text>
+<text x="866" y="38" fill="#153e40" font-size="15" >Centre section · mm</text>
+<rect x="67.975" y="78.136" width="368.05" height="373.728" rx="3" fill="none" stroke="#899f94"/>
+<rect x="138.416" y="188.056" width="227.168" height="153.888" rx="3" fill="#cee1d7" stroke="#006d69"/>
+<rect x="142.08" y="191.72" width="219.84" height="146.56" rx="0" fill="none" stroke="#006d69"/>
+<path d="M549.04,70L934.96,70" stroke="#006d69" stroke-width="2" />
+<path d="M549.04,472L934.96,472" stroke="#153e40" stroke-width="2" />
+<text x="956" y="75" fill="#006d69" font-size="16" >Sea</text>
+<text x="956" y="477" fill="#153e40" font-size="16" >Floor</text>
+<path d="M742,70L742,472" stroke="#899f94" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M580.476,138.681L903.524,81.719" stroke="#899f94" stroke-width="2" />
+<path d="M642.304,441.448L841.696,441.448" stroke="#006d69" stroke-width="4" />
+<path d="M735.568,256.93L748.432,256.93" stroke="#153e40" stroke-width="6" />
+<text x="775" y="260" fill="#153e40" font-size="16" >Wet window</text>
+<text x="546" y="186" fill="#153e40" font-size="16" >Tilted glass</text>
+<path d="M603,168L623.232,131.142" stroke="#899f94" stroke-width="1.5" />
+<text x="880" y="420" fill="#153e40" font-size="16" >Card</text>
+<text x="880" y="442" fill="#006d69" font-size="15" >924 mm down</text>
+<text x="252" y="110" fill="#153e40" font-size="16" text-anchor="middle">200 mm</text>
+<text x="252" y="131" fill="#153e40" font-size="14" text-anchor="middle">slot</text>
+<rect opacity=".15" x="71.583" y="81.8" width="135.313" height="366.4" rx="0" fill="#153e40" stroke="none"/>
+<path d="M702.411,117.181L583.643,138.123" stroke="#153e40" stroke-width="6" />
+<rect opacity=".15" x="297.104" y="81.8" width="135.313" height="366.4" rx="0" fill="#153e40" stroke="none"/>
+<path d="M781.589,103.219L900.357,82.277" stroke="#153e40" stroke-width="6" />
+<path d="M740.661,256.93L703.006,441.448" stroke="#b14022" stroke-width="1.5" />
+<circle cx="703.006" cy="441.448" r="4" fill="#b14022"/>
+<path d="M743.339,256.93L780.994,441.448" stroke="#b14022" stroke-width="1.5" />
+<circle cx="780.994" cy="441.448" r="4" fill="#b14022"/>
+<path d="M179.623,291.115L324.377,238.885" stroke="#006d69" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="252" cy="265" r="3" fill="#153e40"/>
+<circle cx="207.574" cy="281.03" r="5" fill="#b14022"/>
+<circle cx="296.426" cy="248.97" r="5" fill="#b14022"/>
+<text x="153" y="327" fill="#006d69" font-size="16" >Card</text>
+<text x="42" y="491" fill="#006d69" font-size="16" >Outward   0.000 mm</text>
+<text x="268" y="491" fill="#153e40" font-size="16" >Shutter   0.000 mm</text>
+<text x="552" y="503" fill="#b14022" font-size="15" >Sight lines to the two rings projected into the section</text>
+</g></svg>

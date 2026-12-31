@@ -38,6 +38,7 @@ function project(d, r) {
 }
 
 const reference = project(0, radius);
+export { reference, ux, uy };
 export function gate(d, side) {
   travel(d, side);
   return {

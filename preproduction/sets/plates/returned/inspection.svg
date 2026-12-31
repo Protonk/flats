@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img">
+<title>A hinge on the bevel</title><desc>The point where the underside meets the right bevel remains above the bed as the lip turns.</desc>
+<rect x="0" y="0" width="1080" height="520" rx="0" fill="#f8f5eb" stroke="none"/>
+<g font-family="system-ui,sans-serif">
+<path d="M510,22L510,498" stroke="#c5d1c7" stroke-width="1" />
+<text x="30" y="39" fill="#153e40" font-size="26" font-family="Georgia,serif">Shop plan</text>
+<text x="541" y="39" fill="#153e40" font-size="26" font-family="Georgia,serif">At the bevel</text>
+<text x="32" y="72" fill="#153e40" font-size="16" >Ellipse  ·  124 × 24 mm</text>
+<text x="32" y="225" fill="#006d69" font-size="17" >Tip radius   2.323 mm</text>
+<text x="277" y="225" fill="#153e40" font-size="17" >Limit   1 mm</text>
+<path d="M32,248L477,248" stroke="#899f94" stroke-width="1" />
+<ellipse cx="254" cy="145" rx="204" ry="39.484" fill="#cee1d7" stroke="#006d69" stroke-width="2"/>
+<path d="M37,145L471,145" stroke="#899f94" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="458" cy="145" r="4" fill="#b14022"/>
+<text x="32" y="290" fill="#153e40" font-size="23" font-family="Georgia,serif">Elevation</text>
+<text x="300" y="290" fill="#006d69" font-size="16" >0.5°  ·  locked</text>
+<polygon points="40,377.934 40.403,377.531 469.597,377.531 470,377.934 470,382.503 469.597,382.906 40.403,382.906 40,382.503" stroke="#006d69" stroke-width="1.6" fill="#cee1d7"/>
+<polygon points="83.322,368.448 84,367.782 415.894,370.678 416.56,371.356 416.525,375.387 415.847,376.053 83.953,373.156 83.287,372.479" stroke="#006d69" stroke-width="1.6" fill="#cee1d7"/>
+<circle cx="415.847" cy="376.053" r="4" fill="#b14022"/>
+<text x="32" y="466" fill="#b14022" font-size="16" >Original centre pivot    0.47775 mm</text>
+<text x="32" y="493" fill="#006d69" font-size="16" >Knee pivot    0.55000 mm</text>
+<text x="542" y="72" fill="#153e40" font-size="16" >Enlarged section   ·   0.25 mm bevel</text>
+<defs><clipPath id="detail"><rect x="543" y="96" width="505" height="320"/></clipPath></defs>
+<g clip-path="url(#detail)">
+<polygon points="-16483.202,-120.178 -16447.898,-154.871 841.443,-3.989 876.137,31.315 874.304,241.307 839,276 -16450.342,125.118 -16485.035,89.814" stroke="#006d69" stroke-width="1.6" fill="#cee1d7"/>
+<polygon points="-18740,374 -18719,353 3639,353 3660,374 3660,612 3639,633 -18719,633 -18740,612" stroke="#006d69" stroke-width="1.6" fill="#cee1d7"/>
+<path d="M839,-424L839,1053" stroke="#899f94" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M839,276L839,353" stroke="#b14022" stroke-width="2.5" />
+<circle cx="839" cy="276" r="5.5" fill="#b14022"/>
+<circle cx="839" cy="353" r="4" fill="#b14022"/>
+<path d="M839,276L940,210" stroke="#b14022" stroke-width="1.2" />
+<text x="940" y="200" fill="#b14022" font-size="17" >Hinge</text>
+<text x="565" y="337" fill="#153e40" font-size="17" >0.55 mm of water</text>
+<text x="565" y="390" fill="#153e40" font-size="16" >Bed</text>
+</g>
+<text x="542" y="458" fill="#153e40" font-size="17" >The pin stays over the same point on the bed.</text>
+<text x="542" y="488" fill="#006d69" font-size="16" >Allowance above the minimum   0.05 mm</text>
+</g></svg>

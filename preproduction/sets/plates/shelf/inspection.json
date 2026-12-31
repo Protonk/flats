@@ -1,0 +1,230 @@
+{
+  "job": {
+    "board": "shelf",
+    "order": {
+      "length": "120",
+      "width": "24",
+      "bevel": "3/20"
+    },
+    "reserve": "1/20",
+    "wheel": {
+      "name": "dip",
+      "turns": "1",
+      "unit": "turn",
+      "pitch": "1/720"
+    },
+    "guides": {
+      "lip.hinge": {
+        "train": [
+          "dip"
+        ],
+        "gain": "1",
+        "travel": "1/720"
+      }
+    }
+  },
+  "status": "pass",
+  "travel": {
+    "length": 120,
+    "width": 24,
+    "bevel": 0.15,
+    "reserve": 0.05,
+    "degrees": 0.5
+  },
+  "shop": {
+    "request": {
+      "stock": "PURE",
+      "bed": {
+        "shape": "RECT",
+        "lengthMm": 160,
+        "widthMm": 80,
+        "cornerMm": 8,
+        "thicknessMm": 2,
+        "bevelMm": 0.15
+      },
+      "lip": {
+        "shape": "ELLIPSE",
+        "lengthMm": 120,
+        "widthMm": 24,
+        "thicknessMm": 2,
+        "bevelMm": 0.15
+      },
+      "limits": {
+        "bendRadiusMm": 1,
+        "gapMm": 0.5
+      },
+      "requestedReserveMm": 0.05,
+      "degrees": 0.5
+    },
+    "status": "pass",
+    "cut": {
+      "accepted": true,
+      "reason": "pass",
+      "radiusMm": 2.4,
+      "minimumRadiusMm": 1,
+      "minimumWidthMm": 15.4919333848,
+      "minimumWidthInclusive": true,
+      "borderline": false,
+      "reviewRequired": false,
+      "radiusToleranceMm": 1e-12
+    },
+    "gauge": {
+      "supported": true,
+      "domain": {
+        "minimumDegrees": 0,
+        "maximumDegrees": 45,
+        "inRange": true
+      },
+      "footprint": {
+        "supported": true,
+        "conservative": true,
+        "reachXmm": 61.0110054401,
+        "reachYmm": 12,
+        "limitXmm": 71.85,
+        "limitYmm": 31.85,
+        "marginXmm": 10.8389945599,
+        "marginYmm": 19.85
+      },
+      "toleranceMm": 1e-10
+    },
+    "naive": {
+      "stock": "original machine-shop trial lip",
+      "riseMm": 3,
+      "xMm": 59.8389945599,
+      "gapMm": 0.477754927358,
+      "state": "short"
+    },
+    "hinge": {
+      "fixedXmm": 59.85,
+      "targetHeightAboveBedTopMm": 0.55,
+      "localKneeMm": [
+        59.85,
+        -1
+      ],
+      "otherLocalKneeMm": [
+        -59.85,
+        -1
+      ],
+      "worldMm": [
+        59.85,
+        1.55
+      ]
+    },
+    "placement": {
+      "centerXmm": 0.0110054401077,
+      "centerZmm": 3.07224507264,
+      "shiftXmm": 0.0110054401077,
+      "shiftZmm": 0.0722450726419
+    },
+    "gap": {
+      "minimumMm": 0.55,
+      "requiredMm": 0.5,
+      "reserveMarginMm": 0.05,
+      "toleranceMm": 1e-10
+    },
+    "vertices": {
+      "lipLocal": [
+        [
+          -60,
+          0.85
+        ],
+        [
+          -59.85,
+          1
+        ],
+        [
+          59.85,
+          1
+        ],
+        [
+          60,
+          0.85
+        ],
+        [
+          60,
+          -0.85
+        ],
+        [
+          59.85,
+          -1
+        ],
+        [
+          -59.85,
+          -1
+        ],
+        [
+          -60,
+          -0.85
+        ]
+      ],
+      "lipWorld": [
+        [
+          -59.9792923886,
+          4.44580483715
+        ],
+        [
+          -59.8279891198,
+          4.59449014528
+        ],
+        [
+          59.867453071,
+          3.54992384613
+        ],
+        [
+          60.0161383791,
+          3.39862057734
+        ],
+        [
+          60.0013032688,
+          1.69868530813
+        ],
+        [
+          59.85,
+          1.55
+        ],
+        [
+          -59.8454421908,
+          2.59456629916
+        ],
+        [
+          -59.9941274989,
+          2.74586956794
+        ]
+      ],
+      "bedWorld": [
+        [
+          -80,
+          0.85
+        ],
+        [
+          -79.85,
+          1
+        ],
+        [
+          79.85,
+          1
+        ],
+        [
+          80,
+          0.85
+        ],
+        [
+          80,
+          -0.85
+        ],
+        [
+          79.85,
+          -1
+        ],
+        [
+          -79.85,
+          -1
+        ],
+        [
+          -80,
+          -0.85
+        ]
+      ]
+    }
+  }
+}

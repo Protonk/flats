@@ -1,0 +1,119 @@
+{
+  "job": {
+    "board": "shelf",
+    "order": {
+      "length": "120",
+      "width": "12",
+      "bevel": "3/20"
+    },
+    "reserve": "1/20",
+    "wheel": {
+      "name": "dip",
+      "turns": "1",
+      "unit": "turn",
+      "pitch": "1/720"
+    },
+    "guides": {
+      "lip.hinge": {
+        "train": [
+          "dip"
+        ],
+        "gain": "1",
+        "travel": "1/720"
+      }
+    }
+  },
+  "status": "cut-rejected",
+  "travel": {
+    "length": 120,
+    "width": 12,
+    "bevel": 0.15,
+    "reserve": 0.05,
+    "degrees": 0.5
+  },
+  "shop": {
+    "request": {
+      "stock": "PURE",
+      "bed": {
+        "shape": "RECT",
+        "lengthMm": 160,
+        "widthMm": 80,
+        "cornerMm": 8,
+        "thicknessMm": 2,
+        "bevelMm": 0.15
+      },
+      "lip": {
+        "shape": "ELLIPSE",
+        "lengthMm": 120,
+        "widthMm": 12,
+        "thicknessMm": 2,
+        "bevelMm": 0.15
+      },
+      "limits": {
+        "bendRadiusMm": 1,
+        "gapMm": 0.5
+      },
+      "requestedReserveMm": 0.05,
+      "degrees": 0.5
+    },
+    "status": "cut-rejected",
+    "cut": {
+      "accepted": false,
+      "reason": "bend",
+      "radiusMm": 0.6,
+      "minimumRadiusMm": 1,
+      "minimumWidthMm": 15.4919333848,
+      "minimumWidthInclusive": true,
+      "borderline": false,
+      "reviewRequired": false,
+      "radiusToleranceMm": 1e-12
+    },
+    "gauge": {
+      "supported": true,
+      "domain": {
+        "minimumDegrees": 0,
+        "maximumDegrees": 45,
+        "inRange": true
+      },
+      "footprint": {
+        "supported": true,
+        "conservative": true,
+        "reachXmm": 61.0110054401,
+        "reachYmm": 6,
+        "limitXmm": 71.85,
+        "limitYmm": 31.85,
+        "marginXmm": 10.8389945599,
+        "marginYmm": 25.85
+      },
+      "toleranceMm": 1e-10
+    },
+    "naive": {
+      "stock": "original machine-shop trial lip",
+      "riseMm": 3,
+      "xMm": 59.8389945599,
+      "gapMm": 0.477754927358,
+      "state": "short"
+    },
+    "hinge": {
+      "fixedXmm": 59.85,
+      "targetHeightAboveBedTopMm": 0.55,
+      "localKneeMm": [
+        59.85,
+        -1
+      ],
+      "otherLocalKneeMm": [
+        -59.85,
+        -1
+      ],
+      "worldMm": null
+    },
+    "placement": null,
+    "gap": {
+      "minimumMm": null,
+      "requiredMm": 0.5,
+      "reserveMarginMm": null,
+      "toleranceMm": 1e-10
+    },
+    "vertices": null
+  }
+}

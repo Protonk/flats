@@ -1,0 +1,3011 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>The blocking book · Flats</title>
+    <style>
+    * {
+      box-sizing: border-box;
+    }
+    [hidden] {
+      display: none!important;
+    }
+    :root {
+      font: 16px/1.45 system-ui,sans-serif;
+      color: #113d40;
+      background: #f4f1e7;
+      --ink: #123d40;
+      --rust: #a4391c;
+      --paper: #fffdf6;
+      --rule: #afc0b7;
+      --sea: #006860;
+    }
+    body,
+    h1,
+    h2,
+    h3,
+    p,
+    figure,
+    pre {
+      margin: 0;
+    }
+    main {
+      max-width: 1300px;
+      margin: auto;
+      padding: 1.25rem clamp(1rem,3.6vw,2.9rem) 3rem;
+    }
+    header,
+    footer,
+    .line,
+    nav,
+    .actions,
+    figcaption {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .6rem;
+      justify-content: space-between;
+    }
+    header,
+    nav {
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: .8rem;
+    }
+    footer {
+      border-top: 1px solid var(--rule);
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+    }
+    header b,
+    h3,
+    .kicker,
+    summary,
+    label,
+    nav span {
+      font-size: .73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .13em;
+    }
+    h1,
+    h2 {
+      font-family: Georgia,serif;
+      font-weight: 400;
+      letter-spacing: -.035em;
+      line-height: 1.07;
+    }
+    h1 {
+      font-size: clamp(2.5rem,5.2vw,4.1rem);
+      margin: 1.1rem 0 .55rem;
+    }
+    h2 {
+      font-size: 1.9rem;
+    }
+    #question {
+      max-width: 75ch;
+    }
+    small,
+    .small,
+    figcaption,
+    footer,
+    header span {
+      font-size: .87rem;
+      color: #486461;
+    }
+    button,
+    textarea {
+      font: inherit;
+      color: inherit;
+    }
+    button {
+      line-height: 1.3;
+      padding: .5rem .78rem;
+      border: 1px solid #88a19a;
+      background: transparent;
+      border-radius: 3px;
+      cursor: pointer;
+      font-size: .9rem;
+    }
+    button:hover {
+      background: #e0e9dd;
+    }
+    button[aria-pressed="true"],
+    button.primary {
+      background: var(--ink);
+      color: white;
+      border-color: var(--ink);
+    }
+    button.primary:hover {
+      background: var(--sea);
+    }
+    button:disabled {
+      opacity: .52;
+      cursor: default;
+    }
+    :focus-visible {
+      outline: 3px solid #c06424;
+      outline-offset: 2px;
+    }
+    nav {
+      margin: 1.2rem 0 1.45rem;
+      gap: .7rem 1.3rem;
+    }
+    nav div {
+      display: flex;
+      gap: .34rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    nav span {
+      margin-right: .25rem;
+    }
+    .spread {
+      display: grid;
+      grid-template-columns: minmax(360px, .96fr) minmax(0, 2fr);
+      gap: clamp(1.2rem,3vw,2.4rem);
+    }
+    section,
+    aside {
+      min-width: 0;
+    }
+    label {
+      display: block;
+    }
+    textarea,
+    pre {
+      width: 100%;
+      background: var(--paper);
+      font: 13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;
+      tab-size: 2;
+    }
+    textarea {
+      resize: vertical;
+      border: 1px solid #91a8a0;
+      border-radius: 2px;
+      padding: .68rem .8rem;
+      min-height: 17rem;
+      display: block;
+      margin: .58rem 0 .75rem;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    pre {
+      padding: 1rem;
+      overflow: auto;
+      margin-top: .5rem;
+      color: #285251;
+    }
+    .actions {
+      justify-content: flex-start;
+      gap: .4rem;
+    }
+    #save {
+      border: none;
+      padding: .45rem;
+      color: var(--sea);
+      text-decoration: underline;
+    }
+    #notice {
+      font-size: .87rem;
+      margin-top: .6rem;
+      line-height: 1.4;
+      overflow-wrap: anywhere;
+    }
+    #notice[data-alert="yes"] {
+      color: var(--rust);
+      font-weight: 600;
+    }
+    #result {
+      font-variant-numeric: tabular-nums;
+    }
+    #status {
+      margin: 0 0 .55rem;
+      color: var(--sea);
+    }
+    #status[data-pass="false"] {
+      color: var(--rust);
+    }
+    #stills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .9rem;
+    }
+    figure {
+      min-width: 0;
+    }
+    canvas,
+    svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    figcaption {
+      padding-top: .4rem;
+    }
+    figcaption b {
+      color: var(--ink);
+    }
+    #meter {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: .55rem;
+      margin-top: .95rem;
+    }
+    #meter div {
+      border-top: 1px solid var(--rule);
+      padding: .55rem 0 0;
+    }
+    #meter strong {
+      font: 1.4rem/1.4 Georgia,serif;
+      display: block;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    #meter small {
+      font-size: .8rem;
+    }
+    #finding {
+      margin-top: .85rem;
+      max-width: 76ch;
+    }
+    .extras {
+      margin-top: 1.7rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 1.8rem;
+    }
+    #compare,
+    #advice {
+      margin-top: .5rem;
+      max-width: 75ch;
+    }
+    #plot {
+      margin: .8rem 0;
+    }
+    #fit {
+      margin-top: .85rem;
+    }
+    #plans {
+      margin-top: 1rem;
+    }
+    details {
+      border-top: 1px solid var(--rule);
+      padding: .8rem 0;
+    }
+    summary {
+      cursor: pointer;
+    }
+    details p {
+      margin-top: .5rem;
+    }
+    #ledger {
+      margin: .6rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    #ledger li {
+      padding: .35rem 0;
+      font-size: .93rem;
+      border-bottom: 1px solid #d3dbcf;
+      overflow-wrap: anywhere;
+    }
+    #shop svg {
+      max-width: 940px;
+    }
+    #ticket {
+      font-size: .8rem;
+    }
+    #fit:disabled {
+      display: none;
+    }
+    @media (max-width:1020px) {
+      .spread {
+        grid-template-columns: minmax(325px,.91fr) minmax(0,1.45fr);
+      }
+      textarea {
+        font-size: 13px;
+      }
+      #meter strong {
+        font-size: 1.2rem;
+      }
+      nav div {
+        flex: 1 1 100%;
+      }
+      nav span {
+        min-width: 4rem;
+      }
+    }
+    @media (max-width:820px) {
+      .spread,
+      .extras {
+        grid-template-columns: minmax(0,1fr);
+      }
+      #result {
+        grid-row: 1;
+      }
+      nav {
+        margin-bottom: 1rem;
+      }
+      nav span {
+        flex-basis: 100%;
+      }
+      nav button {
+        font-size: .84rem;
+        padding: .5rem .55rem;
+      }
+      textarea {
+        min-height: 16rem;
+      }
+      #stills {
+        gap: .45rem;
+      }
+      #meter small {
+        font-size: .77rem;
+      }
+      #meter strong {
+        font-size: 1.13rem;
+      }
+      #meter {
+        gap: .45rem;
+      }
+      figcaption {
+        font-size: .78rem;
+        gap: .2rem;
+      }
+    }
+    .wide .compact {
+      display: none;
+    }
+    @media (max-width:620px) {
+      .wide > svg:first-child {
+        display: none;
+      }
+      .wide .compact {
+        display: block;
+        margin-top: .45rem;
+      }
+      #plot text {
+        font-size: 23px;
+      }
+      #plot .compact {
+        margin-top: 0;
+      }
+      #source {
+        font-size: 12.8px;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>Flats &nbsp; / &nbsp; Sets</b><span>Garden &nbsp; · &nbsp; Inspection bench</span></header>
+      <h1>The blocking book</h1>
+      <p
+        id="question">Can we keep one ring on its mark and still pass the sunlight from one ring to the other?</p>
+      <nav aria-label="Trial orders" id="trials">
+        <div><span>Rings</span>
+<button data-name="home">Home</button><button data-name="depth">Depth alone</button><button data-name="spoiled">One gear</button><button data-name="rings">Both gears</button></div>
+        <div><span>Shelf</span>
+<button data-name="rejected">First cut</button><button data-name="shelf">On the hinge</button><button data-name="returned">New blank</button></div>
+      </nav>
+      <div class="spread">
+        <aside>
+          <div
+            class="line"><label for="source">Set order</label><span class="small" id="filename"></span></div>
+          <textarea id="source" rows="10" spellcheck="false" autocapitalize="off" autocorrect="off"
+            autocomplete="off" aria-describedby="notice"></textarea>
+          <div class="actions">
+<button class="primary" id="run">Inspect</button><button id="reset">Reset</button>
+<button id="save">Save .set</button></div>
+          <p id="notice" role="status"></p>
+        </aside>
+        <section id="result" aria-live="polite">
+          <h3 id="status"></h3>
+          <div id="stills">
+            <figure>
+              <canvas id="a" width="720" height="480"
+                aria-label="The first exposure at a quarter turn of the wave"></canvas>
+              <figcaption><b>90°</b><span id="first"></span></figcaption>
+            </figure>
+            <figure>
+              <canvas id="b" width="720" height="480"
+                aria-label="The second exposure at three quarters of a turn"></canvas>
+              <figcaption><b>270°</b><span id="last"></span></figcaption>
+            </figure>
+          </div>
+          <div class="wide" id="shop"></div>
+          <div id="meter"></div>
+          <p id="finding"></p>
+          <button id="fit" class="primary" disabled>Try the proposed gears</button>
+        </section>
+      </div>
+      <div class="extras">
+        <section>
+          <h2 id="heading"></h2>
+          <p id="compare"></p>
+          <div class="wide" id="plot"></div>
+          <p id="advice" class="small"></p>
+          <div class="wide" id="plans"></div>
+        </section>
+        <section>
+          <details open>
+            <summary>From the wheel</summary>
+            <ul id="ledger"></ul>
+          </details>
+          <details>
+            <summary>Shop requisition</summary>
+            <p
+              class="small">Profiles for inspection only. The shop has its own decision to make about release.</p>
+            <pre id="ticket"></pre>
+          </details>
+          <details>
+            <summary>How to work here</summary>
+            <p>Choose an order to load its original text. Change the number after ADVANCE. Try 1, 2 and 3, then press Inspect. The two exposures use the same locked order.</p>
+            <p>Give the screw whole turns or fractions. A GEAR follows a named shaft. DRIVE connects one guide. PARK holds it at registration. On the shelf, try another width or bevel and inspect the cut before hanging the lip.</p>
+            <p>Try the proposed gears writes a fresh order into this page and inspects it. Back restores your previous text. Save a copy before switching trials.</p>
+          </details>
+        </section>
+      </div>
+      <footer>Bench sampling &nbsp; · &nbsp; Relative light at 550 nm &nbsp; · &nbsp; Lengths in mm<span>One fixed eye &nbsp; / &nbsp; Prescribed water</span></footer>
+    </main>
+    <script>
+(() => {
+  // trials/home.set
+  var home_default = "SET 1\nBOARD rings\nHOLD right WITHIN 1/4px\n\nWHEEL retreat PITCH 8mm\nDRIVE card.depth FROM retreat\nDRIVE card.outward FROM retreat RATIO 3/13\nDRIVE shutter.along FROM retreat RATIO 1/4\nADVANCE retreat 0\nLOCK\n";
+
+  // trials/depth.set
+  var depth_default = "SET 1\nBOARD rings\nHOLD right WITHIN 1/4px\n\nWHEEL retreat PITCH 8mm\nDRIVE card.depth FROM retreat\nPARK card.outward\nPARK shutter.along\nADVANCE retreat 3\nLOCK\n";
+
+  // trials/spoiled.set
+  var spoiled_default = "SET 1\nBOARD rings\nHOLD right WITHIN 1/4px\n\nWHEEL retreat PITCH 8mm\nDRIVE card.depth FROM retreat\nDRIVE card.outward FROM retreat RATIO 3/13\nPARK shutter.along\nADVANCE retreat 3\nLOCK\n";
+
+  // trials/rings.set
+  var rings_default = "SET 1\nBOARD rings\nHOLD right WITHIN 1/4px\n\nWHEEL retreat PITCH 8mm\nDRIVE card.depth FROM retreat\nDRIVE card.outward FROM retreat RATIO 3/13\nDRIVE shutter.along FROM retreat RATIO 1/4\nADVANCE retreat 3\nLOCK\n";
+
+  // trials/rejected.set
+  var rejected_default = "SET 1\nBOARD shelf\nORDER lip LENGTH 120mm WIDTH 12mm BEVEL 3/20mm\nRESERVE 1/20mm\n\nWHEEL dip PITCH 1/720turn\nDRIVE lip.hinge FROM dip\nADVANCE dip 1\nLOCK\n";
+
+  // trials/shelf.set
+  var shelf_default = "SET 1\nBOARD shelf\nORDER lip LENGTH 120mm WIDTH 24mm BEVEL 3/20mm\nRESERVE 1/20mm\n\nWHEEL dip PITCH 1/720turn\nDRIVE lip.hinge FROM dip\nADVANCE dip 1\nLOCK\n";
+
+  // trials/returned.set
+  var returned_default = "SET 1\nBOARD shelf\nORDER lip LENGTH 124mm WIDTH 24mm BEVEL 1/4mm\nRESERVE 1/20mm\n\nWHEEL dip PITCH 1/720turn\nDRIVE lip.hinge FROM dip\nADVANCE dip 1\nLOCK\n";
+
+  // work/orders.mjs
+  var orders = {
+    home: home_default,
+    depth: depth_default,
+    spoiled: spoiled_default,
+    rings: rings_default,
+    rejected: rejected_default,
+    shelf: shelf_default,
+    returned: returned_default
+  };
+
+  // ../machine-shop/work/gauges.mjs
+  function positive(name, value2) {
+    if (!Number.isFinite(value2) || value2 <= 0) throw new RangeError(name + " must be finite and positive");
+  }
+  function blanks(stock2, limits2) {
+    const { thickness, bevel, discDiameter, bedLength, bedWidth, corner, lipLength, firstWidth, lipWidth } = stock2;
+    const dimensions = {
+      thickness,
+      bevel,
+      discDiameter,
+      bedLength,
+      bedWidth,
+      corner,
+      lipLength,
+      firstWidth,
+      lipWidth
+    };
+    for (const [name, value2] of Object.entries(dimensions)) positive(name, value2);
+    positive("Bend limit", limits2.radiusPerThickness);
+    if (2 * bevel >= thickness) throw new RangeError("The bevels consume the entire side");
+    if (2 * corner > Math.min(bedLength, bedWidth)) throw new RangeError("Corners do not fit the bed");
+    if (Math.max(firstWidth, lipWidth) > lipLength) throw new RangeError("The long axis must run along X");
+    function read2(radius2) {
+      const minimum = thickness * limits2.radiusPerThickness;
+      const reason = radius2 <= bevel ? "bevel" : radius2 < minimum ? "bend" : "pass";
+      return {
+        radius: radius2,
+        minimum,
+        reason
+      };
+    }
+    const tip = (width2) => read2(width2 / lipLength * width2 / 2);
+    return {
+      disc: read2(discDiameter / 2),
+      bed: read2(corner),
+      first: tip(firstWidth),
+      lip: tip(lipWidth)
+    };
+  }
+  function measure(stock2, limits2, rise3, degrees) {
+    const { thickness, bevel, bedLength, bedWidth, corner, lipLength, lipWidth } = stock2;
+    const { bed, lip } = blanks(stock2, limits2);
+    if (bed.reason !== "pass" || lip.reason !== "pass") {
+      throw new RangeError("Inspect the bed and lip blanks before setting them up");
+    }
+    positive("Water gap", limits2.clearance);
+    positive("Center height", rise3);
+    if (!Number.isFinite(degrees) || degrees < 0 || degrees > 45) {
+      throw new RangeError("The tilt gauge covers 0 through 45 degrees");
+    }
+    const a = lipLength / 2, h = thickness / 2;
+    if (a + h > bedLength / 2 - corner || lipWidth / 2 > bedWidth / 2 - bevel) {
+      throw new RangeError("The lip may extend beyond the flat part of the bed");
+    }
+    const angle2 = degrees * Math.PI / 180;
+    const s2 = Math.sin(angle2), c2 = Math.cos(angle2);
+    const x = (a - bevel) * c2 - h * s2;
+    const gapAt = (height2) => height2 - h - (a - bevel) * s2 - h * c2;
+    const gap = gapAt(rise3);
+    const state = gap < 0 ? "overlap" : gap === 0 ? "touch" : gap < limits2.clearance ? "short" : "pass";
+    const lift = Math.max(0, limits2.clearance - gap);
+    let microns = Math.floor(lift * 1e3);
+    if (gapAt(rise3 + microns / 1e3) < limits2.clearance) microns++;
+    return {
+      degrees,
+      rise: rise3,
+      x,
+      gap,
+      state,
+      lift,
+      suggestedLift: microns / 1e3
+    };
+  }
+  function section(length2, stock2, rise3, degrees) {
+    const a = length2 / 2, h = stock2.thickness / 2, w = stock2.bevel;
+    const angle2 = degrees * Math.PI / 180;
+    const s2 = Math.sin(angle2), c2 = Math.cos(angle2);
+    return [
+      [
+        -a,
+        h - w
+      ],
+      [
+        -a + w,
+        h
+      ],
+      [
+        a - w,
+        h
+      ],
+      [
+        a,
+        h - w
+      ],
+      [
+        a,
+        -h + w
+      ],
+      [
+        a - w,
+        -h
+      ],
+      [
+        -a + w,
+        -h
+      ],
+      [
+        -a,
+        -h + w
+      ]
+    ].map(([x, z]) => [
+      x * c2 + z * s2,
+      rise3 - x * s2 + z * c2
+    ]);
+  }
+
+  // ../machine-shop/work/trial.mjs
+  var stock = {
+    thickness: 2,
+    bevel: 0.15,
+    discDiameter: 48,
+    bedLength: 160,
+    bedWidth: 80,
+    corner: 8,
+    lipLength: 120,
+    firstWidth: 12,
+    lipWidth: 24
+  };
+  var limits = {
+    radiusPerThickness: 0.5,
+    clearance: 0.5
+  };
+  var rise = 3;
+
+  // ../ocean-science/trials/shutter.matte
+  var shutter_default = "matte 1\nface proof front\nwindow 800 800\n\n# The empty strip between the bars is still glass.\npigment black reflect 0 0 0 transmit 0 0 0\nlasso stop box 300 800 0\nfill ink solid black\nedge hard sharp\nlay stop ink hard at -250 0\nlay stop ink hard at 250 0\n";
+
+  // ../ocean-science/trials/receiver.matte
+  var receiver_default = "matte 1\nface proof front\nwindow 480 320\n\n# Sounding card. Two tongues of sand seen across the tide line.\npigment chalk reflect .94 .94 .94 transmit 0 0 0\npigment apricot reflect .97 .352 .133 transmit 0 0 0\npigment kelp reflect .009 .052 .049 transmit 0 0 0\npigment bottle reflect .019 .139 .116 transmit 0 0 0\npigment ink reflect .003 .018 .026 transmit 0 0 0\npigment mint reflect .19 .57 .42 transmit 0 0 0\npigment brass reflect .81 .53 .16 transmit 0 0 0\nfill ground wash kelp bottle 235 75\nfill white solid chalk\nfill fruit solid apricot\nfill shadow solid ink\nfill foam solid mint\nfill metal solid brass\nfill ruling bands ink bottle 3 .54 68\nedge cut sharp\nedge key rim 1.25 ink\nedge line rim .95 mint\nedge bright rim .85 brass\n\nlasso page box 480 320 0\nlasso bank box 296 62 31\nlasso passage box 270 42 21\nlasso pool box 146 15 7.5\nlasso curl box 105 6 3\nlasso channel box 80 2 1\nlasso tick box .85 3 0\nlasso major box 1.3 7 0\nlasso hub disc 5\nlasso pin disc 2\nlasso bead disc 1.3\n\nlay page ground cut at 0 0\nlay bank ruling line at -23 41 turn 5\nlay bank shadow bright at 23 -41 turn 5\nlay passage white key at -18 35\nlay passage fruit key at 18 -35\n\n# Two hooked ends and a pair of shoals outside the readings.\nlay pool ground cut at -133 54 turn 8\nlay pool ground cut at 133 -54 turn 8\nlay curl foam cut at -115 65 turn 8\nlay curl metal cut at 115 -65 turn 8\nlay channel shadow cut at -128 64 turn 8\nlay channel shadow cut at 128 -64 turn 8\nlay hub shadow bright at 97 35\nlay hub shadow line at -97 -35\nlay pin metal cut at 97 35\nlay pin foam cut at -97 -35\n\n# A 5 mm comb with a longer tooth every 25 mm.\nlay tick foam cut at -100 0 row 41 5 0\nlay major white cut at -100 0 row 9 25 0\nlay bead metal cut at 0 7\nlay bead white cut at 0 -7\n";
+
+  // ../matte/work/parse.mjs
+  var MAX_SOURCE = 64 * 1024;
+  var MAX_POLYGON_VERTICES = 64;
+  var MAX_MARKS = 512;
+  var ParseError = class extends Error {
+    constructor(line4, column, reason) {
+      super(`line ${line4}, column ${column}: ${reason}`);
+      this.name = "ParseError";
+      this.line = line4;
+      this.column = column;
+      this.reason = reason;
+    }
+  };
+  function fail(line4, column, reason) {
+    throw new ParseError(line4, column, reason);
+  }
+  function lexLine(text2, lineNumber) {
+    const tokens = [];
+    const content = text2.split("#", 1)[0];
+    const pattern = /\S+/g;
+    for (const match of content.matchAll(pattern)) {
+      tokens.push({
+        text: match[0],
+        column: match.index + 1
+      });
+    }
+    return {
+      tokens,
+      line: lineNumber
+    };
+  }
+  var ID = /^[A-Za-z][A-Za-z0-9_-]*$/;
+  var NUMBER = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/;
+  function readName(t, line4, what = "identifier") {
+    if (!t || !ID.test(t.text)) fail(line4, t?.column ?? 1, `expected ${what}`);
+    return t.text;
+  }
+  function readNumber(t, line4, what = "number") {
+    if (!t || !NUMBER.test(t.text)) fail(line4, t?.column ?? 1, `expected ${what}`);
+    const value2 = Number(t.text);
+    if (!Number.isFinite(value2)) fail(line4, t.column, `${what} must be finite`);
+    if (value2 === 0 && /[1-9]/.test(t.text)) {
+      fail(line4, t.column, `${what} underflows to zero`);
+    }
+    if (Math.abs(value2) > 1e6) fail(line4, t.column, `${what} magnitude must be at most 1000000`);
+    if (value2 !== 0 && Math.abs(value2) < 1e-9) {
+      fail(line4, t.column, `${what} magnitude must be at least 0.000000001 or zero`);
+    }
+    return value2;
+  }
+  function rotation(degrees) {
+    const normalized = (degrees % 360 + 360) % 360;
+    if (normalized % 90 === 0) {
+      const quarter = normalized / 90;
+      return [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ][quarter];
+    }
+    const radians = normalized * Math.PI / 180;
+    return [
+      Math.cos(radians),
+      Math.sin(radians)
+    ];
+  }
+  function exactCount(tokens, count, line4, description) {
+    if (tokens.length < count) {
+      fail(line4, tokens.at(-1)?.column + tokens.at(-1)?.text.length || 1, `incomplete ${description}`);
+    }
+    if (tokens.length > count) fail(line4, tokens[count].column, `unexpected token ${tokens[count].text}`);
+  }
+  function pointOnSegment(p, a, b) {
+    const cross2 = (p[0] - a[0]) * (b[1] - a[1]) - (p[1] - a[1]) * (b[0] - a[0]);
+    return cross2 === 0 && p[0] >= Math.min(a[0], b[0]) && p[0] <= Math.max(a[0], b[0]) && p[1] >= Math.min(a[1], b[1]) && p[1] <= Math.max(a[1], b[1]);
+  }
+  function orientation(a, b, c2) {
+    const value2 = (b[0] - a[0]) * (c2[1] - a[1]) - (b[1] - a[1]) * (c2[0] - a[0]);
+    return Math.sign(value2);
+  }
+  function segmentsIntersect(a, b, c2, d) {
+    const o1 = orientation(a, b, c2);
+    const o2 = orientation(a, b, d);
+    const o3 = orientation(c2, d, a);
+    const o4 = orientation(c2, d, b);
+    return o1 * o2 < 0 && o3 * o4 < 0 || o1 === 0 && pointOnSegment(c2, a, b) || o2 === 0 && pointOnSegment(d, a, b) || o3 === 0 && pointOnSegment(a, c2, d) || o4 === 0 && pointOnSegment(b, c2, d);
+  }
+  function validatePolygon(points, line4, column) {
+    let twiceArea = 0;
+    for (let i = 0; i < points.length; i++) {
+      const a = points[i];
+      const b = points[(i + 1) % points.length];
+      if (a[0] === b[0] && a[1] === b[1]) {
+        fail(line4, column, "polygon has a repeated adjacent vertex");
+      }
+      twiceArea += a[0] * b[1] - b[0] * a[1];
+    }
+    if (!Number.isFinite(twiceArea) || twiceArea === 0) {
+      fail(line4, column, "polygon must have nonzero finite area");
+    }
+    for (let i = 0; i < points.length; i++) {
+      const a = points[i];
+      const b = points[(i + 1) % points.length];
+      for (let j = i + 1; j < points.length; j++) {
+        const c2 = points[j];
+        const d = points[(j + 1) % points.length];
+        if (j === i + 1 || i === 0 && j === points.length - 1) continue;
+        if (segmentsIntersect(a, b, c2, d)) {
+          fail(line4, column, "polygon must be simple without crossing or touching edges");
+        }
+      }
+    }
+  }
+  function parse(source) {
+    if (typeof source !== "string") throw new TypeError("source must be a string");
+    if (source.length > MAX_SOURCE) {
+      const start = source.slice(0, MAX_SOURCE).split("\n");
+      fail(start.length, start.at(-1).length + 1, `source exceeds ${MAX_SOURCE} characters`);
+    }
+    const lines = source.split(/\r?\n/).map((raw, index3) => lexLine(raw, index3 + 1)).filter(({ tokens }) => tokens.length > 0);
+    let cursor = 0;
+    function header(keyword, count) {
+      const entry = lines[cursor++];
+      if (!entry) fail(source.split(/\r?\n/).length, 1, `expected ${keyword} header`);
+      const { tokens, line: line4 } = entry;
+      if (tokens[0].text !== keyword) fail(line4, tokens[0].column, `expected ${keyword} header`);
+      exactCount(tokens, count, line4, `${keyword} header`);
+      return {
+        tokens,
+        line: line4
+      };
+    }
+    const versionLine = header("matte", 2);
+    if (versionLine.tokens[1].text !== "1") {
+      fail(versionLine.line, versionLine.tokens[1].column, "only matte version 1 is supported");
+    }
+    const faceLine = header("face", 3);
+    const faceName = readName(faceLine.tokens[1], faceLine.line, "face name");
+    const side = faceLine.tokens[2].text;
+    if (side !== "front" && side !== "back") {
+      fail(faceLine.line, faceLine.tokens[2].column, "face side must be front or back");
+    }
+    const windowLine = header("window", 3);
+    const width2 = readNumber(windowLine.tokens[1], windowLine.line, "window width");
+    const height2 = readNumber(windowLine.tokens[2], windowLine.line, "window height");
+    if (!(width2 > 0)) fail(windowLine.line, windowLine.tokens[1].column, "window width must be positive");
+    if (!(height2 > 0)) {
+      fail(windowLine.line, windowLine.tokens[2].column, "window height must be positive");
+    }
+    const pigments = /* @__PURE__ */ new Map([
+      [
+        "clear",
+        {
+          name: "clear",
+          reflect: [
+            0,
+            0,
+            0
+          ],
+          transmit: [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    ]);
+    const lassos = /* @__PURE__ */ new Map();
+    const fills = /* @__PURE__ */ new Map();
+    const edges = /* @__PURE__ */ new Map();
+    const marks = [];
+    function unique(name, line4, column) {
+      if ([
+        pigments,
+        lassos,
+        fills,
+        edges
+      ].some((group) => group.has(name))) {
+        fail(line4, column, `name ${name} is already declared or reserved`);
+      }
+    }
+    function pigment(name, line4, column) {
+      const value2 = pigments.get(name);
+      if (!value2) fail(line4, column, `unknown earlier pigment ${name}`);
+      return value2;
+    }
+    function take(lineEntry, n2, description) {
+      const { tokens, line: line4 } = lineEntry;
+      exactCount(tokens, n2, line4, description);
+      return tokens;
+    }
+    for (; cursor < lines.length; cursor++) {
+      const entry = lines[cursor];
+      const { tokens, line: line4 } = entry;
+      const command = tokens[0].text;
+      if (command === "pigment") {
+        take(entry, 10, "pigment declaration");
+        const name = readName(tokens[1], line4, "pigment name");
+        unique(name, line4, tokens[1].column);
+        if (tokens[2].text !== "reflect") fail(line4, tokens[2].column, "expected reflect");
+        if (tokens[6].text !== "transmit") fail(line4, tokens[6].column, "expected transmit");
+        const reflect = tokens.slice(3, 6).map((t) => readNumber(t, line4, "reflectance fraction"));
+        const transmit = tokens.slice(7, 10).map((t) => readNumber(t, line4, "transmittance fraction"));
+        for (const [label2, values, start] of [
+          [
+            "reflectance",
+            reflect,
+            3
+          ],
+          [
+            "transmittance",
+            transmit,
+            7
+          ]
+        ]) {
+          for (let i = 0; i < 3; i++) {
+            if (values[i] < 0 || values[i] > 1) {
+              fail(line4, tokens[start + i].column, `${label2} fraction must be between 0 and 1`);
+            }
+          }
+        }
+        for (let i = 0; i < 3; i++) {
+          if (reflect[i] + transmit[i] > 1) {
+            fail(line4, tokens[7 + i].column, "reflectance plus transmittance must be at most 1 per band");
+          }
+        }
+        pigments.set(name, {
+          name,
+          reflect,
+          transmit
+        });
+        continue;
+      }
+      if (command === "lasso") {
+        if (tokens.length < 4) {
+          fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete lasso declaration");
+        }
+        const name = readName(tokens[1], line4, "lasso name");
+        unique(name, line4, tokens[1].column);
+        const shape2 = tokens[2].text;
+        if (shape2 === "disc") {
+          take(entry, 4, "disc lasso");
+          const radius2 = readNumber(tokens[3], line4, "radius");
+          if (!(radius2 > 0)) fail(line4, tokens[3].column, "disc radius must be positive");
+          lassos.set(name, {
+            name,
+            kind: "disc",
+            radius: radius2
+          });
+        } else if (shape2 === "box") {
+          take(entry, 6, "box lasso");
+          const boxWidth = readNumber(tokens[3], line4, "box width");
+          const boxHeight = readNumber(tokens[4], line4, "box height");
+          const radius2 = readNumber(tokens[5], line4, "corner radius");
+          if (!(boxWidth > 0)) fail(line4, tokens[3].column, "box width must be positive");
+          if (!(boxHeight > 0)) fail(line4, tokens[4].column, "box height must be positive");
+          if (radius2 < 0 || radius2 > Math.min(boxWidth, boxHeight) / 2) {
+            fail(line4, tokens[5].column, "corner radius must be between 0 and half the shorter side");
+          }
+          lassos.set(name, {
+            name,
+            kind: "box",
+            width: boxWidth,
+            height: boxHeight,
+            radius: radius2
+          });
+        } else if (shape2 === "polygon") {
+          const coordinates = tokens.slice(3);
+          if (coordinates.length % 2 !== 0) {
+            fail(line4, coordinates.at(-1).column, "polygon needs x/y pairs");
+          }
+          const count = coordinates.length / 2;
+          if (count < 3) fail(line4, tokens[2].column, "polygon needs at least 3 vertices");
+          if (count > MAX_POLYGON_VERTICES) {
+            fail(line4, coordinates[MAX_POLYGON_VERTICES * 2].column, `polygon exceeds ${MAX_POLYGON_VERTICES} vertices`);
+          }
+          const points = [];
+          for (let i = 0; i < coordinates.length; i += 2) {
+            points.push([
+              readNumber(coordinates[i], line4, "polygon x coordinate"),
+              readNumber(coordinates[i + 1], line4, "polygon y coordinate")
+            ]);
+          }
+          validatePolygon(points, line4, tokens[2].column);
+          lassos.set(name, {
+            name,
+            kind: "polygon",
+            points
+          });
+        } else {
+          fail(line4, tokens[2].column, "lasso shape must be disc, box, or polygon");
+        }
+        continue;
+      }
+      if (command === "fill") {
+        if (tokens.length < 4) {
+          fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete fill declaration");
+        }
+        const name = readName(tokens[1], line4, "fill name");
+        unique(name, line4, tokens[1].column);
+        const type = tokens[2].text;
+        if (type === "solid") {
+          take(entry, 4, "solid fill");
+          fills.set(name, {
+            name,
+            kind: "solid",
+            p: pigment(readName(tokens[3], line4, "pigment name"), line4, tokens[3].column)
+          });
+        } else if (type === "bands") {
+          take(entry, 8, "bands fill");
+          const p = pigment(readName(tokens[3], line4, "pigment name"), line4, tokens[3].column);
+          const q = pigment(readName(tokens[4], line4, "pigment name"), line4, tokens[4].column);
+          const period = readNumber(tokens[5], line4, "band period");
+          const duty = readNumber(tokens[6], line4, "band duty");
+          const angle2 = readNumber(tokens[7], line4, "band angle");
+          if (!(period > 0)) fail(line4, tokens[5].column, "band period must be positive");
+          if (!(duty > 0 && duty < 1)) fail(line4, tokens[6].column, "band duty must be between 0 and 1");
+          fills.set(name, {
+            name,
+            kind: "bands",
+            p,
+            q,
+            period,
+            duty,
+            angle: angle2
+          });
+        } else if (type === "wash") {
+          take(entry, 7, "wash fill");
+          const p = pigment(readName(tokens[3], line4, "pigment name"), line4, tokens[3].column);
+          const q = pigment(readName(tokens[4], line4, "pigment name"), line4, tokens[4].column);
+          const span2 = readNumber(tokens[5], line4, "wash span");
+          const angle2 = readNumber(tokens[6], line4, "wash angle");
+          if (!(span2 > 0)) fail(line4, tokens[5].column, "wash span must be positive");
+          fills.set(name, {
+            name,
+            kind: "wash",
+            p,
+            q,
+            span: span2,
+            angle: angle2
+          });
+        } else {
+          fail(line4, tokens[2].column, "fill type must be solid, bands, or wash");
+        }
+        continue;
+      }
+      if (command === "edge") {
+        if (tokens.length < 3) {
+          fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete edge declaration");
+        }
+        const name = readName(tokens[1], line4, "edge name");
+        unique(name, line4, tokens[1].column);
+        const type = tokens[2].text;
+        if (type === "sharp") {
+          take(entry, 3, "sharp edge");
+          edges.set(name, {
+            name,
+            kind: "sharp"
+          });
+        } else if (type === "feather") {
+          take(entry, 4, "feather edge");
+          const edgeWidth = readNumber(tokens[3], line4, "feather width");
+          if (!(edgeWidth > 0)) fail(line4, tokens[3].column, "feather width must be positive");
+          edges.set(name, {
+            name,
+            kind: "feather",
+            width: edgeWidth
+          });
+        } else if (type === "rim") {
+          take(entry, 5, "rim edge");
+          const edgeWidth = readNumber(tokens[3], line4, "rim width");
+          const p = pigment(readName(tokens[4], line4, "pigment name"), line4, tokens[4].column);
+          if (!(edgeWidth > 0)) fail(line4, tokens[3].column, "rim width must be positive");
+          edges.set(name, {
+            name,
+            kind: "rim",
+            width: edgeWidth,
+            p
+          });
+        } else {
+          fail(line4, tokens[2].column, "edge type must be sharp, rim, or feather");
+        }
+        continue;
+      }
+      if (command === "lay") {
+        if (tokens.length < 7) {
+          fail(line4, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete lay placement");
+        }
+        const lassoName = readName(tokens[1], line4, "lasso name");
+        const fillName = readName(tokens[2], line4, "fill name");
+        const edgeName = readName(tokens[3], line4, "edge name");
+        const lasso = lassos.get(lassoName);
+        const fill = fills.get(fillName);
+        const edge2 = edges.get(edgeName);
+        if (!lasso) fail(line4, tokens[1].column, `unknown earlier lasso ${lassoName}`);
+        if (!fill) fail(line4, tokens[2].column, `unknown earlier fill ${fillName}`);
+        if (!edge2) fail(line4, tokens[3].column, `unknown earlier edge ${edgeName}`);
+        if (tokens[4].text !== "at") fail(line4, tokens[4].column, "expected at");
+        const x = readNumber(tokens[5], line4, "placement x");
+        const y = readNumber(tokens[6], line4, "placement y");
+        let angle2 = 0;
+        let mode = null;
+        let pos = 7;
+        if (tokens[pos]?.text === "turn") {
+          if (!tokens[pos + 1]) fail(line4, tokens[pos].column + 4, "expected placement angle");
+          angle2 = readNumber(tokens[pos + 1], line4, "placement angle");
+          pos += 2;
+        }
+        if (tokens[pos]) {
+          const kind = tokens[pos++].text;
+          if (kind === "row") {
+            if (tokens.length !== pos + 3) {
+              fail(line4, tokens[pos]?.column ?? tokens.at(-1).column, "row needs count, dx, and dy");
+            }
+            const count2 = readNumber(tokens[pos], line4, "row count");
+            const dx = readNumber(tokens[pos + 1], line4, "row dx");
+            const dy = readNumber(tokens[pos + 2], line4, "row dy");
+            if (!Number.isSafeInteger(count2) || count2 < 1) {
+              fail(line4, tokens[pos].column, "row count must be a positive integer");
+            }
+            mode = {
+              type: "row",
+              count: count2,
+              dx,
+              dy
+            };
+          } else if (kind === "orbit") {
+            if (tokens.length !== pos + 4) {
+              fail(line4, tokens[pos]?.column ?? tokens.at(-1).column, "orbit needs count, stepDegrees, cx, and cy");
+            }
+            const count2 = readNumber(tokens[pos], line4, "orbit count");
+            const step2 = readNumber(tokens[pos + 1], line4, "orbit step angle");
+            const cx = readNumber(tokens[pos + 2], line4, "orbit center x");
+            const cy = readNumber(tokens[pos + 3], line4, "orbit center y");
+            if (!Number.isSafeInteger(count2) || count2 < 1) {
+              fail(line4, tokens[pos].column, "orbit count must be a positive integer");
+            }
+            mode = {
+              type: "orbit",
+              count: count2,
+              step: step2,
+              cx,
+              cy
+            };
+          } else {
+            fail(line4, tokens[pos - 1].column, "expected row or orbit");
+          }
+        }
+        const count = mode?.count ?? 1;
+        if (marks.length + count > MAX_MARKS) {
+          fail(line4, tokens[0].column, `expanded placements exceed ${MAX_MARKS} marks`);
+        }
+        for (let copy = 0; copy < count; copy++) {
+          let markX = x;
+          let markY = y;
+          let markAngle = angle2;
+          if (mode?.type === "row") {
+            markX += copy * mode.dx;
+            markY += copy * mode.dy;
+          } else if (copy > 0 && mode?.type === "orbit") {
+            const turn = copy * mode.step;
+            const [cosine, sine] = rotation(turn);
+            const dx = x - mode.cx;
+            const dy = y - mode.cy;
+            markX = mode.cx + dx * cosine - dy * sine;
+            markY = mode.cy + dx * sine + dy * cosine;
+            markAngle += turn;
+          }
+          if (!Number.isFinite(markX) || !Number.isFinite(markY) || !Number.isFinite(markAngle)) {
+            fail(line4, tokens[5].column, "placement expansion produced a nonfinite coordinate or angle");
+          }
+          marks.push({
+            lasso,
+            fill,
+            edge: edge2,
+            x: markX,
+            y: markY,
+            angle: markAngle,
+            line: line4,
+            copy
+          });
+        }
+        continue;
+      }
+      fail(line4, tokens[0].column, `unsupported statement ${command}`);
+    }
+    if (marks.length === 0) fail(lines.at(-1)?.line ?? 1, 1, "at least one lay placement is required");
+    return {
+      version: 1,
+      face: {
+        name: faceName,
+        side
+      },
+      width: width2,
+      height: height2,
+      marks
+    };
+  }
+
+  // ../matte/work/paint.mjs
+  var clamp = (x) => Math.max(0, Math.min(1, x));
+  function polygon(points) {
+    const sides = points.map(([x, y], i) => {
+      const [u, v] = points[(i + 1) % points.length];
+      const dx = u - x, dy = v - y;
+      return {
+        x,
+        y,
+        dx,
+        dy,
+        v,
+        length2: dx * dx + dy * dy
+      };
+    });
+    return (x, y) => {
+      let d2 = Infinity, inside = false;
+      for (const e of sides) {
+        const a = x - e.x, b = y - e.y;
+        const t = clamp((a * e.dx + b * e.dy) / e.length2);
+        d2 = Math.min(d2, (a - t * e.dx) ** 2 + (b - t * e.dy) ** 2);
+        if (e.y > y !== e.v > y && a < b * e.dx / e.dy) inside = !inside;
+      }
+      return inside ? Math.sqrt(d2) : -Math.sqrt(d2);
+    };
+  }
+  function shape(lasso) {
+    const { radius: radius2, width: width2, height: height2, points } = lasso;
+    switch (lasso.kind) {
+      case "disc":
+        return {
+          reach: radius2,
+          inset: (x, y) => radius2 - Math.sqrt(x * x + y * y)
+        };
+      case "box":
+        return {
+          reach: Math.hypot(width2, height2) / 2,
+          inset(x, y) {
+            const u = Math.abs(x) - width2 / 2 + radius2;
+            const v = Math.abs(y) - height2 / 2 + radius2;
+            return radius2 - (u > 0 && v > 0 ? Math.sqrt(u * u + v * v) : Math.max(u, v));
+          }
+        };
+      case "polygon":
+        return {
+          reach: Math.max(...points.map(([x, y]) => Math.hypot(x, y))),
+          inset: polygon(points)
+        };
+      default:
+        throw new Error("Unknown lasso");
+    }
+  }
+  function prepare(mark2) {
+    const [c2, s2] = rotation(mark2.angle);
+    const [fx, fy] = rotation(mark2.fill.angle ?? 0);
+    return {
+      ...mark2,
+      c: c2,
+      s: s2,
+      fx,
+      fy,
+      ...shape(mark2.lasso)
+    };
+  }
+  function lay(mark2, x, y, out, history) {
+    const dx = x - mark2.x, dy = y - mark2.y;
+    if (Math.abs(dx) > mark2.reach || Math.abs(dy) > mark2.reach) return;
+    const u = mark2.c * dx + mark2.s * dy;
+    const v = mark2.c * dy - mark2.s * dx;
+    const d = mark2.inset(u, v);
+    if (d < 0) return;
+    const { fill, edge: edge2 } = mark2;
+    const coverage = edge2.kind === "feather" ? clamp(d / edge2.width) : 1;
+    const rim = edge2.kind === "rim" && d < edge2.width;
+    const p = rim ? edge2.p : fill.p;
+    let mix = 0;
+    if (!rim && fill.q) {
+      const z = mark2.fx * u + mark2.fy * v;
+      if (fill.kind === "bands") {
+        const t = z / fill.period;
+        mix = t - Math.floor(t) < fill.duty ? 0 : 1;
+      } else {
+        mix = clamp(0.5 + z / fill.span);
+      }
+    }
+    const q = fill.q ?? p;
+    for (let i = 0; i < 3; i++) {
+      const r = (1 - mix) * p.reflect[i] + mix * q.reflect[i];
+      const t = (1 - mix) * p.transmit[i] + mix * q.transmit[i];
+      out[i] = (1 - coverage) * out[i] + coverage * r;
+      out[i + 3] = (1 - coverage) * out[i + 3] + coverage * t;
+    }
+    if (history) {
+      history.push({
+        line: mark2.line,
+        copy: mark2.copy,
+        lasso: mark2.lasso.name,
+        fill: fill.name,
+        edge: edge2.name,
+        inset: d,
+        rim,
+        coverage,
+        first: p.name,
+        second: mix > 0 ? q.name : null,
+        mix
+      });
+    }
+  }
+  function compile(source) {
+    const { version, face, width: width2, height: height2, marks } = parse(source);
+    const layers = marks.map(prepare);
+    const halfW = width2 / 2, halfH = height2 / 2;
+    const n2 = 32;
+    const cells = Array.from({
+      length: n2 * n2
+    }, () => []);
+    const cell = (x, span2) => Math.min(n2 - 1, Math.max(0, Math.floor((x / span2 + 0.5) * n2)));
+    for (const m of layers) {
+      const left = cell(m.x - m.reach, width2), right = cell(m.x + m.reach, width2);
+      const low = cell(m.y - m.reach, height2), high = cell(m.y + m.reach, height2);
+      for (let j = low; j <= high; j++) {
+        for (let i = left; i <= right; i++) cells[n2 * j + i].push(m);
+      }
+    }
+    function read2(x, y, out, history) {
+      if (!Number.isFinite(x) || !Number.isFinite(y)) throw new RangeError("Expected finite x, y in mm");
+      if (!(out instanceof Float64Array) || out.length < 6) {
+        throw new TypeError("Use a Float64Array of at least six values");
+      }
+      out[0] = out[1] = out[2] = 0;
+      out[3] = out[4] = out[5] = 1;
+      if (Math.abs(x) > halfW || Math.abs(y) > halfH) return;
+      const candidates = history ? layers : cells[n2 * cell(y, height2) + cell(x, width2)];
+      for (const mark2 of candidates) lay(mark2, x, y, out, history);
+    }
+    function sample2(x, y) {
+      const history = [], out = new Float64Array(6);
+      read2(x, y, out, history);
+      const reflect = Array.from(out.subarray(0, 3));
+      const transmit = Array.from(out.subarray(3));
+      const absorb = reflect.map((r, i) => Math.max(0, 1 - (r + transmit[i])));
+      return {
+        x,
+        y,
+        inWindow: Math.abs(x) <= halfW && Math.abs(y) <= halfH,
+        reflect,
+        transmit,
+        absorb,
+        history
+      };
+    }
+    return {
+      version,
+      face,
+      width: width2,
+      height: height2,
+      count: marks.length,
+      sample: sample2,
+      read: read2
+    };
+  }
+
+  // ../ocean-science/work/fills.mjs
+  var seats = [
+    {
+      name: "Garden",
+      celsius: 27.3
+    },
+    {
+      name: "The Cathedral",
+      celsius: 0
+    },
+    {
+      name: "A Precipice",
+      celsius: 12.5
+    }
+  ];
+  var salt = 35;
+  var fresh = [
+    [
+      0,
+      999.9,
+      17.92
+    ],
+    [
+      10,
+      999.5,
+      13.07
+    ],
+    [
+      20,
+      998,
+      10.04
+    ],
+    [
+      25,
+      996.9,
+      8.93
+    ],
+    [
+      30,
+      995.6,
+      8.01
+    ]
+  ];
+  var sea = [
+    [
+      0,
+      1028,
+      18.54
+    ],
+    [
+      10,
+      1027,
+      13.6
+    ],
+    [
+      20,
+      1024.9,
+      10.5
+    ],
+    [
+      25,
+      1023.6,
+      9.37
+    ],
+    [
+      30,
+      1022,
+      8.42
+    ]
+  ];
+  var tension = [
+    [
+      0,
+      75.65,
+      76.5,
+      76.79
+    ],
+    [
+      10,
+      74.22,
+      75.11,
+      75.41
+    ],
+    [
+      20,
+      72.74,
+      73.66,
+      73.97
+    ],
+    [
+      30,
+      71.19,
+      72.15,
+      72.47
+    ]
+  ];
+  function interpolate(rows, t) {
+    const i = rows.findIndex(([end2], j) => j > 0 && t <= end2);
+    const [start, ...a] = rows[i - 1];
+    const [end, ...b] = rows[i];
+    return a.map((v, j) => v + (b[j] - v) * (t - start) / (end - start));
+  }
+  function check(t, s2) {
+    if (!Number.isFinite(t) || t < 0 || t > 30) throw new RangeError("Use 0 to 30 \xB0C");
+    if (s2 !== 0 && s2 !== salt) throw new RangeError("Use 0 or 35 g/kg");
+  }
+  function liquid(t, s2 = salt) {
+    check(t, s2);
+    const [density2, nu] = interpolate(s2 === 0 ? fresh : sea, t);
+    const [zero, low, high] = interpolate(tension, t);
+    return {
+      density: density2,
+      viscosity: nu * 1e-7,
+      tension: (s2 === 0 ? zero : (low + high) / 2) * 1e-3
+    };
+  }
+  function index(t, s2, nm) {
+    check(t, s2);
+    if (!Number.isFinite(nm) || nm < 400 || nm > 700) throw new RangeError("Use 400 to 700 nm");
+    return 1.31405 + (1779e-7 - 105e-8 * t + 16e-9 * t * t) * s2 - 202e-8 * t * t + (15.868 + 0.01155 * s2 - 423e-5 * t) / nm - 4382 / nm ** 2 + 1145500 / nm ** 3;
+  }
+
+  // ../ocean-science/work/launch.mjs
+  var depth = 1;
+  var gravity = 9.81;
+  var { density, tension: tension2 } = liquid(seats[0].celsius);
+  var waves = [
+    {
+      name: "Flat",
+      length: 0,
+      amplitude: 0,
+      omega: 0
+    },
+    {
+      name: "Short",
+      length: 0.02,
+      amplitude: 1e-4
+    },
+    {
+      name: "Medium",
+      length: 0.6,
+      amplitude: 3e-3
+    },
+    {
+      name: "Long",
+      length: 2,
+      amplitude: 0.01
+    }
+  ].map((wave) => {
+    if (wave.length === 0) return {
+      ...wave,
+      omega: 0
+    };
+    const k = 2 * Math.PI / wave.length;
+    const omega = Math.sqrt((gravity * k + tension2 * k ** 3 / density) * Math.tanh(k * depth));
+    return {
+      ...wave,
+      omega
+    };
+  });
+  var tau = 2 * Math.PI;
+  function index2(which) {
+    if (!Number.isInteger(which) || which < 0 || which >= waves.length) {
+      throw new RangeError("Choose a wave index from 0 to 3");
+    }
+    return which;
+  }
+  function phase(c2, s2) {
+    if (!Number.isFinite(c2) || !Number.isFinite(s2)) {
+      throw new RangeError("Phase components must be finite");
+    }
+    const norm = Math.hypot(c2, s2);
+    if (!(norm > 0)) throw new RangeError("Phase must be nonzero");
+    return [
+      c2 / norm,
+      s2 / norm
+    ];
+  }
+  function checkedState(state) {
+    if (!state || typeof state !== "object") throw new TypeError("Expected a launch state");
+    const which = index2(state.which);
+    const [c2, s2] = phase(state.c, state.s);
+    return {
+      which,
+      c: c2,
+      s: s2
+    };
+  }
+  function launch(which, turns = 0) {
+    index2(which);
+    if (!Number.isFinite(turns)) throw new RangeError("Cycle offset must be finite");
+    const reduced = (turns % 1 + 1) % 1;
+    const angle2 = tau * reduced;
+    return {
+      which,
+      c: Math.cos(angle2),
+      s: Math.sin(angle2)
+    };
+  }
+  function advance(state, seconds) {
+    const current = checkedState(state);
+    if (!Number.isFinite(seconds) || seconds < 0) {
+      throw new RangeError("Duration must be finite and nonnegative");
+    }
+    const angle2 = waves[current.which].omega * seconds % tau;
+    if (!Number.isFinite(angle2)) throw new RangeError("Phase advance is too large");
+    const dc = Math.cos(angle2), ds = Math.sin(angle2);
+    const [c2, s2] = phase(current.c * dc - current.s * ds, current.s * dc + current.c * ds);
+    return {
+      which: current.which,
+      c: c2,
+      s: s2
+    };
+  }
+  function surface(state) {
+    const current = checkedState(state);
+    const wave = waves[current.which];
+    if (wave.length === 0) {
+      return (x) => {
+        if (!Number.isFinite(x)) throw new RangeError("Position must be finite");
+        return {
+          height: 0,
+          slope: 0
+        };
+      };
+    }
+    const k = tau / wave.length;
+    return (x) => {
+      if (!Number.isFinite(x)) throw new RangeError("Position must be finite");
+      const kx = k * x;
+      const cosine = Math.cos(kx) * current.c + Math.sin(kx) * current.s;
+      const sine = Math.sin(kx) * current.c - Math.cos(kx) * current.s;
+      return {
+        height: wave.amplitude * cosine,
+        slope: -k * wave.amplitude * sine
+      };
+    };
+  }
+  function shutter(state, duration, samples2) {
+    const current = checkedState(state);
+    if (!Number.isFinite(duration) || duration < 0) {
+      throw new RangeError("Exposure duration must be finite and nonnegative");
+    }
+    if (!Number.isSafeInteger(samples2) || samples2 < 1) {
+      throw new RangeError("Sample count must be a positive safe integer");
+    }
+    if (duration === 0) return [
+      current
+    ];
+    const step2 = duration / samples2;
+    return Array.from({
+      length: samples2
+    }, (_, i) => advance(current, (i + 0.5) * step2));
+  }
+
+  // ../ocean-science/work/light.mjs
+  var water = [
+    {
+      nm: 440,
+      absorption: 635e-5,
+      scattering: 39e-4
+    },
+    {
+      nm: 550,
+      absorption: 0.0565,
+      scattering: 15e-4
+    },
+    {
+      nm: 640,
+      absorption: 0.3108,
+      scattering: 76e-5
+    }
+  ];
+  var median = 0.05;
+  var relative = (nm) => Math.exp(0.0135 * (440 - nm));
+  function sample(name, salts, a440) {
+    const bands2 = water.map(({ nm, absorption, scattering }) => {
+      const out = scattering * (salts === 0 ? 1 : 1.3);
+      const dissolved = a440 * relative(nm);
+      return {
+        nm,
+        absorption,
+        out,
+        dissolved,
+        extinction: absorption + out + dissolved
+      };
+    });
+    return {
+      name,
+      salts,
+      a440,
+      bands: bands2
+    };
+  }
+  function samples(a440 = median) {
+    if (!Number.isFinite(a440) || a440 < 0 || a440 > 0.1) {
+      throw new RangeError("Use dissolved absorption at 440 nm from 0 to 0.1 per metre");
+    }
+    return [
+      sample("Fresh water", 0, 0),
+      sample("Clean seawater", salt, 0),
+      sample("Reef trial", salt, a440)
+    ];
+  }
+
+  // ../ocean-science/work/sun.mjs
+  var span = 0.52;
+  var width = 0.48;
+  var stop = 0.1;
+  var bottom = 0.9;
+  var tilt = Math.tan(Math.PI / 18);
+  var along = Math.hypot(1, tilt);
+  var sea2 = samples()[1];
+  var bands = sea2.bands.toReversed().map(({ nm, extinction }) => ({
+    nm,
+    extinction,
+    n: index(seats[0].celsius, sea2.salts, nm)
+  }));
+  function sun(count) {
+    if (!Number.isSafeInteger(count) || count < 1) throw new RangeError("Choose positive solar samples");
+    const radius2 = 1919 / 2 * Math.PI / (180 * 3600);
+    return Array.from({
+      length: count
+    }, (_, i) => {
+      const theta = Math.PI * (i + 1) / (count + 1);
+      const beta = count === 1 ? 0 : radius2 * Math.cos(theta);
+      return {
+        sin: Math.sin(beta),
+        cos: Math.cos(beta),
+        weight: 2 * Math.sin(theta) ** 2 / (count + 1)
+      };
+    });
+  }
+  function ray(x, { height: height2, slope }, { sin, cos }, n2) {
+    const normal = Math.sqrt(1 + slope * slope);
+    const ci = (cos + slope * sin) / normal;
+    const st = (sin - slope * cos) / (normal * n2);
+    const ct = Math.sqrt(1 - st * st);
+    const q = (slope * ct + st) / (ct - slope * st);
+    const upper = (x + q * (height2 + stop)) / (1 + tilt * q);
+    if (!(ci > 0 && ct > slope * st && bottom > stop - tilt * upper && stop - tilt * upper > -height2)) {
+      throw new RangeError("Expected a lit surface and two ordered downward crossings");
+    }
+    const rs = (ci - n2 * ct) / (ci + n2 * ct), rp = (n2 * ci - ct) / (n2 * ci + ct);
+    return {
+      upper,
+      land: x + q * (height2 + bottom),
+      q,
+      reflected: (rs * rs + rp * rp) / 2
+    };
+  }
+  function readStop(mask, upper, out) {
+    mask.read(upper * along * 1e3, 0, out);
+  }
+  function spread(bins, left, right, power) {
+    const a = Math.min(left, right), b = Math.max(left, right);
+    if (a >= bins.length || b < 0) return power;
+    if (a === b) {
+      bins[Math.floor(a)] += power;
+      return 0;
+    }
+    const lo = Math.max(0, a), hi = Math.min(bins.length, b);
+    for (let j = Math.floor(lo); j < hi; j++) {
+      bins[j] += power * ((Math.min(hi, j + 1) - Math.max(lo, j)) / (b - a));
+    }
+    return power * ((lo - a + (b - hi)) / (b - a));
+  }
+  function cast(points, source, mask, band, account, count, depthOfCard, centre) {
+    const { n: n2, extinction } = bands[band];
+    const { bins } = account;
+    const dx = span / (points.length - 1), scale = bins.length / width;
+    const weight = source.weight / count, tangent = source.sin / source.cos;
+    const paint = new Float64Array(6);
+    function clear(x) {
+      readStop(mask, x, paint);
+      const p = paint[3 + band];
+      if (p !== 0 && p !== 1) throw new RangeError("Use a binary calibration stop");
+      return p;
+    }
+    let left = ray(-span / 2, points[0], source, n2);
+    let before = clear(left.upper);
+    for (let i = 1; i < points.length; i++) {
+      const right = ray(i * dx - span / 2, points[i], source, n2);
+      const dz = points[i].height - points[i - 1].height;
+      const incoming = weight * (dx + dz * tangent);
+      if (!(incoming > 0)) throw new RangeError("Folded or shadowed air-side interval");
+      const bounced = incoming * (left.reflected + right.reflected) / 2;
+      const w = incoming - bounced;
+      const upper = (left.upper + right.upper) / 2;
+      const depth2 = stop - tilt * upper;
+      const height2 = (points[i].height + points[i - 1].height) / 2;
+      const q = (left.q + right.q) / 2;
+      const loss = extinction * Math.sqrt(1 + q * q);
+      const u = Math.exp(-loss * (height2 + depth2));
+      const after = clear(right.upper);
+      let p = before, a = left.land + (depthOfCard - bottom) * left.q - centre, b = right.land + (depthOfCard - bottom) * right.q - centre;
+      if (before !== after) {
+        let lo = 0, hi = 1;
+        for (let j = 0; j < 32; j++) {
+          const mid = (lo + hi) / 2;
+          if (clear(left.upper + mid * (right.upper - left.upper)) === before) lo = mid;
+          else hi = mid;
+        }
+        const f = (lo + hi) / 2;
+        if (before) {
+          p = f;
+          b = a + f * (b - a);
+        } else {
+          p = 1 - f;
+          a += f * (b - a);
+        }
+      }
+      const v = Math.exp(-loss * (depthOfCard - depth2));
+      account.incident += incoming;
+      account.reflected += bounced;
+      account.first += w * (1 - u);
+      account.blocked += w * u * (1 - p);
+      account.second += w * u * p * (1 - v);
+      if (p > 0) {
+        if (right.land < left.land) account.reversed += w * u * p * v;
+        account.miss += spread(bins, (a + width / 2) * scale, (b + width / 2) * scale, w * u * p * v);
+      }
+      before = after;
+      left = right;
+    }
+  }
+  function expose(surfaces2, mask, { cells = 2600, disc = 17, bins = 960, depthOfCard = bottom, centre = 0 } = {}) {
+    if (!Number.isFinite(depthOfCard) || depthOfCard < bottom || !Number.isFinite(centre)) {
+      throw new RangeError("Use a finite card centre and the original depth or deeper, in metres");
+    }
+    if (!Array.isArray(surfaces2) || !surfaces2.length || !Number.isSafeInteger(cells) || cells < 4 || !Number.isSafeInteger(bins) || bins < 1) {
+      throw new RangeError("Use at least one surface, four input cells and one output bin");
+    }
+    const sources = sun(disc);
+    const records = bands.map(({ nm }) => ({
+      nm,
+      incident: 0,
+      reflected: 0,
+      first: 0,
+      blocked: 0,
+      second: 0,
+      reversed: 0,
+      miss: 0,
+      bins: new Float64Array(bins)
+    }));
+    for (const at of surfaces2) {
+      const points = Array.from({
+        length: cells + 1
+      }, (_, i) => at(i * (span / cells) - span / 2));
+      for (const source of sources) {
+        records.forEach((record, k) => cast(points, source, mask, k, record, surfaces2.length, depthOfCard, centre));
+      }
+    }
+    for (const r of records) {
+      r.arrived = r.bins.reduce((a, b) => a + b, 0);
+      r.residual = r.incident - (r.reflected + r.first + r.blocked + r.second + r.miss + r.arrived);
+      for (let j = 0; j < bins; j++) r.bins[j] *= bins / width;
+    }
+    return records;
+  }
+
+  // ../ocean-science/work/trial.mjs
+  var print = {
+    cells: 5200,
+    disc: 65,
+    bins: 960,
+    samples: 8
+  };
+  var preview = {
+    cells: 1560,
+    disc: 11,
+    bins: 960,
+    samples: 4
+  };
+  function rig(upper, lower) {
+    const slit = compile(upper), receiver = compile(lower);
+    const shut = compile(upper + "\nlay stop ink hard at 0 0\n");
+    const bare = compile(upper.replace("transmit 0 0 0", "transmit 1 1 1"));
+    return {
+      slit,
+      shut,
+      bare,
+      receiver
+    };
+  }
+
+  // ../ocean-science/work/studio.mjs
+  var studio = rig(shutter_default, receiver_default);
+
+  // work/stock.mjs
+  function support(face) {
+    const { corner, thickness, bevel } = stock;
+    const lengthMm = face.width + 2 * corner, widthMm = face.height + 2 * corner;
+    const check3 = blanks({
+      ...stock,
+      bedLength: lengthMm,
+      bedWidth: widthMm
+    }, limits).bed;
+    if (check3.reason !== "pass" || !(corner > bevel)) throw new Error("Check the paint window");
+    return {
+      shape: "RECT",
+      lengthMm,
+      widthMm,
+      cornerMm: corner,
+      thicknessMm: thickness,
+      bevelMm: bevel,
+      paintLengthMm: face.width,
+      paintWidthMm: face.height
+    };
+  }
+  function supports({ d, slide }) {
+    const card = support(studio.receiver), shutter2 = support(studio.slit);
+    const cos = 1 / Math.hypot(1, tilt), sin = tilt * cos;
+    const shallow = stop * 1e3 - (shutter2.lengthMm / 2 + slide) * sin;
+    const deep = shallow + shutter2.lengthMm * sin + shutter2.thicknessMm * cos;
+    const front2 = bottom * 1e3 + d;
+    const bounds = {
+      betweenMm: front2 - deep,
+      underTroughMm: shallow - waves[3].amplitude * 1e3,
+      aboveFloorMm: 1e3 - front2 - card.thicknessMm
+    };
+    const requiredMm = limits.clearance;
+    const accepted = Object.values(bounds).every((v) => v >= requiredMm);
+    return {
+      card,
+      shutter: shutter2,
+      bounds,
+      requiredMm,
+      accepted
+    };
+  }
+  function ticket({ shop, glass: glass2 }) {
+    const pair = shop ? {
+      bed: shop.request.bed,
+      lip: shop.request.lip
+    } : {
+      card: glass2.card,
+      shutter: glass2.shutter
+    };
+    const rows = [
+      "JOB " + (shop ? "SHELF" : "RINGS"),
+      "UNITS MM",
+      "STOCK PURE"
+    ];
+    function add(words) {
+      rows.push("N0" + (rows.length - 2) + "0 " + words);
+    }
+    for (const [name, part] of Object.entries(pair)) {
+      const radius2 = part.shape === "RECT" ? " R" + part.cornerMm : "";
+      add(part.shape + " " + name.toUpperCase() + " X" + part.lengthMm + " Y" + part.widthMm + radius2 + " T" + part.thicknessMm);
+    }
+    for (const [name, part] of Object.entries(pair)) {
+      add("BEVEL " + name.toUpperCase() + " W" + part.bevelMm + " A45");
+    }
+    add("INSPECT");
+    return rows.join("\n") + "\n";
+  }
+
+  // work/brocot.mjs
+  function ratio(p, q = 1n) {
+    if (q <= 0n) throw new RangeError("The denominator must be positive");
+    let a = p < 0n ? -p : p, b = q;
+    while (b) [a, b] = [
+      b,
+      a % b
+    ];
+    return {
+      p: p / a,
+      q: q / a
+    };
+  }
+  function read(token) {
+    if (!/^[+-]?\d+(\/\d+)?$/.test(token)) throw new SyntaxError("Expected an integer or fraction");
+    const [n2, d = "1"] = token.split("/");
+    return ratio(BigInt(n2), BigInt(d));
+  }
+  var show = ({ p, q }) => q === 1n ? String(p) : p + "/" + q;
+  var times = (a, b) => ratio(a.p * b.p, a.q * b.q);
+  var plus = (a, b) => ratio(a.p * b.q + b.p * a.q, a.q * b.q);
+  function value({ p, q }) {
+    const x = Number(p) / Number(q);
+    if (!Number.isFinite(x) || p !== 0n && x === 0) {
+      throw new RangeError("Wheel reading exceeds numerical precision");
+    }
+    return x;
+  }
+  var cross = (a, b) => a.p * b.q - b.p * a.q;
+  var step = (a, b, k) => ({
+    p: a.p + k * b.p,
+    q: a.q + k * b.q
+  });
+  function between(lower, upper) {
+    const low = read(lower), high = read(upper);
+    let left = ratio(0n), right = ratio(1n);
+    if (low.p < 0n || high.p > high.q || cross(high, low) <= 0n) {
+      throw new RangeError("Choose a nonempty interval of reductions between 0 and 1");
+    }
+    const path = [];
+    while (true) {
+      const middle = step(left, right, 1n);
+      if (cross(middle, low) <= 0n) {
+        const count = cross(low, left) / cross(right, low);
+        left = step(left, right, count);
+        path.push("R" + count);
+      } else if (cross(middle, high) >= 0n) {
+        const count = cross(right, high) / cross(high, left);
+        right = step(right, left, count);
+        path.push("L" + count);
+      } else {
+        return {
+          bounds: [
+            show(low),
+            show(high)
+          ],
+          parents: [
+            show(left),
+            show(right)
+          ],
+          path,
+          pick: show(middle)
+        };
+      }
+    }
+  }
+  function reduction([low, high]) {
+    if (![
+      low,
+      high
+    ].every(Number.isFinite)) throw new RangeError("Expected finite measurements");
+    const scale = 1e9;
+    const l = Math.max(0, Math.floor(low * scale) + 1);
+    const h = Math.min(scale, Math.ceil(high * scale) - 1);
+    const result = {
+      measured: [
+        low,
+        high
+      ]
+    };
+    if (l >= h) return {
+      ...result,
+      pick: null
+    };
+    return {
+      ...result,
+      ...between(l + "/" + scale, h + "/" + scale)
+    };
+  }
+
+  // work/train.mjs
+  var jigs = /* @__PURE__ */ new Map([
+    [
+      "rings",
+      {
+        unit: "mm",
+        guides: [
+          "card.depth",
+          "card.outward",
+          "shutter.along"
+        ]
+      }
+    ],
+    [
+      "shelf",
+      {
+        unit: "turn",
+        guides: [
+          "lip.hinge"
+        ]
+      }
+    ]
+  ]);
+  function amount(token, unit, zero = false) {
+    if (!token.endsWith(unit)) throw new SyntaxError("Expected a measurement in " + unit);
+    const x = read(token.slice(0, -unit.length));
+    if (x.p < 0n || !zero && !x.p) {
+      throw new RangeError("Expected a " + (zero ? "nonnegative" : "positive") + " measurement");
+    }
+    return x;
+  }
+  function lock(source) {
+    const lines = [];
+    source.split(/\r?\n/).forEach((raw, i) => {
+      const words = raw.split("#")[0].trim();
+      if (words) lines.push({
+        n: i + 1,
+        words: words.split(/\s+/)
+      });
+    });
+    let at = 0;
+    function is(word) {
+      return lines[at]?.words[0] === word;
+    }
+    function take(form) {
+      const parts = form.split(" "), tokens = lines[at]?.words;
+      if (tokens?.length !== parts.length || parts.some((s2, i) => !s2.startsWith("<") && tokens[i] !== s2)) {
+        throw new SyntaxError("Expected " + form);
+      }
+      return tokens;
+    }
+    try {
+      take("SET 1");
+      at++;
+      const board = take("BOARD <name>")[1], jig = jigs.get(board);
+      if (!jig) throw new SyntaxError("Choose the rings or shelf board");
+      at++;
+      const job = {
+        board
+      };
+      if (board === "rings") {
+        const tolerance = amount(take("HOLD right WITHIN <error>")[3], "px", true);
+        job.tolerance = show(tolerance);
+      } else {
+        const order = take("ORDER lip LENGTH <length> WIDTH <width> BEVEL <bevel>");
+        job.order = {
+          length: show(amount(order[3], "mm")),
+          width: show(amount(order[5], "mm")),
+          bevel: show(amount(order[7], "mm"))
+        };
+        at++;
+        job.reserve = show(amount(take("RESERVE <water>")[1], "mm", true));
+      }
+      at++;
+      const shafts = /* @__PURE__ */ new Map(), outputs = /* @__PURE__ */ new Map(), used = /* @__PURE__ */ new Set();
+      const shaft = (name, train, gain2) => {
+        if (!/^[a-z][a-z0-9_-]*$/.test(name) || shafts.has(name)) {
+          throw new SyntaxError("Expected a new lower-case shaft name");
+        }
+        shafts.set(name, {
+          train: [
+            ...train,
+            name
+          ],
+          gain: gain2
+        });
+      };
+      const coupling = (tokens) => {
+        const from = shafts.get(tokens[3]);
+        if (!from) throw new SyntaxError("Unknown driving shaft " + tokens[3]);
+        const r = read(tokens[5] ?? "1");
+        if (!r.p) throw new SyntaxError("Use PARK to disconnect a guide");
+        return {
+          train: from.train,
+          gain: times(from.gain, r)
+        };
+      };
+      const [, wheel, , size] = take("WHEEL <name> PITCH <travel>");
+      const pitch = amount(size, jig.unit);
+      shaft(wheel, [], ratio(1n));
+      at++;
+      while (is("GEAR") || is("DRIVE") || is("PARK")) {
+        if (is("GEAR")) {
+          const tokens = take("GEAR <name> FROM <shaft> RATIO <ratio>");
+          const { train, gain: gain2 } = coupling(tokens);
+          shaft(tokens[1], train, gain2);
+        } else {
+          const tokens = is("PARK") ? take("PARK <guide>") : take("DRIVE <guide> FROM <shaft>" + (lines[at].words.length === 4 ? "" : " RATIO <ratio>"));
+          const name = tokens[1];
+          if (!jig.guides.includes(name)) throw new SyntaxError("Unknown guide " + name);
+          if (outputs.has(name)) throw new SyntaxError("Guide already assigned " + name);
+          const link = is("PARK") ? {
+            train: [],
+            gain: ratio(0n)
+          } : coupling(tokens);
+          outputs.set(name, link);
+          for (const driver of link.train) used.add(driver);
+        }
+        at++;
+      }
+      for (const guide of jig.guides) {
+        if (!outputs.has(guide)) throw new SyntaxError("Drive or park " + guide);
+      }
+      for (const name of shafts.keys()) {
+        if (!used.has(name)) throw new SyntaxError("Unconnected shaft " + name);
+      }
+      let turns = ratio(0n);
+      do {
+        const step2 = take("ADVANCE " + wheel + " <turns>");
+        turns = plus(turns, read(step2[2]));
+        at++;
+      } while (is("ADVANCE"));
+      take("LOCK");
+      if (++at < lines.length) throw new SyntaxError("Nothing may follow LOCK");
+      job.wheel = {
+        name: wheel,
+        turns: show(turns),
+        unit: jig.unit,
+        pitch: show(pitch)
+      };
+      job.guides = {};
+      for (const [guide, { train, gain: gain2 }] of outputs) {
+        const travel2 = times(times(turns, gain2), pitch);
+        job.guides[guide] = {
+          train,
+          gain: show(gain2),
+          travel: show(travel2)
+        };
+      }
+      return job;
+    } catch (error) {
+      const where = lines[at] ? "line " + lines[at].n : "end of order";
+      throw new SyntaxError(where + " \xB7 " + error.message);
+    }
+  }
+  function resolve(job) {
+    const mm = (name) => value(read(job.guides[name].travel));
+    if (job.board === "rings") {
+      return {
+        d: mm("card.depth"),
+        side: mm("card.outward"),
+        slide: mm("shutter.along"),
+        tolerance: value(read(job.tolerance))
+      };
+    }
+    const order = Object.entries(job.order).map(([k, v]) => [
+      k,
+      value(read(v))
+    ]);
+    return {
+      ...Object.fromEntries(order),
+      reserve: value(read(job.reserve)),
+      degrees: value(times(read(job.guides["lip.hinge"].travel), ratio(360n)))
+    };
+  }
+
+  // ../photography/work/camera.mjs
+  var shot = {
+    gate: [
+      36,
+      24
+    ],
+    focal: 32,
+    fNumber: 10,
+    airGap: 10,
+    glass: 3,
+    glassIndex: 1.5,
+    waterIndex: 4 / 3,
+    front: 96,
+    back: 1584
+  };
+  var { gate, focal, fNumber, airGap, glass, glassIndex, waterIndex, front, back } = shot;
+  var pupilRadius = focal / (2 * fNumber);
+  function ratio2(n2, slopeSquared) {
+    return 1 / Math.sqrt(n2 * n2 + (n2 * n2 - 1) * slopeSquared);
+  }
+
+  // ../ocean-science/work/seat.mjs
+  var distance = 435;
+  function throughPort(x, y, depth2 = distance, index3 = bands[1].n) {
+    const u = x / shot.focal, v = y / shot.focal;
+    const r2 = u * u + v * v;
+    const wet = ratio2(index3, r2);
+    const reach = shot.airGap + shot.glass * ratio2(shot.glassIndex, r2) + depth2 * wet;
+    return {
+      x: u * reach,
+      y: v * reach,
+      path: depth2 * Math.sqrt(1 + r2 * wet * wet) / 1e3
+    };
+  }
+  var gain = 0.46;
+  function encode(linear) {
+    const l = Math.min(1, Math.max(0, linear));
+    return Math.round(255 * (l <= 31308e-7 ? 12.92 * l : 1.055 * l ** (1 / 2.4) - 0.055));
+  }
+  function illumination(bins, x) {
+    const p = (x / (1e3 * width) + 0.5) * bins.length - 0.5;
+    const i = Math.floor(p);
+    if (i < 0 || i + 1 >= bins.length) throw new RangeError("Reading outside the card");
+    return bins[i] + (p - i) * (bins[i + 1] - bins[i]);
+  }
+
+  // ../lighting/trials/blind.matte
+  var blind_default = "matte 1\nface blind front\nwindow 800 800\n\n# Between 34 and 46 mm along the tilted face the glass stays clear.\npigment black reflect 0 0 0 transmit 0 0 0\nfill ink solid black\nedge hard sharp\nlasso near box 434 800 0\nlasso far box 354 800 0\nlay near ink hard at -183 0\nlay far ink hard at 223 0\n";
+
+  // ../lighting/trials/rose.matte
+  var rose_default = "matte 1\nface rose front\nwindow 260 320\n\n# A rose cut across the upper part of a pink stone.\npigment rose reflect .94 .12 .23 transmit 0 0 0\npigment coral reflect .99 .29 .21 transmit 0 0 0\npigment shell reflect .98 .62 .42 transmit 0 0 0\npigment lake reflect .47 .022 .071 transmit 0 0 0\npigment claret reflect .16 .009 .051 transmit 0 0 0\npigment brass reflect .91 .51 .095 transmit 0 0 0\nfill pink solid rose\nfill warm solid coral\nfill peach solid shell\nfill red solid lake\nfill wine solid claret\nfill gold solid brass\nedge cut sharp\nedge lip rim 3 rose\n\nlasso ground box 260 320 0\nlasso oval box 170 76 38\nlasso petal box 96 41 20.5\nlasso curl box 67 19 9.5\nlasso bud disc 11\nlasso seed disc 5\n\nlay ground pink cut at 0 0\nlay oval red cut at -7 51 turn 23\nlay petal warm lip at -44 51 turn -23\nlay petal warm lip at -13 19 turn 20\nlay curl peach cut at -39 51 turn -23\nlay curl wine cut at -7 24 turn 20\nlay bud gold lip at -47 21\nlay seed wine cut at -32 9\nlay seed red cut at -65 13\nlay petal red cut at 71 -67 turn 23\nlay curl warm cut at 66 -61 turn 23\nlay bud gold cut at 111 -46\n";
+
+  // ../lighting/trials/sand.matte
+  var sand_default = "matte 1\nface sand front\nwindow 480 320\n\n# The pale run between two shoals. Leave the sounding at (-8,0) bare.\npigment lime reflect .88 .88 .88 transmit 0 0 0\npigment silt reflect .57 .67 .54 transmit 0 0 0\npigment jade reflect .16 .42 .31 transmit 0 0 0\npigment deep reflect .012 .092 .079 transmit 0 0 0\npigment ochre reflect .81 .49 .12 transmit 0 0 0\nfill pale solid lime\nfill soft solid silt\nfill green solid jade\nfill dark solid deep\nfill gilt solid ochre\nedge cut sharp\nedge lip rim 3 lime\n\nlasso floor box 480 320 0\nlasso bar box 194 60 30\nlasso bank box 115 33 16.5\nlasso dash box 48 10 5\nlasso stone disc 13\nlasso bit disc 5\n\nlay floor pale cut at 0 0\nlay bar soft cut at -142 89 turn 19\nlay bank green lip at -129 79 turn 19\nlay bank dark cut at -162 86 turn 19\nlay dash pale cut at -122 76 turn 19\nlay stone gilt lip at -64 73\nlay bit green cut at -43 82\nlay bar soft cut at -39 -102 turn 24\nlay bank pale cut at -67 -80 turn 24\nlay bank green cut at 4 -86 turn 24\nlay dash dark cut at -10 -88 turn 24\nlay dash soft cut at -119 -19 turn 24\nlay stone dark cut at -89 -8\nlay bit gilt cut at -73 6\nlay bit soft cut at -58 9\nlay stone green lip at -23 37\nlay bit dark cut at -7 26\nlay bit gilt cut at -31 -25\n";
+
+  // ../lighting/work/direct.mjs
+  var blind = compile(blind_default);
+  var rose = compile(rose_default);
+  var sand = compile(sand_default);
+  var angle = 55 * Math.PI / 180;
+  var c = Math.cos(angle);
+  var s = Math.sin(angle);
+
+  // ../lighting/work/film.mjs
+  function line(bins, x, span2 = width) {
+    const p = Math.max(0, Math.min(bins.length - 1, (x / span2 + 0.5) * bins.length - 0.5));
+    const i = Math.min(bins.length - 2, Math.floor(p));
+    return bins[i] + (p - i) * (bins[i + 1] - bins[i]);
+  }
+
+  // work/rings.mjs
+  var radius = Math.hypot(97, 35);
+  var ux = 97 / radius;
+  var uy = 35 / radius;
+  var edge = Math.min(shot.gate[0] / ux, shot.gate[1] / uy) / 2;
+  var along2 = Math.hypot(1, tilt);
+  function travel(d, side = 0, slide = 0) {
+    if (!(Number.isFinite(d) && d >= 0 && d <= 60 && Number.isFinite(side) && Math.abs(side) <= 25 && Number.isFinite(slide) && Math.abs(slide) <= 60)) throw new RangeError("Travel outside the two-ring bench");
+  }
+  function check2(quality) {
+    if (![
+      preview,
+      print
+    ].some((q) => Object.keys(q).every((key) => q[key] === quality?.[key]))) {
+      throw new RangeError("Choose preview or print sampling");
+    }
+  }
+  function project(d, r) {
+    let lo = 0, hi = edge;
+    if (r < 0 || r > throughPort(hi, 0, distance + d).x) throw new RangeError("Off the gate");
+    for (let i = 0; i < 54; i++) {
+      const mid = (lo + hi) / 2;
+      if (throughPort(mid, 0, distance + d).x < r) lo = mid;
+      else hi = mid;
+    }
+    return (lo + hi) / 2 * 720 / shot.gate[0];
+  }
+  var reference = project(0, radius);
+  function gate2(d, side) {
+    travel(d, side);
+    return {
+      left: project(d, radius - side) - reference,
+      right: project(d, radius + side) - reference
+    };
+  }
+  function gateRange(d, tolerancePx) {
+    travel(d);
+    if (!(d > 0 && Number.isFinite(tolerancePx) && tolerancePx >= 0 && tolerancePx <= reference && reference + tolerancePx <= edge * 720 / shot.gate[0])) {
+      throw new RangeError("Use positive depth travel and keep the tolerance on the gate");
+    }
+    return [
+      -1,
+      1
+    ].map((sign) => {
+      const film = (reference + sign * tolerancePx) * shot.gate[0] / 720;
+      return (throughPort(film, 0, distance + d).x - radius) / d;
+    });
+  }
+  function surfaces(turns, quality) {
+    check2(quality);
+    return shutter(launch(3, turns), 1 / 125, quality.samples).map(surface);
+  }
+  function shutterRange(d, side, quality = preview) {
+    travel(d, side);
+    let low = -60, high = 60;
+    const extra = bottom + d / 1e3 - bottom;
+    const sources = sun(quality.disc);
+    for (const sign of [
+      1,
+      -1
+    ]) {
+      const centre = sign * 97 + side * ux;
+      for (const at of surfaces(sign === 1 ? 0.25 : 0.75, quality)) {
+        const dx = span / quality.cells;
+        const points = Array.from({
+          length: quality.cells + 1
+        }, (_, i) => at(i * dx - span / 2));
+        for (const source of sources) {
+          for (const { n: n2 } of bands) {
+            let last;
+            for (let i = 0; i <= quality.cells; i++) {
+              const next = ray(i * dx - span / 2, points[i], source, n2);
+              const land = (next.land + extra * next.q) * 1e3;
+              const upper = next.upper * along2 * 1e3;
+              if (last) {
+                if (land <= last.land) {
+                  throw new RangeError("Expected ordered long-wave landings");
+                }
+                for (const lit of [
+                  true,
+                  false
+                ]) {
+                  const mark2 = lit ? centre : centre - sign * 194;
+                  const a = Math.max(last.land, mark2 - 0.5), b = Math.min(land, mark2 + 0.5);
+                  if (a >= b) continue;
+                  const slope = (upper - last.upper) / (land - last.land);
+                  const x = last.upper + (a - last.land) * slope;
+                  const y = last.upper + (b - last.land) * slope;
+                  const min = lit ? -100 : sign === 1 ? -400 : 100;
+                  const max = lit ? 100 : sign === 1 ? -100 : 400;
+                  low = Math.max(low, Math.max(x, y) - max);
+                  high = Math.min(high, Math.min(x, y) - min);
+                }
+              }
+              last = {
+                land,
+                upper
+              };
+            }
+          }
+        }
+      }
+    }
+    return [
+      low,
+      high
+    ];
+  }
+  function exposeRings(d, side, slide, turns, quality = preview) {
+    travel(d, side, slide);
+    const mask = {
+      read: (x, y, out) => studio.slit.read(x - slide, y, out)
+    };
+    const records = expose(surfaces(turns, quality), mask, {
+      ...quality,
+      depthOfCard: bottom + d / 1e3,
+      centre: side * ux / 1e3
+    });
+    const green2 = records[1].bins;
+    return {
+      d,
+      side,
+      slide,
+      turns,
+      records,
+      left: illumination(green2, -97),
+      right: illumination(green2, 97)
+    };
+  }
+  function photograph({ d, side, records }, w = 720, grid = 2) {
+    travel(d, side);
+    if (!Number.isSafeInteger(w) || w < 3 || w % 3 || ![
+      1,
+      2
+    ].includes(grid)) {
+      throw new RangeError("Choose a 3:2 gate and one or two samples per axis");
+    }
+    const h = w / 3 * 2, n2 = grid * grid;
+    const rgba = new Uint8ClampedArray(4 * w * h);
+    const pitch = shot.gate[0] / w, depth2 = distance + d;
+    const paint = new Float64Array(6), rgb = new Float64Array(3);
+    let p = 0;
+    for (let j = 0; j < h; j++) {
+      for (let i = 0; i < w; i++) {
+        rgb.fill(0);
+        for (let b = 0; b < grid; b++) {
+          for (let a = 0; a < grid; a++) {
+            const fx = (i + (a + 0.5) / grid - w / 2) * pitch;
+            const fy = (h / 2 - j - (b + 0.5) / grid) * pitch;
+            const hit = throughPort(fx, fy, depth2);
+            const x = hit.x / 1e3 - side * ux / 1e3;
+            const y = hit.y / 1e3 - side * uy / 1e3;
+            studio.receiver.read(x * 1e3, y * 1e3, paint);
+            for (let k = 0; k < 3; k++) {
+              const response = gain * paint[k] * Math.exp(-bands[k].extinction * hit.path) / n2;
+              rgb[k] += response * line(records[k].bins, x);
+            }
+          }
+        }
+        for (let k = 0; k < 3; k++) rgba[p++] = encode(rgb[k]);
+        rgba[p++] = 255;
+      }
+    }
+    return {
+      w,
+      h,
+      rgba
+    };
+  }
+
+  // work/shelf.mjs
+  var toleranceMm = 1e-10;
+  function finitePositive(name, value2) {
+    if (!Number.isFinite(value2) || value2 <= 0) {
+      throw new RangeError(`${name} must be finite and positive`);
+    }
+  }
+  function localSection(length2, bevel) {
+    return section(length2, {
+      ...stock,
+      bevel
+    }, 0, 0);
+  }
+  function transformed(points, centerX, centerZ, degrees) {
+    const angle2 = degrees * Math.PI / 180;
+    const sin = Math.sin(angle2), cos = Math.cos(angle2);
+    return points.map(([x, z]) => [
+      centerX + x * cos + z * sin,
+      centerZ - x * sin + z * cos
+    ]);
+  }
+  function cutReading(length2, width2, bevel) {
+    const candidate = {
+      ...stock,
+      lipLength: length2,
+      lipWidth: width2,
+      firstWidth: width2,
+      bevel
+    };
+    const minimumRadiusMm = stock.thickness * limits.radiusPerThickness;
+    const thresholdRadiusMm = Math.max(minimumRadiusMm, bevel);
+    const radiusToleranceMm = 1e-12;
+    try {
+      const cut = blanks(candidate, limits).lip;
+      return {
+        accepted: cut.reason === "pass",
+        reason: cut.reason,
+        radiusMm: cut.radius,
+        minimumRadiusMm,
+        minimumWidthMm: Math.sqrt(2 * length2 * thresholdRadiusMm),
+        minimumWidthInclusive: minimumRadiusMm > bevel,
+        borderline: Math.abs(cut.radius - thresholdRadiusMm) <= radiusToleranceMm,
+        reviewRequired: Math.abs(cut.radius - thresholdRadiusMm) <= radiusToleranceMm,
+        radiusToleranceMm
+      };
+    } catch (error) {
+      return {
+        accepted: false,
+        reason: error.message,
+        radiusMm: null,
+        minimumRadiusMm,
+        minimumWidthMm: Math.sqrt(2 * length2 * thresholdRadiusMm),
+        minimumWidthInclusive: minimumRadiusMm > bevel,
+        borderline: false,
+        reviewRequired: false,
+        radiusToleranceMm
+      };
+    }
+  }
+  function footprint(length2, width2, centerX) {
+    const a = length2 / 2, h = stock.thickness / 2;
+    const bedBevel = stock.bevel;
+    const halfX = stock.bedLength / 2 - stock.corner - bedBevel;
+    const halfY = stock.bedWidth / 2 - stock.corner - bedBevel;
+    const reachX = Math.abs(centerX) + a + h;
+    const reachY = width2 / 2;
+    return {
+      supported: reachX <= halfX && reachY <= halfY,
+      conservative: true,
+      reachXmm: reachX,
+      reachYmm: reachY,
+      limitXmm: halfX,
+      limitYmm: halfY,
+      marginXmm: halfX - reachX,
+      marginYmm: halfY - reachY
+    };
+  }
+  function shelf({ degrees, width: width2 = 24, length: length2 = 120, bevel = 0.15, reserve = 0.05 }) {
+    finitePositive("lip width", width2);
+    finitePositive("lip length", length2);
+    finitePositive("lip bevel", bevel);
+    if (!Number.isFinite(degrees)) throw new RangeError("degrees must be finite");
+    if (!Number.isFinite(reserve) || reserve < 0) {
+      throw new RangeError("reserve must be finite and nonnegative");
+    }
+    const cut = cutReading(length2, width2, bevel);
+    const hingeXmm = stock.lipLength / 2 - stock.bevel;
+    const localKneeXmm = length2 / 2 - bevel;
+    const h = stock.thickness / 2;
+    const targetGapMm = limits.clearance + reserve;
+    const hingeZmm = h + targetGapMm;
+    const angle2 = degrees * Math.PI / 180;
+    const sin = Math.sin(angle2), cos = Math.cos(angle2);
+    const centerXmm = hingeXmm - localKneeXmm * cos + h * sin;
+    const centerZmm = hingeZmm + localKneeXmm * sin + h * cos;
+    const placement = {
+      centerXmm,
+      centerZmm,
+      shiftXmm: centerXmm,
+      shiftZmm: centerZmm - rise
+    };
+    const foot = footprint(length2, width2, centerXmm);
+    const domain = degrees >= 0 && degrees <= 45;
+    const supported = domain && foot.supported;
+    const lipLocal = localSection(length2, bevel);
+    const lipWorld = transformed(lipLocal, centerXmm, centerZmm, degrees);
+    const bedWorld = section(stock.bedLength, stock, 0, 0);
+    const trueGap = supported && cut.accepted ? Math.min(...lipWorld.map(([, z]) => z)) - h : null;
+    const marginMm = trueGap === null ? null : trueGap - limits.clearance;
+    const status = !cut.accepted ? "cut-rejected" : !supported ? "unsupported" : trueGap < -toleranceMm ? "overlap" : trueGap <= toleranceMm ? "touch" : trueGap + toleranceMm < limits.clearance ? "reserve-short" : "pass";
+    const naiveResult = domain ? measure(stock, limits, rise, degrees) : null;
+    const localKnee = [
+      localKneeXmm,
+      -h
+    ];
+    const rightWorldKnee = [
+      centerXmm + localKneeXmm * cos - h * sin,
+      centerZmm - localKneeXmm * sin - h * cos
+    ];
+    const leftKnee = [
+      -localKneeXmm,
+      -h
+    ];
+    return {
+      request: {
+        stock: "PURE",
+        bed: {
+          shape: "RECT",
+          lengthMm: stock.bedLength,
+          widthMm: stock.bedWidth,
+          cornerMm: stock.corner,
+          thicknessMm: stock.thickness,
+          bevelMm: stock.bevel
+        },
+        lip: {
+          shape: "ELLIPSE",
+          lengthMm: length2,
+          widthMm: width2,
+          thicknessMm: stock.thickness,
+          bevelMm: bevel
+        },
+        limits: {
+          bendRadiusMm: stock.thickness * limits.radiusPerThickness,
+          gapMm: limits.clearance
+        },
+        requestedReserveMm: reserve,
+        degrees
+      },
+      status,
+      cut,
+      gauge: {
+        supported,
+        domain: {
+          minimumDegrees: 0,
+          maximumDegrees: 45,
+          inRange: domain
+        },
+        footprint: foot,
+        toleranceMm
+      },
+      naive: {
+        stock: "original machine-shop trial lip",
+        riseMm: rise,
+        xMm: naiveResult?.x ?? null,
+        gapMm: naiveResult?.gap ?? null,
+        state: naiveResult?.state ?? "unsupported"
+      },
+      hinge: {
+        fixedXmm: hingeXmm,
+        targetHeightAboveBedTopMm: targetGapMm,
+        localKneeMm: localKnee,
+        otherLocalKneeMm: leftKnee,
+        worldMm: cut.accepted ? rightWorldKnee : null
+      },
+      placement: cut.accepted ? placement : null,
+      gap: {
+        minimumMm: trueGap,
+        requiredMm: limits.clearance,
+        reserveMarginMm: marginMm,
+        toleranceMm
+      },
+      vertices: cut.accepted ? {
+        lipLocal,
+        lipWorld,
+        bedWorld
+      } : null
+    };
+  }
+
+  // work/book.mjs
+  function suggest(job, { d, tolerance }, quality) {
+    if (d === 0) return {
+      reason: "Advance the depth screw to measure a reduction."
+    };
+    const outward = reduction(gateRange(d, tolerance));
+    if (!outward.pick) return {
+      outward,
+      reason: "No usable outward reduction."
+    };
+    const side = value(read(outward.pick)) * d;
+    if (side > 25) return {
+      outward,
+      reason: "The proposed travel exceeds the outward guide."
+    };
+    const limits2 = shutterRange(d, side, quality);
+    const shutter2 = reduction(limits2.map((x) => x / d));
+    const result = {
+      outward,
+      shutter: shutter2,
+      limits: limits2
+    };
+    if (!shutter2.pick) return {
+      ...result,
+      reason: "No usable shutter reduction with this first gear."
+    };
+    const { name, turns, pitch } = job.wheel;
+    const depth2 = job.guides["card.depth"].gain;
+    const drive = (guide, gear) => {
+      const gain2 = show(times(read(depth2), read(gear)));
+      return "DRIVE " + guide + " FROM " + name + (gain2 === "1" ? "" : " RATIO " + gain2);
+    };
+    const order = [
+      "SET 1",
+      "BOARD rings",
+      "HOLD right WITHIN " + job.tolerance + "px",
+      "",
+      "WHEEL " + name + " PITCH " + pitch + "mm",
+      drive("card.depth", "1"),
+      drive("card.outward", outward.pick),
+      drive("shutter.along", shutter2.pick),
+      "ADVANCE " + name + " " + turns,
+      "LOCK",
+      ""
+    ].join("\n");
+    const test = resolve(lock(order));
+    if (Math.abs(gate2(test.d, test.side).right) > tolerance || !(limits2[0] < test.slide && test.slide < limits2[1])) {
+      return {
+        ...result,
+        reason: "The proposed order did not survive conversion to the bench."
+      };
+    }
+    return {
+      ...result,
+      order
+    };
+  }
+  function inspect(source, quality = preview) {
+    const job = lock(source);
+    const travel2 = resolve(job);
+    if (job.board === "shelf") {
+      const shop = shelf(travel2);
+      return {
+        report: {
+          job,
+          status: shop.status,
+          travel: travel2,
+          shop
+        }
+      };
+    }
+    const { d, side, slide, tolerance } = travel2;
+    const miss = gate2(d, side);
+    const takes = [
+      0.25,
+      0.75
+    ].map((phase2) => exposeRings(d, side, slide, phase2, quality));
+    const fit = suggest(job, travel2, quality);
+    const limits2 = fit.limits && value(read(fit.outward.pick)) * d === side ? fit.limits : shutterRange(d, side, quality);
+    const held = Math.abs(miss.right) <= tolerance;
+    const exchange = limits2[0] < slide && slide < limits2[1];
+    const readings = takes.map(({ turns, left, right, records }) => {
+      if (records.some((r) => !(Math.abs(r.residual) < 1e-9))) throw new Error("Unbalanced light");
+      return {
+        degrees: turns * 360,
+        left,
+        right,
+        power: records.map(({ bins: _bins, ...record }) => record)
+      };
+    });
+    const glass2 = supports(travel2);
+    const status = !glass2.accepted ? "short-water" : !held ? "missed-mark" : !exchange ? "missed-light" : "pass";
+    const report = {
+      job,
+      glass: glass2,
+      status,
+      travel: travel2,
+      miss,
+      held,
+      exchange,
+      limits: limits2,
+      readings,
+      fit,
+      quality
+    };
+    return {
+      report,
+      takes
+    };
+  }
+
+  // work/drawing.mjs
+  var paper = "#f8f5eb";
+  var ink = "#153e40";
+  var green = "#006d69";
+  var pale = "#cee1d7";
+  var old = "#899f94";
+  var orange = "#b14022";
+  var n = (x) => Number(x.toFixed(3));
+  var P = (x, y) => n(x) + "," + n(y);
+  var line2 = (p, q, color = ink, w = 1.5, extra = "") => '<path d="M' + p + "L" + q + '" stroke="' + color + '" stroke-width="' + w + '" ' + extra + "/>";
+  var dash = (p, q, c2 = old) => line2(p, q, c2, 1.5, 'stroke-dasharray="5 5"');
+  var mark = (p, r, fill) => {
+    const [x, y] = p.split(",");
+    return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + fill + '"/>';
+  };
+  var label = (x, y, words, size = 16, color = ink, extra = "") => '<text x="' + n(x) + '" y="' + n(y) + '" fill="' + color + '" font-size="' + size + '" ' + extra + ">" + words + "</text>";
+  var title = (x, text2) => label(x, 39, text2, 26, ink, 'font-family="Georgia,serif"');
+  var poly = (pts, fill = pale) => '<polygon points="' + pts.join(" ") + '" stroke="' + green + '" stroke-width="1.6" fill="' + fill + '"/>';
+  var box = (x, y, w, h, fill, stroke = ink, r = 0) => '<rect x="' + n(x) + '" y="' + n(y) + '" width="' + n(w) + '" height="' + n(h) + '" rx="' + n(r) + '" fill="' + fill + '" stroke="' + stroke + '"/>';
+  function sheet(name, desc, parts) {
+    return [
+      '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img">',
+      "<title>" + name + "</title><desc>" + desc + "</desc>",
+      box(0, 0, 1080, 520, paper, "none"),
+      '<g font-family="system-ui,sans-serif">',
+      line2("510,22", "510,498", "#c5d1c7", 1),
+      ...parts,
+      "</g></svg>",
+      ""
+    ].join("\n");
+  }
+  function paired({ glass: glass2, travel: travel2, miss }) {
+    const { card, shutter: shutter2 } = glass2, { d, side, slide } = travel2;
+    const cos = 1 / Math.hypot(1, tilt), sin = tilt * cos;
+    const s2 = 0.458, cx = 252, cy = 265, scale = 0.402;
+    const tx = side * ux, ty = side * uy;
+    const plan = (x, y) => P(cx + s2 * x, cy - s2 * y);
+    const elev = (x, z) => P(742 + x * scale, 70 + z * scale);
+    const upper = (u) => elev((slide + u) * cos, stop * 1e3 - (slide + u) * sin);
+    const front2 = bottom * 1e3 + d;
+    const ring = (sign) => plan(tx + sign * 97, ty + sign * 35);
+    const parts = [
+      title(28, "Plan"),
+      title(539, "Elevation"),
+      label(295, 38, "Looking down \xB7 mm", 15),
+      label(866, 38, "Centre section \xB7 mm", 15),
+      box(cx + s2 * (slide - shutter2.lengthMm / 2) * cos, cy - s2 * shutter2.widthMm / 2, s2 * shutter2.lengthMm * cos, s2 * shutter2.widthMm, "none", old, 3),
+      box(cx + s2 * (tx - card.lengthMm / 2), cy - s2 * (ty + card.widthMm / 2), s2 * card.lengthMm, s2 * card.widthMm, pale, green, 3),
+      box(cx + s2 * (tx - 240), cy - s2 * (ty + 160), s2 * 480, s2 * 320, "none", green),
+      line2(elev(-480, 0), elev(480, 0), green, 2),
+      line2(elev(-480, 1e3), elev(480, 1e3), ink, 2),
+      label(956, 75, "Sea", 16, green),
+      label(956, 477, "Floor"),
+      dash(elev(0, 0), elev(0, 1e3)),
+      line2(upper(-shutter2.lengthMm / 2), upper(shutter2.lengthMm / 2), old, 2),
+      line2(elev(tx - card.lengthMm / 2, front2), elev(tx + card.lengthMm / 2, front2), green, 4),
+      line2(elev(-16, front2 - distance - d), elev(16, front2 - distance - d), ink, 6),
+      label(775, 260, "Wet window"),
+      label(546, 186, "Tilted glass"),
+      line2("603,168", upper(-300), old),
+      label(880, 420, "Card"),
+      label(880, 442, n(front2) + " mm down", 15, green),
+      label(cx + s2 * slide * cos, 110, "200 mm", 16, ink, 'text-anchor="middle"'),
+      label(cx + s2 * slide * cos, 131, "slot", 14, ink, 'text-anchor="middle"')
+    ];
+    for (const sign of [
+      -1,
+      1
+    ]) {
+      const left = sign < 0 ? -400 : 100;
+      parts.push(box(cx + s2 * (slide + left) * cos, cy - s2 * 400, 300 * s2 * cos, 800 * s2, ink, "none").replace("<rect", '<rect opacity=".15"'), line2(upper(sign * 100), upper(sign * 400), ink, 6));
+    }
+    const gateHome = reference * shot.gate[0] / 720;
+    for (const sign of [
+      -1,
+      1
+    ]) {
+      const r = gateHome + (sign > 0 ? miss.right : miss.left) * shot.gate[0] / 720;
+      const port = throughPort(sign * ux * r, sign * uy * r, 0);
+      const edge2 = elev(tx + sign * 97, front2);
+      parts.push(line2(elev(port.x, bottom * 1e3 - distance), edge2, orange, 1.5), mark(edge2, 4, orange));
+    }
+    parts.push(dash(plan(-168 * ux, -168 * uy), plan(168 * ux, 168 * uy), green), mark(plan(0, 0), 3, ink), mark(ring(-1), 5, orange), mark(ring(1), 5, orange), label(153, 327, "Card", 16, green), label(42, 491, "Outward   " + side.toFixed(3) + " mm", 16, green), label(268, 491, "Shutter   " + slide.toFixed(3) + " mm", 16), label(552, 503, "Sight lines to the two rings projected into the section", 15, orange));
+    return sheet("How the two marks are hung", "Plan of two painted sheets and elevation of the wet window. The shaded bars leave a clear slot. Rust dots mark the ends of the sight lines.", parts);
+  }
+  function hinged({ shop, travel: travel2 }) {
+    const { cut, request, hinge, vertices, gap, gauge, naive } = shop;
+    const { bed, lip } = request;
+    const parts = [
+      title(30, "Shop plan"),
+      title(541, "At the bevel"),
+      label(32, 72, "Ellipse  \xB7  " + n(lip.lengthMm) + " \xD7 " + n(lip.widthMm) + " mm"),
+      label(32, 225, "Tip radius   " + (cut.radiusMm === null ? "\u2014" : n(cut.radiusMm) + " mm"), 17, cut.accepted ? green : orange),
+      label(277, 225, "Limit   " + n(cut.minimumRadiusMm) + " mm", 17),
+      line2("32,248", "477,248", old, 1)
+    ];
+    const s2 = Math.min(408 / lip.lengthMm, 112 / lip.widthMm);
+    parts.push('<ellipse cx="254" cy="145" rx="' + n(s2 * lip.lengthMm / 2) + '" ry="' + n(s2 * lip.widthMm / 2) + '" fill="' + pale + '" stroke="' + (cut.accepted ? green : orange) + '" stroke-width="2"/>', dash("37,145", "471,145"), mark(P(254 + s2 * lip.lengthMm / 2, 145), 4, orange));
+    if (gap.minimumMm === null) {
+      const reason = !cut.accepted ? "Cut held for inspection" : "Beyond the gauge";
+      parts.push(label(32, 292, reason, 21, orange), label(32, 323, "No clearance reading."), label(542, 90, !cut.accepted ? "Check the radius, thickness and bevel." : gauge.domain.inRange ? "Check the footprint over the bed." : "The hinge test covers 0\xB0 to 45\xB0.", 18), label(542, 124, "The shop must clear the part before we hang it."));
+      if (cut.reason === "bend") {
+        parts.push(label(32, 372, "Required width    \u221A(2 \xD7 length \xD7 radius)", 16), label(32, 413, cut.minimumWidthMm.toFixed(6) + "\u2026 mm", 25, green));
+      }
+      return sheet("Shelf inspection", reason, parts);
+    }
+    const all = [
+      ...vertices.bedWorld,
+      ...vertices.lipWorld
+    ], top = Math.max(...all.map((pt) => pt[1]));
+    const small = Math.min(430 / bed.lengthMm, 123 / (top + 1));
+    const elev = ([x, z]) => P(255 + x * small, 374 + small * (top / 2 - z));
+    const [hx, hz] = hinge.worldMm;
+    const zbed = bed.thicknessMm / 2;
+    const zoom = Math.min(140, 180 / (hz - zbed));
+    const detail = ([x, z]) => P(839 + zoom * (x - hx), 353 - zoom * (z - zbed));
+    const bedPin = detail([
+      hx,
+      zbed
+    ]), knee = detail([
+      hx,
+      hz
+    ]);
+    parts.push(label(32, 290, "Elevation", 23, ink, 'font-family="Georgia,serif"'), label(300, 290, n(travel2.degrees) + "\xB0  \xB7  locked", 16, green), poly(vertices.bedWorld.map(elev)), poly(vertices.lipWorld.map(elev)), mark(elev(hinge.worldMm), 4, orange), label(32, 466, "Original centre pivot    " + naive.gapMm.toFixed(5) + " mm", 16, naive.state === "pass" ? green : orange), label(32, 493, "Knee pivot    " + gap.minimumMm.toFixed(5) + " mm", 16, green), label(542, 72, "Enlarged section   \xB7   " + n(lip.bevelMm) + " mm bevel", 16), '<defs><clipPath id="detail"><rect x="543" y="96" width="505" height="320"/></clipPath></defs>', '<g clip-path="url(#detail)">', poly(vertices.lipWorld.map(detail)), poly(vertices.bedWorld.map(detail)), dash(detail([
+      hx,
+      hz + 5
+    ]), detail([
+      hx,
+      zbed - 5
+    ])), line2(knee, bedPin, orange, 2.5), mark(knee, 5.5, orange), mark(bedPin, 4, orange), line2(knee, "940,210", orange, 1.2), label(940, 200, "Hinge", 17, orange), label(565, 337, n(gap.minimumMm) + " mm of water", 17, ink), label(565, 390, "Bed", 16, ink), "</g>", label(542, 458, "The pin stays over the same point on the bed.", 17), label(542, 488, "Allowance above the minimum   " + n(gap.reserveMarginMm) + " mm", 16, green));
+    return sheet("A hinge on the bevel", "The point where the underside meets the right bevel remains above the bed as the lip turns.", parts);
+  }
+  var drawing = (report) => report.shop ? hinged(report) : paired(report);
+
+  // work/bracket.mjs
+  function bracket({ outward, shutter: shutter2, order }) {
+    if (!order) return null;
+    const rows = [
+      outward,
+      shutter2
+    ].map(({ pick, parents, bounds }, i) => {
+      const [left, right, lo, hi, selected] = [
+        ...parents,
+        ...bounds,
+        pick
+      ].map((s2) => value(read(s2)));
+      const pos = (v) => +(260 + 620 * (v - left) / (right - left)).toFixed(3);
+      const x = pos(selected);
+      return '<g transform="translate(0 ' + (67 + i * 113) + ')"><text x="26" y="-9" font-size="23" font-family="Georgia,serif">' + (i ? "Shutter along" : "Card outward") + '</text><text x="27" y="18" font-size="15">' + lo.toFixed(5) + " \u2013 " + hi.toFixed(5) + '</text><path d="M260 0H880M260 -9V9M880 -9V9" stroke="#527573" stroke-width="2"/><path d="M' + pos(lo) + " 0H" + pos(hi) + '" stroke="#2d8577" stroke-width="14"/><path d="M' + x + ' -19V16" stroke="#923b19" stroke-width="3"/><circle cx="' + x + '" r="5" fill="#923b19" stroke="#fff" stroke-width="2"/><g text-anchor="middle"><text x="260" y="34">' + parents[0] + '</text><text x="880" y="34">' + parents[1] + '</text><text x="' + x + '" y="-29" fill="#923b19" font-weight="bold">' + pick + '</text></g><text x="933" y="6" font-size="16">' + (i ? "in light" : "on film") + "</text></g>";
+    });
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 239" width="1040" height="239" role="img"><title>Two reductions per unit of depth travel</title><desc>Green bars show acceptable reductions. The mediants in rust are the proposed ratios.</desc><rect width="1040" height="239" fill="#f8f5eb"/><g fill="#153e40" font-family="system-ui,sans-serif" font-size="18">' + rows.join("") + "</g></svg>\n";
+  }
+
+  // work/bench.mjs
+  var el = (id) => document.getElementById(id);
+  var put = (id, text2) => el(id).textContent = text2;
+  var text = el("source");
+  var tabs = [...document.querySelectorAll("[data-name]")];
+  var dec = (x) => x === null ? "\u2014" : x.toFixed(3);
+  var signed = (x) => (x > 0 ? "+" : "") + dec(x);
+  var trial;
+  var proposal;
+  var previous;
+  function illustrate(id, markup, views) {
+    const panel2 = el(id);
+    panel2.innerHTML = markup;
+    const original = panel2.firstElementChild;
+    if (!original) return;
+    for (const [i, view] of views.entries()) {
+      const detail = original.cloneNode(true);
+      detail.setAttribute("viewBox", view);
+      detail.removeAttribute("height");
+      detail.removeAttribute("width");
+      detail.classList.add("compact");
+      if (id === "plot") {
+        for (const node of detail.querySelectorAll("text")) {
+          const x = Number(node.getAttribute("x"));
+          if (x < 260 || x > 880) node.remove();
+        }
+      }
+      detail.querySelector("clipPath")?.setAttribute("id", "detail" + i);
+      detail.querySelector("[clip-path]")?.setAttribute("clip-path", "url(#detail" + i + ")");
+      panel2.append(detail);
+    }
+  }
+  function note(words, alert = false) {
+    put("notice", words);
+    el("notice").dataset.alert = alert ? "yes" : "no";
+  }
+  function show2(id, on) {
+    el(id).hidden = !on;
+  }
+  function readout(key, value2) {
+    const row = document.createElement("div");
+    const k = document.createElement("small"), v = document.createElement("strong");
+    k.textContent = key;
+    v.textContent = value2;
+    row.append(k, v);
+    el("meter").append(row);
+  }
+  function line3(label2) {
+    const item = document.createElement("li");
+    item.textContent = label2;
+    el("ledger").append(item);
+  }
+  function frame(id, take) {
+    const { w, h, rgba } = photograph(take, 720, 1);
+    el(id).getContext("2d", { alpha: false }).putImageData(new ImageData(rgba, w, h), 0, 0);
+    put(id === "a" ? "first" : "last", "Left " + dec(take.left) + " \xB7 Right " + dec(take.right));
+  }
+  function rings({ miss, held, exchange, glass: glass2, fit, limits: limits2, travel: travel2, status }, takes) {
+    put(
+      "question",
+      "Can we keep one ring on its mark and still pass the sunlight from one ring to the other?"
+    );
+    const title2 = status === "short-water" ? "Water gap too small" : !held ? "The right ring missed its mark" : !exchange ? "The mark holds \xB7 The light misses" : "The mark holds \xB7 The light changes sides";
+    put("status", title2);
+    frame("a", takes[0]);
+    frame("b", takes[1]);
+    readout("Right ring", signed(miss.right) + " px");
+    readout("Left ring", signed(miss.left) + " px");
+    readout("Shutter travel", dec(travel2.slide) + " mm");
+    put(
+      "finding",
+      "The right ring may move " + travel2.tolerance + " px. " + (travel2.d === 0 ? "Try Depth alone to move the painting back with both other guides parked." : "The shutter needs " + dec(limits2[0]) + " to " + dec(limits2[1]) + " mm of travel for this card setting.") + (takes[0].left > 0 ? " Look at the lower left end of the apricot in the first print." : "")
+    );
+    put("heading", fit.order ? "Brocot\u2019s two reductions" : "Two guides");
+    put(
+      "compare",
+      fit.order ? "For each unit of depth, try " + fit.outward.pick + " outward along the line of the two rings. With that gear in place, try " + fit.shutter.pick + " along the shutter." : fit.reason
+    );
+    illustrate("plot", bracket(fit) ?? "", ["213 0 714 239"]);
+    put(
+      "advice",
+      fit.order ? "Green shows the measured range. The red tick is the first fraction inside it. Each row has its own scale. The second range assumes the proposed first gear." : "The wheel stays at the setting in the order."
+    );
+    proposal = fit.order;
+    line3("Water between sheets \u2265 " + dec(glass2.bounds.betweenMm) + " mm");
+    line3("Below the lowest trough \u2265 " + dec(glass2.bounds.underTroughMm) + " mm");
+    line3("Above the floor \u2265 " + dec(glass2.bounds.aboveFloorMm) + " mm");
+  }
+  function shelf2({ shop, travel: travel2 }) {
+    const { cut, gap, placement, naive, gauge } = shop;
+    put("question", "What happens to the water gap when the shop sends back a longer piece of glass?");
+    put(
+      "status",
+      shop.status === "pass" ? "The knee holds its mark" : !cut.accepted ? cut.reviewRequired ? "Cut held for review" : "Cut rejected" : "Clearance unresolved"
+    );
+    readout("Tip radius", dec(cut.radiusMm) + " mm");
+    readout("Dip", dec(travel2.degrees) + "\xB0");
+    readout("Measured gap", gap.minimumMm === null ? "Unresolved" : dec(gap.minimumMm) + " mm");
+    put(
+      "finding",
+      gap.minimumMm === null ? "No clearance issued. The drawing records the inspection." : "The original centre pivot at this angle leaves " + dec(naive.gapMm) + " mm. The hinge carries the new blank by the same point on its bevel."
+    );
+    put("heading", !cut.accepted ? "Before hanging the lip" : "Where the centre went");
+    put(
+      "compare",
+      !cut.accepted ? cut.reason === "bend" ? "This lip needs a width of at least " + cut.minimumWidthMm.toFixed(6) + "\u2026 mm. Try 16 mm in the order." : "Shop finding \xB7 " + cut.reason : !gauge.supported ? "The gauge needs a tilt from 0\xB0 to 45\xB0 and a footprint inside the flat part of the bed." : "The knee stays over its registration. The centre is now " + signed(placement.centerXmm) + " mm from the bed centre horizontally and " + dec(placement.centerZmm) + " mm above it."
+    );
+    put(
+      "advice",
+      cut.reviewRequired ? "The radius is at a numerical boundary. The shop needs a finer reading." : "The virtual pivot is at the junction of the underside and the right bevel. The bed and the lip are separate pieces. The water allowance applies to this trial only."
+    );
+    line3("Required water gap  " + gap.requiredMm + " mm");
+    line3("Additional reserve  " + travel2.reserve + " mm");
+    line3("Shop limit on tip radius  " + cut.minimumRadiusMm + " mm");
+    proposal = void 0;
+  }
+  function inspectOrder() {
+    try {
+      const { report, takes } = inspect(text.value);
+      const { job } = report, isShelf = job.board === "shelf", wheel = job.wheel;
+      for (const id of ["meter", "ledger", "shop", "plans", "plot"]) el(id).replaceChildren();
+      show2("stills", !isShelf);
+      show2("result", true);
+      document.querySelector(".extras").hidden = false;
+      const svg = drawing(report);
+      illustrate(isShelf ? "shop" : "plans", svg, ["0 0 510 520", "511 0 569 520"]);
+      put("ticket", ticket(report));
+      el("status").dataset.pass = String(report.status === "pass");
+      line3(
+        wheel.name + " \xB7 " + wheel.turns + " turns at " + wheel.pitch + " " + wheel.unit + " per turn"
+      );
+      for (const [guide, g] of Object.entries(job.guides)) {
+        line3(
+          guide + " \xB7 " + (g.train.length ? g.train.join(" \u2192 ") + " \xD7 " + g.gain + " = " + g.travel + " " + wheel.unit : "parked")
+        );
+      }
+      if (isShelf) shelf2(report);
+      else rings(report, takes);
+      put("fit", previous ? "Back to my order" : "Try the proposed gears");
+      el("fit").disabled = !previous && (!proposal || proposal.trim() === text.value.trim());
+      note("Edit the order and inspect again. Use whole numbers or fractions.");
+      put("filename", text.value.trim() === orders[trial].trim() ? trial + ".set" : "Edited copy");
+    } catch (error) {
+      show2("result", false);
+      document.querySelector(".extras").hidden = true;
+      note(error.message, true);
+    }
+  }
+  function load(name) {
+    previous = null;
+    trial = name;
+    for (const b of tabs) b.setAttribute("aria-pressed", String(b.dataset.name === name));
+    text.value = orders[name].trimEnd();
+    inspectOrder();
+  }
+  for (const b of tabs) b.onclick = () => load(b.dataset.name);
+  el("run").onclick = inspectOrder;
+  el("reset").onclick = () => load(trial);
+  el("fit").onclick = () => {
+    if (previous) {
+      text.value = previous;
+      previous = null;
+    } else {
+      previous = text.value;
+      text.value = proposal.trimEnd();
+    }
+    inspectOrder();
+  };
+  text.oninput = () => {
+    previous = null;
+    el("fit").disabled = true;
+    put("filename", "Edited copy");
+    note("Uninspected changes. Existing readings belong to the previous order.", true);
+  };
+  text.onkeydown = (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+      e.preventDefault();
+      inspectOrder();
+    }
+  };
+  el("save").onclick = () => {
+    const a = document.createElement("a");
+    const url = URL.createObjectURL(new Blob([text.value.trimEnd() + "\n"], { type: "text/plain" }));
+    a.href = url;
+    a.download = trial + ".set";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1e3);
+  };
+  load("spoiled");
+})();
+</script>
+  </body>
+</html>

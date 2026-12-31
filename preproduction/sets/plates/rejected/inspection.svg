@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img">
+<title>Shelf inspection</title><desc>Cut held for inspection</desc>
+<rect x="0" y="0" width="1080" height="520" rx="0" fill="#f8f5eb" stroke="none"/>
+<g font-family="system-ui,sans-serif">
+<path d="M510,22L510,498" stroke="#c5d1c7" stroke-width="1" />
+<text x="30" y="39" fill="#153e40" font-size="26" font-family="Georgia,serif">Shop plan</text>
+<text x="541" y="39" fill="#153e40" font-size="26" font-family="Georgia,serif">At the bevel</text>
+<text x="32" y="72" fill="#153e40" font-size="16" >Ellipse  ·  120 × 12 mm</text>
+<text x="32" y="225" fill="#b14022" font-size="17" >Tip radius   0.6 mm</text>
+<text x="277" y="225" fill="#153e40" font-size="17" >Limit   1 mm</text>
+<path d="M32,248L477,248" stroke="#899f94" stroke-width="1" />
+<ellipse cx="254" cy="145" rx="204" ry="20.4" fill="#cee1d7" stroke="#b14022" stroke-width="2"/>
+<path d="M37,145L471,145" stroke="#899f94" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="458" cy="145" r="4" fill="#b14022"/>
+<text x="32" y="292" fill="#b14022" font-size="21" >Cut held for inspection</text>
+<text x="32" y="323" fill="#153e40" font-size="16" >No clearance reading.</text>
+<text x="542" y="90" fill="#153e40" font-size="18" >Check the radius, thickness and bevel.</text>
+<text x="542" y="124" fill="#153e40" font-size="16" >The shop must clear the part before we hang it.</text>
+<text x="32" y="372" fill="#153e40" font-size="16" >Required width    √(2 × length × radius)</text>
+<text x="32" y="413" fill="#006d69" font-size="25" >15.491933… mm</text>
+</g></svg>

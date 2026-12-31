@@ -4,7 +4,7 @@ One shot apiece. How different can three views feel in much the same shape of fr
 
 | [Garden](garden/) | [The Cathedral](cathedral/) | [A Precipice](precipice/) |
 | --- | --- | --- |
-| [![Pine canopy on slender props](sources/DP141084.jpg)](garden/) | [![Tree dividing the slopes of Fuji](sources/DP141065.jpg)](cathedral/) | [![Rock projecting over rapids](sources/DP141085.jpg)](precipice/) |
+| [![Pine canopy on slender props](sources/DP141084.jpg)](garden/mood/01.md) | [![Tree dividing the slopes of Fuji](sources/DP141065.jpg)](cathedral/mood/01.md) | [![Rock projecting over rapids](sources/DP141085.jpg)](precipice/mood/01.md) |
 | Short and low | High and tall | Long and deep |
 | How much sand can we see from under a table? | Can we feel the height above us and the drop below? | How little of the wall do we need to see to feel its length? |
 
@@ -15,6 +15,12 @@ From left to right, [Cushion Pine at Aoyama](https://www.metmuseum.org/art/colle
 and [Kajikazawa in Kai Province](https://www.metmuseum.org/art/collection/search/39800).
 The Metropolitan Museum of Art, [Open Access](https://www.metmuseum.org/hubs/open-access).
 
-These are framing references. All three camera positions are open.
+Each print opens a mood board. All three camera positions are open.
 The [storyboard studies](storyboards.md) begin with the view before the water moves.
 The [commission](../workshop/commission.md) describes the pictures we have in mind.
+
+The [catalogue](sources/references.json) holds the credits and reuse terms.
+[The printer](tools/print_mood.py) combines them with each scene’s
+editable selections in `work/`. From the repository root,
+`python3 preproduction/tools/print_mood.py` prints the boards in `mood/`.
+Add `--check` to compare them without writing.

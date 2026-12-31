@@ -1,6 +1,6 @@
 # The Cathedral
 
-*High and tall.*
+*High and tall.*  [Mood board 1 · Where the roof goes](mood/01.md)
 
 Try the height of a gallery partway up a great hall. A ledge close to the
 eye cuts off our view of the floor. The wall across the passage continues

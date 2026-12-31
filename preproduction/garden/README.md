@@ -1,6 +1,6 @@
 # Garden
 
-*Short and low.*
+*Short and low.*  [Mood board 1 · How much room under a table?](mood/01.md)
 
 The eye is down among the tables. We can see the underside of the nearest
 one. The next one has a skyline.

@@ -1,6 +1,6 @@
 # A Precipice
 
-*Long and deep.*
+*Long and deep.*  [Mood board 1 · What holds the blue open?](mood/01.md)
 
 Look along the face at a glancing angle. The nearest ledge runs out
 through the edge of the picture. Its successors get smaller and bluer.

@@ -71,6 +71,17 @@ has to move before it stops stealing light. Try **1290** on the
 [inspection bench](civil-engineering/plates/bench.html). The corner of
 the frame catches something the grid misses.
 
+## Lighting
+
+| A ring on the right | Half a turn later |
+| --- | --- |
+| [![The chalk catches the light on the right.](lighting/plates/east.png)](lighting/) | [![The apricot catches the light on the left.](lighting/plates/west.png)](lighting/) |
+
+[One fixed sun](lighting/) tries three openings under the same wave.
+On the [lighting bench](lighting/plates/bench.html) try **Half turn**
+at each width. Then see how much of a pink rock we can find in the
+light coming off the sand.
+
 ## Printing the mood boards
 
 The [catalogue](sources/references.json) holds the credits and reuse terms.

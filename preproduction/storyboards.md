@@ -72,6 +72,14 @@ the mark and back to the camera window. Put those pairs of distances
 through the [same card](ocean-science/). Can we still recognize the two
 patches of vermilion as parts of one arch?
 
+## Lighting
+
+Put a mark near the edge of a shadow. In plan, show which part of the
+sky it can still see and which painting could send it a little light.
+Try [three widths of the opening](lighting/) before settling on one.
+Photograph the same passage with the reflected path cut. Keep the
+exposure. Can we tell which print has lost the light?
+
 ## Keeping the pictures
 
 Three pictures may eventually stand together. One shows what we want,

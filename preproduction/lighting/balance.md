@@ -11,3 +11,6 @@ The shares and transmissions are inputs to this identity. This proof does not de
 ## One masked sky point
 
 At one point, normalize incident sky power to one. Let `R` be the surface-reflected fraction, `L` the water-loss fraction and `U` the unmasked arrival fraction, with `R + L + U = 1`. If the bars exclude `b` from that point, where `0 ≤ b ≤ U`, the visible sky power is `U−b`. The pointwise account is `R + L + b + (U−b) = 1`, and `0 ≤ U−b ≤ U ≤ 1`. This identity applies to that point only. It does not account for energy over the receiving sheet, projection, geometry or quadrature.
+
+[Proofs in Lean](work/Bounce.lean) · [Patch tests](work/bounce_test.mjs) ·
+[Sky tests](work/sky_test.mjs) · [Measurements](measurement.md)

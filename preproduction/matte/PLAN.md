@@ -44,8 +44,9 @@ should say how much of it survives the crossing.
    files readable and give any new operation a precise boundary rule,
    a traceable source line and a failing example in the tests. Leave
    clocks, camera commands and shop operations outside the language.
-5. **Spend the light once.** Test one colored bounce and a finite sun
-   separately. Introduce directional scattering and more wavelengths
+5. **Spend the light once.** Start with [one colored bounce](../lighting/#3--pink-rock)
+   and the [finite sun](../ocean-science/crossing.md#how-much-light-moved)
+   controls. Introduce directional scattering and more wavelengths
    with measured inputs and explicit losses. Keep a direct-light control.
    For [fluorescence and afterglow](../../sources/light.md#two-accounts-for-the-painters)
    allocate absorbed energy once. Compare prompt return with a small,

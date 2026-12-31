@@ -21,6 +21,8 @@ and follows its olive shadow down to the sand.
 and measures how much of an apricot mark gets back to the camera.
 [Civil Engineering](preproduction/civil-engineering/) finds a bank
 the camera can't see that still steals light from the picture.
+[Lighting](preproduction/lighting/) tries to light the sand with a
+pink rock. Keep an eye on the sand when the sun can only reach the rock.
 
 [Experiment I · Photograph a wave](preproduction/ocean-science/crossing.md)
 follows sunlight from a prescribed ripple through two painted sheets

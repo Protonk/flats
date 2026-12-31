@@ -94,6 +94,11 @@ still release light it absorbed earlier.
 No fish, anemones, waving plants, bubbles, drifting specks or visible
 beams in the early work. Give the ocean room on every side of the picture.
 
+[Lighting](../preproduction/lighting/) sets the sun in air. The water
+decides where the light goes next. A painted surface can send some of
+its share on to a neighbour. If the hoped-for ribbon of light never
+crosses the sand, keep the shot we got.
+
 ## The visit
 
 Each view should admit a visitor directly, in silence, with no furniture,

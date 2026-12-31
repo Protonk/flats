@@ -3,6 +3,11 @@
 The mood board collects things we have seen. The storyboard asks what
 someone could discover from one viewpoint in our own picture.
 
+In [Three visits to one field](grainstacks/PLAN.md), how much of a
+dark line under a bale of hay can we lose before the bale floats?
+The [production book](../production/book.md#current-work) keeps the
+proposal separate from the work on glass.
+
 ## Brush notes
 
 See the notes for [Garden B](garden/seats/B.notes.json), [The Cathedral A](cathedral/seats/A.notes.json)

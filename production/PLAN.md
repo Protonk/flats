@@ -1,12 +1,21 @@
 # Reviewing the paintings
 
-Start with [current work](book.md#current-work). Keep the comparison
-on the [drawings and dry paintings](../preproduction/matte/easel/).
-Either team can propose a variation. Keep the original available.
+Start with [current work](book.md#current-work). Either team can
+propose a variation. Keep the original available.
 A dim result, a short reach or a lost detail can be acceptable in
 one picture and worth revisiting in another.
 
+## Storyboard proposal
+
+For [Grainstacks](../preproduction/grainstacks/PLAN.md), try one
+brush crossing a wet ridge and one drawing of the field. Review
+the foot of the bale before spending three sittings. Exchange the
+instructions and repeat the study without the musicians. Bring
+back the pictures and the cost of the change.
+
 ## The next exchange
+
+Keep the reef comparison on the [drawings and dry paintings](../preproduction/matte/easel/).
 
 **Director.** Open the [matte table](../preproduction/matte/easel/plates/table.html)
 locally. Look at the unmarked version first. To point out a passage,

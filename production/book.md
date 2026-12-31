@@ -4,6 +4,14 @@
 
 ## Current work
 
+**31 December 2026 · Storyboard proposal.** [Three visits to one field](../preproduction/grainstacks/PLAN.md)
+starts from the [first Grainstacks](#at-the-foot-of-the-bale--31-december-2026).
+Ink proposes an independent brush. Paint proposes one field and three
+ways through it. For the first review bring [two versions of the
+foot](../preproduction/grainstacks/PLAN.md#the-first-comparison).
+The director can decide how much of the dark line to lose. The
+branch, pictures and choice of style are still open.
+
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
 locally. See the [review instructions](PLAN.md#the-next-exchange)
@@ -36,6 +44,57 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## At the foot of the bale · 31 December 2026
+
+**Brief.** The director asked for a plan to advance the first
+Grainstacks, give the painter a way to work without the musicians
+and try our three influences together. Storyboards only. We looked
+at the [nine local pictures](../preproduction/) and the three
+[first oils](https://github.com/Protonk/grainstacks/tree/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f/site/plates).
+All nine gallery files, including the little prints and casts,
+match the first commit `21d3b31` and the checksums at `0cf3691`.
+The [later studio](../sources/paintings.md#grainstacks) has different oils.
+
+**Crew reading.** Paint Sol and Paint Luna followed the broken line
+under the hay. In *Milk* a few pale splinters bridge it. In *The turn*
+the straw nearly swallows it. *The long way home* leaves a violet
+wedge. Ink Luna wanted the longer turn from light into shade to give
+the brush time to change its mind. We traded questions. Ink Sol and
+Paint Sol propose the [foot for the whole picture](../preproduction/grainstacks/PLAN.md#the-first-comparison)
+and the longer rim for the brush if one short pass leaves no time
+to lift. These are informed readings. No new board has been seen.
+
+**What to change.** In the first edition the [drawing](https://github.com/Protonk/grainstacks/blob/0cf3691/studio/field.js#L43-L75)
+and [tufts](https://github.com/Protonk/grainstacks/blob/0cf3691/site/studio/oil.js#L37-L104)
+both use seeded generators. The intended travel already affects
+the charge, reach, pressure and [release](https://github.com/Protonk/grainstacks/blob/0cf3691/site/studio/oil.js#L114-L178).
+Removing the players still leaves a [periodic kick from the brush](https://github.com/Protonk/grainstacks/blob/0cf3691/site/studio/band.js#L94-L123).
+
+**What we might lose.** We checked the [old comparison](https://github.com/Protonk/grainstacks/blob/b652e54/PLAN.md#what-we-are-replacing)
+on the saved files for *The turn*. With the players absent, turning
+off the frame drive brings out a coarse weave across the dark flank.
+It shows in the white cast too. Look at the 550 × 350 detail from
+(1440, 1480), measured right and down from the top left.
+
+| Mean absolute difference per eight-bit channel | Oil | Cast |
+| --- | ---: | ---: |
+| Original to no players | 0.34 | 1.77 |
+| No players to no players and no drive | 5.61 | 27.64 |
+| Original to no players and no drive | 5.74 | 28.32 |
+
+These are full-frame differences over 3,600 × 2,700 × 3 bytes
+before JPEG encoding. In the local Grainstacks `work/audit/`,
+compare `usual3`, `noPlayers3` and `noDrive3` with suffixes `oil.rgb`
+and `cast.rgb`. Both `usual3` files match the saved originals in
+`.neighbors/full/`. These scratch files are outside Git. We checked
+the six details against the raw plates and ran no old generator.
+The oil already includes shading. What survives in a new brush
+and which surface we prefer remain open.
+
+The [project checks](PLAN.md#checks) passed, including 142 tests,
+the saved prints and the offline pages. We checked the Grainstacks
+links against the local Git history. Neither gallery changed.
 
 ## Three paintings by Vuillard · 31 December 2026
 

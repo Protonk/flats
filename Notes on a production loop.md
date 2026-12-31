@@ -20,8 +20,10 @@ It wants four things.
    pieces it can make. Find the actual face, edge or seam we meant to
    hang each one by.
 4. **An inspection.** Hang them again. Print the plan, the elevation
-   and the view. Measure the least water gap. Follow the light as well
-   as the eye. Keep the marks that missed beside the ones that held.
+   and the view. Report how much water we can guarantee between the
+   pieces. Say when we found the closest pair and when we have only
+   [a lower bound](preproduction/sets/#hang-it-by-the-bevel). Follow
+   the light as well as the eye. Keep the misses beside the hits.
 
 A wider blank might save the drawing and close the passage underneath.
 Go back to the construction. Sometimes a turn will do. Sometimes the
@@ -31,3 +33,8 @@ first drawing for a reason that becomes clear only after losing it.
 Lock the arrangement for a take. Give Lighting and Ocean Science the
 same set. Keep what we drew, what we could build and what the water
 actually showed us side by side.
+
+Enter the setting with the ticket in the [production book](production/book.md).
+Two different shadows came with identical requests for glass.
+After a screening, put down what somebody saw before telling them what
+to look for. Which single change is worth tomorrow's call?

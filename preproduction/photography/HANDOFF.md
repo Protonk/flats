@@ -6,8 +6,13 @@ two paintings and bright disc are a reusable target. We have two of the
 four proposed cameras on it. The third still is a change of focus.
 All three final reef compositions remain open.
 
-Keep the remaining work in this list. The first useful result for the
-next agent is **one more photograph of this same hole**.
+For [the first drawings](../storyboards.md#finding-the-seat), lend
+Paint one framing and keep it through each pair. Check the retained
+seat through the wet window. The lens trials below can wait.
+
+## Camera tests
+
+Begin the next lens comparison with **one more photograph of this same hole**.
 
 1. **Put Koike's lens on the bench.** Start with [Example 2](work/koike-2.json)
    in [Optiland](bench.md#on-the-bench). Work in air at the d line first.

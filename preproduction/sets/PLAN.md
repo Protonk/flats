@@ -1,10 +1,14 @@
 # Plan for Sets
 
-**Next, give Garden one piece of staging we would be sorry to lose.**
-Try [the path under the table](../garden/). Start with the two
-broad paintings in the blocking drawing. Put a named mark on the
-far sand and another on the underside of the near table. Can we
-keep the first just visible while bringing the second down to meet it?
+**Start with the drawing the director keeps after the overnight change.**
+Take the seat, both sheets, one mark to protect and the agreed loss
+from [the production book](../../production/book.md#current-call).
+Keep all [three pairs](../storyboards.md#finding-the-seat) in
+contention until the director chooses. Hold the shop order until then.
+
+If [Garden](../garden/) wins, put a mark on the far sand and another
+on the underside of the near table. Can we keep the first just visible
+while bringing the second down to meet it?
 
 The [first book](README.md) uses two purpose-built boards. Its
 [orders](language.md) can drive their guides, calculate a pair of
@@ -14,10 +18,9 @@ a working tank or a finished camera.
 
 ## Walk one drawing through the shop
 
-1. Put two small drawings of the same passage beside each other.
-   Choose the seat, a particular mark to keep and a sacrifice we
-   can live with. Try the chief ray and the whole pupil through
-   [Photography's window](../photography/). Name the bearing on the
+1. Put the accepted drawing beside its alternative. Check the mark
+   and the sacrifice against both. Try the chief ray and the whole
+   pupil through [Photography's window](../photography/). Name the bearing on the
    scenery. Remove the camera from the calculation of placement and
    verify that the order still hangs the same glass.
 2. Turn the board registrations into reusable declarations. Start
@@ -26,8 +29,7 @@ a working tank or a finished camera.
    Demonstrate one pair of turns that cannot be interchanged.
    Keep a single forward path to each part, with additional
    relationships as checks. Reject a circular drive. Try the same
-   construction on [the arch](../storyboards.md#the-arch) and
-   [the long wall](../precipice/) before extending the vocabulary.
+   construction on the other two views before extending the vocabulary.
 3. Pass the sight lines through each proposed face and find the
    smallest paint window that leaves room for both views. Ask
    [Matte](../matte/PLAN.md) for registration and bleed. Request

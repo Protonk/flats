@@ -4,7 +4,13 @@ Leave the branch alone. There are no production paintings here. Start
 from the [dial and two currents](README.md), with their sources, probes
 and original prints intact. Keep the unfinished work in this file.
 
-**The next plate is a single slit crossing a painted line.** A viewer
+Paint's [first pairs](../storyboards.md#finding-the-seat) need
+separable silhouettes. Wait for the director's choice and the shop's
+return before registering a production painting to a face.
+
+## Printing trials
+
+**The next test plate is a single slit crossing a painted line.** A viewer
 should be able to tell which sheet owns the line. The light calculation
 should say how much of it survives the crossing.
 

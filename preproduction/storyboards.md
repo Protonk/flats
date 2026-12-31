@@ -5,16 +5,37 @@ someone could discover from one seat in our own picture.
 
 ## Finding the seat
 
-Put the three sets of thumbnails beside one another before choosing a
-composition. Try half a dozen little drawings per scene in the same
-rectangle. In one pair vary the height of the eye. In another, change
-how far it is from the nearest obstruction. Try looking across an edge
-and then almost along it. Note where the eye was, which way it looked
-and how wide a view it took in.
+For the [first call](../production/PLAN.md) give Paint **six small
+drawings in all**. Each drawing combines two silhouettes, near and
+far. Use the same rectangle throughout. Change one thing between A
+and B. Keep the rest of each construction and the lens fixed.
+
+- [Garden](garden/) A nearly closes the path under the table. B raises
+  the eye until we can follow the sand.
+- [The Cathedral](cathedral/) A joins the overhang to the recess.
+  B raises the eye to let blue through. Keep the floor hidden.
+- [A Precipice](precipice/) A leaves the blue open. At the same seat
+  B admits a pale shoulder in the distance. Keep the bottom out of sight.
+
+In each scene folder put the editable sheets in `work/` and show the
+two composites together in `seats/01.md`. Identify scene, A or B,
+maker, eye height, direction, field of view and what changed. Say
+which dimensions are still guesses. Link all three pairs from
+[the book](../production/book.md#current-call).
+
+At [wrap](../production/PLAN.md#at-wrap) show all six after the
+screening. Keep the director's words with the chosen drawing. A second
+maker works from that record and the editable sheets. Add the revision
+beside its parent and say what happened to the protected mark. Keep
+the original even when the director prefers the revision.
+
+More pairs can follow if the seat needs work. Try changing the distance
+to the nearest obstruction, then looking across an edge and almost
+along it. Give each comparison its own question.
 
 ## Blocking
 
-Enlarge the promising view. Four or five values from black to white
+Enlarge the view the director kept. Four or five values from black to white
 should do. Start with two broad painted sheets. Draw each separately,
 then put the two together. A plan seen from above and an elevation seen
 from the side should let us find the camera, the sun direction, the

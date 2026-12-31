@@ -1,7 +1,11 @@
 # Plan for Ocean Science
 
-**Next, release one small wave in an empty tank.** Keep the
-[photograph](crossing.md) beside it. The short ripple has enough
+**First, keep an empty tank still.** Ink has first use of the Mac on
+[the shared call](../../production/PLAN.md). Begin Experiment II below.
+Bring a quiet run or the first failure to review. A released wave
+comes after an independent restart. It has no delivery date yet.
+
+Keep the [photograph](crossing.md) beside it. The short ripple has enough
 optical leverage to make a line. The much larger wave can almost
 pass for a still. We have yet to make either of them with water.
 
@@ -46,19 +50,30 @@ frames. Carry a failure forward. The empty tank can start independently.
 
 ## Experiment II · Release a wave
 
-Start in a vertical section of one uniform fill over a level bed.
-Use a depth-resolved reference, beginning with small-amplitude
-free-surface potential flow. Verify still water, then release a single
-mode with a specified initial velocity potential. Compare frequency,
+**First delivery.** Start with one uniform fill over a level bed in
+a vertical section, without scenery or a drive. Begin with a
+depth-resolved reference using small-amplitude free-surface potential
+flow. Advance from rest. Record the fill, depth, initial state, elapsed
+duration and any change at the surface and through the depth. Save a
+restart between readings. Give another operator the record and repeat
+instructions through [the book](../../production/book.md#current-call).
+Compare the resumed run with the uninterrupted one.
+
+**Then release a wave.** In a separate run release a single mode
+with a specified initial velocity potential. Compare frequency,
 height, slope and motion through depth with the
 [finite-depth calculation](../../sources/water.md#making-garden-smaller).
 Use an appropriate standing or travelling reference for the end
 conditions. Account for volume and energy. Refine space and duration
 separately. Keep the 20 mm case as an expensive resolution check.
 
-Feed sampled heights and slopes to I, with the optical card and slot
-still absent from the flow. Replay the same samples after stopping
-the solver. Separate a wrong arrival time from a wrong photograph.
+For the printer, save the surface readings within each exposure.
+The [card print](../sets/work/rings.mjs) uses [eight](work/trial.mjs)
+in 1/125 second. Keep this viewing record separate from the state
+that lets the tank resume. Feed sampled heights and slopes to I,
+with the optical card and slot still absent from the flow. Replay
+the same samples after stopping the solver. Separate a wrong arrival
+time from a wrong photograph.
 Then try one prescribed push from rest and measure its work and coast
 before the far wall can answer.
 

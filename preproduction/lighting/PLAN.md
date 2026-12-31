@@ -1,6 +1,12 @@
 # Plan for Lighting
 
-**Next, try to lose the change on purpose.** Take [the reflector](README.md#4--reflector)
+The [first screening](../../production/PLAN.md#at-wrap) already has
+its print. Keep any lighting note for [the accepted set](#one-view-worth-lighting).
+There we want the same daylight with the opening clear and painted shut.
+
+## Reflector trial
+
+**Try to lose the change on purpose.** Take [the reflector](README.md#4--reflector)
 and let a little sky into the shadow. Look at the same three patches
 of sand with and without the rose's help. How much of the sky would
 we have to cover before we missed the rose? Draw the cover in plan

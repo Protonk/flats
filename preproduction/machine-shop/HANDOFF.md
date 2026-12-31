@@ -6,7 +6,12 @@ it just fails, put it back with the suggested lift, then read the
 profiles and one centered arrangement. They have no general knowledge
 of a scene, a joint or an order language.
 
-**The next useful specimen is a joint.** Keep further work in this list.
+The [first set](../../production/PLAN.md#after-the-drawing) asks for
+two separate blanks once Sets supplies a drawing and an order. Inspect
+the returned features and tell Sets where its request exceeds the gauges.
+The joint and ticket reader can wait.
+
+## Shop experiments
 
 1. **Make one fused pair.** Try the [two straight sides](stock.md#joining)
    on 2 mm stock. Draw the unjoined pieces, the registered patch and a

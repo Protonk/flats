@@ -14,7 +14,7 @@ different arrangements of the pictures and decide where to repeat,
 vary or drop an idea. It takes prints and records from the
 [matte bench](matte.md), [dailies](dailies.md) or the existing studies.
 I want a local Deno library with a shell command under the
-[common requirements](README.md). The order here is a viewing exercise.
+[common requirements](../#what-the-tools-owe-each-other). The order here is a viewing exercise.
 The three [visits](../../production/brief.md#the-visit) remain independent.
 
 ## Propose a resemblance
@@ -46,7 +46,7 @@ The three [visits](../../production/brief.md#the-visit) remain independent.
 
 5. **Write an ordered set of stills.** Substitute one version, leave
    out a picture or change the viewing order. Save a separate
-   [key](README.md#one-key-for-all-three) for each arrangement. Mark
+   [key](../#shared-key) for each arrangement. Mark
    a deliberate omission in its slot. Show exactly which places,
    prints and settings changed. I must be able to hold the last print
    fixed while changing what precedes it.

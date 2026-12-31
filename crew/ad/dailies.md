@@ -5,7 +5,7 @@ two stills. The pair that shows the eye coming back differs from the
 pair that shows how much light it lost.
 
 The proposed editor selects existing stills for review. It needs a
-local Deno library and shell command under the [common requirements](README.md).
+local Deno library and shell command under the [common requirements](../#what-the-tools-owe-each-other).
 The director can see the two unmarked prints on their own. The
 [review page](../../production/wall.html) supplies pictures for the
 tests below. Its captions make this an **informed** viewing.

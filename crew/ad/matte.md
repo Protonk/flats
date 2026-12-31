@@ -12,7 +12,7 @@ These requirements apply to a **local Deno library with a command-line
 runner**. My working document is a short, editable study beside the
 painting. My views are files I can inspect. The director keeps the
 [matte table](../../preproduction/matte/easel/plates/table.html).
-The [common requirements](README.md) apply throughout.
+The [common requirements](../#what-the-tools-owe-each-other) apply throughout.
 
 Use the linked prints and point readings as controls.
 

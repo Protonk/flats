@@ -27,6 +27,19 @@ These are choices for a production. The places lend us temperatures.
 They have different tides, mixtures and ways of letting the light in.
 We have taken liberties even with the [air above the water](../../workshop/commission.md#what-moves).
 
+## A short wave
+
+In the [first calculation](measurement.md#a-crest-and-a-sight-line), a
+20 mm ripple goes almost as fast in Garden as in The Cathedral. Left
+alone it takes twice as long to lose half its height in Garden. Watch
+the last fine lines of light after a push. Whether the difference
+survives the trip to the paint and the exposure is still a question.
+
+Run `deno run preproduction/ocean-science/measure.mjs` from the root
+for the three fills, the view through the port and a count of the
+light reaching the camera. [Change the path lengths](measurement.md#repeat-the-measurements)
+without moving the drawings.
+
 ## Where the numbers came from
 
 **Garden.** At Heron Reef in the Great Barrier Reef, a float in the deep

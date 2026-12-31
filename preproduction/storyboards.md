@@ -1,0 +1,58 @@
+# One shot, several drawings
+
+The mood board collects things we have seen. The storyboard asks what
+someone could discover from one seat in our own picture.
+
+## Finding the seat
+
+Put the three sets of thumbnails beside one another before choosing a
+composition. Try half a dozen little drawings per scene in the same
+rectangle. In one pair vary the height of the eye. In another, change
+how far it is from the nearest obstruction. Try looking across an edge
+and then almost along it. Note where the eye was, which way it looked
+and how wide a view it took in.
+
+## Blocking
+
+Enlarge the promising view. Four or five values from black to white
+should do. Start with two broad painted sheets. Draw each separately,
+then put the two together. A plan seen from above and an elevation seen
+from the side should let us find the camera, the sun direction, the
+edges of the glass and the holes in the paint.
+
+For an overlap we like, draw a line from the eye and another from the sun.
+What did we successfully hide? Can light still get in?
+
+## The arch
+
+A possible light storyboard for The Cathedral. Trace the same drawing five
+times. Only the pools of light change.
+
+| Drawing | What the visitor can see |
+| --- | --- |
+| A | A blue opening between two almost black masses. |
+| B | Vermilion on the underside of the left mass. |
+| C | A second, smaller patch of vermilion some way off. |
+| D | A little light along the curve between them. The two patches belong to one arch. |
+| E | The first drawing again. Can we still see the arch? |
+
+The letters describe a possible order of discovery. There is no timetable
+and we have no evidence yet that the water will oblige.
+
+## Photography
+
+At the chosen seat compare a sharp foreground, a soft foreground and a
+view sharp all the way back. Keep the lighting the same. Compare exposures
+separately. Which choice makes the nearest object look small enough to pick up?
+
+## Keeping the pictures
+
+Three pictures may eventually stand together. One shows what we want,
+another what we can arrange with glass and paint, and the third what we
+observed when we let the water run. The caption tells us which we are
+looking at.
+
+The proposed collections within each scene are `mood/`, `seats/`, `blocking/`,
+`light/` and `photography/`. Each grows as it gets plates to show.
+`work/` holds the editable selections and drawings behind them. A plate
+can travel with its figure number, caption and source credits.

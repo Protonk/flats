@@ -2,7 +2,7 @@
 
 ## Rare · Donkey Kong Country (SNES, 1994)
 
-Consider the [opening in the floor of Coral Capers](https://mario.wiki.gallery/images/4/4c/Coral_Capers_SNES.png). Two ledges stop short of touching. The marks on the floor *behind* them run diagonally, almost at right angles to the streaks near the top of the water. A little repeated detail sets a second distance even at 256 × 224. Look under the green shelves in [the descent to the crate](https://mario.wiki.gallery/images/a/ab/Coral_Capers_SNES_2.png). The dark faces of the two shelves meet in a nearly black waist. At [the exit](https://www.mariowiki.com/File:Coral_Capers_SNES_6.png) the blue runs clean out of the frame.
+Consider the [opening in the floor of Coral Capers](https://mario.wiki.gallery/images/4/4c/Coral_Capers_SNES.png). Two ledges stop short of touching. The marks on the floor *behind* them run diagonally, at a steeper angle than the streaks near the top of the water. A little repeated detail sets a second distance even at 256 × 224. Look under the green shelves in [the descent to the crate](https://mario.wiki.gallery/images/a/ab/Coral_Capers_SNES_2.png). The dark faces of the two shelves meet in a nearly black waist. At [the exit](https://www.mariowiki.com/File:Coral_Capers_SNES_6.png) the blue runs clean out of the frame.
 
 [Clam City](https://mario.wiki.gallery/images/6/61/Clam_City_4.png) spends much less light on the blue. Try covering the bright moving subjects with a finger. How far out into the gap would the black outlines of the plants still read? Give the busiest part of Garden a neighbor this dark.
 

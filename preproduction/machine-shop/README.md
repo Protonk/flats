@@ -32,6 +32,19 @@ The shop has made no prediction about the visibility of a glass edge,
 flow through the gap or the effect on a picture. The disc is a check
 on the radius gauge. The other two shapes make up the clearance test.
 
+## Keep a stroke across the join
+
+![Three plans of the bridge and enlarged sections. A stroke breaks above two mating bevels and stays whole on the fused panel.](inspection/bridge.svg)
+
+**Plate 3 · The same 2 mm stroke in two orders.** The [shop order](trials/panel.txt)
+buries the square ends before beveling. Ink lands only on the flat face.
+Bevel the ends first and the stroke loses 0.30 mm in the middle. Fuse
+first and all 2 mm fit. In both cases the outer edges cost paint.
+The [section](joint.md) assumes the two members become one piece of
+identical glass. The colored plan labels and registration line are
+inspection marks. The plate measures room to paint, with transmission
+and the lighting of the finished edge still to be tried.
+
 ## Try another cut or placement
 
 The inputs to [the gauge](inspect.mjs) are tilt in degrees, center height
@@ -57,15 +70,16 @@ a pass, 1 on rejection or 2 for an invalid or unsupported setup.
 ## What to keep
 
 [Stock and joining](stock.md) sets out the manufacturing limits.
-[The ticket](language.md) is a sketch of the small language we want
-eventually. There is no interpreter. The working tool measures just this
-centered pair and uses [plain dimensions](work/trial.mjs).
+[Read a ticket](language.md) for loose pieces or one joined panel.
+Compare the [two hand orders](trials/) with the shop's local returns.
+The clearance bench still measures just this centered pair and uses
+[plain dimensions](work/trial.mjs).
 The [measurement record](measurement.md) explains why the lowest point
 is where we put the gauge and how to check the argument with Lean.
 
 The editable [drawings](work/draw.mjs), [controls](work/bench.mjs) and
 [page](work/bench.html) live in `work/`. Keep the original readings beside
-a deliberate revision. Reprint all three files in `inspection/` with the
+a deliberate revision. Reprint all four files in `inspection/` with the
 first command. The second checks them without writing. The third runs
 the numerical tests. The printer uses Deno's bundler, checked with 2.9.10.
 

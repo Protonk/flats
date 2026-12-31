@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<title>A stroke across the join</title>
+<defs>
+  <linearGradient id="glass" x2="0.35" y2="1">
+    <stop stop-color="#a1ece0" stop-opacity=".39"/>
+    <stop offset=".56" stop-color="#529f9a" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#8dd0bf" stop-opacity=".32"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M0 24 V0 H24" stroke="#305357" stroke-width="1" fill="none"/>
+  </pattern>
+  <style>
+    text { font-family: Menlo, "DejaVu Sans Mono", monospace }
+    .glass { fill: url(#glass); stroke: #b9e8dc; stroke-width: 1.6 }
+    .title { font-family: Georgia, "DejaVu Serif", serif; font-size: 46px; fill: #f2f4e7 }
+  </style>
+</defs>
+<rect width="1200" height="760" fill="#0d282e"/>
+<text x="48" y="46" text-anchor="start" font-size="17" fill="#82e0c4">FLATS   /   MACHINE SHOP     03</text>
+<text x="1152" y="46" text-anchor="end" font-size="17" fill="#a8c9c4">PURE     /     MILLIMETRES</text>
+<text class="title" x="46" y="108">A stroke across the join</text>
+<text x="1152" y="105" text-anchor="end" font-size="20" fill="#f2f4e7">BRIDGE   /   at the middle of the patch</text>
+<path d="M48 142 L1152 142" fill="none" stroke="#406064" stroke-dasharray="none"/>
+<text x="48" y="194" fill="#f2f4e7" font-size="21">01   Square ends</text><text x="430" y="194" fill="#f2f4e7" font-size="21">02   Register</text><text x="812" y="194" fill="#f2f4e7" font-size="21">03   Fuse and ease</text><clipPath id="loose"><rect x="48" y="220" width="340" height="152"/></clipPath>
+<g clip-path="url(#loose)"><rect x="48" y="220" width="340" height="152" fill="url(#grid)"/>
+<g transform="translate(218 296) scale(3.6)"><path d="M-4 -12 H-42 a2 2 0 0 0 -2 2
+    V10 a2 2 0 0 0 2 2 H-4 Z" class="glass" style="stroke-width:.45"/>
+    <path d="M-4 -12 H-42 a2 2 0 0 0 -2 2
+    V10 a2 2 0 0 0 2 2 H-4 Z" transform="scale(-1 1)" class="glass" style="stroke-width:.45"/><path d="M-4 -12 V12 M4 -12 V12" stroke="#82e0c4" stroke-width=".9"/></g><text x="113" y="302" fill="#f2f4e7" font-size="16">WEST</text><text x="280" y="302" fill="#f2f4e7" font-size="16">EAST</text>
+</g><rect x="48" y="220" width="340" height="152" fill="none" stroke="#507479"/><clipPath id="registered"><rect x="430" y="220" width="340" height="152"/></clipPath>
+<g clip-path="url(#registered)"><rect x="430" y="220" width="340" height="152" fill="url(#grid)"/>
+<g transform="translate(600 296) scale(3.6)"><path d="M0 -12 H-38 a2 2 0 0 0 -2 2
+    V10 a2 2 0 0 0 2 2 H0 Z" class="glass" style="stroke-width:.45"/>
+    <path d="M0 -12 H-38 a2 2 0 0 0 -2 2
+    V10 a2 2 0 0 0 2 2 H0 Z" transform="scale(-1 1)" class="glass" style="stroke-width:.45"/><path d="M0 -12 V12" stroke="#82e0c4" stroke-width="1.5"/></g><text x="495" y="302" fill="#f2f4e7" font-size="16">WEST</text><text x="662" y="302" fill="#f2f4e7" font-size="16">EAST</text>
+</g><rect x="430" y="220" width="340" height="152" fill="none" stroke="#507479"/><clipPath id="finished"><rect x="812" y="220" width="340" height="152"/></clipPath>
+<g clip-path="url(#finished)"><rect x="812" y="220" width="340" height="152" fill="url(#grid)"/>
+<g transform="translate(982 296) scale(3.6)"><rect x="-40" y="-12" width="80" height="24" rx="2" class="glass" style="stroke-width:.45"/>
+    <rect x="-39.85" y="-11.85" width="79.7" height="23.7" rx="1.85" stroke="#f2f4e7" stroke-width=".18" fill="none"/><path d="M-1 0 H1" stroke="#ffaf7b" stroke-width="1"/></g><text x="877" y="302" fill="#f2f4e7" font-size="16">WEST</text><text x="1044" y="302" fill="#f2f4e7" font-size="16">EAST</text>
+</g><rect x="812" y="220" width="340" height="152" fill="none" stroke="#507479"/><text x="48" y="404" fill="#a8c9c4" font-size="18">Two 40 × 24 pieces</text><text x="430" y="404" fill="#82e0c4" font-size="18">24 × 2 patch   /   48 mm²</text><text x="812" y="404" fill="#a8c9c4" font-size="18">1885.95 mm² flat per face</text><text x="48" y="471" fill="#ffaf7b" font-size="21">Refused   /   bevel the ends first</text><text x="618" y="471" fill="#82e0c4" font-size="21">Released   /   fuse first</text><clipPath id="before"><rect x="48" y="493" width="534" height="172"/></clipPath>
+<g clip-path="url(#before)"><rect x="48" y="493" width="534" height="172" fill="url(#grid)"/>
+<g transform="translate(315 574)"><path d="M-270 0 H-27 L0 27 V333 L-27 360 H-270 Z" class="glass"/><path d="M-270 0 H-27 L0 27 V333 L-27 360 H-270 Z" transform="scale(-1 1)" class="glass"/><path d="M-180 0 H-27 M27 0 H180" stroke="#ffaf7b" stroke-width="8"/><path d="M-27 -14 V-38 M27 -14 V-38 M-27 -27 H27" stroke="#ffaf7b"/><text x="-96" y="-43" fill="#ffaf7b" font-size="18">0.30 mm lost</text></g>
+</g><rect x="48" y="493" width="534" height="172" fill="none" stroke="#507479"/><text x="48" y="709" fill="#ffaf7b" font-size="18">85% of the stroke    /    contact 1.70 mm</text><clipPath id="after"><rect x="618" y="493" width="534" height="172"/></clipPath>
+<g clip-path="url(#after)"><rect x="618" y="493" width="534" height="172" fill="url(#grid)"/>
+<g transform="translate(885 574)"><rect x="-270" y="0" width="540" height="360" class="glass"/><path d="M-180 0 H0 M0 0 H180" stroke="#ffaf7b" stroke-width="8"/><text x="-105" y="-43" fill="#ffaf7b" font-size="18">2.00 mm retained</text></g>
+</g><rect x="618" y="493" width="534" height="172" fill="none" stroke="#507479"/><text x="618" y="709" fill="#82e0c4" font-size="18">100% of the stroke    /    contact 2.00 mm</text><text x="48" y="742" fill="#a8c9c4" font-size="16">Enlarged X–Z section at Y0. The flat crosses the join for 23.70 mm along Y.</text>
+</svg>

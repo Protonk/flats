@@ -9,7 +9,7 @@ const text = (x, y, str, size = 18, color = faint, anchor = "start") =>
 const spot = (x, y, r, color) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${color}"/>`;
 const cross = (x, y) => rule(x - 8, y, x + 8, y, pale) + rule(x, y - 8, x, y + 8, pale);
 
-function sheet(number, title, note, body) {
+export function sheet(number, title, note, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
 <title>${title}</title>
 <defs>
@@ -38,7 +38,7 @@ ${body}
 `;
 }
 
-function windowAt(id, x, y, width, height, contents) {
+export function windowAt(id, x, y, width, height, contents) {
   return `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${width}" height="${height}"/></clipPath>
 <g clip-path="url(#${id})"><rect x="${x}" y="${y}" width="${width}" height="${height}" fill="url(#grid)"/>
 ${contents}

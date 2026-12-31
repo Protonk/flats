@@ -1,5 +1,7 @@
 import { limits, rise, stock, tilts } from "./work/trial.mjs";
 import { clearance, cuts } from "./work/draw.mjs";
+import { bridge } from "./work/bridge.mjs";
+import { readTicket } from "./reader.mjs";
 
 if (Deno.args.length > 1 || (Deno.args.length && Deno.args[0] !== "--check")) {
   throw new Error("Expected print.sh [--check]");
@@ -12,6 +14,7 @@ if (!script.trim() || !page.includes(entry) || /<\/script/i.test(script)) {
   throw new Error("Could not embed the bench. Run sh print.sh from the shop.");
 }
 const pages = {
+  "bridge.svg": bridge(readTicket(Deno.readTextFileSync("trials/panel.txt"), { shop: true })),
   "cuts.svg": cuts(stock, limits),
   "clearance.svg": clearance(stock, limits, rise, tilts),
   "bench.html": page.replace(entry, () => "<script>\n" + script + "</script>"),

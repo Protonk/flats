@@ -2,25 +2,22 @@
 
 Start at the [inspection bench](inspection/bench.html). Move the lip until
 it just fails, put it back with the suggested lift, then read the
-[measurement record](measurement.md). The gauges cover three bare
-profiles and one centered arrangement. They have no general knowledge
-of a scene, a joint or an order language.
+[measurement record](measurement.md). The clearance gauge covers one
+centered placement. The [ticket reader](language.md) inspects loose
+cuts and one kind of joined panel in local coordinates.
 
 The [first set](../../production/PLAN.md#after-the-drawing) asks for
 two separate blanks once Sets supplies a drawing and an order. Inspect
 the returned features and tell Sets where its request exceeds the gauges.
-The joint and ticket reader can wait.
+Use [the two hand orders](trials/) for practice while the drawing is open.
 
 ## Shop experiments
 
-1. **Make one fused pair.** Try the [two straight sides](stock.md#joining)
-   on 2 mm stock. Draw the unjoined pieces, the registered patch and a
-   section of the finished joint. Compare beveling before and after fusion.
-   Show how much of the painted face survives. Check for one continuous
-   rigid solid, no hidden water path, no optical seam in identical glass
-   and no new hole. Keep a point contact, a line contact and an accidental
-   overlap as rejected controls. A request to fuse one patch gives no
-   permission for contact elsewhere.
+1. **Check the fused pair.** Compare the [sections](inspection/bridge.svg)
+   with [the calculation](joint.md). The [refusals](work/fuse_test.mjs)
+   include a corner, a line and an overlap. Now look for an optical
+   seam through the joined target. PURE assumes identical transmission.
+   A request to fuse one patch gives no permission for contact elsewhere.
 2. **Use the camera target.** Give the [branch and sand](../photography/)
    finite stock. Register each painting to a face. Show that the clear
    interval carries the same water boundary as the branch. Compare the
@@ -36,10 +33,7 @@ The joint and ticket reader can wait.
    from the required water gap. Check what the [first water trial](../../experiments/attribution.md)
    resolves before fixing any minimum dimensions. Report resource cost
    to the set department, which decides the number of flats.
-4. **Read the ticket last.** Keep the [small vocabulary](language.md)
-   intact. When the loose pair and fused pair are repeatable by hand,
-   use them as acceptance tests for an interpreter. Match dimensions,
-   exposed faces, inspections and refusals to the worked examples.
-   A rejected order should identify its line and the offending geometry.
-   World placement, arbitrary construction and paint stay outside the
-   language.
+4. **Try a fresh order.** Keep [both examples](trials/) as controls.
+   Compare the returned features with the painter's registration.
+   Retain the first refusal with its N line. Take a request for
+   another joint back to the drawing before adding another operation.

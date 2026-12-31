@@ -9,4 +9,4 @@ case "$*" in
      exit 2 ;;
 esac
 deno bundle --quiet --no-remote --no-npm --format iife --platform browser work/bench.mjs |
-  deno run -R=work/bench.html "$permissions" print.mjs "$@"
+  deno run -R=work/bench.html,trials/panel.txt "$permissions" print.mjs "$@"

@@ -44,8 +44,10 @@ thickness and a 0.30 mm wide groove at each face. Our proposed order is
 to fuse the square edges first, then finish the exposed rims. For identical
 glass the buried faces disappear from the optics and from the water.
 Keep the identities of both pieces and their remaining paintable faces.
-The no-holes rule still applies to the finished work. This is a proposed
-construction. The present gauges inspect separate pieces only.
+The no-holes rule still applies to the finished work.
+The [first working order](trials/panel.txt) uses only two rectangles
+with square mating ends. The [section calculation](joint.md) compares
+the two finishing orders. It assumes ideal fusion of the same stock.
 
 ## Ownership
 

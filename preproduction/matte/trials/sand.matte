@@ -1,0 +1,25 @@
+matte 1
+face sand front
+window 120 80
+
+# Pale receiver. Three worn bands and a narrow ruled strip.
+pigment oat reflect .86 .72 .54 transmit 0 0 0
+pigment clay reflect .60 .39 .27 transmit 0 0 0
+pigment chalk reflect .96 .95 .89 transmit 0 0 0
+pigment ink reflect .045 .035 .024 transmit 0 0 0
+fill base wash oat chalk 90 42
+fill warmth solid clay
+fill white solid chalk
+fill scale solid ink
+edge plain sharp
+edge worn feather 1.5
+lasso paper box 120 80 0
+lasso dune polygon -60 -17 -28 -26 13 -15 42 -22 60 -17 60 -19 42 -25 13 -18 -28 -28 -60 -19
+lasso seam box 165 1 .5
+lasso stroke box .28 1 0
+lasso major box .36 2 0
+lay paper base plain at 0 0
+lay dune warmth worn at 0 0 row 3 0 6
+lay seam white plain at 0 12 turn 9
+lay stroke scale plain at -55 -38.6 row 111 1 0
+lay major scale plain at -55 -38 row 12 10 0

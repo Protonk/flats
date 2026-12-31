@@ -11,6 +11,8 @@ the sun and the sky are fixed. [Only water moves in the picture](workshop/commis
 
 [Preproduction](preproduction/) opens with three possible seats and
 [a storyboard for an arch](preproduction/storyboards.md#the-arch).
+[Notes on a production loop](Notes%20on%20a%20production%20loop.md)
+follows a drawing to the shop and back.
 [A photograph of a hole](preproduction/photography/) shows how a lens
 can see past a painted branch.
 The [machine shop](preproduction/machine-shop/) measures the water gap

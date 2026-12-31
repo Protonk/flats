@@ -82,6 +82,12 @@ exposure. Can we tell which print has lost the light?
 
 ## Keeping the pictures
 
+Give [Sets](sets/) the marks we care about and say what can give.
+Record the [order](sets/language.md) with the drawing. Bring the
+plan, elevation and photograph back after the shop returns the
+glass. The [production loop](../Notes%20on%20a%20production%20loop.md)
+can go round again.
+
 Three pictures may eventually stand together. One shows what we want,
 another what we can arrange with glass and paint, and the third what we
 observed when we let the water run. The caption tells us which we are

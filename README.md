@@ -25,6 +25,8 @@ and measures how much of an apricot mark gets back to the camera.
 the camera can't see that still steals light from the picture.
 [Lighting](preproduction/lighting/) tries to light the sand with a
 pink rock. Keep an eye on the sand when the sun can only reach the rock.
+[Sets](preproduction/sets/) moves a painting three turns away from
+the eye. Two gears keep a dot on its mark and recover a lost shadow.
 
 [Experiment I · Photograph a wave](preproduction/ocean-science/crossing.md)
 follows sunlight from a prescribed ripple through two painted sheets

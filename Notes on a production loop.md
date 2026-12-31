@@ -12,8 +12,9 @@ It wants four things.
    we hope the sun can get in. Leave some latitude.
 2. **A construction.** Sets gives the paintings bearings, pivots and
    guides. Gear together the adjustments that ought to travel together.
-   Try a few turns. Photography can follow a sight line through the
-   window and tell us how much painted face we need.
+   Find the range that works and let [Brocot](preproduction/sets/setting.md)
+   find a simple ratio inside it. Photography can follow a sight line
+   through the window and tell us how much painted face we need.
 3. **A requisition.** Send dimensions, stock, finish and any intended
    joint to the [shop](preproduction/machine-shop/). Take back the
    pieces it can make. Find the actual face, edge or seam we meant to

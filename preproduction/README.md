@@ -82,6 +82,18 @@ On the [lighting bench](lighting/plates/bench.html) try **Half turn**
 at each width. Then see how much of a pink rock we can find in the
 light coming off the sand.
 
+## Sets
+
+| One gear | Two gears |
+| --- | --- |
+| [![Both rings in the light](sets/plates/spoiled/quarter.png)](sets/) | [![The ring at the left end of the apricot has gone dark](sets/plates/rings/quarter.png)](sets/) |
+
+[The blocking book](sets/) carries a painting three turns away from
+the camera. One gear keeps the brass dot on its mark. What happened
+to the shadow? Open the [text bench](sets/plates/bench.html) and try
+the second gear. Then see how [the shop's shelf](sets/#hang-it-by-the-bevel)
+hangs on its new hinge.
+
 ## Printing the mood boards
 
 The [catalogue](sources/references.json) holds the credits and reuse terms.

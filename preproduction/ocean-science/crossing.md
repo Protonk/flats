@@ -187,4 +187,4 @@ manifest matched the [pin](../../sources/mathematics.md#a-pulso).
 The extra Lake roots are separate Water examples. No Waterworks
 implementation enters this trial.
 
-[Ocean science](README.md) · [Plan](PLAN.md) · [The coupled comparison](../../experiments/attribution.md)
+[Ocean science](README.md) · [Plan](PLAN.md) · [The coupled comparison](attribution.md)

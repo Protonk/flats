@@ -82,7 +82,7 @@ camera, scenery and paint remain stationary. Machinery outside the
 picture may supply energy to the water. Every changing pattern of
 illumination must have an account of how it got there.
 
-[The laboratory keeps time](choices.md#can-we-take-the-clock-out).
+[The laboratory keeps time](../preproduction/ocean-science/PLAN.md#what-to-keep-across-experiments).
 Give the machinery and the water their present state and a duration.
 The date of the performance has no part to play in it.
 
@@ -107,4 +107,4 @@ reduced motion with a still and a small way to start and stop. Leave time to
 the calculation. There is no appointment to keep with a spectator.
 
 Offer the curious a separate way into the studies. Reserve interventions
-for invited experiments on private copies of a world.
+for invited experiments on [private copies of a world](../preproduction/ocean-science/attribution.md#private-copies).

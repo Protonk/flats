@@ -15,7 +15,7 @@ vary or drop an idea. It takes prints and records from the
 [matte bench](matte.md), [dailies](dailies.md) or the existing studies.
 I want a local Deno library with a shell command under the
 [common requirements](README.md). The order here is a viewing exercise.
-The three [visits](../../workshop/commission.md#the-visit) remain independent.
+The three [visits](../../production/brief.md#the-visit) remain independent.
 
 ## Propose a resemblance
 

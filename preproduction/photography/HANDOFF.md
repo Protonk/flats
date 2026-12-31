@@ -45,7 +45,7 @@ obstruction before changing the lens. Record any loss of reach.
 4. **Test reflected light.** Replace the painted glint with a real
    source of reflected light. Compare clear supports with [glass of
    finite thickness](../../sources/light.md#through-the-opening). Check
-   the paths from sun and camera separately. Try the [first crossing](../../experiments/attribution.md)
+   the paths from sun and camera separately. Try the [first crossing](../ocean-science/attribution.md)
    with a locked camera and exposure. Compare an instant with light
    integrated over 1/125 s. Keep the first dark, green, washed-out
    result. Record any losses in the paint, water, film response or display.

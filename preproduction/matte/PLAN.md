@@ -32,7 +32,7 @@ fixed during a paint comparison.
    metres at the boundary. Follow both paths through water with
    [photography](../photography/bench.md). Keep the seat, aperture,
    exposure and geometry fixed. Compare the dry proof, direct light
-   under a flat surface and a saved [crossing](../../experiments/attribution.md).
+   under a flat surface and a saved [crossing](../ocean-science/attribution.md).
    Closing the slit should change the light without changing the water.
 4. **Test a limit of the paint language.** Save the smallest
    passage that needs a curved lasso, a different join or a fill shared

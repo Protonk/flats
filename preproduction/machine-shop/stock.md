@@ -24,7 +24,7 @@ optical properties of its own are outside this trial.
 The glass is absolutely rigid, stationary and impervious. No amount of
 pressure bends it, shifts it or wears it away. The water must go around
 the whole solid, including every clear interval between strokes of paint.
-The [commission](../../workshop/commission.md#what-stays-put) applies
+The [brief](../../production/brief.md#what-stays-put) applies
 equally to all three scenes.
 
 ## Joining

@@ -14,8 +14,26 @@ Three stills from the [4Fansites Shimmering Expanse gallery](https://wow.4fansit
 
 - [2185 · tables](https://wow.4fansites.de/screenshots/original/2185.jpg). Start at the ochre rims in the foreground. Follow the same horizontal gesture back until the blue has taken nearly everything else away. The purple branching forms cut across several shelves at once.
 - [2191 · columns](https://wow.4fansites.de/screenshots/original/2191.jpg). Look between the two nearest supports. The lintel farther back is still easy to place when the detail on its face is gone. The open water at left makes the depth of the interior much easier to judge.
-- [2184 · entrance](https://wow.4fansites.de/screenshots/original/2184.jpg). Cover the bright bubbles. One continuous piece of pale ground goes from green to pearl to pink between the two rocks. [Three readings of the sand](../studies/sand.md) put numbers to that impression.
+- [2184 · entrance](https://wow.4fansites.de/screenshots/original/2184.jpg). Cover the bright bubbles. One continuous piece of pale ground goes from green to pearl to pink between the two rocks. See the [three readings of the sand](#the-sand-in-frame-2184).
 
 Now [look down on the Abyssal Breach](https://wow.zamimg.com/uploads/screenshots/normal/377409-vashjir-the-abyssal-breach-in-the-abyssal-depths.jpg) (Wowhead screenshot 377409). The bright ring of blue ground gets the hole for free. Cut off the ring mentally. Is there still a drop? In A Precipice we can give the eye only one side of that rim.
 
 These are observations of finished pictures. How much of the color traveled from one object to another in the game is unknown.
+
+### The sand in frame 2184
+
+Read the ground across the cave mouth in [the original JPEG](https://wow.4fansites.de/screenshots/original/2184.jpg).
+
+| From left to right | Center in pixels | Red | Green | Blue |
+| --- | --- | ---: | ---: | ---: |
+| By the green rock | 530, 820 | 90 | 127 | 115 |
+| Short of the middle | 860, 820 | 123 | 137 | 140 |
+| By the pink rock | 1350, 820 | 150 | 140 | 142 |
+
+Each reading is the median of each encoded channel in a 41 × 41 square centered on the given pixel. Start at (0, 0) at top left of the 1920 × 1030 JPEG. Decoded with libjpeg-turbo 3.2.2, eight bits per channel, no resize. Source SHA-256 on 30 December 2026 was `6db94b9707a5896798a9a55e340c4d6804cd10e52aac7e5c4ab42aa85d034345`.
+
+Red changes by sixty counts while green changes by thirteen. All three patches belong to one floor. These are picture values. They cannot tell us whether light bounced off a rock.
+
+[Lighting’s pink rock test](../preproduction/lighting/#3--pink-rock)
+compares one patch with and without reflected light. The differences
+between places in this reference give us no target for that change.

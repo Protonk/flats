@@ -53,7 +53,7 @@ Check the view through the port, the illumination of the set and every
 return path to the camera.
 If the ground supplies a silhouette, shadow or bounce, change the
 basin or the blocking. Keep real obstructions in the calculation.
-The [commission](../../workshop/commission.md#the-basin) applies to
+The [brief](../../production/brief.md#the-basin) applies to
 the sides of the tank and its machinery too.
 
 ## Three ways to build the tank

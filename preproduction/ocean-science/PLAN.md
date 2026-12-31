@@ -7,10 +7,10 @@ The [three fills](README.md) need actual path lengths for a colour comparison.
 ## What to keep across experiments
 
 - Bring the same three readings to each comparison. Measure what
-  happened [in the water, on the card and at the eye](../../experiments/attribution.md).
+  happened [in the water, on the card and at the eye](attribution.md).
   Keep the edit, state, geometry, source, samples, units and linear
   results with the picture. Keep an uneventful result too.
-- [The laboratory keeps time](../../workshop/choices.md#can-we-take-the-clock-out).
+- The laboratory keeps time.
   It can ask for a duration, prescribe a stroke, replay a record and
   open a shutter. Label those interventions. Advance the world from
   its present state, supplied inputs and duration. Give optics a
@@ -162,7 +162,7 @@ The next color study needs one apricot mark at two real distances.
    disappears. No visible shafts or suspended material. Try more
    wavelengths with a measured lamp, paint and camera response before
    trusting a color decision made with three samples.
-5. **Return to the water.** Repeat the [first crossing](../../experiments/attribution.md)
+5. **Return to the water.** Repeat the [first crossing](attribution.md)
    with the same saved surface for the three optical trials. Then
    prescribe the same paddle motion in each production water. Compare
    driver work, wave decay and the last discernible light on the sand

@@ -65,5 +65,5 @@ view and the light.
    Then let each basin evolve from rest under the same prescribed
    stroke, measuring drive work again. Only this second comparison
    can show what the terrain achieved through the water. Keep the
-   [three readings of the crossing](../../experiments/attribution.md)
+   [three readings of the crossing](../ocean-science/attribution.md)
    with the original and revised pictures.

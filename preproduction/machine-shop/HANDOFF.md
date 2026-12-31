@@ -38,7 +38,7 @@ only there. Keep [both worked orders](trials/) as controls.
    Include off-center, skew and edge-to-edge cases beyond the current
    gauge. Report both closest points and the travel needed along a
    chosen adjustment direction. Keep numerical uncertainty separate
-   from the required water gap. Check what the [first water trial](../../experiments/attribution.md)
+   from the required water gap. Check what the [first water trial](../ocean-science/attribution.md)
    resolves before fixing any minimum dimensions. Report resource cost
    to Sets, which decides how many pieces to use.
 

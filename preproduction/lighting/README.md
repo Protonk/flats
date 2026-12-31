@@ -61,7 +61,7 @@ seeing into these shadows is less contrast at their edges.
 | --- | --- |
 | ![Pale painted sand at the foot of a tilted pink panel.](plates/cut.png) | ![A very slight warmth on the sand to the left of the panel.](plates/pink.png) |
 
-[Would we miss the pink?](../../studies/sand.md) Give the full sun
+[Would we miss the pink?](../../sources/reefs.md#the-sand-in-frame-2184) Give the full sun
 to two paintings under level water. Leave the sky off. Make a second
 copy in which the pink paint absorbs the share it would have returned
 to the sand. Keep its shadow and the camera's view of the pink panel

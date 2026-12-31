@@ -25,7 +25,7 @@ The note stays with the drawing when you change the glass or paint.
 The [earlier comparisons](../production/wall.html) include four versions
 of the [overhead Garden study](garden/workshop/). In two of the
 [early layouts](failed-seats.md) a change of viewpoint closed an
-opening by mistake. The [commission](../workshop/commission.md)
+opening by mistake. The [brief](../production/brief.md)
 describes the intended pictures.
 
 ## Photography

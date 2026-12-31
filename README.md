@@ -5,9 +5,9 @@
 Between two painted branches there is a little opening. You can see through
 it. Sunlight gets through it. Water has to go all the way round the glass.
 
-[Garden, The Cathedral and A Precipice](workshop/commission.md) are three
+[Garden, The Cathedral and A Precipice](production/brief.md) are three
 proposed views from inside that arrangement. The camera, the paintings,
-the sun and the sky are fixed. [Only water moves in the picture](workshop/commission.md#what-moves).
+the sun and the sky are fixed. [Only water moves in the picture](production/brief.md#what-moves).
 
 ## The paintings
 
@@ -48,9 +48,9 @@ image. Undo history ends when you close the file.
   of how glass placement affects sight and shadow.
 - [Photograph a wave](preproduction/ocean-science/crossing.md) follows
   sunlight through two painted sheets. The ripple is prescribed.
-  [Did the water do it?](experiments/attribution.md) describes how to
+  [Did the water do it?](preproduction/ocean-science/attribution.md) describes how to
   test the effect of a paddle stroke.
 
 The [film comparisons](sources/cinema.md) include the real shadows of
 painted clouds on a painted planet. A [visit to two underwater worlds](sources/reefs.md)
-led to [three readings of the color of sand](studies/sand.md).
+led to [three readings of the color of sand](sources/reefs.md#the-sand-in-frame-2184).

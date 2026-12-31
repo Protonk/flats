@@ -76,7 +76,7 @@ and a second saltwater trial based on measured dissolved absorption for Garden.
 The amount of that absorption in the pictures is open.
 
 The locations supply reference temperatures. The other water
-properties and the [air above the water](../../workshop/commission.md#what-moves)
+properties and the [air above the water](../../production/brief.md#what-moves)
 are assumptions for the studies.
 
 ### A short wave
@@ -144,4 +144,4 @@ sh preproduction/ocean-science/print.sh --check
 deno test preproduction/ocean-science/work
 ```
 
-[Ocean science plan](PLAN.md) · [Three views](../) · [Commission](../../workshop/commission.md#what-fills-the-set)
+[Ocean science plan](PLAN.md) · [Three views](../) · [Brief](../../production/brief.md#what-fills-the-set)

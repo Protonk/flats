@@ -2,7 +2,7 @@
 
 ## A clear day with the camera underwater
 
-Under [the commission](../workshop/commission.md#what-moves) we solve for
+Under [the brief](../production/brief.md#what-moves) we solve for
 the water and its free surface. Air supplies constant external pressure,
 zero wind stress and a fixed refractive index at each wavelength. Sun and
 sky are steady. The normal to the interface changes as the water moves.

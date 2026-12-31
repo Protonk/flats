@@ -14,7 +14,9 @@ longer piece. Which way does the sand bend now?
 
 The sand has a second job. A passing band of light ought to be able to
 pick out several unrelated objects and still have somewhere quiet to land.
-Whether a pink neighbor colors it at rest is [a question for the paint](../../studies/sand.md).
+Would we miss the pink reflected from a neighboring table? Compare
+[the reference](../../sources/reefs.md#the-sand-in-frame-2184) with
+[Lighting’s test](../lighting/#3--pink-rock).
 
 Start in [warm lagoon water](../ocean-science/#the-first-fills). Look at
 the same apricot on two tables. How far can the second one be before

@@ -1,0 +1,2415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>One fixed sun · Flats lighting</title>
+    <style>
+    * {
+      box-sizing: border-box;
+    }
+    [hidden] {
+      display: none!important;
+    }
+    :root {
+      font: 16px/1.46 system-ui,sans-serif;
+      background: #f4f1e7;
+      color: #113637;
+      --ink: #103f42;
+      --tide: #115758;
+      --faint: #bec9be;
+      --rust: #a43f24;
+      --muted: #486261;
+    }
+    body,
+    figure,
+    p,
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+    }
+    main {
+      max-width: 1180px;
+      margin: auto;
+      padding: 1.25rem clamp(1rem,3.4vw,2.55rem) 2.5rem;
+    }
+    header,
+    footer,
+    .line,
+    .actions,
+    .run,
+    .flags {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .6rem;
+      flex-wrap: wrap;
+    }
+    header,
+    .divider {
+      border-bottom: 1px solid;
+      padding-bottom: .7rem;
+    }
+    .eyebrow,
+    header b,
+    .kicker,
+    legend,
+    h3 {
+      font: 650 .74rem/1.4 system-ui,sans-serif;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    header span,
+    figcaption,
+    .note,
+    footer,
+    small {
+      font-size: .88rem;
+      color: var(--muted);
+    }
+    h1,
+    h2 {
+      font-family: Georgia,serif;
+      font-weight: 400;
+      line-height: 1.06;
+    }
+    h1 {
+      font-size: clamp(2.5rem,5vw,3.65rem);
+      letter-spacing: -.04em;
+      margin: 1.25rem 0 .5rem;
+    }
+    h2 {
+      font-size: clamp(1.85rem,3vw,2.2rem);
+      letter-spacing: -.025em;
+      margin: 0 0 .8rem;
+    }
+    .intro {
+      max-width: 73ch;
+    }
+    button,
+    select,
+    label,
+    input {
+      cursor: pointer;
+      font: inherit;
+    }
+    input {
+      accent-color: var(--tide);
+    }
+    select,
+    button {
+      border: 1px solid #608282;
+      background: transparent;
+      color: var(--ink);
+      border-radius: 3px;
+      min-height: 40px;
+      font-size: .92rem;
+      padding: .35rem .7rem;
+    }
+    button:hover,
+    select:hover {
+      background: #e1e6d9;
+    }
+    button[aria-pressed=true],
+    #play {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: white;
+    }
+    #play:hover {
+      background: var(--tide);
+    }
+    :focus-visible {
+      outline: 3px solid var(--rust);
+      outline-offset: 3px;
+    }
+    :disabled {
+      opacity: .5;
+      cursor: default;
+    }
+    nav {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      margin: 1.3rem 0 1.5rem;
+      gap: 6px;
+    }
+    nav button {
+      text-align: left;
+      font-size: 1rem;
+      padding: .55rem 1rem;
+      min-height: 48px;
+      font-weight: 550;
+    }
+    nav b {
+      font: normal .84rem/1.4 ui-monospace,monospace;
+      color: var(--rust);
+      margin-right: .75rem;
+    }
+    nav [aria-pressed=true] b {
+      color: #f6bc88;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0,2fr) minmax(290px,1fr);
+      gap: clamp(1.3rem,3vw,2.45rem);
+    }
+    #gate {
+      position: relative;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #001918;
+    }
+    #cross {
+      pointer-events: none;
+      position: absolute;
+      display: block;
+      border-radius: 100%;
+      transform: translate(-50%,-50%);
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px #161616,inset 0 0 0 1px #161616;
+      width: 4.2%;
+      aspect-ratio: 1;
+    }
+    figcaption {
+      margin-top: .45rem;
+    }
+    .controls {
+      border-top: 2px solid;
+      padding-top: 1rem;
+    }
+    .kicker {
+      color: var(--rust);
+      margin-bottom: .55rem;
+    }
+    #hint {
+      min-height: 3em;
+      margin-bottom: .85rem;
+    }
+    fieldset {
+      min-width: 0;
+      border: 0;
+      padding: 0;
+      margin: 1rem 0;
+    }
+    legend {
+      padding: 0 0 .45rem;
+    }
+    #slots {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 6px;
+    }
+    #slots button {
+      padding: .3rem;
+    }
+    .check {
+      display: flex;
+      align-items: center;
+      font-size: .94rem;
+      min-height: 38px;
+    }
+    input[type=checkbox] {
+      width: 1.05rem;
+      height: 1.05rem;
+      margin: 0 .5rem 0 0;
+    }
+    output,
+    td,
+    .line b,
+    #ring {
+      font-variant-numeric: tabular-nums;
+    }
+    #motion {
+      border-top: 1px solid var(--faint);
+      margin-top: .8rem;
+      padding-top: .85rem;
+    }
+    #turn {
+      width: 100%;
+      min-height: 2rem;
+      margin: .3rem 0;
+    }
+    .run {
+      flex-wrap: nowrap;
+    }
+    .run button {
+      flex: 1;
+    }
+    #phase {
+      color: var(--rust);
+    }
+    #status {
+      font-size: .92rem;
+      margin-top: .55rem;
+    }
+    #flag {
+      border-block: 1px solid var(--faint);
+      padding: .65rem 0;
+      margin-top: 1rem;
+    }
+    #meter {
+      border-top: 1px solid;
+      margin-top: 1.4rem;
+      padding: 1.05rem 0 1.25rem;
+    }
+    #meter .line {
+      align-items: baseline;
+    }
+    #tools {
+      display: flex;
+      gap: .35rem 1.1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    #tools select {
+      min-width: 10rem;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: .45rem 0 .65rem;
+      text-align: right;
+      table-layout: fixed;
+    }
+    td,
+    th {
+      padding: .45rem .1rem;
+      border-bottom: 1px solid var(--faint);
+    }
+    th:first-child {
+      text-align: left;
+    }
+    th {
+      font-weight: 500;
+    }
+    thead th {
+      font-weight: 600;
+      font-size: .9rem;
+    }
+    td:last-child {
+      font-weight: 650;
+    }
+    td.zero {
+      color: #66807c;
+    }
+    details {
+      border-top: 1px solid var(--faint);
+      padding: .9rem 0;
+    }
+    summary {
+      font-weight: 550;
+      cursor: pointer;
+    }
+    details p {
+      margin: .6rem 0;
+      max-width: 83ch;
+    }
+    footer {
+      border-top: 1px solid;
+      padding-top: .8rem;
+    }
+    @media (max-width:840px) {
+      main {
+        max-width: 752px;
+      }
+      .grid {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .controls {
+        border: 0;
+        padding-top: 0;
+      }
+      #hint {
+        min-height: 0;
+      }
+      nav button {
+        padding: .5rem;
+      }
+      nav b {
+        margin-right: .45rem;
+      }
+    }
+    @media (max-width:650px) {
+      main {
+        padding-top: 1rem;
+      }
+      nav {
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        margin: 1rem 0;
+      }
+      nav button {
+        font-size: .91rem;
+        min-height: 40px;
+      }
+      h1 {
+        margin-top: 1rem;
+      }
+      table {
+        font-size: clamp(.69rem,3.14vw,.92rem);
+        table-layout: auto;
+      }
+      thead th {
+        font-size: inherit;
+      }
+      td,
+      th {
+        padding: .5rem 0;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>Flats &nbsp; / &nbsp; Lighting</b><span>Garden &nbsp; · &nbsp; Test stage</span></header>
+      <h1>One fixed sun</h1>
+      <p
+        class="intro">Four studies of the light that reaches a painting. Watch the picture first. The meter below the frame follows one mark through every change.</p>
+      <nav aria-label="Lighting studies" id="tabs">
+        <button aria-pressed="true"><b>01</b>Shadow</button>
+        <button aria-pressed="false"><b>02</b>Sky</button>
+        <button aria-pressed="false"><b>03</b>Pink rock</button>
+        <button aria-pressed="false"><b>04</b>Reflector</button>
+      </nav>
+      <div class="grid">
+        <figure>
+          <div id="gate">
+            <canvas width="720" height="480" id="print" role="img"
+              aria-label="Two registration rings under a band of sunlight."></canvas>
+            <span id="cross" hidden></span>
+          </div>
+          <figcaption id="legend"></figcaption>
+        </figure>
+        <section class="controls" aria-labelledby="title">
+          <div id="tag" class="kicker"></div>
+          <h2 id="title"></h2>
+          <p id="hint"></p>
+          <fieldset id="aperture">
+            <legend>Painted opening</legend>
+            <div id="slots">
+<button>176 mm</button><button>200 mm</button><button>224 mm</button>
+            </div>
+          </fieldset>
+          <div id="flag" hidden>
+            <div id="daylight">
+              <label
+                class="check"><input type="checkbox" id="sun" checked>Direct sun &nbsp;·&nbsp; 75%</label>
+              <label
+                class="check"><input type="checkbox" id="sky" checked>Diffuse sky &nbsp;·&nbsp; 25%</label>
+              <label class="check"><input type="checkbox" id="sealed">Paint the opening shut</label>
+            </div>
+            <label class="check"
+              id="bounce"><input id="link" type="checkbox" checked>Let the rose light the sand</label>
+          </div>
+          <div id="motion">
+            <div
+              class="line"><label for="turn">Phase at opening</label><output id="phase" for="turn"></output></div>
+            <input type="range" id="turn" min="0" max="96" step="1" value="24">
+            <div class="run">
+<button id="play">Play</button><button id="step">Step</button><button id="half">Half turn</button>
+            </div>
+            <label class="check"><input type="checkbox" id="flat">Hold the surface flat</label>
+          </div>
+          <p id="status"></p>
+        </section>
+      </div>
+      <section id="meter">
+        <div class="line">
+          <h3>Light at the mark</h3>
+          <div id="tools">
+            <select id="marks" aria-label="Meter position"></select>
+            <label class="check"><input type="checkbox" id="pin">Show position</label>
+          </div>
+        </div>
+        <table aria-label="Linear readings and displayed values">
+          <thead>
+            <tr>
+              <th scope="col">Band</th>
+              <th scope="col">Sun</th>
+              <th scope="col">Sky</th>
+              <th scope="col">Rose</th>
+              <th scope="col">Camera</th>
+              <th scope="col">8-bit</th>
+            </tr>
+          </thead>
+          <tbody id="numbers"></tbody>
+        </table>
+        <p class="note" id="caption"></p>
+        <p
+          class="note">Sun, sky and rose are separate contributions at the paint. Camera includes the pigment, the return through water and the fixed exposure. The last column gives the displayed channel.</p>
+      </section>
+      <details>
+        <summary>Follow a light path</summary>
+        <p id="path"></p>
+        <p id="account"></p>
+        <p>All four trials use a fixed solar disc, clean seawater and the same underwater eye. The shutter stays open for 8 ms. The two moving trials prescribe a wave and step it by 1/96 turn per picture. Playback is slowed to inspection speed. The other two trials use a level sea.</p>
+        <p>The bench samples the light more coarsely than the prints. The sun calculation uses a vertical section. The sky covers a hemisphere and the reflection connects finite patches in three dimensions. No light is added at the camera.</p>
+      </details>
+      <footer><span>32 mm &nbsp; · &nbsp; Flat port &nbsp; · &nbsp; 1/125 s</span><span>35 g/kg &nbsp; · &nbsp; 27.3 °C</span></footer>
+      <noscript>This instrument needs JavaScript. Each study also has separate PNG prints.</noscript>
+    </main>
+    <script>
+(() => {
+  // ../photography/work/camera.mjs
+  var shot = {
+    gate: [
+      36,
+      24
+    ],
+    focal: 32,
+    fNumber: 10,
+    airGap: 10,
+    glass: 3,
+    glassIndex: 1.5,
+    waterIndex: 4 / 3,
+    front: 96,
+    back: 1584
+  };
+  var { gate, focal, fNumber, airGap, glass, glassIndex, waterIndex, front, back } = shot;
+  var pupilRadius = focal / (2 * fNumber);
+  function ratio(n, slopeSquared) {
+    return 1 / Math.sqrt(n * n + (n * n - 1) * slopeSquared);
+  }
+
+  // ../ocean-science/work/fills.mjs
+  var seats = [
+    {
+      name: "Garden",
+      celsius: 27.3
+    },
+    {
+      name: "The Cathedral",
+      celsius: 0
+    },
+    {
+      name: "A Precipice",
+      celsius: 12.5
+    }
+  ];
+  var salt = 35;
+  var fresh = [
+    [
+      0,
+      999.9,
+      17.92
+    ],
+    [
+      10,
+      999.5,
+      13.07
+    ],
+    [
+      20,
+      998,
+      10.04
+    ],
+    [
+      25,
+      996.9,
+      8.93
+    ],
+    [
+      30,
+      995.6,
+      8.01
+    ]
+  ];
+  var sea = [
+    [
+      0,
+      1028,
+      18.54
+    ],
+    [
+      10,
+      1027,
+      13.6
+    ],
+    [
+      20,
+      1024.9,
+      10.5
+    ],
+    [
+      25,
+      1023.6,
+      9.37
+    ],
+    [
+      30,
+      1022,
+      8.42
+    ]
+  ];
+  var tension = [
+    [
+      0,
+      75.65,
+      76.5,
+      76.79
+    ],
+    [
+      10,
+      74.22,
+      75.11,
+      75.41
+    ],
+    [
+      20,
+      72.74,
+      73.66,
+      73.97
+    ],
+    [
+      30,
+      71.19,
+      72.15,
+      72.47
+    ]
+  ];
+  function interpolate(rows, t) {
+    const i = rows.findIndex(([end2], j) => j > 0 && t <= end2);
+    const [start, ...a] = rows[i - 1];
+    const [end, ...b] = rows[i];
+    return a.map((v, j) => v + (b[j] - v) * (t - start) / (end - start));
+  }
+  function check(t, s2) {
+    if (!Number.isFinite(t) || t < 0 || t > 30) throw new RangeError("Use 0 to 30 \xB0C");
+    if (s2 !== 0 && s2 !== salt) throw new RangeError("Use 0 or 35 g/kg");
+  }
+  function liquid(t, s2 = salt) {
+    check(t, s2);
+    const [density2, nu] = interpolate(s2 === 0 ? fresh : sea, t);
+    const [zero, low, high] = interpolate(tension, t);
+    return {
+      density: density2,
+      viscosity: nu * 1e-7,
+      tension: (s2 === 0 ? zero : (low + high) / 2) * 1e-3
+    };
+  }
+  function index(t, s2, nm) {
+    check(t, s2);
+    if (!Number.isFinite(nm) || nm < 400 || nm > 700) throw new RangeError("Use 400 to 700 nm");
+    return 1.31405 + (1779e-7 - 105e-8 * t + 16e-9 * t * t) * s2 - 202e-8 * t * t + (15.868 + 0.01155 * s2 - 423e-5 * t) / nm - 4382 / nm ** 2 + 1145500 / nm ** 3;
+  }
+
+  // ../ocean-science/work/light.mjs
+  var water = [
+    {
+      nm: 440,
+      absorption: 635e-5,
+      scattering: 39e-4
+    },
+    {
+      nm: 550,
+      absorption: 0.0565,
+      scattering: 15e-4
+    },
+    {
+      nm: 640,
+      absorption: 0.3108,
+      scattering: 76e-5
+    }
+  ];
+  var median = 0.05;
+  var relative = (nm) => Math.exp(0.0135 * (440 - nm));
+  function sample(name2, salts, a440) {
+    const bands2 = water.map(({ nm, absorption, scattering }) => {
+      const out = scattering * (salts === 0 ? 1 : 1.3);
+      const dissolved = a440 * relative(nm);
+      return {
+        nm,
+        absorption,
+        out,
+        dissolved,
+        extinction: absorption + out + dissolved
+      };
+    });
+    return {
+      name: name2,
+      salts,
+      a440,
+      bands: bands2
+    };
+  }
+  function samples(a440 = median) {
+    if (!Number.isFinite(a440) || a440 < 0 || a440 > 0.1) {
+      throw new RangeError("Use dissolved absorption at 440 nm from 0 to 0.1 per metre");
+    }
+    return [
+      sample("Fresh water", 0, 0),
+      sample("Clean seawater", salt, 0),
+      sample("Reef trial", salt, a440)
+    ];
+  }
+
+  // ../ocean-science/work/sun.mjs
+  var span = 0.52;
+  var width = 0.48;
+  var stop = 0.1;
+  var bottom = 0.9;
+  var tilt = Math.tan(Math.PI / 18);
+  var along = Math.hypot(1, tilt);
+  var sea2 = samples()[1];
+  var bands = sea2.bands.toReversed().map(({ nm, extinction }) => ({
+    nm,
+    extinction,
+    n: index(seats[0].celsius, sea2.salts, nm)
+  }));
+  function sun(count) {
+    if (!Number.isSafeInteger(count) || count < 1) throw new RangeError("Choose positive solar samples");
+    const radius = 1919 / 2 * Math.PI / (180 * 3600);
+    return Array.from({
+      length: count
+    }, (_, i) => {
+      const theta = Math.PI * (i + 1) / (count + 1);
+      const beta = count === 1 ? 0 : radius * Math.cos(theta);
+      return {
+        sin: Math.sin(beta),
+        cos: Math.cos(beta),
+        weight: 2 * Math.sin(theta) ** 2 / (count + 1)
+      };
+    });
+  }
+  function ray(x, { height: height2, slope }, { sin, cos }, n) {
+    const normal = Math.sqrt(1 + slope * slope);
+    const ci = (cos + slope * sin) / normal;
+    const st = (sin - slope * cos) / (normal * n);
+    const ct = Math.sqrt(1 - st * st);
+    const q = (slope * ct + st) / (ct - slope * st);
+    const upper = (x + q * (height2 + stop)) / (1 + tilt * q);
+    if (!(ci > 0 && ct > slope * st && bottom > stop - tilt * upper && stop - tilt * upper > -height2)) {
+      throw new RangeError("Expected a lit surface and two ordered downward crossings");
+    }
+    const rs = (ci - n * ct) / (ci + n * ct), rp = (n * ci - ct) / (n * ci + ct);
+    return {
+      upper,
+      land: x + q * (height2 + bottom),
+      q,
+      reflected: (rs * rs + rp * rp) / 2
+    };
+  }
+  function readStop(mask, upper, out) {
+    mask.read(upper * along * 1e3, 0, out);
+  }
+  function spread(bins, left, right, power) {
+    const a = Math.min(left, right), b = Math.max(left, right);
+    if (a >= bins.length || b < 0) return power;
+    if (a === b) {
+      bins[Math.floor(a)] += power;
+      return 0;
+    }
+    const lo = Math.max(0, a), hi = Math.min(bins.length, b);
+    for (let j = Math.floor(lo); j < hi; j++) {
+      bins[j] += power * ((Math.min(hi, j + 1) - Math.max(lo, j)) / (b - a));
+    }
+    return power * ((lo - a + (b - hi)) / (b - a));
+  }
+  function cast(points, source, mask, band, account2, count) {
+    const { n, extinction } = bands[band];
+    const { bins } = account2;
+    const dx = span / (points.length - 1), scale = bins.length / width;
+    const weight = source.weight / count, tangent = source.sin / source.cos;
+    const paint = new Float64Array(6);
+    function clear(x) {
+      readStop(mask, x, paint);
+      const p = paint[3 + band];
+      if (p !== 0 && p !== 1) throw new RangeError("Use a binary calibration stop");
+      return p;
+    }
+    let left = ray(-span / 2, points[0], source, n);
+    let before = clear(left.upper);
+    for (let i = 1; i < points.length; i++) {
+      const right = ray(i * dx - span / 2, points[i], source, n);
+      const dz = points[i].height - points[i - 1].height;
+      const incoming = weight * (dx + dz * tangent);
+      if (!(incoming > 0)) throw new RangeError("Folded or shadowed air-side interval");
+      const bounced = incoming * (left.reflected + right.reflected) / 2;
+      const w = incoming - bounced;
+      const upper = (left.upper + right.upper) / 2;
+      const depth2 = stop - tilt * upper;
+      const height2 = (points[i].height + points[i - 1].height) / 2;
+      const q = (left.q + right.q) / 2;
+      const loss = extinction * Math.sqrt(1 + q * q);
+      const u = Math.exp(-loss * (height2 + depth2));
+      const after = clear(right.upper);
+      let p = before, a = left.land, b = right.land;
+      if (before !== after) {
+        let lo = 0, hi = 1;
+        for (let j = 0; j < 32; j++) {
+          const mid = (lo + hi) / 2;
+          if (clear(left.upper + mid * (right.upper - left.upper)) === before) lo = mid;
+          else hi = mid;
+        }
+        const f = (lo + hi) / 2;
+        if (before) {
+          p = f;
+          b = a + f * (b - a);
+        } else {
+          p = 1 - f;
+          a += f * (b - a);
+        }
+      }
+      const v = Math.exp(-loss * (bottom - depth2));
+      account2.incident += incoming;
+      account2.reflected += bounced;
+      account2.first += w * (1 - u);
+      account2.blocked += w * u * (1 - p);
+      account2.second += w * u * p * (1 - v);
+      if (p > 0) {
+        if (right.land < left.land) account2.reversed += w * u * p * v;
+        account2.miss += spread(bins, (a + width / 2) * scale, (b + width / 2) * scale, w * u * p * v);
+      }
+      before = after;
+      left = right;
+    }
+  }
+  function expose(surfaces, mask, { cells = 2600, disc = 17, bins = 960 } = {}) {
+    if (!Array.isArray(surfaces) || !surfaces.length || !Number.isSafeInteger(cells) || cells < 4 || !Number.isSafeInteger(bins) || bins < 1) {
+      throw new RangeError("Use at least one surface, four input cells and one output bin");
+    }
+    const sources = sun(disc);
+    const records = bands.map(({ nm }) => ({
+      nm,
+      incident: 0,
+      reflected: 0,
+      first: 0,
+      blocked: 0,
+      second: 0,
+      reversed: 0,
+      miss: 0,
+      bins: new Float64Array(bins)
+    }));
+    for (const at of surfaces) {
+      const points = Array.from({
+        length: cells + 1
+      }, (_, i) => at(i * (span / cells) - span / 2));
+      for (const source of sources) {
+        records.forEach((record, k) => cast(points, source, mask, k, record, surfaces.length));
+      }
+    }
+    for (const r of records) {
+      r.arrived = r.bins.reduce((a, b) => a + b, 0);
+      r.residual = r.incident - (r.reflected + r.first + r.blocked + r.second + r.miss + r.arrived);
+      for (let j = 0; j < bins; j++) r.bins[j] *= bins / width;
+    }
+    return records;
+  }
+
+  // ../ocean-science/work/seat.mjs
+  var distance = 435;
+  function throughPort(x, y, depth2 = distance, index3 = bands[1].n) {
+    const u = x / shot.focal, v = y / shot.focal;
+    const r2 = u * u + v * v;
+    const wet = ratio(index3, r2);
+    const reach = shot.airGap + shot.glass * ratio(shot.glassIndex, r2) + depth2 * wet;
+    return {
+      x: u * reach,
+      y: v * reach,
+      path: depth2 * Math.sqrt(1 + r2 * wet * wet) / 1e3
+    };
+  }
+  var gain = 0.46;
+  function encode(linear) {
+    const l = Math.min(1, Math.max(0, linear));
+    return Math.round(255 * (l <= 31308e-7 ? 12.92 * l : 1.055 * l ** (1 / 2.4) - 0.055));
+  }
+  function illumination(bins, x) {
+    const p = (x / (1e3 * width) + 0.5) * bins.length - 0.5;
+    const i = Math.floor(p);
+    if (i < 0 || i + 1 >= bins.length) throw new RangeError("Reading outside the card");
+    return bins[i] + (p - i) * (bins[i + 1] - bins[i]);
+  }
+
+  // ../ocean-science/trials/shutter.matte
+  var shutter_default = "matte 1\nface proof front\nwindow 800 800\n\n# The empty strip between the bars is still glass.\npigment black reflect 0 0 0 transmit 0 0 0\nlasso stop box 300 800 0\nfill ink solid black\nedge hard sharp\nlay stop ink hard at -250 0\nlay stop ink hard at 250 0\n";
+
+  // ../ocean-science/trials/receiver.matte
+  var receiver_default = "matte 1\nface proof front\nwindow 480 320\n\n# Sounding card. Two tongues of sand seen across the tide line.\npigment chalk reflect .94 .94 .94 transmit 0 0 0\npigment apricot reflect .97 .352 .133 transmit 0 0 0\npigment kelp reflect .009 .052 .049 transmit 0 0 0\npigment bottle reflect .019 .139 .116 transmit 0 0 0\npigment ink reflect .003 .018 .026 transmit 0 0 0\npigment mint reflect .19 .57 .42 transmit 0 0 0\npigment brass reflect .81 .53 .16 transmit 0 0 0\nfill ground wash kelp bottle 235 75\nfill white solid chalk\nfill fruit solid apricot\nfill shadow solid ink\nfill foam solid mint\nfill metal solid brass\nfill ruling bands ink bottle 3 .54 68\nedge cut sharp\nedge key rim 1.25 ink\nedge line rim .95 mint\nedge bright rim .85 brass\n\nlasso page box 480 320 0\nlasso bank box 296 62 31\nlasso passage box 270 42 21\nlasso pool box 146 15 7.5\nlasso curl box 105 6 3\nlasso channel box 80 2 1\nlasso tick box .85 3 0\nlasso major box 1.3 7 0\nlasso hub disc 5\nlasso pin disc 2\nlasso bead disc 1.3\n\nlay page ground cut at 0 0\nlay bank ruling line at -23 41 turn 5\nlay bank shadow bright at 23 -41 turn 5\nlay passage white key at -18 35\nlay passage fruit key at 18 -35\n\n# Two hooked ends and a pair of shoals outside the readings.\nlay pool ground cut at -133 54 turn 8\nlay pool ground cut at 133 -54 turn 8\nlay curl foam cut at -115 65 turn 8\nlay curl metal cut at 115 -65 turn 8\nlay channel shadow cut at -128 64 turn 8\nlay channel shadow cut at 128 -64 turn 8\nlay hub shadow bright at 97 35\nlay hub shadow line at -97 -35\nlay pin metal cut at 97 35\nlay pin foam cut at -97 -35\n\n# A 5 mm comb with a longer tooth every 25 mm.\nlay tick foam cut at -100 0 row 41 5 0\nlay major white cut at -100 0 row 9 25 0\nlay bead metal cut at 0 7\nlay bead white cut at 0 -7\n";
+
+  // ../matte/work/parse.mjs
+  var MAX_SOURCE = 64 * 1024;
+  var MAX_POLYGON_VERTICES = 64;
+  var MAX_MARKS = 512;
+  var ParseError = class extends Error {
+    constructor(line2, column, reason) {
+      super(`line ${line2}, column ${column}: ${reason}`);
+      this.name = "ParseError";
+      this.line = line2;
+      this.column = column;
+      this.reason = reason;
+    }
+  };
+  function fail(line2, column, reason) {
+    throw new ParseError(line2, column, reason);
+  }
+  function lexLine(text, lineNumber) {
+    const tokens = [];
+    const content = text.split("#", 1)[0];
+    const pattern = /\S+/g;
+    for (const match of content.matchAll(pattern)) {
+      tokens.push({
+        text: match[0],
+        column: match.index + 1
+      });
+    }
+    return {
+      tokens,
+      line: lineNumber
+    };
+  }
+  var ID = /^[A-Za-z][A-Za-z0-9_-]*$/;
+  var NUMBER = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/;
+  function readName(t, line2, what = "identifier") {
+    if (!t || !ID.test(t.text)) fail(line2, t?.column ?? 1, `expected ${what}`);
+    return t.text;
+  }
+  function readNumber(t, line2, what = "number") {
+    if (!t || !NUMBER.test(t.text)) fail(line2, t?.column ?? 1, `expected ${what}`);
+    const value2 = Number(t.text);
+    if (!Number.isFinite(value2)) fail(line2, t.column, `${what} must be finite`);
+    if (value2 === 0 && /[1-9]/.test(t.text)) {
+      fail(line2, t.column, `${what} underflows to zero`);
+    }
+    if (Math.abs(value2) > 1e6) fail(line2, t.column, `${what} magnitude must be at most 1000000`);
+    if (value2 !== 0 && Math.abs(value2) < 1e-9) {
+      fail(line2, t.column, `${what} magnitude must be at least 0.000000001 or zero`);
+    }
+    return value2;
+  }
+  function rotation(degrees) {
+    const normalized = (degrees % 360 + 360) % 360;
+    if (normalized % 90 === 0) {
+      const quarter = normalized / 90;
+      return [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ][quarter];
+    }
+    const radians = normalized * Math.PI / 180;
+    return [
+      Math.cos(radians),
+      Math.sin(radians)
+    ];
+  }
+  function exactCount(tokens, count, line2, description) {
+    if (tokens.length < count) {
+      fail(line2, tokens.at(-1)?.column + tokens.at(-1)?.text.length || 1, `incomplete ${description}`);
+    }
+    if (tokens.length > count) fail(line2, tokens[count].column, `unexpected token ${tokens[count].text}`);
+  }
+  function pointOnSegment(p, a, b) {
+    const cross = (p[0] - a[0]) * (b[1] - a[1]) - (p[1] - a[1]) * (b[0] - a[0]);
+    return cross === 0 && p[0] >= Math.min(a[0], b[0]) && p[0] <= Math.max(a[0], b[0]) && p[1] >= Math.min(a[1], b[1]) && p[1] <= Math.max(a[1], b[1]);
+  }
+  function orientation(a, b, c2) {
+    const value2 = (b[0] - a[0]) * (c2[1] - a[1]) - (b[1] - a[1]) * (c2[0] - a[0]);
+    return Math.sign(value2);
+  }
+  function segmentsIntersect(a, b, c2, d) {
+    const o1 = orientation(a, b, c2);
+    const o2 = orientation(a, b, d);
+    const o3 = orientation(c2, d, a);
+    const o4 = orientation(c2, d, b);
+    return o1 * o2 < 0 && o3 * o4 < 0 || o1 === 0 && pointOnSegment(c2, a, b) || o2 === 0 && pointOnSegment(d, a, b) || o3 === 0 && pointOnSegment(a, c2, d) || o4 === 0 && pointOnSegment(b, c2, d);
+  }
+  function validatePolygon(points, line2, column) {
+    let twiceArea = 0;
+    for (let i = 0; i < points.length; i++) {
+      const a = points[i];
+      const b = points[(i + 1) % points.length];
+      if (a[0] === b[0] && a[1] === b[1]) {
+        fail(line2, column, "polygon has a repeated adjacent vertex");
+      }
+      twiceArea += a[0] * b[1] - b[0] * a[1];
+    }
+    if (!Number.isFinite(twiceArea) || twiceArea === 0) {
+      fail(line2, column, "polygon must have nonzero finite area");
+    }
+    for (let i = 0; i < points.length; i++) {
+      const a = points[i];
+      const b = points[(i + 1) % points.length];
+      for (let j = i + 1; j < points.length; j++) {
+        const c2 = points[j];
+        const d = points[(j + 1) % points.length];
+        if (j === i + 1 || i === 0 && j === points.length - 1) continue;
+        if (segmentsIntersect(a, b, c2, d)) {
+          fail(line2, column, "polygon must be simple without crossing or touching edges");
+        }
+      }
+    }
+  }
+  function parse(source) {
+    if (typeof source !== "string") throw new TypeError("source must be a string");
+    if (source.length > MAX_SOURCE) {
+      const start = source.slice(0, MAX_SOURCE).split("\n");
+      fail(start.length, start.at(-1).length + 1, `source exceeds ${MAX_SOURCE} characters`);
+    }
+    const lines = source.split(/\r?\n/).map((raw, index3) => lexLine(raw, index3 + 1)).filter(({ tokens }) => tokens.length > 0);
+    let cursor = 0;
+    function header(keyword, count) {
+      const entry = lines[cursor++];
+      if (!entry) fail(source.split(/\r?\n/).length, 1, `expected ${keyword} header`);
+      const { tokens, line: line2 } = entry;
+      if (tokens[0].text !== keyword) fail(line2, tokens[0].column, `expected ${keyword} header`);
+      exactCount(tokens, count, line2, `${keyword} header`);
+      return {
+        tokens,
+        line: line2
+      };
+    }
+    const versionLine = header("matte", 2);
+    if (versionLine.tokens[1].text !== "1") {
+      fail(versionLine.line, versionLine.tokens[1].column, "only matte version 1 is supported");
+    }
+    const faceLine = header("face", 3);
+    const faceName = readName(faceLine.tokens[1], faceLine.line, "face name");
+    const side = faceLine.tokens[2].text;
+    if (side !== "front" && side !== "back") {
+      fail(faceLine.line, faceLine.tokens[2].column, "face side must be front or back");
+    }
+    const windowLine = header("window", 3);
+    const width2 = readNumber(windowLine.tokens[1], windowLine.line, "window width");
+    const height2 = readNumber(windowLine.tokens[2], windowLine.line, "window height");
+    if (!(width2 > 0)) fail(windowLine.line, windowLine.tokens[1].column, "window width must be positive");
+    if (!(height2 > 0)) {
+      fail(windowLine.line, windowLine.tokens[2].column, "window height must be positive");
+    }
+    const pigments = /* @__PURE__ */ new Map([
+      [
+        "clear",
+        {
+          name: "clear",
+          reflect: [
+            0,
+            0,
+            0
+          ],
+          transmit: [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    ]);
+    const lassos = /* @__PURE__ */ new Map();
+    const fills = /* @__PURE__ */ new Map();
+    const edges = /* @__PURE__ */ new Map();
+    const marks = [];
+    function unique(name2, line2, column) {
+      if ([
+        pigments,
+        lassos,
+        fills,
+        edges
+      ].some((group) => group.has(name2))) {
+        fail(line2, column, `name ${name2} is already declared or reserved`);
+      }
+    }
+    function pigment(name2, line2, column) {
+      const value2 = pigments.get(name2);
+      if (!value2) fail(line2, column, `unknown earlier pigment ${name2}`);
+      return value2;
+    }
+    function take2(lineEntry, n, description) {
+      const { tokens, line: line2 } = lineEntry;
+      exactCount(tokens, n, line2, description);
+      return tokens;
+    }
+    for (; cursor < lines.length; cursor++) {
+      const entry = lines[cursor];
+      const { tokens, line: line2 } = entry;
+      const command = tokens[0].text;
+      if (command === "pigment") {
+        take2(entry, 10, "pigment declaration");
+        const name2 = readName(tokens[1], line2, "pigment name");
+        unique(name2, line2, tokens[1].column);
+        if (tokens[2].text !== "reflect") fail(line2, tokens[2].column, "expected reflect");
+        if (tokens[6].text !== "transmit") fail(line2, tokens[6].column, "expected transmit");
+        const reflect2 = tokens.slice(3, 6).map((t) => readNumber(t, line2, "reflectance fraction"));
+        const transmit2 = tokens.slice(7, 10).map((t) => readNumber(t, line2, "transmittance fraction"));
+        for (const [label, values, start] of [
+          [
+            "reflectance",
+            reflect2,
+            3
+          ],
+          [
+            "transmittance",
+            transmit2,
+            7
+          ]
+        ]) {
+          for (let i = 0; i < 3; i++) {
+            if (values[i] < 0 || values[i] > 1) {
+              fail(line2, tokens[start + i].column, `${label} fraction must be between 0 and 1`);
+            }
+          }
+        }
+        for (let i = 0; i < 3; i++) {
+          if (reflect2[i] + transmit2[i] > 1) {
+            fail(line2, tokens[7 + i].column, "reflectance plus transmittance must be at most 1 per band");
+          }
+        }
+        pigments.set(name2, {
+          name: name2,
+          reflect: reflect2,
+          transmit: transmit2
+        });
+        continue;
+      }
+      if (command === "lasso") {
+        if (tokens.length < 4) {
+          fail(line2, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete lasso declaration");
+        }
+        const name2 = readName(tokens[1], line2, "lasso name");
+        unique(name2, line2, tokens[1].column);
+        const shape2 = tokens[2].text;
+        if (shape2 === "disc") {
+          take2(entry, 4, "disc lasso");
+          const radius = readNumber(tokens[3], line2, "radius");
+          if (!(radius > 0)) fail(line2, tokens[3].column, "disc radius must be positive");
+          lassos.set(name2, {
+            name: name2,
+            kind: "disc",
+            radius
+          });
+        } else if (shape2 === "box") {
+          take2(entry, 6, "box lasso");
+          const boxWidth = readNumber(tokens[3], line2, "box width");
+          const boxHeight = readNumber(tokens[4], line2, "box height");
+          const radius = readNumber(tokens[5], line2, "corner radius");
+          if (!(boxWidth > 0)) fail(line2, tokens[3].column, "box width must be positive");
+          if (!(boxHeight > 0)) fail(line2, tokens[4].column, "box height must be positive");
+          if (radius < 0 || radius > Math.min(boxWidth, boxHeight) / 2) {
+            fail(line2, tokens[5].column, "corner radius must be between 0 and half the shorter side");
+          }
+          lassos.set(name2, {
+            name: name2,
+            kind: "box",
+            width: boxWidth,
+            height: boxHeight,
+            radius
+          });
+        } else if (shape2 === "polygon") {
+          const coordinates = tokens.slice(3);
+          if (coordinates.length % 2 !== 0) {
+            fail(line2, coordinates.at(-1).column, "polygon needs x/y pairs");
+          }
+          const count = coordinates.length / 2;
+          if (count < 3) fail(line2, tokens[2].column, "polygon needs at least 3 vertices");
+          if (count > MAX_POLYGON_VERTICES) {
+            fail(line2, coordinates[MAX_POLYGON_VERTICES * 2].column, `polygon exceeds ${MAX_POLYGON_VERTICES} vertices`);
+          }
+          const points = [];
+          for (let i = 0; i < coordinates.length; i += 2) {
+            points.push([
+              readNumber(coordinates[i], line2, "polygon x coordinate"),
+              readNumber(coordinates[i + 1], line2, "polygon y coordinate")
+            ]);
+          }
+          validatePolygon(points, line2, tokens[2].column);
+          lassos.set(name2, {
+            name: name2,
+            kind: "polygon",
+            points
+          });
+        } else {
+          fail(line2, tokens[2].column, "lasso shape must be disc, box, or polygon");
+        }
+        continue;
+      }
+      if (command === "fill") {
+        if (tokens.length < 4) {
+          fail(line2, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete fill declaration");
+        }
+        const name2 = readName(tokens[1], line2, "fill name");
+        unique(name2, line2, tokens[1].column);
+        const type = tokens[2].text;
+        if (type === "solid") {
+          take2(entry, 4, "solid fill");
+          fills.set(name2, {
+            name: name2,
+            kind: "solid",
+            p: pigment(readName(tokens[3], line2, "pigment name"), line2, tokens[3].column)
+          });
+        } else if (type === "bands") {
+          take2(entry, 8, "bands fill");
+          const p = pigment(readName(tokens[3], line2, "pigment name"), line2, tokens[3].column);
+          const q = pigment(readName(tokens[4], line2, "pigment name"), line2, tokens[4].column);
+          const period = readNumber(tokens[5], line2, "band period");
+          const duty = readNumber(tokens[6], line2, "band duty");
+          const angle2 = readNumber(tokens[7], line2, "band angle");
+          if (!(period > 0)) fail(line2, tokens[5].column, "band period must be positive");
+          if (!(duty > 0 && duty < 1)) fail(line2, tokens[6].column, "band duty must be between 0 and 1");
+          fills.set(name2, {
+            name: name2,
+            kind: "bands",
+            p,
+            q,
+            period,
+            duty,
+            angle: angle2
+          });
+        } else if (type === "wash") {
+          take2(entry, 7, "wash fill");
+          const p = pigment(readName(tokens[3], line2, "pigment name"), line2, tokens[3].column);
+          const q = pigment(readName(tokens[4], line2, "pigment name"), line2, tokens[4].column);
+          const span2 = readNumber(tokens[5], line2, "wash span");
+          const angle2 = readNumber(tokens[6], line2, "wash angle");
+          if (!(span2 > 0)) fail(line2, tokens[5].column, "wash span must be positive");
+          fills.set(name2, {
+            name: name2,
+            kind: "wash",
+            p,
+            q,
+            span: span2,
+            angle: angle2
+          });
+        } else {
+          fail(line2, tokens[2].column, "fill type must be solid, bands, or wash");
+        }
+        continue;
+      }
+      if (command === "edge") {
+        if (tokens.length < 3) {
+          fail(line2, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete edge declaration");
+        }
+        const name2 = readName(tokens[1], line2, "edge name");
+        unique(name2, line2, tokens[1].column);
+        const type = tokens[2].text;
+        if (type === "sharp") {
+          take2(entry, 3, "sharp edge");
+          edges.set(name2, {
+            name: name2,
+            kind: "sharp"
+          });
+        } else if (type === "feather") {
+          take2(entry, 4, "feather edge");
+          const edgeWidth = readNumber(tokens[3], line2, "feather width");
+          if (!(edgeWidth > 0)) fail(line2, tokens[3].column, "feather width must be positive");
+          edges.set(name2, {
+            name: name2,
+            kind: "feather",
+            width: edgeWidth
+          });
+        } else if (type === "rim") {
+          take2(entry, 5, "rim edge");
+          const edgeWidth = readNumber(tokens[3], line2, "rim width");
+          const p = pigment(readName(tokens[4], line2, "pigment name"), line2, tokens[4].column);
+          if (!(edgeWidth > 0)) fail(line2, tokens[3].column, "rim width must be positive");
+          edges.set(name2, {
+            name: name2,
+            kind: "rim",
+            width: edgeWidth,
+            p
+          });
+        } else {
+          fail(line2, tokens[2].column, "edge type must be sharp, rim, or feather");
+        }
+        continue;
+      }
+      if (command === "lay") {
+        if (tokens.length < 7) {
+          fail(line2, tokens.at(-1).column + tokens.at(-1).text.length, "incomplete lay placement");
+        }
+        const lassoName = readName(tokens[1], line2, "lasso name");
+        const fillName = readName(tokens[2], line2, "fill name");
+        const edgeName = readName(tokens[3], line2, "edge name");
+        const lasso = lassos.get(lassoName);
+        const fill = fills.get(fillName);
+        const edge = edges.get(edgeName);
+        if (!lasso) fail(line2, tokens[1].column, `unknown earlier lasso ${lassoName}`);
+        if (!fill) fail(line2, tokens[2].column, `unknown earlier fill ${fillName}`);
+        if (!edge) fail(line2, tokens[3].column, `unknown earlier edge ${edgeName}`);
+        if (tokens[4].text !== "at") fail(line2, tokens[4].column, "expected at");
+        const x = readNumber(tokens[5], line2, "placement x");
+        const y = readNumber(tokens[6], line2, "placement y");
+        let angle2 = 0;
+        let mode = null;
+        let pos = 7;
+        if (tokens[pos]?.text === "turn") {
+          if (!tokens[pos + 1]) fail(line2, tokens[pos].column + 4, "expected placement angle");
+          angle2 = readNumber(tokens[pos + 1], line2, "placement angle");
+          pos += 2;
+        }
+        if (tokens[pos]) {
+          const kind = tokens[pos++].text;
+          if (kind === "row") {
+            if (tokens.length !== pos + 3) {
+              fail(line2, tokens[pos]?.column ?? tokens.at(-1).column, "row needs count, dx, and dy");
+            }
+            const count2 = readNumber(tokens[pos], line2, "row count");
+            const dx = readNumber(tokens[pos + 1], line2, "row dx");
+            const dy = readNumber(tokens[pos + 2], line2, "row dy");
+            if (!Number.isSafeInteger(count2) || count2 < 1) {
+              fail(line2, tokens[pos].column, "row count must be a positive integer");
+            }
+            mode = {
+              type: "row",
+              count: count2,
+              dx,
+              dy
+            };
+          } else if (kind === "orbit") {
+            if (tokens.length !== pos + 4) {
+              fail(line2, tokens[pos]?.column ?? tokens.at(-1).column, "orbit needs count, stepDegrees, cx, and cy");
+            }
+            const count2 = readNumber(tokens[pos], line2, "orbit count");
+            const step2 = readNumber(tokens[pos + 1], line2, "orbit step angle");
+            const cx = readNumber(tokens[pos + 2], line2, "orbit center x");
+            const cy = readNumber(tokens[pos + 3], line2, "orbit center y");
+            if (!Number.isSafeInteger(count2) || count2 < 1) {
+              fail(line2, tokens[pos].column, "orbit count must be a positive integer");
+            }
+            mode = {
+              type: "orbit",
+              count: count2,
+              step: step2,
+              cx,
+              cy
+            };
+          } else {
+            fail(line2, tokens[pos - 1].column, "expected row or orbit");
+          }
+        }
+        const count = mode?.count ?? 1;
+        if (marks.length + count > MAX_MARKS) {
+          fail(line2, tokens[0].column, `expanded placements exceed ${MAX_MARKS} marks`);
+        }
+        for (let copy = 0; copy < count; copy++) {
+          let markX = x;
+          let markY = y;
+          let markAngle = angle2;
+          if (mode?.type === "row") {
+            markX += copy * mode.dx;
+            markY += copy * mode.dy;
+          } else if (copy > 0 && mode?.type === "orbit") {
+            const turn = copy * mode.step;
+            const [cosine, sine] = rotation(turn);
+            const dx = x - mode.cx;
+            const dy = y - mode.cy;
+            markX = mode.cx + dx * cosine - dy * sine;
+            markY = mode.cy + dx * sine + dy * cosine;
+            markAngle += turn;
+          }
+          if (!Number.isFinite(markX) || !Number.isFinite(markY) || !Number.isFinite(markAngle)) {
+            fail(line2, tokens[5].column, "placement expansion produced a nonfinite coordinate or angle");
+          }
+          marks.push({
+            lasso,
+            fill,
+            edge,
+            x: markX,
+            y: markY,
+            angle: markAngle,
+            line: line2,
+            copy
+          });
+        }
+        continue;
+      }
+      fail(line2, tokens[0].column, `unsupported statement ${command}`);
+    }
+    if (marks.length === 0) fail(lines.at(-1)?.line ?? 1, 1, "at least one lay placement is required");
+    return {
+      version: 1,
+      face: {
+        name: faceName,
+        side
+      },
+      width: width2,
+      height: height2,
+      marks
+    };
+  }
+
+  // ../matte/work/paint.mjs
+  var clamp = (x) => Math.max(0, Math.min(1, x));
+  function polygon(points) {
+    const sides = points.map(([x, y], i) => {
+      const [u, v] = points[(i + 1) % points.length];
+      const dx = u - x, dy = v - y;
+      return {
+        x,
+        y,
+        dx,
+        dy,
+        v,
+        length2: dx * dx + dy * dy
+      };
+    });
+    return (x, y) => {
+      let d2 = Infinity, inside = false;
+      for (const e of sides) {
+        const a = x - e.x, b = y - e.y;
+        const t = clamp((a * e.dx + b * e.dy) / e.length2);
+        d2 = Math.min(d2, (a - t * e.dx) ** 2 + (b - t * e.dy) ** 2);
+        if (e.y > y !== e.v > y && a < b * e.dx / e.dy) inside = !inside;
+      }
+      return inside ? Math.sqrt(d2) : -Math.sqrt(d2);
+    };
+  }
+  function shape(lasso) {
+    const { radius, width: width2, height: height2, points } = lasso;
+    switch (lasso.kind) {
+      case "disc":
+        return {
+          reach: radius,
+          inset: (x, y) => radius - Math.sqrt(x * x + y * y)
+        };
+      case "box":
+        return {
+          reach: Math.hypot(width2, height2) / 2,
+          inset(x, y) {
+            const u = Math.abs(x) - width2 / 2 + radius;
+            const v = Math.abs(y) - height2 / 2 + radius;
+            return radius - (u > 0 && v > 0 ? Math.sqrt(u * u + v * v) : Math.max(u, v));
+          }
+        };
+      case "polygon":
+        return {
+          reach: Math.max(...points.map(([x, y]) => Math.hypot(x, y))),
+          inset: polygon(points)
+        };
+      default:
+        throw new Error("Unknown lasso");
+    }
+  }
+  function prepare(mark) {
+    const [c2, s2] = rotation(mark.angle);
+    const [fx, fy] = rotation(mark.fill.angle ?? 0);
+    return {
+      ...mark,
+      c: c2,
+      s: s2,
+      fx,
+      fy,
+      ...shape(mark.lasso)
+    };
+  }
+  function lay(mark, x, y, out, history) {
+    const dx = x - mark.x, dy = y - mark.y;
+    if (Math.abs(dx) > mark.reach || Math.abs(dy) > mark.reach) return;
+    const u = mark.c * dx + mark.s * dy;
+    const v = mark.c * dy - mark.s * dx;
+    const d = mark.inset(u, v);
+    if (d < 0) return;
+    const { fill, edge } = mark;
+    const coverage = edge.kind === "feather" ? clamp(d / edge.width) : 1;
+    const rim = edge.kind === "rim" && d < edge.width;
+    const p = rim ? edge.p : fill.p;
+    let mix = 0;
+    if (!rim && fill.q) {
+      const z = mark.fx * u + mark.fy * v;
+      if (fill.kind === "bands") {
+        const t = z / fill.period;
+        mix = t - Math.floor(t) < fill.duty ? 0 : 1;
+      } else {
+        mix = clamp(0.5 + z / fill.span);
+      }
+    }
+    const q = fill.q ?? p;
+    for (let i = 0; i < 3; i++) {
+      const r = (1 - mix) * p.reflect[i] + mix * q.reflect[i];
+      const t = (1 - mix) * p.transmit[i] + mix * q.transmit[i];
+      out[i] = (1 - coverage) * out[i] + coverage * r;
+      out[i + 3] = (1 - coverage) * out[i + 3] + coverage * t;
+    }
+    if (history) {
+      history.push({
+        line: mark.line,
+        copy: mark.copy,
+        lasso: mark.lasso.name,
+        fill: fill.name,
+        edge: edge.name,
+        inset: d,
+        rim,
+        coverage,
+        first: p.name,
+        second: mix > 0 ? q.name : null,
+        mix
+      });
+    }
+  }
+  function compile(source) {
+    const { version, face, width: width2, height: height2, marks } = parse(source);
+    const layers = marks.map(prepare);
+    const halfW = width2 / 2, halfH = height2 / 2;
+    const n = 32;
+    const cells = Array.from({
+      length: n * n
+    }, () => []);
+    const cell = (x, span2) => Math.min(n - 1, Math.max(0, Math.floor((x / span2 + 0.5) * n)));
+    for (const m of layers) {
+      const left = cell(m.x - m.reach, width2), right = cell(m.x + m.reach, width2);
+      const low = cell(m.y - m.reach, height2), high = cell(m.y + m.reach, height2);
+      for (let j = low; j <= high; j++) {
+        for (let i = left; i <= right; i++) cells[n * j + i].push(m);
+      }
+    }
+    function read2(x, y, out, history) {
+      if (!Number.isFinite(x) || !Number.isFinite(y)) throw new RangeError("Expected finite x, y in mm");
+      if (!(out instanceof Float64Array) || out.length < 6) {
+        throw new TypeError("Use a Float64Array of at least six values");
+      }
+      out[0] = out[1] = out[2] = 0;
+      out[3] = out[4] = out[5] = 1;
+      if (Math.abs(x) > halfW || Math.abs(y) > halfH) return;
+      const candidates = history ? layers : cells[n * cell(y, height2) + cell(x, width2)];
+      for (const mark of candidates) lay(mark, x, y, out, history);
+    }
+    function sample2(x, y) {
+      const history = [], out = new Float64Array(6);
+      read2(x, y, out, history);
+      const reflect2 = Array.from(out.subarray(0, 3));
+      const transmit2 = Array.from(out.subarray(3));
+      const absorb = reflect2.map((r, i) => Math.max(0, 1 - (r + transmit2[i])));
+      return {
+        x,
+        y,
+        inWindow: Math.abs(x) <= halfW && Math.abs(y) <= halfH,
+        reflect: reflect2,
+        transmit: transmit2,
+        absorb,
+        history
+      };
+    }
+    return {
+      version,
+      face,
+      width: width2,
+      height: height2,
+      count: marks.length,
+      sample: sample2,
+      read: read2
+    };
+  }
+
+  // ../ocean-science/work/launch.mjs
+  var depth = 1;
+  var gravity = 9.81;
+  var { density, tension: tension2 } = liquid(seats[0].celsius);
+  var waves = [
+    {
+      name: "Flat",
+      length: 0,
+      amplitude: 0,
+      omega: 0
+    },
+    {
+      name: "Short",
+      length: 0.02,
+      amplitude: 1e-4
+    },
+    {
+      name: "Medium",
+      length: 0.6,
+      amplitude: 3e-3
+    },
+    {
+      name: "Long",
+      length: 2,
+      amplitude: 0.01
+    }
+  ].map((wave) => {
+    if (wave.length === 0) return {
+      ...wave,
+      omega: 0
+    };
+    const k = 2 * Math.PI / wave.length;
+    const omega = Math.sqrt((gravity * k + tension2 * k ** 3 / density) * Math.tanh(k * depth));
+    return {
+      ...wave,
+      omega
+    };
+  });
+  var tau = 2 * Math.PI;
+  function index2(which) {
+    if (!Number.isInteger(which) || which < 0 || which >= waves.length) {
+      throw new RangeError("Choose a wave index from 0 to 3");
+    }
+    return which;
+  }
+  function phase(c2, s2) {
+    if (!Number.isFinite(c2) || !Number.isFinite(s2)) {
+      throw new RangeError("Phase components must be finite");
+    }
+    const norm = Math.hypot(c2, s2);
+    if (!(norm > 0)) throw new RangeError("Phase must be nonzero");
+    return [
+      c2 / norm,
+      s2 / norm
+    ];
+  }
+  function checkedState(state) {
+    if (!state || typeof state !== "object") throw new TypeError("Expected a launch state");
+    const which = index2(state.which);
+    const [c2, s2] = phase(state.c, state.s);
+    return {
+      which,
+      c: c2,
+      s: s2
+    };
+  }
+  function launch(which, turns = 0) {
+    index2(which);
+    if (!Number.isFinite(turns)) throw new RangeError("Cycle offset must be finite");
+    const reduced = (turns % 1 + 1) % 1;
+    const angle2 = tau * reduced;
+    return {
+      which,
+      c: Math.cos(angle2),
+      s: Math.sin(angle2)
+    };
+  }
+  function advance(state, seconds) {
+    const current = checkedState(state);
+    if (!Number.isFinite(seconds) || seconds < 0) {
+      throw new RangeError("Duration must be finite and nonnegative");
+    }
+    const angle2 = waves[current.which].omega * seconds % tau;
+    if (!Number.isFinite(angle2)) throw new RangeError("Phase advance is too large");
+    const dc = Math.cos(angle2), ds = Math.sin(angle2);
+    const [c2, s2] = phase(current.c * dc - current.s * ds, current.s * dc + current.c * ds);
+    return {
+      which: current.which,
+      c: c2,
+      s: s2
+    };
+  }
+  function surface(state) {
+    const current = checkedState(state);
+    const wave = waves[current.which];
+    if (wave.length === 0) {
+      return (x) => {
+        if (!Number.isFinite(x)) throw new RangeError("Position must be finite");
+        return {
+          height: 0,
+          slope: 0
+        };
+      };
+    }
+    const k = tau / wave.length;
+    return (x) => {
+      if (!Number.isFinite(x)) throw new RangeError("Position must be finite");
+      const kx = k * x;
+      const cosine = Math.cos(kx) * current.c + Math.sin(kx) * current.s;
+      const sine = Math.sin(kx) * current.c - Math.cos(kx) * current.s;
+      return {
+        height: wave.amplitude * cosine,
+        slope: -k * wave.amplitude * sine
+      };
+    };
+  }
+  function shutter(state, duration, samples2) {
+    const current = checkedState(state);
+    if (!Number.isFinite(duration) || duration < 0) {
+      throw new RangeError("Exposure duration must be finite and nonnegative");
+    }
+    if (!Number.isSafeInteger(samples2) || samples2 < 1) {
+      throw new RangeError("Sample count must be a positive safe integer");
+    }
+    if (duration === 0) return [
+      current
+    ];
+    const step2 = duration / samples2;
+    return Array.from({
+      length: samples2
+    }, (_, i) => advance(current, (i + 0.5) * step2));
+  }
+
+  // ../ocean-science/work/trial.mjs
+  var print = {
+    cells: 5200,
+    disc: 65,
+    bins: 960,
+    samples: 8
+  };
+  var preview = {
+    cells: 1560,
+    disc: 11,
+    bins: 960,
+    samples: 4
+  };
+  function rig(upper, lower) {
+    const slit = compile(upper), receiver = compile(lower);
+    const shut = compile(upper + "\nlay stop ink hard at 0 0\n");
+    const bare = compile(upper.replace("transmit 0 0 0", "transmit 1 1 1"));
+    return {
+      slit,
+      shut,
+      bare,
+      receiver
+    };
+  }
+  function take(start, mask, quality, { duration = 1 / 125, point = false, level = false } = {}) {
+    const states = shutter(level ? launch(0) : start, duration, quality.samples);
+    return expose(states.map(surface), mask, {
+      ...quality,
+      disc: point ? 1 : quality.disc
+    });
+  }
+
+  // ../ocean-science/work/studio.mjs
+  var studio = rig(shutter_default, receiver_default);
+
+  // work/grid.mjs
+  var height = 0.32;
+  function grid(width2, step2) {
+    const nx = Math.round(width2 / step2), ny = Math.round(height / step2);
+    if (!(Number.isFinite(step2) && step2 > 0 && nx >= 2 && ny >= 2 && Math.abs(nx * step2 - width2) < 1e-12 && Math.abs(ny * step2 - height) < 1e-12)) {
+      throw new RangeError("Use equal cells tiling the painted face");
+    }
+    const data = Array.from({
+      length: 3
+    }, () => new Float64Array(nx * ny));
+    function at(band, x, y) {
+      const a = Math.max(0, Math.min(nx - 1, x / step2 + (nx - 1) / 2));
+      const b = Math.max(0, Math.min(ny - 1, y / step2 + (ny - 1) / 2));
+      const i = Math.min(nx - 2, Math.floor(a)), j = Math.min(ny - 2, Math.floor(b));
+      const u = a - i, v = b - j, p = j * nx + i;
+      const m = data[band];
+      return (1 - v) * ((1 - u) * m[p] + u * m[p + 1]) + v * ((1 - u) * m[p + nx] + u * m[p + nx + 1]);
+    }
+    return {
+      data,
+      nx,
+      ny,
+      step: step2,
+      at
+    };
+  }
+
+  // trials/blind.matte
+  var blind_default = "matte 1\nface blind front\nwindow 800 800\n\n# Between 34 and 46 mm along the tilted face the glass stays clear.\npigment black reflect 0 0 0 transmit 0 0 0\nfill ink solid black\nedge hard sharp\nlasso near box 434 800 0\nlasso far box 354 800 0\nlay near ink hard at -183 0\nlay far ink hard at 223 0\n";
+
+  // trials/rose.matte
+  var rose_default = "matte 1\nface rose front\nwindow 260 320\n\n# A rose cut across the upper part of a pink stone.\npigment rose reflect .94 .12 .23 transmit 0 0 0\npigment coral reflect .99 .29 .21 transmit 0 0 0\npigment shell reflect .98 .62 .42 transmit 0 0 0\npigment lake reflect .47 .022 .071 transmit 0 0 0\npigment claret reflect .16 .009 .051 transmit 0 0 0\npigment brass reflect .91 .51 .095 transmit 0 0 0\nfill pink solid rose\nfill warm solid coral\nfill peach solid shell\nfill red solid lake\nfill wine solid claret\nfill gold solid brass\nedge cut sharp\nedge lip rim 3 rose\n\nlasso ground box 260 320 0\nlasso oval box 170 76 38\nlasso petal box 96 41 20.5\nlasso curl box 67 19 9.5\nlasso bud disc 11\nlasso seed disc 5\n\nlay ground pink cut at 0 0\nlay oval red cut at -7 51 turn 23\nlay petal warm lip at -44 51 turn -23\nlay petal warm lip at -13 19 turn 20\nlay curl peach cut at -39 51 turn -23\nlay curl wine cut at -7 24 turn 20\nlay bud gold lip at -47 21\nlay seed wine cut at -32 9\nlay seed red cut at -65 13\nlay petal red cut at 71 -67 turn 23\nlay curl warm cut at 66 -61 turn 23\nlay bud gold cut at 111 -46\n";
+
+  // trials/sand.matte
+  var sand_default = "matte 1\nface sand front\nwindow 480 320\n\n# The pale run between two shoals. Leave the sounding at (-8,0) bare.\npigment lime reflect .88 .88 .88 transmit 0 0 0\npigment silt reflect .57 .67 .54 transmit 0 0 0\npigment jade reflect .16 .42 .31 transmit 0 0 0\npigment deep reflect .012 .092 .079 transmit 0 0 0\npigment ochre reflect .81 .49 .12 transmit 0 0 0\nfill pale solid lime\nfill soft solid silt\nfill green solid jade\nfill dark solid deep\nfill gilt solid ochre\nedge cut sharp\nedge lip rim 3 lime\n\nlasso floor box 480 320 0\nlasso bar box 194 60 30\nlasso bank box 115 33 16.5\nlasso dash box 48 10 5\nlasso stone disc 13\nlasso bit disc 5\n\nlay floor pale cut at 0 0\nlay bar soft cut at -142 89 turn 19\nlay bank green lip at -129 79 turn 19\nlay bank dark cut at -162 86 turn 19\nlay dash pale cut at -122 76 turn 19\nlay stone gilt lip at -64 73\nlay bit green cut at -43 82\nlay bar soft cut at -39 -102 turn 24\nlay bank pale cut at -67 -80 turn 24\nlay bank green cut at 4 -86 turn 24\nlay dash dark cut at -10 -88 turn 24\nlay dash soft cut at -119 -19 turn 24\nlay stone dark cut at -89 -8\nlay bit gilt cut at -73 6\nlay bit soft cut at -58 9\nlay stone green lip at -23 37\nlay bit dark cut at -7 26\nlay bit gilt cut at -31 -25\n";
+
+  // work/direct.mjs
+  var blind = compile(blind_default);
+  var rose = compile(rose_default);
+  var sand = compile(sand_default);
+  var angle = 55 * Math.PI / 180;
+  var c = Math.cos(angle);
+  var s = Math.sin(angle);
+  var foot = 0.022;
+  var rise = 0.014;
+  var length = 0.26;
+  var strip = 5e-4;
+  function panel(xAtBed, q) {
+    return (xAtBed - foot - q * rise) / (c + q * s);
+  }
+  function account({ nm }) {
+    return {
+      nm,
+      input: 0,
+      reflected: 0,
+      first: 0,
+      blocked: 0,
+      second: 0,
+      miss: 0,
+      rose: new Float64Array(length / strip),
+      sand: new Float64Array(width / strip)
+    };
+  }
+  function cast2(points, source, masked, k, record, count) {
+    const { extinction, n } = bands[k];
+    const dx = span / (points.length - 1), weight = source.weight * height / count;
+    const paint = new Float64Array(6);
+    function clear(x) {
+      if (!masked) return true;
+      readStop(blind, x, paint);
+      return paint[k + 3] === 1;
+    }
+    let a = ray(-span / 2, points[0], source, n);
+    let before = clear(a.upper), u0 = panel(a.land, a.q);
+    for (let i = 1; i < points.length; i++) {
+      const b = ray(i * dx - span / 2, points[i], source, n);
+      const h0 = points[i - 1].height, dh = points[i].height - h0;
+      const incident = weight * (dx + dh * source.sin / source.cos);
+      const reflection = incident * (a.reflected + b.reflected) / 2;
+      record.input += incident;
+      record.reflected += reflection;
+      const u1 = panel(b.land, b.q), after = clear(b.upper);
+      const cuts = [
+        0,
+        1
+      ];
+      if (before !== after) {
+        let lo = 0, hi = 1;
+        for (let j = 0; j < 30; j++) {
+          const f = (lo + hi) / 2;
+          if (clear(a.upper + f * (b.upper - a.upper)) === before) lo = f;
+          else hi = f;
+        }
+        cuts.push((lo + hi) / 2);
+      }
+      if (u1 !== u0) {
+        const lower = -u0 / (u1 - u0), upper = (length - u0) / (u1 - u0);
+        if (lower > 0 && lower < 1) cuts.push(lower);
+        if (upper > 0 && upper < 1) cuts.push(upper);
+      }
+      if (cuts.length > 2) cuts.sort((x, y) => x - y);
+      for (let j = 1; j < cuts.length; j++) {
+        const l = cuts[j - 1], r = cuts[j], m = (l + r) / 2;
+        const x = a.upper + m * (b.upper - a.upper);
+        const d = stop - tilt * x;
+        const q = a.q + m * (b.q - a.q);
+        const loss = extinction * Math.sqrt(1 + q * q);
+        const w = (incident - reflection) * (r - l);
+        const atStop = w * Math.exp(-loss * (h0 + m * dh + d));
+        record.first += w - atStop;
+        if (!(before === after ? before : clear(x))) {
+          record.blocked += atStop;
+          continue;
+        }
+        const u = u0 + m * (u1 - u0);
+        const hit2 = u >= 0 && u <= length;
+        const depth2 = hit2 ? bottom - rise - u * s : bottom;
+        const received = atStop * Math.exp(-loss * (depth2 - d));
+        record.second += atStop - received;
+        const base = hit2 ? u0 : a.land + width / 2;
+        const change = hit2 ? u1 - u0 : b.land - a.land;
+        record.miss += spread(hit2 ? record.rose : record.sand, (base + l * change) / strip, (base + r * change) / strip, received);
+      }
+      a = b;
+      u0 = u1;
+      before = after;
+    }
+  }
+  function descent(surfaces, masked, { cells, disc }) {
+    if (!Number.isSafeInteger(cells) || cells < 520 || !surfaces.length) {
+      throw new RangeError("Resolve the slit and supply a surface");
+    }
+    const records = bands.map(account);
+    const sources = sun(disc);
+    for (const at of surfaces) {
+      const points = Array.from({
+        length: cells + 1
+      }, (_, i) => at(i * (span / cells) - span / 2));
+      if (points.some((p) => Math.abs(p.slope) > 0.032 || Math.abs(p.height) > 0.0101)) {
+        throw new RangeError("Outside the calibration waves");
+      }
+      for (const source of sources) {
+        records.forEach((r, k) => cast2(points, source, masked, k, r, surfaces.length));
+      }
+    }
+    for (const r of records) {
+      r.rosePower = r.rose.reduce((a, b) => a + b);
+      r.sandPower = r.sand.reduce((a, b) => a + b);
+      r.residual = r.input - (r.reflected + r.first + r.blocked + r.second + r.rosePower + r.sandPower + r.miss);
+      for (const field of [
+        r.rose,
+        r.sand
+      ]) {
+        for (let i = 0; i < field.length; i++) field[i] /= strip * height;
+      }
+    }
+    return records;
+  }
+
+  // work/film.mjs
+  function treatment(name2, { sun: sun2 = true, sky = true, link = true } = {}) {
+    if (name2 === "sky") return {
+      sun: sun2 ? 0.75 : 0,
+      other: sky ? 0.25 : 0
+    };
+    return {
+      sun: 1,
+      other: name2 !== "shadow" && link ? 1 : 0
+    };
+  }
+  function hit(fx, fy, hasRose) {
+    const bed = throughPort(fx, fy), x = bed.x / 1e3, y = bed.y / 1e3;
+    if (hasRose) {
+      const u = fx / shot.focal, v = fy / shot.focal;
+      const wet = ratio(bands[1].n, u * u + v * v);
+      const local = panel(x, u * wet);
+      const z = rise + s * local;
+      const across = y - z * v * wet;
+      if (local >= 0 && local <= length && Math.abs(across) <= height / 2) {
+        return {
+          face: rose,
+          x: local - length / 2,
+          y: across,
+          path: bed.path * (1 - 1e3 * z / distance)
+        };
+      }
+    }
+    return {
+      face: hasRose ? sand : studio.receiver,
+      x,
+      y,
+      path: bed.path
+    };
+  }
+  function line(bins, x, span2 = width) {
+    const p = Math.max(0, Math.min(bins.length - 1, (x / span2 + 0.5) * bins.length - 0.5));
+    const i = Math.min(bins.length - 2, Math.floor(p));
+    return bins[i] + (p - i) * (bins[i + 1] - bins[i]);
+  }
+  function film(hasRose, w = 720, grid2 = 1) {
+    if (!Number.isSafeInteger(w) || w < 3 || w % 3 || ![
+      1,
+      2
+    ].includes(grid2)) {
+      throw new RangeError("Choose a 3:2 gate and one or two samples per axis");
+    }
+    const h = w / 3 * 2, n = grid2 * grid2, count = w * h * n;
+    const col = new Float64Array(count), row = new Float64Array(count);
+    const weights = new Float64Array(count * 3), near = new Uint8Array(count);
+    const paint = new Float64Array(6);
+    const pitch = shot.gate[0] / w;
+    let p = 0;
+    for (let j = 0; j < h; j++) {
+      for (let i = 0; i < w; i++) {
+        for (let b = 0; b < grid2; b++) {
+          for (let a = 0; a < grid2; a++, p++) {
+            const fx = (i + (a + 0.5) / grid2 - w / 2) * pitch;
+            const fy = (h / 2 - j - (b + 0.5) / grid2) * pitch;
+            const { face, x, y, path } = hit(fx, fy, hasRose);
+            face.read(x * 1e3, y * 1e3, paint);
+            near[p] = Number(face === rose);
+            col[p] = x;
+            row[p] = y;
+            for (let k = 0; k < 3; k++) {
+              weights[p * 3 + k] = gain * paint[k] * Math.exp(-bands[k].extinction * path) / n;
+            }
+          }
+        }
+      }
+    }
+    function render(light2, { sun: sun2, other } = treatment(light2.name), out = new Uint8ClampedArray(4 * w * h)) {
+      const { primary, extra } = light2;
+      const rgb = new Float64Array(3);
+      let p2 = 0;
+      for (let px = 0; px < w * h; px++) {
+        rgb.fill(0);
+        for (let sample2 = 0; sample2 < n; sample2++, p2++) {
+          const x = col[p2], y = row[p2];
+          for (let k = 0; k < 3; k++) {
+            const direct = near[p2] ? line(primary[k].rose, x, length) : line(primary[k].sand, x);
+            const added = near[p2] || !extra || other === 0 ? 0 : extra.at(k, x, y);
+            rgb[k] += weights[3 * p2 + k] * (sun2 * direct + other * added);
+          }
+        }
+        for (let k = 0; k < 3; k++) out[4 * px + k] = encode(rgb[k]);
+        out[4 * px + 3] = 255;
+      }
+      return out;
+    }
+    return {
+      w,
+      h,
+      render
+    };
+  }
+
+  // work/shadow.mjs
+  var gaps = /* @__PURE__ */ new Set([
+    176,
+    200,
+    224
+  ]);
+  function stopFor(mm) {
+    if (mm === 0) return studio.shut;
+    if (!gaps.has(mm)) throw new RangeError("Choose a 176, 200, or 224 mm opening, or 0 for shut");
+    const bar = 400 - mm / 2;
+    const center = 200 + mm / 4;
+    if (mm === 200) return studio.slit;
+    const adjusted = shutter_default.replace("lasso stop box 300 800 0", `lasso stop box ${bar} 800 0`).replace("lay stop ink hard at -250 0", `lay stop ink hard at -${center} 0`).replace("lay stop ink hard at 250 0", `lay stop ink hard at ${center} 0`);
+    if (adjusted === shutter_default) throw new Error("Could not derive shutter openings from the source matte");
+    return compile(adjusted);
+  }
+  function shadow(mm, turns, quality = preview, flat = false) {
+    if (typeof flat !== "boolean") throw new TypeError("flat must be boolean");
+    return take(launch(3, turns), stopFor(mm), quality, {
+      duration: 8e-3,
+      level: flat
+    });
+  }
+  function rings(records) {
+    if (!Array.isArray(records) || records.length !== 3 || records[1]?.nm !== 550) {
+      throw new TypeError("Expected 640, 550, and 440 nm records from take");
+    }
+    return {
+      left: illumination(records[1].bins, -97),
+      centre: illumination(records[1].bins, 0),
+      right: illumination(records[1].bins, 97)
+    };
+  }
+
+  // work/sky.mjs
+  var separation = bottom - stop;
+  var half = 0.4;
+  var toWorld = 1 / Math.hypot(1, tilt);
+  function transmit(ci, ct, n) {
+    const s2 = (ci - n * ct) / (ci + n * ct), p = (n * ci - ct) / (n * ci + ct);
+    return 1 - (s2 * s2 + p * p) / 2;
+  }
+  function unobstructed({ n, extinction }, count = 256) {
+    let reflected = 0, lost = 0, arrives = 0;
+    for (let i = 0; i < count; i++) {
+      const ci = (i + 0.5) / count, ct = Math.sqrt(1 - (1 - ci * ci) / (n * n));
+      const input = 2 * ci / count, wet = input * transmit(ci, ct, n);
+      const direct = wet * Math.exp(-bottom * extinction / ct);
+      reflected += input - wet;
+      lost += wet - direct;
+      arrives += direct;
+    }
+    return {
+      reflected,
+      lost,
+      arrives
+    };
+  }
+  function bars(mm, order) {
+    if (![
+      0,
+      176,
+      200,
+      224,
+      800
+    ].includes(mm)) throw new RangeError("Unknown stop");
+    if (!Number.isSafeInteger(order) || order < 1) throw new RangeError("Use positive quadrature order");
+    const out = [];
+    if (mm === 800) return out;
+    const inside = mm / 2e3, dx = toWorld * (half - inside) / order, dy = 2 * half / (2 * order);
+    for (const side of [
+      -1,
+      1
+    ]) {
+      for (let i = 0; i < order; i++) {
+        const X = side * (toWorld * inside + dx * (i + 0.5)), d = separation + tilt * X;
+        for (let j = 0; j < 2 * order; j++) {
+          const Y = -half + dy * (j + 0.5);
+          out.push({
+            X,
+            Y,
+            d,
+            area: dx * dy / (Math.PI * d ** 3)
+          });
+        }
+      }
+    }
+    return out;
+  }
+  function footprint(x, y, nodes, { n, extinction }) {
+    let blocked = 0;
+    for (const { X, Y, d, area } of nodes) {
+      const q2 = ((x - X) ** 2 + (y - Y) ** 2) / (d * d);
+      const ct2 = 1 / (1 + q2), ci2 = 1 - n * n * q2 * ct2;
+      if (ci2 <= 0) continue;
+      const ct = Math.sqrt(ct2);
+      blocked += area * n * n * ct2 * ct2 * transmit(Math.sqrt(ci2), ct, n) * Math.exp(-bottom * extinction / ct);
+    }
+    return blocked * (separation + tilt * x);
+  }
+  function skylight(mm = 200, { step: step2 = 8e-3, order = 12 } = {}) {
+    const field = grid(width, step2), nodes = bars(mm, order);
+    const { nx, ny, data } = field;
+    const budget = bands.map((band, k) => {
+      const free = unobstructed(band);
+      let arrived = 0;
+      for (let j = 0; j < ny; j++) {
+        const y = (j - (ny - 1) / 2) * step2;
+        for (let i = 0; i < nx; i++) {
+          const x = (i - (nx - 1) / 2) * step2;
+          const value2 = free.arrives - footprint(x, y, nodes, band);
+          if (!(value2 >= 0 && value2 <= free.arrives)) throw new Error("Invalid sky integral");
+          data[k][j * nx + i] = value2;
+          arrived += value2 / (nx * ny);
+        }
+      }
+      return {
+        nm: band.nm,
+        reflected: free.reflected,
+        water: free.lost,
+        excluded: free.arrives - arrived,
+        arrived
+      };
+    });
+    return {
+      ...field,
+      budget
+    };
+  }
+
+  // work/bounce.mjs
+  function reflect(direct, step2) {
+    const panel2 = grid(length, step2), { nx, ny, data } = panel2;
+    const count = step2 / strip, area = step2 * step2;
+    if (!Number.isInteger(count)) throw new RangeError("Use whole strips per donor");
+    const mark = new Float64Array(6);
+    for (let i = 0; i < nx; i++) {
+      const exposure = direct.map(({ rose: rose2 }) => rose2.subarray(i * count, (i + 1) * count).reduce((a, b) => a + b) / count);
+      for (let j = 0; j < ny; j++) {
+        rose.read(1e3 * ((i + 0.5) * step2 - length / 2), 1e3 * ((j + 0.5) * step2 - height / 2), mark);
+        for (let k = 0; k < 3; k++) data[k][i * ny + j] = mark[k] * exposure[k] * area;
+      }
+    }
+    return {
+      nx,
+      ny,
+      data
+    };
+  }
+  function bounce(direct, step2 = 5e-3) {
+    const field = grid(width, step2), { nx, ny, data } = field;
+    const donor = reflect(direct, step2), area = step2 * step2;
+    const budget = bands.map(({ nm }, k) => ({
+      nm,
+      incident: direct[k].rosePower,
+      absorbed: 0,
+      escape: 0,
+      water: 0,
+      arrived: 0
+    }));
+    const t = bands.map(() => new Float64Array(ny));
+    const losses = bands.map(() => new Float64Array(ny));
+    const shares = new Float64Array(ny);
+    let maxShare = 0;
+    for (let i = 0; i < donor.nx; i++) {
+      const u = (i + 0.5) * step2, dx = foot + c * u, z = rise + s * u;
+      const col = i * ny;
+      shares.fill(0);
+      for (const row of losses) row.fill(0);
+      for (let p = 0; p < nx; p++) {
+        const x = (p + 0.5) * step2 - width / 2;
+        const facing = s * (foot - x) - c * rise;
+        if (facing <= 0) break;
+        const base = (x - dx) ** 2 + z * z;
+        let sum = 0;
+        const sums = [
+          0,
+          0,
+          0
+        ];
+        for (let d = 0; d < ny; d++) {
+          const r2 = base + (d * step2) ** 2, r = Math.sqrt(r2);
+          const f = area * facing * z / (Math.PI * r2 * r2);
+          sum += f;
+          shares[d] += sum;
+          for (let k = 0; k < 3; k++) {
+            const transmitted = f * Math.exp(-bands[k].extinction * r);
+            t[k][d] = transmitted;
+            sums[k] += f - transmitted;
+            losses[k][d] += sums[k];
+          }
+        }
+        for (let j = 0; j < ny; j++) {
+          const red = donor.data[0][col + j], green = donor.data[1][col + j], blue = donor.data[2][col + j];
+          if (red + green + blue === 0) continue;
+          for (let l = 0; l < ny; l++) {
+            const dy = Math.abs(j - l), idx = l * nx + p;
+            data[0][idx] += red * t[0][dy];
+            data[1][idx] += green * t[1][dy];
+            data[2][idx] += blue * t[2][dy];
+          }
+        }
+      }
+      for (let j = 0; j < ny; j++) {
+        const share = shares[j] + shares[ny - 1 - j] - shares[0];
+        if (!(share >= 0 && share <= 1)) throw new Error("A donor sent more light than it reflected");
+        maxShare = Math.max(maxShare, share);
+        for (let k = 0; k < 3; k++) {
+          const out = donor.data[k][col + j], row = losses[k];
+          budget[k].escape += out * (1 - share);
+          budget[k].water += out * (row[j] + row[ny - 1 - j] - row[0]);
+        }
+      }
+    }
+    budget.forEach((b, k) => {
+      b.absorbed = b.incident - donor.data[k].reduce((a, b2) => a + b2);
+      b.arrived = data[k].reduce((a, b2) => a + b2);
+      b.residual = b.incident - (b.absorbed + b.escape + b.water + b.arrived);
+      for (let i = 0; i < data[k].length; i++) data[k][i] /= area;
+    });
+    return {
+      ...field,
+      budget,
+      maxShare
+    };
+  }
+
+  // work/studies.mjs
+  var quick = {
+    ...preview,
+    sky: {
+      step: 8e-3,
+      order: 12
+    },
+    step: 5e-3
+  };
+  var fine = {
+    ...print,
+    sky: {
+      step: 4e-3,
+      order: 24
+    },
+    step: 25e-4
+  };
+  var studies = [
+    "shadow",
+    "sky",
+    "pink",
+    "reflector"
+  ];
+  function study(name2, { opening: opening2 = 200, turns = 0.25, flat = false } = {}, quality = quick) {
+    if (!studies.includes(name2)) throw new RangeError("Unknown study");
+    const card = name2 === "shadow" || name2 === "sky";
+    const still = flat || name2 === "sky" || name2 === "pink";
+    const rule = still ? {
+      ...quality,
+      samples: 1
+    } : quality;
+    if (card) {
+      const primary2 = shadow(opening2, turns, rule, still).map((r) => ({
+        ...r,
+        sand: r.bins
+      }));
+      return {
+        name: name2,
+        card,
+        primary: primary2,
+        extra: name2 === "sky" ? skylight(opening2, quality.sky) : null
+      };
+    }
+    const start = launch(still ? 0 : 1, turns);
+    const surfaces = shutter(start, 1 / 125, rule.samples).map(surface);
+    const primary = descent(surfaces, name2 === "reflector", rule);
+    return {
+      name: name2,
+      card,
+      primary,
+      extra: bounce(primary, quality.step)
+    };
+  }
+  function probe(light2, x, y, mix = treatment(light2.name)) {
+    const { primary, extra, card } = light2, { sun: sun2, other } = mix;
+    const { reflect: reflect2 } = (card ? studio.receiver : sand).sample(x, y);
+    const radial = Math.hypot(x, y);
+    let lo = 0, hi = shotRadius;
+    for (let i = 0; i < 48; i++) {
+      const r2 = (lo + hi) / 2;
+      if (throughPort(r2, 0).x < radial) lo = r2;
+      else hi = r2;
+    }
+    const r = (lo + hi) / 2, fx = radial ? x * r / radial : 0, fy = radial ? y * r / radial : 0;
+    const { path, face } = hit(fx, fy, !card);
+    if (![
+      x,
+      y
+    ].every(Number.isFinite) || Math.abs(fx) > shot.gate[0] / 2 || Math.abs(fy) > shot.gate[1] / 2 || radial > throughPort(shotRadius, 0).x || face !== (card ? studio.receiver : sand)) {
+      throw new RangeError("Choose a visible point on the receiving face");
+    }
+    const direct = primary.map((r2) => sun2 * line(r2.sand, x / 1e3));
+    const added = bands.map((_, k) => extra ? other * extra.at(k, x / 1e3, y / 1e3) : 0);
+    const linear = bands.map(({ extinction }, k) => (direct[k] + added[k]) * reflect2[k] * gain * Math.exp(-path * extinction));
+    return {
+      direct,
+      added,
+      path,
+      fx,
+      fy,
+      linear,
+      pixel: linear.map(encode)
+    };
+  }
+  var shotRadius = Math.hypot(...shot.gate) / 2;
+
+  // work/bench.mjs
+  var el = (id) => document.getElementById(id);
+  var tabs = [...el("tabs").children];
+  var slots = [...el("slots").children];
+  var context = el("print").getContext("2d", { alpha: false });
+  var frame = context.createImageData(720, 480);
+  var cards = [["Right ring", 97, 35], ["Left ring", -97, -35], ["Chalk", 0, 35], ["Apricot", 0, -35]];
+  var sand2 = [["Near sand", -8, 0], ["Middle sand", -70, 0], ["Far sand", -140, 0]];
+  var notes = {
+    shadow: [
+      "Two metres between crests",
+      "Which ring gets the light?",
+      "Try a half turn. Then move each painted edge by twelve millimetres and repeat.",
+      "The sun crosses a clear strip in a tilted painting. Only the water surface changes during a take. The left and right rings are fixed at \u221297 and +97 mm on the lower painting."
+    ],
+    sky: [
+      "Calm water",
+      "How dark is the shadow?",
+      "Cover the slot. Switch off the sun, then the sky. Where could the surviving light have come from?",
+      "The bars are only 800 mm tall and wide together. Some directions reach the mark around the outside of the glass. The sky is uniform above a level sea. The two source weights add to one unit before any losses."
+    ],
+    pink: [
+      "Calm water",
+      "Would you miss the pink?",
+      "Cut the reflected path and restore it. Look at the pale sand just to the left of the rose.",
+      "The sun lights both paintings. The tilted rose can return part of its share to the sand. Cutting that one path absorbs its share in a diagnostic copy. The rose keeps its appearance to the camera."
+    ],
+    reflector: [
+      "20 mm between crests",
+      "How much survives the turn?",
+      "A 12 mm slot admits sunlight to the rose. Look for the painted stones in the dark. Cut the reflection and compare.",
+      "Only the inclined rose receives direct sun here. Follow the light from a patch of the rose across water to the sand, then through the port. The camera gain is the same as in daylight."
+    ]
+  };
+  var films = [];
+  var steps = Number(el("turn").max);
+  var name;
+  var opening;
+  var light;
+  var options;
+  var playing = false;
+  var request;
+  var value = (x) => x.toFixed(4);
+  function read() {
+    const [label, x, y] = (light.card ? cards : sand2)[el("marks").selectedIndex];
+    const mark = probe(light, x, y, options);
+    const rows = light.primary.map(({ nm }, k) => {
+      const extra = mark.added[k];
+      const readings = [mark.direct[k], light.card ? extra : 0, light.card ? 0 : extra, mark.linear[k]];
+      return '<tr><th scope="row">' + nm + " nm</th>" + readings.map((v) => '<td class="' + (v === 0 ? "zero" : "") + '">' + value(v) + "</td>").join(
+        ""
+      ) + "<td>" + mark.pixel[k] + "</td></tr>";
+    });
+    el("numbers").innerHTML = rows.join("");
+    el("caption").textContent = label + " \xB7 (" + x + ", " + y + ") mm \xB7 " + (mark.path * 1e3).toFixed(1) + " mm of water back to the port.";
+    el("cross").hidden = !el("pin").checked;
+    el("cross").style.left = 50 + mark.fx * 100 / 36 + "%";
+    el("cross").style.top = 50 - mark.fy * 100 / 24 + "%";
+  }
+  function draw() {
+    options = treatment(name, {
+      sun: el("sun").checked,
+      sky: el("sky").checked,
+      link: el("link").checked
+    });
+    const i = Number(!light.card);
+    films[i] ??= film(!light.card);
+    films[i].render(light, options, frame.data);
+    context.putImageData(frame, 0, 0);
+    const green = light.primary[1];
+    el("phase").value = el("flat").checked ? "Still" : (360 * Number(el("turn").value) / steps).toFixed(2) + "\xB0";
+    if (name === "shadow") {
+      const { left, right } = rings(light.primary);
+      el("status").textContent = "Green at left " + value(left) + " \xB7 Right " + value(right);
+    } else if (name === "sky") {
+      el("status").textContent = "Incident sun " + options.sun.toFixed(2) + " \xB7 Sky " + options.other.toFixed(2);
+    } else {
+      const { pixel } = probe(light, -8, 0, options);
+      el("status").textContent = "Near sand \xB7 RGB " + pixel.join(" / ");
+    }
+    const share = (n) => (100 * n).toFixed(2) + "%";
+    if (light.card) {
+      el("account").textContent = "At 550 nm the opening lets " + share(green.arrived / green.incident) + " of the full sun input reach the card after losses." + (light.extra ? " With the sky on, the bars exclude " + share(light.extra.budget[1].excluded) + " of its original input on average at the card. These fractions are per source, before switching." : "");
+    } else {
+      const b = light.extra.budget[1];
+      el("account").textContent = "Of the 550 nm power received by the rose, " + share(b.absorbed / b.incident) + " is absorbed by paint and " + share(b.escape / b.incident) + " leaves in other directions. " + (options.other ? share(b.water / b.incident) + " is lost along the path and " + share(b.arrived / b.incident) + " reaches the sand." : "The cut absorbs the remaining " + share((b.arrived + b.water) / b.incident) + " before it can travel to the sand.");
+    }
+    read();
+  }
+  function expose2() {
+    light = study(name, {
+      opening: el("sealed").checked ? 0 : opening,
+      flat: el("flat").checked,
+      turns: Number(el("turn").value) / steps
+    });
+    draw();
+  }
+  function step(by) {
+    el("turn").value = (Number(el("turn").value) + by) % steps;
+    expose2();
+  }
+  function next() {
+    if (playing) {
+      step(1);
+      request = requestAnimationFrame(next);
+    }
+  }
+  function play(on) {
+    playing = on;
+    cancelAnimationFrame(request);
+    el("play").textContent = on ? "Pause" : "Play";
+    if (on) request = requestAnimationFrame(next);
+  }
+  function chooseSlot(i) {
+    opening = [176, 200, 224][i];
+    slots.forEach((b, j) => b.setAttribute("aria-pressed", String(i === j)));
+    expose2();
+  }
+  function lock() {
+    play(false);
+    for (const id of ["turn", "step", "half", "play"]) el(id).disabled = el("flat").checked;
+  }
+  function choose(i) {
+    name = studies[i];
+    tabs.forEach((b, j) => b.setAttribute("aria-pressed", String(i === j)));
+    ["tag", "title", "hint", "path"].forEach((id, j) => el(id).textContent = notes[name][j]);
+    el("aperture").hidden = i !== 0;
+    el("flag").hidden = i === 0;
+    el("daylight").hidden = i !== 1;
+    el("bounce").hidden = i < 2;
+    el("motion").hidden = i === 1 || i === 2;
+    el("flat").checked = el("sealed").checked = el("pin").checked = false;
+    for (const id of ["sun", "sky", "link"]) el(id).checked = true;
+    el("turn").value = 24;
+    el("marks").replaceChildren(...(i < 2 ? cards : sand2).map(([title]) => new Option(title)));
+    el("marks").selectedIndex = i === 1 ? 2 : 0;
+    el("legend").textContent = i < 2 ? "Chalk and apricot \xB7 Five millimetres between ticks" : "Sand at left \xB7 Rose inclined at 55\xB0 on the right";
+    el("print").setAttribute("aria-label", el("legend").textContent);
+    lock();
+    chooseSlot(1);
+  }
+  tabs.forEach((b, i) => b.onclick = () => choose(i));
+  slots.forEach((b, i) => b.onclick = () => chooseSlot(i));
+  el("turn").oninput = () => {
+    play(false);
+    expose2();
+  };
+  el("step").onclick = () => {
+    play(false);
+    step(1);
+  };
+  el("half").onclick = () => {
+    play(false);
+    step(steps / 2);
+  };
+  el("play").onclick = () => play(!playing);
+  el("flat").onchange = () => {
+    lock();
+    expose2();
+  };
+  el("sealed").onchange = expose2;
+  for (const id of ["sun", "sky", "link"]) el(id).onchange = draw;
+  el("pin").onchange = el("marks").onchange = read;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) play(false);
+  });
+  choose(0);
+})();
+</script>
+  </body>
+</html>

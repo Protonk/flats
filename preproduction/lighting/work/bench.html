@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>One fixed sun · Flats lighting</title>
+    <style>
+    * {
+      box-sizing: border-box;
+    }
+    [hidden] {
+      display: none!important;
+    }
+    :root {
+      font: 16px/1.46 system-ui,sans-serif;
+      background: #f4f1e7;
+      color: #113637;
+      --ink: #103f42;
+      --tide: #115758;
+      --faint: #bec9be;
+      --rust: #a43f24;
+      --muted: #486261;
+    }
+    body,
+    figure,
+    p,
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+    }
+    main {
+      max-width: 1180px;
+      margin: auto;
+      padding: 1.25rem clamp(1rem,3.4vw,2.55rem) 2.5rem;
+    }
+    header,
+    footer,
+    .line,
+    .actions,
+    .run,
+    .flags {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .6rem;
+      flex-wrap: wrap;
+    }
+    header,
+    .divider {
+      border-bottom: 1px solid;
+      padding-bottom: .7rem;
+    }
+    .eyebrow,
+    header b,
+    .kicker,
+    legend,
+    h3 {
+      font: 650 .74rem/1.4 system-ui,sans-serif;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    header span,
+    figcaption,
+    .note,
+    footer,
+    small {
+      font-size: .88rem;
+      color: var(--muted);
+    }
+    h1,
+    h2 {
+      font-family: Georgia,serif;
+      font-weight: 400;
+      line-height: 1.06;
+    }
+    h1 {
+      font-size: clamp(2.5rem,5vw,3.65rem);
+      letter-spacing: -.04em;
+      margin: 1.25rem 0 .5rem;
+    }
+    h2 {
+      font-size: clamp(1.85rem,3vw,2.2rem);
+      letter-spacing: -.025em;
+      margin: 0 0 .8rem;
+    }
+    .intro {
+      max-width: 73ch;
+    }
+    button,
+    select,
+    label,
+    input {
+      cursor: pointer;
+      font: inherit;
+    }
+    input {
+      accent-color: var(--tide);
+    }
+    select,
+    button {
+      border: 1px solid #608282;
+      background: transparent;
+      color: var(--ink);
+      border-radius: 3px;
+      min-height: 40px;
+      font-size: .92rem;
+      padding: .35rem .7rem;
+    }
+    button:hover,
+    select:hover {
+      background: #e1e6d9;
+    }
+    button[aria-pressed=true],
+    #play {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: white;
+    }
+    #play:hover {
+      background: var(--tide);
+    }
+    :focus-visible {
+      outline: 3px solid var(--rust);
+      outline-offset: 3px;
+    }
+    :disabled {
+      opacity: .5;
+      cursor: default;
+    }
+    nav {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      margin: 1.3rem 0 1.5rem;
+      gap: 6px;
+    }
+    nav button {
+      text-align: left;
+      font-size: 1rem;
+      padding: .55rem 1rem;
+      min-height: 48px;
+      font-weight: 550;
+    }
+    nav b {
+      font: normal .84rem/1.4 ui-monospace,monospace;
+      color: var(--rust);
+      margin-right: .75rem;
+    }
+    nav [aria-pressed=true] b {
+      color: #f6bc88;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0,2fr) minmax(290px,1fr);
+      gap: clamp(1.3rem,3vw,2.45rem);
+    }
+    #gate {
+      position: relative;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #001918;
+    }
+    #cross {
+      pointer-events: none;
+      position: absolute;
+      display: block;
+      border-radius: 100%;
+      transform: translate(-50%,-50%);
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 1px #161616,inset 0 0 0 1px #161616;
+      width: 4.2%;
+      aspect-ratio: 1;
+    }
+    figcaption {
+      margin-top: .45rem;
+    }
+    .controls {
+      border-top: 2px solid;
+      padding-top: 1rem;
+    }
+    .kicker {
+      color: var(--rust);
+      margin-bottom: .55rem;
+    }
+    #hint {
+      min-height: 3em;
+      margin-bottom: .85rem;
+    }
+    fieldset {
+      min-width: 0;
+      border: 0;
+      padding: 0;
+      margin: 1rem 0;
+    }
+    legend {
+      padding: 0 0 .45rem;
+    }
+    #slots {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 6px;
+    }
+    #slots button {
+      padding: .3rem;
+    }
+    .check {
+      display: flex;
+      align-items: center;
+      font-size: .94rem;
+      min-height: 38px;
+    }
+    input[type=checkbox] {
+      width: 1.05rem;
+      height: 1.05rem;
+      margin: 0 .5rem 0 0;
+    }
+    output,
+    td,
+    .line b,
+    #ring {
+      font-variant-numeric: tabular-nums;
+    }
+    #motion {
+      border-top: 1px solid var(--faint);
+      margin-top: .8rem;
+      padding-top: .85rem;
+    }
+    #turn {
+      width: 100%;
+      min-height: 2rem;
+      margin: .3rem 0;
+    }
+    .run {
+      flex-wrap: nowrap;
+    }
+    .run button {
+      flex: 1;
+    }
+    #phase {
+      color: var(--rust);
+    }
+    #status {
+      font-size: .92rem;
+      margin-top: .55rem;
+    }
+    #flag {
+      border-block: 1px solid var(--faint);
+      padding: .65rem 0;
+      margin-top: 1rem;
+    }
+    #meter {
+      border-top: 1px solid;
+      margin-top: 1.4rem;
+      padding: 1.05rem 0 1.25rem;
+    }
+    #meter .line {
+      align-items: baseline;
+    }
+    #tools {
+      display: flex;
+      gap: .35rem 1.1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    #tools select {
+      min-width: 10rem;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: .45rem 0 .65rem;
+      text-align: right;
+      table-layout: fixed;
+    }
+    td,
+    th {
+      padding: .45rem .1rem;
+      border-bottom: 1px solid var(--faint);
+    }
+    th:first-child {
+      text-align: left;
+    }
+    th {
+      font-weight: 500;
+    }
+    thead th {
+      font-weight: 600;
+      font-size: .9rem;
+    }
+    td:last-child {
+      font-weight: 650;
+    }
+    td.zero {
+      color: #66807c;
+    }
+    details {
+      border-top: 1px solid var(--faint);
+      padding: .9rem 0;
+    }
+    summary {
+      font-weight: 550;
+      cursor: pointer;
+    }
+    details p {
+      margin: .6rem 0;
+      max-width: 83ch;
+    }
+    footer {
+      border-top: 1px solid;
+      padding-top: .8rem;
+    }
+    @media (max-width:840px) {
+      main {
+        max-width: 752px;
+      }
+      .grid {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .controls {
+        border: 0;
+        padding-top: 0;
+      }
+      #hint {
+        min-height: 0;
+      }
+      nav button {
+        padding: .5rem;
+      }
+      nav b {
+        margin-right: .45rem;
+      }
+    }
+    @media (max-width:650px) {
+      main {
+        padding-top: 1rem;
+      }
+      nav {
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        margin: 1rem 0;
+      }
+      nav button {
+        font-size: .91rem;
+        min-height: 40px;
+      }
+      h1 {
+        margin-top: 1rem;
+      }
+      table {
+        font-size: clamp(.69rem,3.14vw,.92rem);
+        table-layout: auto;
+      }
+      thead th {
+        font-size: inherit;
+      }
+      td,
+      th {
+        padding: .5rem 0;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>Flats &nbsp; / &nbsp; Lighting</b><span>Garden &nbsp; · &nbsp; Test stage</span></header>
+      <h1>One fixed sun</h1>
+      <p
+        class="intro">Four studies of the light that reaches a painting. Watch the picture first. The meter below the frame follows one mark through every change.</p>
+      <nav aria-label="Lighting studies" id="tabs">
+        <button aria-pressed="true"><b>01</b>Shadow</button>
+        <button aria-pressed="false"><b>02</b>Sky</button>
+        <button aria-pressed="false"><b>03</b>Pink rock</button>
+        <button aria-pressed="false"><b>04</b>Reflector</button>
+      </nav>
+      <div class="grid">
+        <figure>
+          <div id="gate">
+            <canvas width="720" height="480" id="print" role="img"
+              aria-label="Two registration rings under a band of sunlight."></canvas>
+            <span id="cross" hidden></span>
+          </div>
+          <figcaption id="legend"></figcaption>
+        </figure>
+        <section class="controls" aria-labelledby="title">
+          <div id="tag" class="kicker"></div>
+          <h2 id="title"></h2>
+          <p id="hint"></p>
+          <fieldset id="aperture">
+            <legend>Painted opening</legend>
+            <div id="slots">
+<button>176 mm</button><button>200 mm</button><button>224 mm</button>
+            </div>
+          </fieldset>
+          <div id="flag" hidden>
+            <div id="daylight">
+              <label
+                class="check"><input type="checkbox" id="sun" checked>Direct sun &nbsp;·&nbsp; 75%</label>
+              <label
+                class="check"><input type="checkbox" id="sky" checked>Diffuse sky &nbsp;·&nbsp; 25%</label>
+              <label class="check"><input type="checkbox" id="sealed">Paint the opening shut</label>
+            </div>
+            <label class="check"
+              id="bounce"><input id="link" type="checkbox" checked>Let the rose light the sand</label>
+          </div>
+          <div id="motion">
+            <div
+              class="line"><label for="turn">Phase at opening</label><output id="phase" for="turn"></output></div>
+            <input type="range" id="turn" min="0" max="96" step="1" value="24">
+            <div class="run">
+<button id="play">Play</button><button id="step">Step</button><button id="half">Half turn</button>
+            </div>
+            <label class="check"><input type="checkbox" id="flat">Hold the surface flat</label>
+          </div>
+          <p id="status"></p>
+        </section>
+      </div>
+      <section id="meter">
+        <div class="line">
+          <h3>Light at the mark</h3>
+          <div id="tools">
+            <select id="marks" aria-label="Meter position"></select>
+            <label class="check"><input type="checkbox" id="pin">Show position</label>
+          </div>
+        </div>
+        <table aria-label="Linear readings and displayed values">
+          <thead>
+            <tr>
+              <th scope="col">Band</th>
+              <th scope="col">Sun</th>
+              <th scope="col">Sky</th>
+              <th scope="col">Rose</th>
+              <th scope="col">Camera</th>
+              <th scope="col">8-bit</th>
+            </tr>
+          </thead>
+          <tbody id="numbers"></tbody>
+        </table>
+        <p class="note" id="caption"></p>
+        <p
+          class="note">Sun, sky and rose are separate contributions at the paint. Camera includes the pigment, the return through water and the fixed exposure. The last column gives the displayed channel.</p>
+      </section>
+      <details>
+        <summary>Follow a light path</summary>
+        <p id="path"></p>
+        <p id="account"></p>
+        <p>All four trials use a fixed solar disc, clean seawater and the same underwater eye. The shutter stays open for 8 ms. The two moving trials prescribe a wave and step it by 1/96 turn per picture. Playback is slowed to inspection speed. The other two trials use a level sea.</p>
+        <p>The bench samples the light more coarsely than the prints. The sun calculation uses a vertical section. The sky covers a hemisphere and the reflection connects finite patches in three dimensions. No light is added at the camera.</p>
+      </details>
+      <footer><span>32 mm &nbsp; · &nbsp; Flat port &nbsp; · &nbsp; 1/125 s</span><span>35 g/kg &nbsp; · &nbsp; 27.3 °C</span></footer>
+      <noscript>This instrument needs JavaScript. Each study also has separate PNG prints.</noscript>
+    </main>
+    <script type="module" src="bench.mjs"></script>
+  </body>
+</html>

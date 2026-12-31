@@ -1,0 +1,628 @@
+[
+  {
+    "study": "shadow",
+    "plates": [
+      "narrow"
+    ],
+    "phase_degrees": 90,
+    "opening_mm": 176,
+    "direct": [
+      {
+        "nm": 640,
+        "incident": 0.52,
+        "reflected": 0.01081856937,
+        "first": 0.0155699812,
+        "blocked": 0.3289161449,
+        "second": 0.03635887243,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1283364321,
+        "residual": -8.659739592e-14
+      },
+      {
+        "nm": 550,
+        "incident": 0.52,
+        "reflected": 0.01097596207,
+        "first": 0.002956689261,
+        "blocked": 0.3372082906,
+        "second": 0.007714380224,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1611446779,
+        "residual": -1.011413175e-13
+      },
+      {
+        "nm": 440,
+        "incident": 0.52,
+        "reflected": 0.01129525645,
+        "first": 0.000578728939,
+        "blocked": 0.3385770789,
+        "second": 0.001542003143,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1680069325,
+        "residual": -7.760458942e-14
+      }
+    ]
+  },
+  {
+    "study": "shadow",
+    "plates": [
+      "east"
+    ],
+    "phase_degrees": 90,
+    "opening_mm": 200,
+    "direct": [
+      {
+        "nm": 640,
+        "incident": 0.52,
+        "reflected": 0.01081856937,
+        "first": 0.0155699812,
+        "blocked": 0.3064596419,
+        "second": 0.04131661271,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1458351948,
+        "residual": -8.026912468e-14
+      },
+      {
+        "nm": 550,
+        "incident": 0.52,
+        "reflected": 0.01097596207,
+        "first": 0.002956689261,
+        "blocked": 0.3141841989,
+        "second": 0.008766256792,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.183116893,
+        "residual": -1.060262989e-13
+      },
+      {
+        "nm": 440,
+        "incident": 0.52,
+        "reflected": 0.01129525645,
+        "first": 0.000578728939,
+        "blocked": 0.3154589525,
+        "second": 0.001752258469,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1909148036,
+        "residual": -8.759659664e-14
+      }
+    ]
+  },
+  {
+    "study": "shadow",
+    "plates": [
+      "west"
+    ],
+    "phase_degrees": 270,
+    "opening_mm": 200,
+    "direct": [
+      {
+        "nm": 640,
+        "incident": 0.52,
+        "reflected": 0.01081856937,
+        "first": 0.0156578222,
+        "blocked": 0.3068739259,
+        "second": 0.04120585312,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1454438294,
+        "residual": -8.693046283e-14
+      },
+      {
+        "nm": 550,
+        "incident": 0.52,
+        "reflected": 0.01097596207,
+        "first": 0.002975379805,
+        "blocked": 0.3146624728,
+        "second": 0.00874347795,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1826427074,
+        "residual": -7.871481245e-14
+      },
+      {
+        "nm": 440,
+        "incident": 0.52,
+        "reflected": 0.01129525645,
+        "first": 0.0005824779796,
+        "blocked": 0.3159564073,
+        "second": 0.00174768103,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1904181773,
+        "residual": -9.670042544e-14
+      }
+    ]
+  },
+  {
+    "study": "shadow",
+    "plates": [
+      "wide"
+    ],
+    "phase_degrees": 90,
+    "opening_mm": 224,
+    "direct": [
+      {
+        "nm": 640,
+        "incident": 0.52,
+        "reflected": 0.01081856937,
+        "first": 0.0155699812,
+        "blocked": 0.2840038788,
+        "second": 0.04627424428,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1633333263,
+        "residual": -8.071321389e-14
+      },
+      {
+        "nm": 550,
+        "incident": 0.52,
+        "reflected": 0.01097596207,
+        "first": 0.002956689261,
+        "blocked": 0.2911609221,
+        "second": 0.009818101291,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.2050883253,
+        "residual": -1.044719866e-13
+      },
+      {
+        "nm": 440,
+        "incident": 0.52,
+        "reflected": 0.01129525645,
+        "first": 0.000578728939,
+        "blocked": 0.2923416562,
+        "second": 0.001962507013,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.2138218514,
+        "residual": -8.038014698e-14
+      }
+    ]
+  },
+  {
+    "study": "sky",
+    "plates": [
+      "sun",
+      "sky",
+      "day"
+    ],
+    "phase_degrees": null,
+    "opening_mm": 200,
+    "direct": [
+      {
+        "nm": 640,
+        "incident": 0.52,
+        "reflected": 0.01081856541,
+        "first": 0.01561394399,
+        "blocked": 0.3066232922,
+        "second": 0.04126972397,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1456744744,
+        "residual": -3.7658765e-13
+      },
+      {
+        "nm": 550,
+        "incident": 0.52,
+        "reflected": 0.01097595807,
+        "first": 0.002965966394,
+        "blocked": 0.3143775349,
+        "second": 0.008756700281,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1829238404,
+        "residual": -3.662625758e-13
+      },
+      {
+        "nm": 440,
+        "incident": 0.52,
+        "reflected": 0.01129525238,
+        "first": 0.0005805869381,
+        "blocked": 0.3156608555,
+        "second": 0.001750340894,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0.1907129643,
+        "residual": -3.816946759e-13
+      }
+    ],
+    "unitSky": [
+      {
+        "nm": 640,
+        "reflected": 0.06705493124,
+        "water": 0.2646095294,
+        "excluded": 0.2108441198,
+        "arrived": 0.4574914195
+      },
+      {
+        "nm": 550,
+        "reflected": 0.06750557952,
+        "water": 0.05656291291,
+        "excluded": 0.271444286,
+        "arrived": 0.6044872216
+      },
+      {
+        "nm": 440,
+        "reflected": 0.06841104601,
+        "water": 0.01130078387,
+        "excluded": 0.2864957291,
+        "arrived": 0.633792441
+      }
+    ]
+  },
+  {
+    "study": "sky",
+    "plates": [
+      "closed"
+    ],
+    "phase_degrees": null,
+    "opening_mm": 0,
+    "direct": [
+      {
+        "nm": 640,
+        "incident": 0.52,
+        "reflected": 0.01081856541,
+        "first": 0.01561394399,
+        "blocked": 0.4935674906,
+        "second": 0,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0,
+        "residual": -3.704814233e-13
+      },
+      {
+        "nm": 550,
+        "incident": 0.52,
+        "reflected": 0.01097595807,
+        "first": 0.002965966394,
+        "blocked": 0.5060580755,
+        "second": 0,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0,
+        "residual": -3.500533197e-13
+      },
+      {
+        "nm": 440,
+        "incident": 0.52,
+        "reflected": 0.01129525238,
+        "first": 0.0005805869381,
+        "blocked": 0.5081241607,
+        "second": 0,
+        "reversed": 0,
+        "miss": 0,
+        "arrived": 0,
+        "residual": -3.917977054e-13
+      }
+    ],
+    "unitSky": [
+      {
+        "nm": 640,
+        "reflected": 0.06705493124,
+        "water": 0.2646095294,
+        "excluded": 0.2924518904,
+        "arrived": 0.3758836489
+      },
+      {
+        "nm": 550,
+        "reflected": 0.06750557952,
+        "water": 0.05656291291,
+        "excluded": 0.3756332799,
+        "arrived": 0.5002982277
+      },
+      {
+        "nm": 440,
+        "reflected": 0.06841104601,
+        "water": 0.01130078387,
+        "excluded": 0.3963042906,
+        "arrived": 0.5239838795
+      }
+    ]
+  },
+  {
+    "study": "pink",
+    "plates": [
+      "cut",
+      "pink"
+    ],
+    "phase_degrees": null,
+    "opening_mm": null,
+    "direct": [
+      {
+        "nm": 640,
+        "input": 0.1664,
+        "reflected": 0.003461940931,
+        "first": 0.004996462075,
+        "blocked": 0,
+        "second": 0.03351280741,
+        "miss": 0.009466991231,
+        "rosePower": 0.03665318369,
+        "sandPower": 0.07830861467,
+        "residual": -1.964817198e-13
+      },
+      {
+        "nm": 550,
+        "input": 0.1664,
+        "reflected": 0.003512306584,
+        "first": 0.0009491092461,
+        "blocked": 0,
+        "second": 0.007084609996,
+        "miss": 0.01188772707,
+        "rosePower": 0.04463390311,
+        "sandPower": 0.09833234399,
+        "residual": -1.896538482e-13
+      },
+      {
+        "nm": 440,
+        "input": 0.1664,
+        "reflected": 0.00361448076,
+        "first": 0.0001857878202,
+        "blocked": 0,
+        "second": 0.001415118891,
+        "miss": 0.01239392123,
+        "rosePower": 0.0462712342,
+        "sandPower": 0.1025194571,
+        "residual": -2.005617894e-13
+      }
+    ],
+    "roseToSand": [
+      {
+        "nm": 640,
+        "incident": 0.03665318369,
+        "absorbed": 0.004322022691,
+        "escape": 0.03017565757,
+        "water": 0.0001283184006,
+        "arrived": 0.002027185026,
+        "residual": 7.355227538e-16
+      },
+      {
+        "nm": 550,
+        "incident": 0.04463390311,
+        "absorbed": 0.03900399392,
+        "escape": 0.005246349379,
+        "water": 0.000004429636638,
+        "arrived": 0.0003791301812,
+        "residual": 1.526556659e-16
+      },
+      {
+        "nm": 440,
+        "incident": 0.0462712342,
+        "absorbed": 0.03648060708,
+        "escape": 0.009125405127,
+        "water": 0.000001486036637,
+        "arrived": 0.0006637359555,
+        "residual": 3.747002708e-16
+      }
+    ]
+  },
+  {
+    "study": "reflector",
+    "plates": [
+      "still"
+    ],
+    "phase_degrees": null,
+    "opening_mm": 12,
+    "direct": [
+      {
+        "nm": 640,
+        "input": 0.1664,
+        "reflected": 0.003461940931,
+        "first": 0.004996462075,
+        "blocked": 0.1543445042,
+        "second": 0.0007660672455,
+        "miss": 0,
+        "rosePower": 0.002831025541,
+        "sandPower": 0,
+        "residual": -1.926236948e-13
+      },
+      {
+        "nm": 550,
+        "input": 0.1664,
+        "reflected": 0.003512306584,
+        "first": 0.0009491092461,
+        "blocked": 0.158256824,
+        "second": 0.0001616410881,
+        "miss": 0,
+        "rosePower": 0.003520119117,
+        "sandPower": 0,
+        "residual": -1.920685833e-13
+      },
+      {
+        "nm": 440,
+        "input": 0.1664,
+        "reflected": 0.00361448076,
+        "first": 0.0001857878202,
+        "blocked": 0.1589041429,
+        "second": 0.00003227535366,
+        "miss": 0,
+        "rosePower": 0.003663313213,
+        "sandPower": 0,
+        "residual": -2.004507671e-13
+      }
+    ],
+    "roseToSand": [
+      {
+        "nm": 640,
+        "incident": 0.002831025541,
+        "absorbed": 0.0001712297596,
+        "escape": 0.002329078967,
+        "water": 0.00001285441775,
+        "arrived": 0.0003178623975,
+        "residual": 4.90059382e-17
+      },
+      {
+        "nm": 550,
+        "incident": 0.003520119117,
+        "absorbed": 0.003097878627,
+        "escape": 0.0003697361012,
+        "water": 3.902220667e-7,
+        "arrived": 0.00005211416698,
+        "residual": -8.239936511e-18
+      },
+      {
+        "nm": 440,
+        "incident": 0.003663313213,
+        "absorbed": 0.002821380002,
+        "escape": 0.0007372383109,
+        "water": 1.525847195e-7,
+        "arrived": 0.0001045423161,
+        "residual": -6.071532166e-18
+      }
+    ]
+  },
+  {
+    "study": "reflector",
+    "plates": [
+      "dark",
+      "interrupted"
+    ],
+    "phase_degrees": 90,
+    "opening_mm": 12,
+    "direct": [
+      {
+        "nm": 640,
+        "input": 0.1664,
+        "reflected": 0.003461941638,
+        "first": 0.0049965325,
+        "blocked": 0.1545305389,
+        "second": 0.0007223797758,
+        "miss": 0,
+        "rosePower": 0.002688607194,
+        "sandPower": 0,
+        "residual": 1.607047828e-14
+      },
+      {
+        "nm": 550,
+        "input": 0.1664,
+        "reflected": 0.003512307297,
+        "first": 0.0009491230888,
+        "blocked": 0.1584485577,
+        "second": 0.0001522737586,
+        "miss": 0,
+        "rosePower": 0.003337738169,
+        "sandPower": 0,
+        "residual": 1.806887973e-14
+      },
+      {
+        "nm": 440,
+        "input": 0.1664,
+        "reflected": 0.003614481487,
+        "first": 0.0001857906144,
+        "blocked": 0.1590989674,
+        "second": 0.00003037851911,
+        "miss": 0,
+        "rosePower": 0.003470381982,
+        "sandPower": 0,
+        "residual": 8.326672685e-17
+      }
+    ],
+    "roseToSand": [
+      {
+        "nm": 640,
+        "incident": 0.002688607194,
+        "absorbed": 0.0002032926257,
+        "escape": 0.002192203102,
+        "water": 0.00001208837841,
+        "arrived": 0.0002810230883,
+        "residual": 2.602085214e-17
+      },
+      {
+        "nm": 550,
+        "incident": 0.003337738169,
+        "absorbed": 0.002937870515,
+        "escape": 0.0003527483819,
+        "water": 3.726965552e-7,
+        "arrived": 0.0000467465757,
+        "residual": -1.301042607e-18
+      },
+      {
+        "nm": 440,
+        "incident": 0.003470381982,
+        "absorbed": 0.002693621112,
+        "escape": 0.00068524013,
+        "water": 1.41649442e-7,
+        "arrived": 0.00009137909109,
+        "residual": -8.67361738e-18
+      }
+    ]
+  },
+  {
+    "study": "reflector",
+    "plates": [
+      "return"
+    ],
+    "phase_degrees": 270,
+    "opening_mm": 12,
+    "direct": [
+      {
+        "nm": 640,
+        "input": 0.1664,
+        "reflected": 0.003461941638,
+        "first": 0.004996555252,
+        "blocked": 0.1541280969,
+        "second": 0.0008159734569,
+        "miss": 0,
+        "rosePower": 0.002997432773,
+        "sandPower": 0,
+        "residual": 1.082467449e-15
+      },
+      {
+        "nm": 550,
+        "input": 0.1664,
+        "reflected": 0.003512307297,
+        "first": 0.0009491273441,
+        "blocked": 0.1580337454,
+        "second": 0.0001723344609,
+        "miss": 0,
+        "rosePower": 0.003732485479,
+        "sandPower": 0,
+        "residual": 2.309263891e-14
+      },
+      {
+        "nm": 440,
+        "input": 0.1664,
+        "reflected": 0.003614481487,
+        "first": 0.0001857914544,
+        "blocked": 0.1586771251,
+        "second": 0.00003444320839,
+        "miss": 0,
+        "rosePower": 0.003888158707,
+        "sandPower": 0,
+        "residual": 1.840194663e-14
+      }
+    ],
+    "roseToSand": [
+      {
+        "nm": 640,
+        "incident": 0.002997432773,
+        "absorbed": 0.0001799331518,
+        "escape": 0.002449850988,
+        "water": 0.00001335395064,
+        "arrived": 0.0003542946825,
+        "residual": 7.979727989e-17
+      },
+      {
+        "nm": 550,
+        "incident": 0.003732485479,
+        "absorbed": 0.003284598214,
+        "escape": 0.0003894230109,
+        "water": 4.055072913e-7,
+        "arrived": 0.00005805874706,
+        "residual": -1.301042607e-18
+      },
+      {
+        "nm": 440,
+        "incident": 0.003888158707,
+        "absorbed": 0.002993921102,
+        "escape": 0.0007774420273,
+        "water": 1.586917251e-7,
+        "arrived": 0.0001166368862,
+        "residual": -1.561251128e-17
+      }
+    ]
+  }
+]

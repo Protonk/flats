@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" width="1080" height="420" role="img"
+  aria-labelledby="title desc">
+  <title id="title">Three possible basin floors seen from above</title>
+  <desc
+    id="desc">Each dashed rectangle reserves a stage in the deeper part of its own basin. Garden has a broad bank above the stage on the page. The Cathedral has banks on both sides of a narrowing channel. A Precipice has a shelf on the left with a short descent to a deep floor.</desc>
+  <style>
+  text {
+    font: 18px sans-serif;
+    fill: #123e41;
+  }
+  .name {
+    font: bold 28px Georgia, serif;
+  }
+  .floor {
+    fill: #12585a;
+  }
+  .bank {
+    fill: #e9b55e;
+  }
+  .slope {
+    fill: #68b5a6;
+  }
+  .stage {
+    fill: none;
+    stroke: #fff7df;
+    stroke-width: 3;
+    stroke-dasharray: 9 5;
+  }
+  </style>
+  <rect width="1080" height="420" fill="#fff7df" />
+  <text x="28" y="34">Alternative plans · looking down · no scale</text>
+  <g transform="translate(28 86)">
+    <text class="name" y="-15">Garden</text>
+    <rect class="floor" width="324" height="220" />
+    <path class="slope" d="M0 0H324V95C213 96 139 165 0 165Z" />
+    <path class="bank" d="M0 0H324V42C203 46 126 115 0 115Z" />
+    <rect class="stage" x="152" y="150" width="146" height="50" />
+    <text y="250">A broad bank beside the stage</text>
+  </g>
+  <g transform="translate(378 86)">
+    <text class="name" y="-15">The Cathedral</text>
+    <rect class="floor" width="324" height="220" />
+    <path class="slope" d="M0 0H36C48 80 108 96 108 220H0Z M324 0H288C276 80 216 96 216 220H324Z" />
+    <path class="bank" d="M0 0H8C20 80 80 96 80 220H0Z M324 0H316C304 80 244 96 244 220H324Z" />
+    <rect class="stage" x="128" y="109" width="68" height="91" />
+    <text y="250">A deep channel narrows</text>
+  </g>
+  <g transform="translate(728 86)">
+    <text class="name" y="-15">A Precipice</text>
+    <rect class="floor" width="324" height="220" />
+    <path class="slope" d="M0 0H136L108 220H0Z" />
+    <path class="bank" d="M0 0H120L92 220H0Z" />
+    <rect class="stage" x="148" y="37" width="59" height="148" />
+    <text y="250">A steep descent with a bottom</text>
+  </g>
+  <g transform="translate(28 371)">
+    <rect class="bank" width="32" height="20" />
+    <text x="44" y="17">Raised floor</text>
+    <rect class="slope" x="222" width="32" height="20" />
+    <text x="266" y="17">Slope</text>
+    <rect class="floor" x="398" width="32" height="20" />
+    <text x="442" y="17">Lower floor</text>
+    <rect class="floor" x="625" y="-6" width="56" height="32" />
+    <rect class="stage" x="631" width="44" height="20" />
+    <text x="694" y="17">Protected stage</text>
+  </g>
+</svg>

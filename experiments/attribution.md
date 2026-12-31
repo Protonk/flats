@@ -23,6 +23,7 @@ Use the same starting state, tick, grid, exposure and sampling positions in each
 | Keep presenting the same complete instant while frame time advances | No movement. If pixels change, inspect history buffers, time uniforms, noise, exposure, canvas conversion and the display. |
 | Run water, send a fixed flat surface and uniform medium to optics | Direct light stays put. A surviving ripple has found another route into the image. |
 | Play the saved surfaces through the light calculation with the solver stopped | The crossing should return in step with the slopes. A failure suggests omitted state or a second clock. |
+| Replace the basin by a deeper flat floor in optics alone, replaying the same water and initial light stores | No change in light at the paint or at the seat. A difference exposes a [direct contribution from the tank](../preproduction/civil-engineering/). |
 | Fill the clear interval with opaque paint | Its contribution disappears behind the paint. Hydraulic readings stay the same. |
 | Keep the paint, let water pass through the support in a diagnostic copy | The optical reading at identical water state should agree. Let the two waters evolve. A difference now can come through flow. |
 | Remove the driver from rest, then reverse the stroke in a separate run | Rest stays at rest. Follow the changed wave through both later readings. Reversing a drive needn't reverse a dissipative history. |

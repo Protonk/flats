@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Off the edge of the frame · Flats</title>
+  <style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background: #f6f1e6;
+    color: #123e41;
+    font: 16px/1.5 system-ui,sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  main {
+    max-width: 1190px;
+    margin: auto;
+    padding: 1.6rem clamp(1rem,4vw,3rem) 3rem;
+  }
+  h1 {
+    font: normal clamp(2.05rem,4vw,3.2rem)/1.2 Georgia,serif;
+    letter-spacing: -.03em;
+    margin: .25rem 0 .6rem;
+  }
+  header small,
+  h2 {
+    font-weight: 650;
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .13em;
+  }
+  h2 {
+    margin: 0 0 .6rem;
+  }
+  p {
+    margin: .25rem 0 .5rem;
+  }
+  header {
+    border-bottom: 1px solid;
+    padding-bottom: .7rem;
+  }
+  .controls,
+  .settings,
+  .gauge {
+    display: flex;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+  }
+  .controls {
+    margin: 1.15rem 0 .55rem;
+    align-items: center;
+  }
+  .settings {
+    gap: .4rem;
+  }
+  button {
+    cursor: pointer;
+    border: 1px solid #778f86;
+    color: inherit;
+    background: none;
+    border-radius: 3px;
+    padding: .5rem .75rem;
+    font: inherit;
+  }
+  button:hover {
+    background: #dfebdf;
+  }
+  button[aria-pressed="true"] {
+    background: #144d4c;
+    color: white;
+    border-color: #144d4c;
+  }
+  :focus-visible {
+    outline: 3px solid #b13922;
+    outline-offset: 3px;
+  }
+  label {
+    display: block;
+    flex: 1 1 210px;
+  }
+  output {
+    float: right;
+    font-weight: 650;
+  }
+  input {
+    width: 100%;
+    display: block;
+    accent-color: #17655f;
+    cursor: pointer;
+  }
+  figure {
+    margin: 0;
+  }
+  svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+  }
+  #readings {
+    display: none;
+  }
+  figcaption {
+    font-size: .96rem;
+    color: #466359;
+    margin: .25rem 0 1.3rem;
+  }
+  #status {
+    border-left: 4px solid;
+    padding: .3rem 0 .3rem 1rem;
+    align-self: start;
+    flex: 1 1 45%;
+  }
+  #status[data-state=blocked] {
+    border-color: #b13922;
+  }
+  #status[data-state=review] {
+    border-color: #9c5913;
+  }
+  .gauge {
+    border-top: 1px solid #879e94;
+    padding-top: 1.1rem;
+  }
+  aside {
+    flex: 1 1 325px;
+  }
+  aside p {
+    font-size: .94rem;
+  }
+  table {
+    border-collapse: collapse;
+    text-align: right;
+    width: 100%;
+  }
+  td,
+  th {
+    border-bottom: 1px solid #96aea4;
+    padding: .2rem .4rem;
+    font-weight: normal;
+  }
+  th:first-child {
+    text-align: left;
+    padding-left: 0;
+  }
+  @media (max-width:720px) {
+    #readings {
+      display: table;
+      margin-bottom: .8rem;
+      font-size: .9rem;
+    }
+    #drawing svg text {
+      display: none;
+    }
+    #drawing svg .eye {
+      display: block;
+      font-size: 36px;
+    }
+    main {
+      padding-top: .9rem;
+    }
+    .controls {
+      gap: .8rem;
+    }
+    .settings {
+      width: 100%;
+    }
+    button {
+      flex: auto;
+      padding: .5rem .32rem;
+      font-size: .9rem;
+    }
+  }
+  </style>
+  <main>
+    <header>
+      <small>Flats &nbsp; / &nbsp; Civil engineering</small>
+      <h1>Off the edge of the frame</h1>
+      <p>Move a submerged bank toward the camera’s field. Can sunshine still reach the whole card?</p>
+    </header>
+    <noscript>Turn on JavaScript or open the printed section beside this file.</noscript>
+    <div class="controls">
+      <div class="settings" id="presets" aria-label="Crest positions in millimetres"></div>
+      <label>Start of crest <output id="start" for="x"></output><input type="range" id="x"></label>
+      <label>Depth over crest <output id="reading" for="depth"></output><input type="range" id="depth"></label>
+    </div>
+    <figure>
+      <div id="drawing"></div>
+      <table id="readings" aria-label="Vertical gaps and lost paths">
+        <tr>
+          <th>Eye reserve</th>
+          <td id="eye"></td>
+        </tr>
+        <tr>
+          <th>Light reserve</th>
+          <td id="light"></td>
+        </tr>
+        <tr>
+          <th>Lower right corner ray</th>
+          <td id="corner"></td>
+        </tr>
+        <tr>
+          <th>Light paths lost</th>
+          <td id="lost"></td>
+        </tr>
+      </table>
+      <figcaption>Look along the lens axis. The dashed box encloses the view. Gold reserves room for direct light. The red line traces one route to the card, even where it would run through solid ground. Gaps are vertical.</figcaption>
+    </figure>
+    <div class="gauge">
+      <div id="status" role="status">
+        <h2 id="verdict"></h2>
+        <p id="reason"></p>
+        <p id="witness"></p>
+      </div>
+      <aside>
+        <h2>Separate flat-bed comparison</h2>
+        <p id="comparison"></p>
+        <table>
+          <thead>
+            <tr>
+              <th>Wavelength</th>
+              <th>Bed / surface</th>
+            </tr>
+          </thead>
+          <tbody id="ratios"></tbody>
+        </table>
+      </aside>
+    </div>
+  </main>
+  <script type="module" src="bench.mjs"></script>
+</html>

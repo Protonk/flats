@@ -56,6 +56,15 @@ Rothera Point and Monterey Bay. Try the [same painted card](ocean-science/plates
 through fresh water, clean seawater and a third fill with some of the
 reef dissolved in it.
 
+## Civil Engineering
+
+[![Three basin plans seen from above, with the stage marked on each](civil-engineering/work/basins.svg)](civil-engineering/)
+
+[Off the edge of the frame](civil-engineering/) tests how far a bank
+has to move before it stops stealing light. Try **1290** on the
+[inspection bench](civil-engineering/plates/bench.html). The corner of
+the frame catches something the grid misses.
+
 ## Printing the mood boards
 
 The [catalogue](sources/references.json) holds the credits and reuse terms.

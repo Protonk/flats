@@ -85,7 +85,7 @@ At X = 1,290 the 3,456 samples all miss the bank. The lower right corner
 of the gate, (18, −12), sends its central pupil ray to X = 616.668,
 depth 1,011.112 on the card. At the lip its path back to the lamp is
 still 113.336 mm deep. That's 13.336 mm **inside** the solid. The
-obstruction falls between the last row of samples and the frame edge.
+obstruction at the frame edge escapes the grid.
 At X = 1,200 the obstruction has grown to cover 30 sample centers.
 Removing the bank restores those 30 routes while the eye paths stay
 fixed.

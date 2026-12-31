@@ -19,6 +19,8 @@ The [matte department](preproduction/matte/) paints an orange disc
 and follows its olive shadow down to the sand.
 [Ocean science](preproduction/ocean-science/) compares three temperatures
 and measures how much of an apricot mark gets back to the camera.
+[Civil Engineering](preproduction/civil-engineering/) finds a bank
+the camera can't see that still steals light from the picture.
 The [first water experiment](workshop/choices.md) is still a proposal.
 There is no running scene yet.
 

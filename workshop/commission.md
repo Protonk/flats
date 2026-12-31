@@ -48,6 +48,20 @@ Allow the paint absorption, transmission, reflection, scattering and prompt
 fluorescence. Consider a very small allowance of afterglow in neon blue,
 yellow, green, orange, red and purple. Give any stored light a history.
 
+## The basin
+
+**Terrain may change a pixel only by first changing the water.**
+
+[Civil Engineering](../preproduction/civil-engineering/) shapes the
+floor of the tank. Allow broad banks, channels and slopes, with one
+depth at each position and solid ground below. The visible sand and
+all scenic relief still belong to the painters.
+
+Keep the basin and machinery out of every light path that contributes
+to the shot. An unseen bank can cast a visible shadow. With the water
+and light history held fixed, substituting a deeper flat floor in the
+optical calculation must leave the picture unchanged.
+
 ## What fills the set
 
 Commission one homogeneous solution for each view. Nothing is suspended

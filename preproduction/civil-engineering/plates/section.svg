@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="562" viewBox="0 0 1060 562" role="img">
+    <title>Crest at X 1200 · depth 100 mm · blocked</title>
+    <desc>Section looking along the lens axis. Eye reserve gap +296.80 mm. Light reserve gap −257.47 mm. 30 of 3456 sampled lamp paths blocked.</desc>
+    <rect width="1060" height="562" fill="#f6f1e6"/>
+    <g fill="#123e41" font-family="sans-serif" font-size="17">
+      <text x="44" y="37" font-size="24" font-weight="bold">Crest at X 1200 · depth 100 mm</text>
+      <text x="1016" y="37" font-size="20" text-anchor="end" font-weight="bold" fill="#b13922">BLOCKED</text>
+      <rect x="44" y="66" width="972" height="324" fill="#d2e7df"/>
+      <path d="M229.232 66 H744.344 L554.768 318.768 H229.232Z" fill="#ffdf99"/>
+      <rect x="229.232" y="101.232" width="325.53599999999994" height="217.536" fill="#fbf7ed" stroke="#123e41" stroke-width="2" stroke-dasharray="7 5"/>
+      <text text-anchor="middle" x="392" y="197" class="eye" font-size="25" font-family="Georgia,serif">Eye reserve</text>
+      <text text-anchor="middle" x="392" y="227">All pupil positions</text>
+      <path d="M44,390 L572,390 L680,90 L752,90 L860,390 L1016,390V390H44Z" fill="#45897b"/>
+      <path d="M44,390 L572,390 L680,90 L752,90 L860,390 L1016,390" fill="none" stroke="#123e41" stroke-width="3"/>
+      <path d="M44 66H1016 M44 390H1016" stroke="#123e41" stroke-width="2"/>
+      <path d="M744.344 66 L554.768 318.768" stroke="#9c5913" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <path d="M722.001,66 L540,308.667" stroke="#b13922" stroke-width="3"/>
+      <circle cx="540" cy="308.667" r="5" fill="#b13922"/>
+      <circle cx="680" cy="90" r="5" fill="#123e41"/>
+      <text x="58" y="92">Level surface</text>
+      <text x="1004" y="378" text-anchor="end">1,350 deep</text>
+      <path d="M152 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="152" y="418">-1000</text><path d="M272 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="272" y="418">-500</text><path d="M392 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="392" y="418">0</text><path d="M512 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="512" y="418">500</text><path d="M632 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="632" y="418">1000</text><path d="M752 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="752" y="418">1500</text><path d="M872 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="872" y="418">2000</text><path d="M992 390v7" stroke="#123e41"/>
+  <text text-anchor="middle" x="992" y="418">2500</text>
+      <text x="44" y="418">X · mm</text>
+      <g transform="translate(44 444)">
+        <rect width="144" height="96" fill="#fffaf0" stroke="#78978b"/>
+        <path fill="#b13922" d="M142 80h2v2h-2ZM140 82h2v2h-2ZM142 82h2v2h-2ZM138 84h2v2h-2ZM140 84h2v2h-2ZM142 84h2v2h-2ZM138 86h2v2h-2ZM140 86h2v2h-2ZM142 86h2v2h-2ZM136 88h2v2h-2ZM138 88h2v2h-2ZM140 88h2v2h-2ZM142 88h2v2h-2ZM134 90h2v2h-2ZM136 90h2v2h-2ZM138 90h2v2h-2ZM140 90h2v2h-2ZM142 90h2v2h-2ZM132 92h2v2h-2ZM134 92h2v2h-2ZM136 92h2v2h-2ZM138 92h2v2h-2ZM140 92h2v2h-2ZM142 92h2v2h-2ZM132 94h2v2h-2ZM134 94h2v2h-2ZM136 94h2v2h-2ZM138 94h2v2h-2ZM140 94h2v2h-2ZM142 94h2v2h-2Z"/>
+        <text x="166" y="27" font-size="23">30 / 3456</text>
+        <text x="166" y="54">Light paths lost</text>
+        <text x="166" y="80">Center of pupil</text>
+      </g>
+      <g transform="translate(434 469)">
+        <path d="M0 -6 h45" stroke="#123e41" stroke-width="2" stroke-dasharray="7 5"/>
+        <path d="M0 24 h45" stroke="#9c5913" stroke-width="2.5" stroke-dasharray="5 4"/>
+        <path d="M0 54 h45" stroke="#b13922" stroke-width="3"/>
+        <text x="60">Eye reserve</text>
+        <text x="60" y="30">Light reserve</text>
+        <text x="60" y="60">Lower right corner ray</text>
+        <g text-anchor="end" font-size="20">
+          <text x="582" y="0" fill="#123e41">+296.80 mm</text><text x="582" y="30" fill="#b13922">−257.47 mm</text><text x="582" y="60" fill="#b13922">−133.34 mm</text>
+        </g>
+      </g>
+    </g>
+  </svg>

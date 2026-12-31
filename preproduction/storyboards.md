@@ -32,6 +32,11 @@ Now take the paint away. Mark the two nearest points on the glass in
 section. How much room is left for water? The [shop's first pair](machine-shop/)
 shows how a bevel changes where to measure.
 
+Extend the plan beyond the frame. Draw the nearest rise in the tank
+floor and the outermost route sunlight can take to the set. The
+[bank study](civil-engineering/) shows how the second line can cross
+the first while every ray from the eye still gets through.
+
 ## The arch
 
 A possible light storyboard for The Cathedral. Trace the same drawing five

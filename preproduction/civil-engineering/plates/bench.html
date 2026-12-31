@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Off the edge of the frame · Flats</title>
+  <style>
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background: #f6f1e6;
+    color: #123e41;
+    font: 16px/1.5 system-ui,sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  main {
+    max-width: 1190px;
+    margin: auto;
+    padding: 1.6rem clamp(1rem,4vw,3rem) 3rem;
+  }
+  h1 {
+    font: normal clamp(2.05rem,4vw,3.2rem)/1.2 Georgia,serif;
+    letter-spacing: -.03em;
+    margin: .25rem 0 .6rem;
+  }
+  header small,
+  h2 {
+    font-weight: 650;
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .13em;
+  }
+  h2 {
+    margin: 0 0 .6rem;
+  }
+  p {
+    margin: .25rem 0 .5rem;
+  }
+  header {
+    border-bottom: 1px solid;
+    padding-bottom: .7rem;
+  }
+  .controls,
+  .settings,
+  .gauge {
+    display: flex;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+  }
+  .controls {
+    margin: 1.15rem 0 .55rem;
+    align-items: center;
+  }
+  .settings {
+    gap: .4rem;
+  }
+  button {
+    cursor: pointer;
+    border: 1px solid #778f86;
+    color: inherit;
+    background: none;
+    border-radius: 3px;
+    padding: .5rem .75rem;
+    font: inherit;
+  }
+  button:hover {
+    background: #dfebdf;
+  }
+  button[aria-pressed="true"] {
+    background: #144d4c;
+    color: white;
+    border-color: #144d4c;
+  }
+  :focus-visible {
+    outline: 3px solid #b13922;
+    outline-offset: 3px;
+  }
+  label {
+    display: block;
+    flex: 1 1 210px;
+  }
+  output {
+    float: right;
+    font-weight: 650;
+  }
+  input {
+    width: 100%;
+    display: block;
+    accent-color: #17655f;
+    cursor: pointer;
+  }
+  figure {
+    margin: 0;
+  }
+  svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+  }
+  #readings {
+    display: none;
+  }
+  figcaption {
+    font-size: .96rem;
+    color: #466359;
+    margin: .25rem 0 1.3rem;
+  }
+  #status {
+    border-left: 4px solid;
+    padding: .3rem 0 .3rem 1rem;
+    align-self: start;
+    flex: 1 1 45%;
+  }
+  #status[data-state=blocked] {
+    border-color: #b13922;
+  }
+  #status[data-state=review] {
+    border-color: #9c5913;
+  }
+  .gauge {
+    border-top: 1px solid #879e94;
+    padding-top: 1.1rem;
+  }
+  aside {
+    flex: 1 1 325px;
+  }
+  aside p {
+    font-size: .94rem;
+  }
+  table {
+    border-collapse: collapse;
+    text-align: right;
+    width: 100%;
+  }
+  td,
+  th {
+    border-bottom: 1px solid #96aea4;
+    padding: .2rem .4rem;
+    font-weight: normal;
+  }
+  th:first-child {
+    text-align: left;
+    padding-left: 0;
+  }
+  @media (max-width:720px) {
+    #readings {
+      display: table;
+      margin-bottom: .8rem;
+      font-size: .9rem;
+    }
+    #drawing svg text {
+      display: none;
+    }
+    #drawing svg .eye {
+      display: block;
+      font-size: 36px;
+    }
+    main {
+      padding-top: .9rem;
+    }
+    .controls {
+      gap: .8rem;
+    }
+    .settings {
+      width: 100%;
+    }
+    button {
+      flex: auto;
+      padding: .5rem .32rem;
+      font-size: .9rem;
+    }
+  }
+  </style>
+  <main>
+    <header>
+      <small>Flats &nbsp; / &nbsp; Civil engineering</small>
+      <h1>Off the edge of the frame</h1>
+      <p>Move a submerged bank toward the camera’s field. Can sunshine still reach the whole card?</p>
+    </header>
+    <noscript>Turn on JavaScript or open the printed section beside this file.</noscript>
+    <div class="controls">
+      <div class="settings" id="presets" aria-label="Crest positions in millimetres"></div>
+      <label>Start of crest <output id="start" for="x"></output><input type="range" id="x"></label>
+      <label>Depth over crest <output id="reading" for="depth"></output><input type="range" id="depth"></label>
+    </div>
+    <figure>
+      <div id="drawing"></div>
+      <table id="readings" aria-label="Vertical gaps and lost paths">
+        <tr>
+          <th>Eye reserve</th>
+          <td id="eye"></td>
+        </tr>
+        <tr>
+          <th>Light reserve</th>
+          <td id="light"></td>
+        </tr>
+        <tr>
+          <th>Lower right corner ray</th>
+          <td id="corner"></td>
+        </tr>
+        <tr>
+          <th>Light paths lost</th>
+          <td id="lost"></td>
+        </tr>
+      </table>
+      <figcaption>Look along the lens axis. The dashed box encloses the view. Gold reserves room for direct light. The red line traces one route to the card, even where it would run through solid ground. Gaps are vertical.</figcaption>
+    </figure>
+    <div class="gauge">
+      <div id="status" role="status">
+        <h2 id="verdict"></h2>
+        <p id="reason"></p>
+        <p id="witness"></p>
+      </div>
+      <aside>
+        <h2>Separate flat-bed comparison</h2>
+        <p id="comparison"></p>
+        <table>
+          <thead>
+            <tr>
+              <th>Wavelength</th>
+              <th>Bed / surface</th>
+            </tr>
+          </thead>
+          <tbody id="ratios"></tbody>
+        </table>
+      </aside>
+    </div>
+  </main>
+  <script>
+(() => {
+  // work/trial.mjs
+  var room = {
+    left: -1450,
+    right: 2600,
+    floor: 1350,
+    axis: 600,
+    ramp: 450,
+    width: 300,
+    lateral: 0.75,
+    forward: 0.25
+  };
+  var range = {
+    x: [
+      1150,
+      1750
+    ],
+    depth: [
+      50,
+      400
+    ]
+  };
+  var settings = [
+    {
+      x: 1500,
+      depth: 100
+    },
+    {
+      x: 1350,
+      depth: 100
+    },
+    {
+      x: 1290,
+      depth: 100
+    },
+    {
+      x: 1200,
+      depth: 100
+    }
+  ];
+  var wavelengths = [
+    20,
+    200,
+    1e3
+  ];
+  function bedRatio(depth, wavelength) {
+    if (![
+      depth,
+      wavelength
+    ].every((v) => Number.isFinite(v) && v > 0)) {
+      throw new RangeError("Use positive finite depth and wavelength in the same units");
+    }
+    return 1 / Math.cosh(2 * Math.PI * (depth / wavelength));
+  }
+
+  // ../photography/work/camera.mjs
+  var shot = {
+    gate: [
+      36,
+      24
+    ],
+    focal: 32,
+    fNumber: 10,
+    airGap: 10,
+    glass: 3,
+    glassIndex: 1.5,
+    waterIndex: 4 / 3,
+    front: 96,
+    back: 1584
+  };
+  var { gate, focal, fNumber, airGap, glass, glassIndex, waterIndex, front, back } = shot;
+  var pupilRadius = focal / (2 * fNumber);
+  var focus = (depth) => airGap + glass / glassIndex + depth / waterIndex;
+  function ratio(n, slopeSquared) {
+    return 1 / Math.sqrt(n * n + (n * n - 1) * slopeSquared);
+  }
+  function trace(x2, y2, px, py, plane2) {
+    const u = x2 / focal - px / plane2;
+    const v = y2 / focal - py / plane2;
+    const r2 = u * u + v * v;
+    const window = airGap + glass * ratio(glassIndex, r2);
+    const water = ratio(waterIndex, r2);
+    const a = window + front * water;
+    const b = window + back * water;
+    return {
+      nearX: px + u * a,
+      nearY: py + v * a,
+      farX: px + u * b,
+      farY: py + v * b
+    };
+  }
+
+  // work/section.mjs
+  function at(a, b, x2) {
+    if (x2 === a.x) return a.d;
+    if (x2 === b.x) return b.d;
+    return a.d + (b.d - a.d) * ((x2 - a.x) / (b.x - a.x));
+  }
+  function point(p) {
+    return Number.isFinite(p?.x) && Number.isFinite(p?.d) && p.d >= 0;
+  }
+  function section(stations) {
+    if (!Array.isArray(stations) || stations.length < 2) {
+      throw new RangeError("Use at least two stations");
+    }
+    const bed = [];
+    for (const p of stations) {
+      if (!point(p) || p.d <= 0 || bed.length && p.x <= bed.at(-1).x) {
+        throw new RangeError("Bed stations need increasing X and positive depth");
+      }
+      bed.push({
+        x: p.x,
+        d: p.d
+      });
+    }
+    if (!Number.isFinite(bed.at(-1).x - bed[0].x)) throw new RangeError("Cannot represent section span");
+    function gap(a, b) {
+      if (!point(a) || !point(b)) throw new RangeError("Use finite X and nonnegative depth");
+      if (a.x > b.x) [a, b] = [
+        b,
+        a
+      ];
+      if (a.x < bed[0].x || b.x > bed.at(-1).x) throw new RangeError("Path leaves the tank section");
+      let result;
+      function check(x2, left2, right2) {
+        const d = a.x === b.x ? Math.max(a.d, b.d) : at(a, b, x2);
+        const floor2 = at(left2, right2, x2);
+        const gap2 = floor2 - d;
+        if (!Number.isFinite(gap2)) throw new RangeError("Cannot represent gap");
+        if (!result || gap2 < result.gap) result = {
+          x: x2,
+          d,
+          floor: floor2,
+          gap: gap2
+        };
+      }
+      for (let i = 1; i < bed.length; i++) {
+        const left2 = bed[i - 1], right2 = bed[i];
+        if (left2.x > b.x) break;
+        if (right2.x < a.x) continue;
+        check(Math.max(a.x, left2.x), left2, right2);
+        check(Math.min(b.x, right2.x), left2, right2);
+      }
+      return result;
+    }
+    return {
+      gap,
+      stations: Object.freeze(bed.map(Object.freeze))
+    };
+  }
+  var { left, right, axis, floor, ramp, width, lateral, forward } = room;
+  var plane = focus(shot.back);
+  var [w, h] = shot.gate.map((a) => pupilRadius + (a / (2 * shot.focal) + pupilRadius / plane) * plane);
+  var reserve = Object.freeze({
+    w,
+    top: axis - h,
+    bottom: axis + h
+  });
+  var bottomLeft = {
+    x: -w,
+    d: reserve.bottom
+  };
+  var bottomRight = {
+    x: w,
+    d: reserve.bottom
+  };
+  var source = ({ x: x2, d }) => ({
+    x: x2 + lateral * d,
+    d: 0
+  });
+  var edges = [
+    {
+      x: left,
+      d: floor
+    },
+    {
+      x: right,
+      d: floor
+    }
+  ];
+  var flat = section(edges);
+  function checkReserve(bed) {
+    const eye = bed.gap(bottomLeft, bottomRight);
+    const light = bed.gap(bottomRight, source(bottomRight));
+    return {
+      eye,
+      light
+    };
+  }
+  var tolerance = 1e-8;
+  var reference = checkReserve(flat);
+  if (reserve.top <= 0 || forward * reserve.bottom > shot.back || range.x[0] - ramp <= w || Math.min(reference.eye.gap, reference.light.gap) <= tolerance) throw new Error("The bare stage or the bank range no longer fits this camera");
+  function bank(x2, depth) {
+    for (const [value, key] of [
+      [
+        x2,
+        "x"
+      ],
+      [
+        depth,
+        "depth"
+      ]
+    ]) {
+      const [lo, hi] = range[key];
+      if (!Number.isFinite(value) || value < lo || value > hi) {
+        throw new RangeError("Use " + key + " in " + lo + "\u2013" + hi + " mm");
+      }
+    }
+    return section([
+      edges[0],
+      {
+        x: x2 - ramp,
+        d: floor
+      },
+      {
+        x: x2,
+        d: depth
+      },
+      {
+        x: x2 + width,
+        d: depth
+      },
+      {
+        x: x2 + width + ramp,
+        d: floor
+      },
+      edges[1]
+    ]);
+  }
+  function path(u, v) {
+    const { farX, farY } = trace(u, v, 0, 0, plane);
+    const card = {
+      x: farX,
+      d: axis - farY
+    };
+    return {
+      card,
+      sky: source(card)
+    };
+  }
+  var [gx, gy] = shot.gate;
+  var corner = path(gx / 2, -gy / 2);
+  var cols = 72;
+  var rows = 48;
+  var grid = Array.from({
+    length: cols * rows
+  }, (_, i) => {
+    const p = path(gx * ((i % cols + 0.5) / cols - 0.5), gy * (0.5 - (Math.floor(i / cols) + 0.5) / rows));
+    if (flat.gap(p.card, p.sky).gap <= tolerance) throw new Error("Flat control blocks the lamp");
+    return p;
+  });
+  function inspect(x2, depth) {
+    return measure(bank(x2, depth), x2, depth);
+  }
+  function control() {
+    return measure(flat, null, floor);
+  }
+  function measure(bed, x2, depth) {
+    const { eye, light } = checkReserve(bed);
+    if (eye.gap <= tolerance) throw new Error("Trial requires an unobstructed view of the whole card");
+    const ray = bed.gap(corner.card, corner.sky);
+    const blocked = [];
+    let uncertain = 0;
+    for (const [i, p] of grid.entries()) {
+      const { gap } = bed.gap(p.card, p.sky);
+      if (gap < -tolerance) blocked.push(i);
+      else if (gap <= tolerance) uncertain++;
+    }
+    const hit = ray.gap < -tolerance || blocked.length > 0;
+    const state = hit ? "blocked" : light.gap <= tolerance || uncertain || ray.gap <= tolerance ? "review" : "clear";
+    return {
+      state,
+      x: x2,
+      depth,
+      stations: bed.stations,
+      eye,
+      light,
+      corner: {
+        card: {
+          ...corner.card
+        },
+        sky: {
+          ...corner.sky
+        },
+        ...ray
+      },
+      grid: {
+        cols,
+        rows,
+        blocked,
+        uncertain
+      }
+    };
+  }
+
+  // work/draw.mjs
+  var ink = "#123e41";
+  var amber = "#9c5913";
+  var red = "#b13922";
+  var color = {
+    clear: ink,
+    review: amber,
+    blocked: red
+  };
+  var scale = 972 / (room.right - room.left);
+  var x = (u) => +(44 + (u - room.left) * scale).toFixed(3);
+  var y = (v) => +(66 + v * scale).toFixed(3);
+  var xy = (p) => x(p.x) + "," + y(p.d);
+  var tick = (u) => `<path d="M${x(u)} 390v7" stroke="${ink}"/>
+  <text text-anchor="middle" x="${x(u)}" y="418">${u}</text>`;
+  function signed(mm) {
+    if (Math.abs(mm) <= tolerance) return "contact";
+    return (mm > 0 ? "+" : "\u2212") + Math.abs(mm).toFixed(2) + " mm";
+  }
+  function plate(r) {
+    const { state, stations, grid: grid2, corner: corner2, depth } = r;
+    const W = reserve.w, H = reserve.bottom;
+    const path2 = stations.map(xy).join(" L");
+    const title = r.x === null ? "Flat floor" : `Crest at X ${r.x} \xB7 depth ${depth} mm`;
+    const marks = grid2.blocked.map((i) => `M${2 * (i % grid2.cols)} ${2 * Math.floor(i / grid2.cols)}h2v2h-2Z`).join("");
+    const foot = x(W + H * room.lateral);
+    const lip = r.x === null ? "" : `<circle cx="${x(r.x)}" cy="${y(depth)}" r="5" fill="${ink}"/>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="562" viewBox="0 0 1060 562" role="img">
+    <title>${title} \xB7 ${state}</title>
+    <desc>Section looking along the lens axis. Eye reserve gap ${signed(r.eye.gap)}. Light reserve gap ${signed(r.light.gap)}. ${grid2.blocked.length} of ${grid2.cols * grid2.rows} sampled lamp paths blocked.</desc>
+    <rect width="1060" height="562" fill="#f6f1e6"/>
+    <g fill="${ink}" font-family="sans-serif" font-size="17">
+      <text x="44" y="37" font-size="24" font-weight="bold">${title}</text>
+      <text x="1016" y="37" font-size="20" text-anchor="end" font-weight="bold" fill="${color[state]}">${state.toUpperCase()}</text>
+      <rect x="44" y="66" width="972" height="324" fill="#d2e7df"/>
+      <path d="M${x(-W)} 66 H${foot} L${x(W)} ${y(H)} H${x(-W)}Z" fill="#ffdf99"/>
+      <rect x="${x(-W)}" y="${y(reserve.top)}" width="${2 * W * scale}" height="${(H - reserve.top) * scale}" fill="#fbf7ed" stroke="${ink}" stroke-width="2" stroke-dasharray="7 5"/>
+      <text text-anchor="middle" x="${x(0)}" y="${y(room.axis) - 13}" class="eye" font-size="25" font-family="Georgia,serif">Eye reserve</text>
+      <text text-anchor="middle" x="${x(0)}" y="${y(room.axis) + 17}">All pupil positions</text>
+      <path d="M${path2}V390H44Z" fill="#45897b"/>
+      <path d="M${path2}" fill="none" stroke="${ink}" stroke-width="3"/>
+      <path d="M44 66H1016 M44 390H1016" stroke="${ink}" stroke-width="2"/>
+      <path d="M${foot} 66 L${x(W)} ${y(H)}" stroke="${amber}" stroke-width="2.5" stroke-dasharray="5 4"/>
+      <path d="M${xy(corner2.sky)} L${xy(corner2.card)}" stroke="${red}" stroke-width="3"/>
+      <circle cx="${x(corner2.card.x)}" cy="${y(corner2.card.d)}" r="5" fill="${red}"/>
+      ${lip}
+      <text x="58" y="92">Level surface</text>
+      <text x="1004" y="378" text-anchor="end">1,350 deep</text>
+      ${[
+      -1e3,
+      -500,
+      0,
+      500,
+      1e3,
+      1500,
+      2e3,
+      2500
+    ].map(tick).join("")}
+      <text x="44" y="418">X \xB7 mm</text>
+      <g transform="translate(44 444)">
+        <rect width="144" height="96" fill="#fffaf0" stroke="#78978b"/>
+        <path fill="${red}" d="${marks}"/>
+        <text x="166" y="27" font-size="23">${grid2.blocked.length} / ${grid2.cols * grid2.rows}</text>
+        <text x="166" y="54">Light paths lost</text>
+        <text x="166" y="80">Center of pupil</text>
+      </g>
+      <g transform="translate(434 469)">
+        <path d="M0 -6 h45" stroke="${ink}" stroke-width="2" stroke-dasharray="7 5"/>
+        <path d="M0 24 h45" stroke="${amber}" stroke-width="2.5" stroke-dasharray="5 4"/>
+        <path d="M0 54 h45" stroke="${red}" stroke-width="3"/>
+        <text x="60">Eye reserve</text>
+        <text x="60" y="30">Light reserve</text>
+        <text x="60" y="60">Lower right corner ray</text>
+        <g text-anchor="end" font-size="20">
+          ${[
+      r.eye,
+      r.light,
+      corner2
+    ].map((p, i) => `<text x="582" y="${i * 30}" fill="${p.gap <= tolerance ? red : ink}">${signed(p.gap)}</text>`).join("")}
+        </g>
+      </g>
+    </g>
+  </svg>
+`;
+  }
+
+  // work/bench.mjs
+  var get = (id) => document.getElementById(id);
+  var narrow = matchMedia("(max-width:720px)");
+  narrow.onchange = () => show(buttons.at(-1).getAttribute("aria-pressed") === "true");
+  var positions = [...settings, null];
+  var buttons = positions.map((p) => {
+    const b = document.createElement("button");
+    b.textContent = p ? String(p.x) : "Flat";
+    b.onclick = () => {
+      if (p) {
+        get("x").value = p.x;
+        get("depth").value = p.depth;
+      }
+      show(!p);
+    };
+    get("presets").append(b);
+    return b;
+  });
+  for (const [id, [lo, hi]] of Object.entries(range)) {
+    const input = get(id);
+    input.min = lo;
+    input.max = hi;
+    input.step = 1;
+    input.oninput = () => show(false);
+  }
+  var reasons = {
+    clear: "Both reserves are clear for this camera and these directions of light. The moving surface and reflected light are outside this test.",
+    review: "The bank reaches the space reserved for sunlight. The tested paths show no definite loss. Keep this placement open for a closer look.",
+    blocked: "The view of the card stays clear. The bank cuts off some of the light that reached the card with the flat floor."
+  };
+  function show(flat2) {
+    const r = flat2 ? control() : inspect(get("x").valueAsNumber, get("depth").valueAsNumber);
+    get("start").value = flat2 ? "\u2014" : r.x + " mm";
+    get("reading").value = flat2 ? "\u2014" : r.depth + " mm";
+    positions.forEach((p, i) => {
+      const active = p ? r.x === p.x && r.depth === p.depth : flat2;
+      buttons[i].setAttribute("aria-pressed", String(active));
+    });
+    get("drawing").innerHTML = plate(r);
+    if (narrow.matches) {
+      const svg = get("drawing").firstElementChild;
+      svg.setAttribute("viewBox", "0 54 1060 350");
+      svg.setAttribute("height", "350");
+      for (const id of ["eye", "light", "corner"]) get(id).textContent = signed(r[id].gap);
+      get("lost").textContent = r.grid.blocked.length + " / " + r.grid.rows * r.grid.cols;
+    }
+    get("status").dataset.state = r.state;
+    get("verdict").textContent = flat2 ? "Flat floor \xB7 reference" : r.state + " \xB7 direct light";
+    get("reason").textContent = flat2 ? "Every sample sees the lamp. Choose a position or move a slider to put back the bank." : reasons[r.state];
+    get("witness").textContent = (r.corner.gap < -tolerance && !r.grid.blocked.length ? "All 3,456 grid samples miss the obstruction. The exact corner ray catches it." : "The grid compares 72 \xD7 48 places on the frame, all through the center of the pupil.") + (r.grid.uncertain ? " Near contact on " + r.grid.uncertain + " samples." : "");
+    get("comparison").textContent = "Horizontal wave velocity amplitudes at a uniform depth of " + r.depth + " mm. No bank or flow simulation.";
+    get("ratios").replaceChildren();
+    for (const length of wavelengths) {
+      const ratio2 = bedRatio(r.depth, length);
+      const row = get("ratios").insertRow();
+      row.insertCell().textContent = length + " mm";
+      row.insertCell().textContent = (ratio2 < 1e-4 ? (100 * ratio2).toExponential(2) : (100 * ratio2).toFixed(2)) + "%";
+    }
+  }
+  buttons.at(-2).click();
+})();
+</script>
+</html>

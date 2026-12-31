@@ -4,13 +4,15 @@
 
 ## Current work
 
-**31 December 2026 · Storyboards.** [Above the field](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
-gives the director two strengths of turn. The AD can also show
-[the shorter strokes alone](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/ground.md).
-Paint can change where the hand lifts. Ink can move either centre
-of the [ripples](#above-the-field--31-december-2026). Which sky
-should we take into the [three sittings](../preproduction/grainstacks/PLAN.md)?
-The foot and the house style remain open.
+**31 December 2026 · Storyboards.** [Garden, version 0](../preproduction/grainstacks/README.md)
+and [three sittings at Grainstacks](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
+are ready. The AD can show the oils before [the key](../preproduction/grainstacks/key.md).
+Paint can bring back a branch after the rings pass. Ink can change when a
+damp opening [gives colour back](#how-soon-can-a-brush-pick-up-its-own-paint).
+The director’s next decision is which interruption, if any, to carry
+into one house painting. The influences are still separate.
+[Readings and costs](#garden-and-the-field--31-december-2026) ·
+[Open trials](../preproduction/grainstacks/PLAN.md).
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
@@ -45,6 +47,114 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Garden and the field · 31 December 2026
+
+**Director.** Keep the interrupted rings bold and give them limited
+connection to the subject. Use Garden for all three influences. Return
+to the three hands of the first Grainstacks with a little restraint.
+Give the canvas a slight thirst that a ridge can shut off. Keep the
+storyboard work separate from painting on glass. There is no choice
+of a final house style yet.
+
+**[Garden · version 0](../preproduction/grainstacks/README.md)** ·
+[Influences, oils and costs](../preproduction/grainstacks/key.md) ·
+[Drawing](../preproduction/grainstacks/garden.mjs) ·
+[Hands](../preproduction/grainstacks/hands.mjs).
+
+Paint Sol redrew [the basic plate](../preproduction/garden/seats/B.svg)
+in 7,862 movements. The camera, canopy, sand and far tables hold across
+the three visits. The light on the sand is an invention. The comparisons
+draw on the local [pine](../preproduction/garden/mood/01.md),
+[hedge](../preproduction/garden/mood/02.md) and
+[chestnuts](../preproduction/garden/mood/03.md). Ink Sol put the changes
+of colour at the dip, varied the brush and let it return to the coral
+between runs of rings. Earlier passes let the pattern cover the
+near fans. Coming back restored the red branches in all three.
+
+**[Grainstacks · three sittings](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/README.md)**
+· [Brush record and controls](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/key.md)
+· [Studio](https://github.com/Protonk/grainstacks/tree/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/studio/boards).
+
+We started from [the two skies](#above-the-field--31-december-2026).
+Paint Luna gave the roll thin glazes, short turning fibres and broad
+planes in turn. Ink Sol carried the change of tool into the meadow,
+sky and trees. In the first crowded trial the short strokes needed
+352,378 ticks. We opened the pitch of the knots from 11.5 to 14.3.
+The finished middle sitting takes 326,792 of the same 340,000 ticks.
+All six paintings have the same allowance of 34 million units of paint.
+They share a studio that can work offline with the drawing alone.
+The first edition and the gallery on Grainstacks main are untouched.
+
+**A sheet before a subject.** Ink Luna placed 34 partial fans on a
+1200 × 900 sheet using [the three taps](#above-the-field--31-december-2026).
+The [relief and bearings](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/key.md#move-the-cloth)
+come from a sum of tapered profiles, with extra weight on the distant
+crests. These are drawing choices. Garden takes the central 675 units
+of height. The same sheet affects contact and the turn of a stroke.
+Interrupted arcs can cross the whole drawing. The colours under the
+middle and both tips help choose the dip, length and width. A rise in
+drag can stop the stroke. [Pass 15,755](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/pass-15755.json)
+shows both decisions at the white wall.
+
+**Inside the cloth.** We borrowed the idea of a support with its own
+state from [the second Grainstacks studio](https://github.com/Protonk/grainstacks/blob/5016d6cdb3fc9cef29584a4b8d81108ef1c4966a/studio/README.md).
+Ink Sol tried a [fine grid](https://github.com/Protonk/grainstacks/blob/d47b048dd3e0d6f979f5c383e96149a34ea661c8/studio/boards/membrane.js)
+of openings 2.5 drawing units apart. Wet colour can pass between
+tufts through a gap. The higher the ridge, the less gets through.
+The gap closes locally at 4.2 units of surface paint. Its mobile paint
+decays with a time constant of 280 ticks. The dried pigment stays
+inside. These numbers suit a drawing. They have no measured counterpart
+in a particular cloth.
+
+About 1% of the paint on the support went into the weave in an early
+proof. Letting loaded strokes pass over more of the gaps left 0.43%
+to 0.94% in the six finished pictures. In the [stain under the middle
+bale](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/prints/broken-inside.png)
+we can still follow the hill through the straw. The [first Garden](../preproduction/grainstacks/key.md#what-reached-the-cloth)
+has a sealed return, as does the middle bale. Holding every movement
+and lift fixed, opening the gaps changes the oils by an average of
+0.266 and 0.227 levels per channel respectively at viewing size.
+Restoring the [earlier fine brush](../preproduction/grainstacks/prints/thin.png)
+on the final Garden drawing changes 4.79 levels on average. Several
+long lines still look like scratches when the cloth can drink.
+
+**Exchange.** The crew knew the question. Ink Luna went first to the
+lit bend in I, the canopy in II and the pattern in III. Paint Luna
+preferred the way the sand breaks up and gathers again in II. I keeps
+the little forked tips clear. III risks bringing all the depth up to
+the surface. Paint Sol followed the loose straw into the shadow in
+the middle field. Shifting the sheet right 98 and up 44 tightened the
+spiral but took a small bite out of the shoulder. We kept the original
+position and joined the loose low spray to the right grove in III.
+The skies differ less than in the first edition.
+
+**Checks.** Ink Luna reproduced the 29 files for the field, including
+the moved sheet, from the pinned studio alone. All 25 studio tests
+passed. The separate sheet guides, one brush replay and the original
+plate checksums agreed. [Reprint Garden](../preproduction/grainstacks/key.md#print-again)
+from the same local revision. The three records agree on the drawing
+and field. Maximum paint discrepancy is below 0.018 units for the
+field and 0.005 for Garden. The [project checks](PLAN.md#checks)
+include 143 passing tests in flats.
+
+### How soon can a brush pick up its own paint?
+
+Nelson Chu, William Baxter, Li-Yi Wei and Naga Govindaraju,
+[*Detail-Preserving Paint Modeling for 3D Brushes*](https://www.microsoft.com/en-us/research/publication/detail-preserving-paint-modeling-for-3d-brushes/),
+NPAR 2010. In [figures 10, 14 and 16](https://www.microsoft.com/en-us/research/wp-content/uploads/2010/06/PaintModel_NPAR_2010.pdf#page=5)
+look at the crossing and the thin horizontal blue lines. The authors
+match the pickup grid to the canvas resolution. While the brush covers
+a patch, they can hold back its latest deposit from pickup. Letting
+more fresh colour back in gives a choice of how much to blend.
+
+Here the brush touches each surface sample once in a pass. Several
+samples can share an opening. In the [red stripe test](https://github.com/Protonk/grainstacks/blob/d47b048dd3e0d6f979f5c383e96149a34ea661c8/studio/boards/membrane_test.js)
+at scale 2, the pores took 10.045 units and gave back 4.891 before
+the first lift. The blue tuft in the test then picked up 0.0079
+units there. After a wait of 8,400 ticks the return was below
+0.000001. The paper suggests [a separate comparison](../preproduction/grainstacks/PLAN.md#one-house-style).
+These oils keep the immediate exchange and the original tuft model.
 
 ## Above the field · 31 December 2026
 

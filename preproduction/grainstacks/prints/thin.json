@@ -1,0 +1,299 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "55a9aa",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.051,
+    "turn": 0.67,
+    "layers": [
+      {
+        "name": "open water",
+        "before": "fans",
+        "tip": "flake",
+        "pitch": 29,
+        "length": 84,
+        "width": 17,
+        "lean": 0.34,
+        "body": 0.34,
+        "load": 78,
+        "resist": 0.82,
+        "blend": 0.18,
+        "rise": 0.14,
+        "dishes": [
+          [
+            "69c2b8",
+            0.23
+          ],
+          [
+            "eaca72",
+            0.19
+          ],
+          [
+            "e7deb6",
+            0.19
+          ],
+          [
+            "206d85",
+            0.35
+          ]
+        ]
+      },
+      {
+        "name": "fine supports",
+        "before": "cups",
+        "tip": "thread",
+        "pitch": 12,
+        "length": 57,
+        "width": 2.4,
+        "lean": 0.16,
+        "offset": 1,
+        "body": 0.75,
+        "tint": 1,
+        "minWeight": 0.16,
+        "load": 53,
+        "resist": 0.38,
+        "blend": 0.22,
+        "rise": 0.16,
+        "dishes": [
+          [
+            "163956",
+            0.64
+          ],
+          [
+            "ffe6a5",
+            0.68
+          ],
+          [
+            "4b907d",
+            0.56
+          ],
+          [
+            "fff2ca",
+            0.44
+          ],
+          [
+            "152944",
+            0.65
+          ],
+          [
+            "f1b151",
+            0.51
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "5ced5284207bf6313bcbb53cb376a3c6b5fd220da5b1c63e6fb3544968c89c33",
+  "drawing": "5ca5ca71a4531efddfc6ad50d66f27c48d0f20b652548d4e105882bbf725429b",
+  "under": {
+    "height": "31665e12c9fd2f4393c62144de4c9d26b900d9e32744a371a0416f7b1a5f61e8",
+    "colour": "fafaab8a42d00c1595fd1a2d0210095045c80e35b70eb90e1d20783d9d59e8ee",
+    "time": 55944
+  },
+  "proposals": "e766fa5e4df511b3b63026ba9a5828ef7cbb8b3b38304e716ffd91e7ba064ba5",
+  "turned": 7862,
+  "shortened": 2122,
+  "lifts": 47,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 9521.670407766327,
+      "loaded": 1192358.7093472064,
+      "last": 66,
+      "end": 2732
+    },
+    {
+      "name": "tables",
+      "first": 67,
+      "start": 2732,
+      "distance": 16924.526293713447,
+      "loaded": 834584.8398430406,
+      "last": 788,
+      "end": 10928
+    },
+    {
+      "name": "sand",
+      "first": 789,
+      "start": 10928,
+      "distance": 9741.516409249538,
+      "loaded": 830607.9559737411,
+      "last": 862,
+      "end": 13764
+    },
+    {
+      "name": "sun",
+      "first": 863,
+      "start": 13764,
+      "distance": 3358.999898741248,
+      "loaded": 48977.441580423154,
+      "last": 921,
+      "end": 14923
+    },
+    {
+      "name": "canopy",
+      "first": 922,
+      "start": 14923,
+      "distance": 13427.05146962428,
+      "loaded": 1994358.5191115085,
+      "last": 961,
+      "end": 18494
+    },
+    {
+      "name": "tooth",
+      "first": 962,
+      "start": 18494,
+      "distance": 2250.6907083664814,
+      "loaded": 196951.81373183802,
+      "last": 968,
+      "end": 19094
+    },
+    {
+      "name": "bank",
+      "first": 969,
+      "start": 19094,
+      "distance": 8576.722462230806,
+      "loaded": 1266845.3917661756,
+      "last": 999,
+      "end": 21404
+    },
+    {
+      "name": "canopy",
+      "first": 1000,
+      "start": 21404,
+      "distance": 11177.934997744673,
+      "loaded": 179580.1098305825,
+      "last": 1695,
+      "end": 28021
+    },
+    {
+      "name": "shelves",
+      "first": 1696,
+      "start": 28021,
+      "distance": 68443.32263697611,
+      "loaded": 1344646.8410001379,
+      "last": 3438,
+      "end": 54703
+    },
+    {
+      "name": "bank",
+      "first": 3439,
+      "start": 54703,
+      "distance": 4134.825096031027,
+      "loaded": 196836.53884282336,
+      "last": 3477,
+      "end": 55944
+    },
+    {
+      "name": "open water",
+      "first": 3478,
+      "start": 55944,
+      "distance": 37808.05564972025,
+      "loaded": 646374.3044359116,
+      "last": 4235,
+      "end": 69588
+    },
+    {
+      "name": "fans",
+      "first": 4236,
+      "start": 69588,
+      "distance": 29034.33550898035,
+      "loaded": 259802.73568697087,
+      "last": 5349,
+      "end": 82989
+    },
+    {
+      "name": "tooth",
+      "first": 5350,
+      "start": 82989,
+      "distance": 8340.224897652788,
+      "loaded": 147748.03552947007,
+      "last": 5785,
+      "end": 87478
+    },
+    {
+      "name": "fine supports",
+      "first": 5786,
+      "start": 87478,
+      "distance": 94897.81146962213,
+      "loaded": 212540.51128027402,
+      "last": 8154,
+      "end": 124150
+    },
+    {
+      "name": "cups",
+      "first": 8155,
+      "start": 124150,
+      "distance": 81511.28295139302,
+      "loaded": 1757335.6957600527,
+      "last": 10930,
+      "end": 159767
+    },
+    {
+      "name": "light",
+      "first": 10931,
+      "start": 159767,
+      "distance": 1658.1494719971113,
+      "loaded": 25171.366077259183,
+      "last": 10989,
+      "end": 160497
+    }
+  ],
+  "finish": 160497,
+  "balance": {
+    "loaded": 11134720.809797416,
+    "deposited": 2734989.7804522607,
+    "picked": 288176.2907167479,
+    "wasted": 8687835.694750722,
+    "dips": 10989,
+    "wipes": 10988,
+    "passes": 10989,
+    "surface": 2433563.7544852947,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 13249.73163850795,
+      "wet": 0.671850426677127,
+      "drawn": 26680.143260601322,
+      "returned": 13430.411622094052,
+      "blocked": 24563918
+    },
+    "held": 71.62594039440091,
+    "onCloth": 2446813.4861238026,
+    "transferError": 0.003611710388213396,
+    "error": 0.002982495818287134
+  },
+  "height": "cc6eeac3d810714e121a4bf58f1f07a08deab27e34e00268265156f83eaaad70",
+  "colour": "12c3d953716f1d0c86a560f6fbb47f25a3ba91cd55e4d31552972f18f13714ee",
+  "oil": "93597e76efefe06fec33830aa4e71a5e0322a03f218f926cdd0eedd46ac49c3a",
+  "files": [
+    {
+      "name": "thin.png",
+      "bytes": 1153218,
+      "sha256": "07c484337dc7f173fbe3bbae43669260a0cb7eef5ce50e0cd9089b1603631d00"
+    },
+    {
+      "name": "thin-large.png",
+      "bytes": 4800384,
+      "sha256": "e6522dcbd3fb268469b347c32cf70a811a919898b40cc3dee7ff6570b9fb3ac4"
+    }
+  ]
+}

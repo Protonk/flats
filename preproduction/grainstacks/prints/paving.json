@@ -1,0 +1,398 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "55a9aa",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.077,
+    "turn": 1.12,
+    "layers": [
+      {
+        "name": "patches",
+        "before": "shelves",
+        "tip": "block",
+        "pitch": 28,
+        "length": 44,
+        "width": 32,
+        "lean": 0.58,
+        "body": 0.69,
+        "load": 51,
+        "resist": 0.61,
+        "blend": 0.22,
+        "rise": 0.2,
+        "dishes": [
+          [
+            "ffe6aa",
+            0.38
+          ],
+          [
+            "e0644d",
+            0.39
+          ],
+          [
+            "ed9d71",
+            0.32
+          ],
+          [
+            "3b827e",
+            0.44
+          ],
+          [
+            "1d2753",
+            0.34
+          ],
+          [
+            "b0ce9d",
+            0.42
+          ],
+          [
+            "a94b38",
+            0.34
+          ]
+        ]
+      },
+      {
+        "name": "tiles",
+        "before": "shelves",
+        "tip": "block",
+        "pitch": 39,
+        "length": 52,
+        "width": 33,
+        "lean": 0.74,
+        "offset": 1,
+        "minWeight": 0.72,
+        "body": 0.62,
+        "load": 65,
+        "resist": 0.87,
+        "blend": 0.13,
+        "seam": [
+          "4e2446",
+          0.26,
+          4
+        ],
+        "dishes": [
+          [
+            "b0d894",
+            0.51
+          ],
+          [
+            "f0c378",
+            0.35
+          ],
+          [
+            "b3583e",
+            0.28
+          ],
+          [
+            "347d77",
+            0.48
+          ],
+          [
+            "fbc06a",
+            0.43
+          ],
+          [
+            "e98774",
+            0.33
+          ],
+          [
+            "262c69",
+            0.38
+          ]
+        ]
+      },
+      {
+        "name": "lobes",
+        "before": "fans",
+        "tip": "flake",
+        "pitch": 26,
+        "length": 28,
+        "width": 14,
+        "minWeight": 0.71,
+        "tint": 1.08,
+        "lean": 0.42,
+        "offset": 3,
+        "body": 0.69,
+        "load": 38,
+        "resist": 0.83,
+        "blend": 0.18,
+        "seam": [
+          "331c3a",
+          0.41,
+          2
+        ],
+        "dishes": [
+          [
+            "a4d6ad",
+            0.52
+          ],
+          [
+            "f0c378",
+            0.41
+          ],
+          [
+            "c43a34",
+            0.39
+          ],
+          [
+            "347d77",
+            0.59
+          ],
+          [
+            "ffc26e",
+            0.51
+          ],
+          [
+            "e98774",
+            0.41
+          ],
+          [
+            "262c69",
+            0.47
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "56be780cc3efafd99593eb8f3f847b45ba52671d1f97ab96f4d9ff26224b5a5e",
+  "drawing": "5ca5ca71a4531efddfc6ad50d66f27c48d0f20b652548d4e105882bbf725429b",
+  "under": {
+    "height": "873395dd1923b3d016a2cc4a4188782f9baa3bc6e094b058fb1cfdfc765a2856",
+    "colour": "96ec12ba9590c2f3aa2b6a30ffe9711f19d561203b44c0420dbd666b90f8970f",
+    "time": 28021
+  },
+  "proposals": "3362d6f424da4c5be4eb6c4ecbf70e7cba254b2bd8e2703f55c14062658e1167",
+  "turned": 7862,
+  "shortened": 1982,
+  "lifts": 3,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 9521.670407766327,
+      "loaded": 1198619.180908892,
+      "last": 66,
+      "end": 2732
+    },
+    {
+      "name": "tables",
+      "first": 67,
+      "start": 2732,
+      "distance": 16924.526293713447,
+      "loaded": 871040.6022247088,
+      "last": 788,
+      "end": 10928
+    },
+    {
+      "name": "sand",
+      "first": 789,
+      "start": 10928,
+      "distance": 9741.516409249536,
+      "loaded": 841388.460167612,
+      "last": 862,
+      "end": 13764
+    },
+    {
+      "name": "sun",
+      "first": 863,
+      "start": 13764,
+      "distance": 3358.999898741249,
+      "loaded": 53775.13908180455,
+      "last": 921,
+      "end": 14923
+    },
+    {
+      "name": "canopy",
+      "first": 922,
+      "start": 14923,
+      "distance": 13427.05146962428,
+      "loaded": 1994358.5191115015,
+      "last": 961,
+      "end": 18494
+    },
+    {
+      "name": "tooth",
+      "first": 962,
+      "start": 18494,
+      "distance": 2250.6907083664814,
+      "loaded": 198015.43829554785,
+      "last": 968,
+      "end": 19094
+    },
+    {
+      "name": "bank",
+      "first": 969,
+      "start": 19094,
+      "distance": 8576.722462230806,
+      "loaded": 1266845.3917661756,
+      "last": 999,
+      "end": 21404
+    },
+    {
+      "name": "canopy",
+      "first": 1000,
+      "start": 21404,
+      "distance": 11177.934997744669,
+      "loaded": 213830.17617366277,
+      "last": 1695,
+      "end": 28021
+    },
+    {
+      "name": "patches",
+      "first": 1696,
+      "start": 28021,
+      "distance": 48724.17940696487,
+      "loaded": 1614529.4588402817,
+      "last": 3100,
+      "end": 47925
+    },
+    {
+      "name": "tiles",
+      "first": 3101,
+      "start": 47925,
+      "distance": 32989.25055762298,
+      "loaded": 1501967.84311911,
+      "last": 3954,
+      "end": 60879
+    },
+    {
+      "name": "shelves",
+      "first": 3955,
+      "start": 60879,
+      "distance": 68443.32263697613,
+      "loaded": 1463614.6287428234,
+      "last": 5697,
+      "end": 87561
+    },
+    {
+      "name": "bank",
+      "first": 5698,
+      "start": 87561,
+      "distance": 4134.825096031027,
+      "loaded": 197670.49503252655,
+      "last": 5736,
+      "end": 88802
+    },
+    {
+      "name": "lobes",
+      "first": 5737,
+      "start": 88802,
+      "distance": 43236.04200470162,
+      "loaded": 982948.6658003759,
+      "last": 7950,
+      "end": 111772
+    },
+    {
+      "name": "fans",
+      "first": 7951,
+      "start": 111772,
+      "distance": 29034.33550898036,
+      "loaded": 327350.28669972904,
+      "last": 9064,
+      "end": 125173
+    },
+    {
+      "name": "tooth",
+      "first": 9065,
+      "start": 125173,
+      "distance": 8340.224897652786,
+      "loaded": 170844.77237521484,
+      "last": 9500,
+      "end": 129662
+    },
+    {
+      "name": "cups",
+      "first": 9501,
+      "start": 129662,
+      "distance": 81511.28295139305,
+      "loaded": 1926882.1630667336,
+      "last": 12276,
+      "end": 165279
+    },
+    {
+      "name": "light",
+      "first": 12277,
+      "start": 165279,
+      "distance": 1658.1494719971108,
+      "loaded": 31367.849698856473,
+      "last": 12335,
+      "end": 166009
+    }
+  ],
+  "finish": 166009,
+  "balance": {
+    "loaded": 14855049.071105557,
+    "deposited": 3691849.5618696352,
+    "picked": 529274.0135881065,
+    "wasted": 11692390.257730419,
+    "dips": 12335,
+    "wipes": 12334,
+    "passes": 12335,
+    "surface": 3148883.380289841,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 13692.164682154944,
+      "wet": 0.2421829632252314,
+      "drawn": 27182.434660905277,
+      "returned": 13490.269978734577,
+      "blocked": 44523305
+    },
+    "held": 83.2643961852602,
+    "onCloth": 3162575.544971996,
+    "transferError": 0.0033095329999923706,
+    "error": 0.0040069567039608955
+  },
+  "height": "e094b9f7ca2d2ff34915d7acb13ad76c22bd734438d920c3bd6475f3c69bdadc",
+  "colour": "ec2535210e5b8ac7aa3e0e681e14fdbbc75db7c78b7c4867ec0c181b219ae60e",
+  "oil": "cca8144e726fd4fe9cf43f9ac08e24f32630ce5011dc723689d2a04118afb3f8",
+  "files": [
+    {
+      "name": "paving.png",
+      "bytes": 1123868,
+      "sha256": "b7d44df18f4903552ac81f188e6df50688a31b86b8c66402df6dc3d4a754e78f"
+    },
+    {
+      "name": "paving-large.png",
+      "bytes": 4755713,
+      "sha256": "3bcd34269e1ed3a5029b23a55e70d9d368840f4b9ca6447230eacd43f4196b09"
+    },
+    {
+      "name": "paving-inside.png",
+      "bytes": 113850,
+      "sha256": "819f3d86a19b369ae81f69cdae9476c053933b24a1c0378cb939e5f17eee95e2"
+    },
+    {
+      "name": "paving-cast.png",
+      "bytes": 642886,
+      "sha256": "228c835623305f38b833cef5c7be033f8cfe8e9af65364954b0368c33466d354"
+    },
+    {
+      "name": "paving-colour.png",
+      "bytes": 914986,
+      "sha256": "2bd9ace482f78711a1270a51f847a462cdbb4f685692df4cd463925b867a1e13"
+    },
+    {
+      "name": "paving-strips.png",
+      "bytes": 621966,
+      "sha256": "3730c709ee069bfefcf809a478c167cf1ad8b49707f00b7547d0778d3b023d4b"
+    }
+  ]
+}

@@ -3,11 +3,12 @@
 The mood board collects things we have seen. The storyboard asks what
 someone could discover from one viewpoint in our own picture.
 
-Look at [Above the field](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md).
-How much movement can the blue take before the hill comes forward?
-See [Three visits to one field](grainstacks/PLAN.md) for the other
-drawings we might try and the [production book](../production/book.md#current-work)
-for the decision in front of us.
+Follow the pale return in [Garden, version 0](grainstacks/README.md).
+Compare the turn of the straw in [the three sittings](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md).
+How much of a line can go and still lead us through the picture?
+The [production book](../production/book.md#current-work) gives the next
+decision. [At the storyboard table](grainstacks/PLAN.md) collects other
+comparisons we could try. The brush on this page is for preproduction.
 
 ## Brush notes
 

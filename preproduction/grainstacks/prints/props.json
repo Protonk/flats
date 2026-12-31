@@ -1,0 +1,343 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "55a9aa",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.051,
+    "turn": 0.67,
+    "layers": [
+      {
+        "name": "open water",
+        "before": "fans",
+        "tip": "flake",
+        "pitch": 29,
+        "length": 84,
+        "width": 17,
+        "lean": 0.34,
+        "body": 0.34,
+        "load": 78,
+        "resist": 0.82,
+        "blend": 0.18,
+        "rise": 0.14,
+        "dishes": [
+          [
+            "69c2b8",
+            0.23
+          ],
+          [
+            "eaca72",
+            0.19
+          ],
+          [
+            "e7deb6",
+            0.19
+          ],
+          [
+            "206d85",
+            0.35
+          ]
+        ]
+      },
+      {
+        "name": "fine supports",
+        "before": "cups",
+        "tip": "thread",
+        "pitch": 14,
+        "length": 33,
+        "width": 4.2,
+        "lean": 0.16,
+        "offset": 1,
+        "body": 0.38,
+        "tint": 0.61,
+        "minWeight": 0.65,
+        "load": 53,
+        "resist": 0.82,
+        "blend": 0.16,
+        "rise": 0.16,
+        "dishes": [
+          [
+            "163956",
+            0.64
+          ],
+          [
+            "ffe6a5",
+            0.68
+          ],
+          [
+            "4b907d",
+            0.56
+          ],
+          [
+            "fff2ca",
+            0.44
+          ],
+          [
+            "152944",
+            0.65
+          ],
+          [
+            "f1b151",
+            0.51
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "5ced5284207bf6313bcbb53cb376a3c6b5fd220da5b1c63e6fb3544968c89c33",
+  "drawing": "5ca5ca71a4531efddfc6ad50d66f27c48d0f20b652548d4e105882bbf725429b",
+  "under": {
+    "height": "31665e12c9fd2f4393c62144de4c9d26b900d9e32744a371a0416f7b1a5f61e8",
+    "colour": "fafaab8a42d00c1595fd1a2d0210095045c80e35b70eb90e1d20783d9d59e8ee",
+    "time": 55944
+  },
+  "proposals": "fcf510fead0ade5ae343cb12710d667b222980150b1b95b97baaa5c907c0ace4",
+  "turned": 7862,
+  "shortened": 1558,
+  "lifts": 13,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 9521.670407766327,
+      "loaded": 1192358.7093472064,
+      "last": 66,
+      "end": 2732
+    },
+    {
+      "name": "tables",
+      "first": 67,
+      "start": 2732,
+      "distance": 16924.526293713447,
+      "loaded": 834584.8398430406,
+      "last": 788,
+      "end": 10928
+    },
+    {
+      "name": "sand",
+      "first": 789,
+      "start": 10928,
+      "distance": 9741.516409249538,
+      "loaded": 830607.9559737411,
+      "last": 862,
+      "end": 13764
+    },
+    {
+      "name": "sun",
+      "first": 863,
+      "start": 13764,
+      "distance": 3358.999898741248,
+      "loaded": 48977.441580423154,
+      "last": 921,
+      "end": 14923
+    },
+    {
+      "name": "canopy",
+      "first": 922,
+      "start": 14923,
+      "distance": 13427.05146962428,
+      "loaded": 1994358.5191115085,
+      "last": 961,
+      "end": 18494
+    },
+    {
+      "name": "tooth",
+      "first": 962,
+      "start": 18494,
+      "distance": 2250.6907083664814,
+      "loaded": 196951.81373183802,
+      "last": 968,
+      "end": 19094
+    },
+    {
+      "name": "bank",
+      "first": 969,
+      "start": 19094,
+      "distance": 8576.722462230806,
+      "loaded": 1266845.3917661756,
+      "last": 999,
+      "end": 21404
+    },
+    {
+      "name": "canopy",
+      "first": 1000,
+      "start": 21404,
+      "distance": 11177.934997744673,
+      "loaded": 179580.1098305825,
+      "last": 1695,
+      "end": 28021
+    },
+    {
+      "name": "shelves",
+      "first": 1696,
+      "start": 28021,
+      "distance": 68443.32263697611,
+      "loaded": 1344646.8410001379,
+      "last": 3438,
+      "end": 54703
+    },
+    {
+      "name": "bank",
+      "first": 3439,
+      "start": 54703,
+      "distance": 4134.825096031027,
+      "loaded": 196836.53884282336,
+      "last": 3477,
+      "end": 55944
+    },
+    {
+      "name": "open water",
+      "first": 3478,
+      "start": 55944,
+      "distance": 37808.05564972025,
+      "loaded": 646374.3044359116,
+      "last": 4235,
+      "end": 69588
+    },
+    {
+      "name": "fans",
+      "first": 4236,
+      "start": 69588,
+      "distance": 29034.33550898035,
+      "loaded": 259802.73568697087,
+      "last": 5349,
+      "end": 82989
+    },
+    {
+      "name": "tooth",
+      "first": 5350,
+      "start": 82989,
+      "distance": 8340.224897652788,
+      "loaded": 147748.03552947007,
+      "last": 5785,
+      "end": 87478
+    },
+    {
+      "name": "fine supports",
+      "first": 5786,
+      "start": 87478,
+      "distance": 37939.43457820679,
+      "loaded": 297094.9418771863,
+      "last": 7563,
+      "end": 106687
+    },
+    {
+      "name": "cups",
+      "first": 7564,
+      "start": 106687,
+      "distance": 81511.28295139302,
+      "loaded": 1757335.6957600527,
+      "last": 10339,
+      "end": 142304
+    },
+    {
+      "name": "light",
+      "first": 10340,
+      "start": 142304,
+      "distance": 1658.1494719971113,
+      "loaded": 25171.366077259183,
+      "last": 10398,
+      "end": 143034
+    }
+  ],
+  "finish": 143034,
+  "balance": {
+    "loaded": 11219275.240394328,
+    "deposited": 2714208.790304872,
+    "picked": 287539.8121318619,
+    "wasted": 8792534.636921989,
+    "dips": 10398,
+    "wipes": 10397,
+    "passes": 10398,
+    "surface": 2413431.3470263756,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 13237.627515729364,
+      "wet": 0.6764029628117685,
+      "drawn": 26672.085157336045,
+      "returned": 13434.457641607623,
+      "blocked": 24345288
+    },
+    "held": 71.62594039440091,
+    "onCloth": 2426668.974542105,
+    "transferError": 0.003630904946476221,
+    "error": 0.0029898392967879772
+  },
+  "height": "f3d6931dbfe7fa5a04dc7d2165046ebfaff9e5eb9e9ec748960dd4309eaa8ceb",
+  "colour": "4e8bbf2d41a1d83e47892a2442804931b111762794408e7dccf858e67892e1a8",
+  "sealed": {
+    "finish": 143034,
+    "balance": {
+      "loaded": 11219275.240394328,
+      "deposited": 2716415.371925659,
+      "picked": 276610.1448282787,
+      "wasted": 8779398.387818322,
+      "dips": 10398,
+      "wipes": 10397,
+      "passes": 10398,
+      "held": 71.6261259336526,
+      "onCloth": 2439805.2200241126,
+      "transferError": 0.007073267828673124,
+      "error": 0.00642595998942852
+    },
+    "oil": "abc3d7237066292d78324ee2a77fc598f9bbb49d3d6fb613a3039169733703e2",
+    "meanAbsoluteChange": 0.2661548353909465,
+    "peakChange": 9
+  },
+  "oil": "97a0ef094ac83596e463253dea91d99c15f11dd7d0b50b60151ef9a84ee1db2c",
+  "files": [
+    {
+      "name": "props.png",
+      "bytes": 1110643,
+      "sha256": "4010d8ad4e23a99e30d77d9efe9c6405ed80e90d73fdf069b53282598726834c"
+    },
+    {
+      "name": "props-sealed.png",
+      "bytes": 1108681,
+      "sha256": "449e442be8017418ce2dbfe0bf926b5da2def376463b8f4d46115af20db12fc2"
+    },
+    {
+      "name": "props-large.png",
+      "bytes": 4701902,
+      "sha256": "b54f42adcd68cefca1a4f2569a0acc6b6e44172376acaff57a34edf85fc5f3a9"
+    },
+    {
+      "name": "props-inside.png",
+      "bytes": 114463,
+      "sha256": "cccb3864d7ea16878ee5bd5908f798f8685b5f87497bd1e74e553c8b766691e2"
+    },
+    {
+      "name": "props-cast.png",
+      "bytes": 632133,
+      "sha256": "4654da93b267960c417dee26bdefb59a2659330d7c3fda605536b6bd83b3c2e8"
+    },
+    {
+      "name": "props-colour.png",
+      "bytes": 908463,
+      "sha256": "87a20e21f7d119d32af3995a6617fbd29372f275cacffb61495c47f9d86f1200"
+    },
+    {
+      "name": "props-strips.png",
+      "bytes": 656355,
+      "sha256": "2837db89b2fe17d1d3de7774b2fdfa766787320f499bc37b6f0149163103963a"
+    }
+  ]
+}

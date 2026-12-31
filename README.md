@@ -38,10 +38,11 @@ image. Undo history ends when you close the file.
 
 ## At the storyboard table
 
-In [Above the field](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
-the brush follows ripples in the cloth. Compare the skies with
-[the first sitting](https://github.com/Protonk/grainstacks/blob/storyboards/review/README.md)
-or look through the [three influences](preproduction/).
+[Garden · House style, version 0](preproduction/grainstacks/README.md)
+holds the drawing still for [three influences](preproduction/).
+In [Grainstacks · Three sittings](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
+the same broken rings pass through the sky, trees and straw.
+[Look inside the cloth](preproduction/grainstacks/key.md#what-reached-the-cloth).
 
 ## Studies
 

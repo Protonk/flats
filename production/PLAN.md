@@ -7,13 +7,14 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-Show the director [the two skies](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/README.md)
-and [the pair on plain cloth](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/ground.md).
-Ask which turn, if any, to keep above the grove. Then compare the
-[casts](https://github.com/Protonk/grainstacks/blob/storyboards/review/sky/key.md)
-and [crew’s readings](book.md#above-the-field--31-december-2026).
-Keep both feet available for the [three sittings](../preproduction/grainstacks/PLAN.md#three-readings-of-the-drawing).
-The storyboard brush has no assignment on glass.
+Show [the three Gardens](../preproduction/grainstacks/README.md)
+in order and [the field](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
+separately. Ask where the eye went and how far it could follow the sand.
+Then open [the key](../preproduction/grainstacks/key.md) and
+[the moved sheet](https://github.com/Protonk/grainstacks/blob/storyboards/trio/key.md#move-the-cloth).
+The director chooses what to take toward one house painting.
+Leave mixing for a later sitting. Keep [optional comparisons](../preproduction/grainstacks/PLAN.md)
+at the storyboard table. The storyboard brush has no assignment on glass.
 
 ## The next exchange
 
@@ -89,6 +90,12 @@ Edit the sources and regenerate affected outputs before checking again.
 | Drawing sheets | `python3 preproduction/tools/seats.py`, then rebuild the table and review page |
 | Dry paintings, notes, glass tickets or the matte table | `sh preproduction/matte/easel/print.sh` |
 | Images embedded in the review page or its template | `deno run -R=preproduction -W=production/wall.html production/wall.mjs` |
+
+For the three Garden storyboards, also run
+`sh preproduction/grainstacks/print.sh --check` with the
+[pinned studio in local Git history](../preproduction/grainstacks/key.md#print-again).
+In the Grainstacks `storyboards` checkout, `deno task check-trio`
+checks the field and both positions of the sheet.
 
 For proof work set `A_PULSO` to the built [a-pulso checkout](../sources/mathematics.md#a-pulso)
 and run `sh production/check-lean.sh`. Keep the proof and numerical

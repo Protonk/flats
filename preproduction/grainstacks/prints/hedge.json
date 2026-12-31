@@ -1,0 +1,388 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "55a9aa",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.108,
+    "turn": 1.04,
+    "layers": [
+      {
+        "name": "thicket",
+        "before": "fans",
+        "tip": "bud",
+        "pitch": 10,
+        "length": 26,
+        "width": 10,
+        "lean": 1.46,
+        "body": 0.62,
+        "load": 23,
+        "resist": 0.51,
+        "blend": 0.28,
+        "rise": 0.14,
+        "dishes": [
+          [
+            "feba5a",
+            0.28
+          ],
+          [
+            "163337",
+            0.47
+          ],
+          [
+            "d6673e",
+            0.39
+          ],
+          [
+            "34451f",
+            0.33
+          ],
+          [
+            "d1cd6a",
+            0.27
+          ],
+          [
+            "a15121",
+            0.43
+          ],
+          [
+            "394631",
+            0.32
+          ]
+        ]
+      },
+      {
+        "name": "splinters",
+        "before": "cups",
+        "tip": "thread",
+        "pitch": 8.7,
+        "length": 17,
+        "width": 3.8,
+        "lean": 1.6,
+        "offset": 2,
+        "body": 0.71,
+        "tint": 0.86,
+        "load": 16,
+        "resist": 0.38,
+        "blend": 0.21,
+        "rise": 0.18,
+        "dishes": [
+          [
+            "fdc864",
+            0.64
+          ],
+          [
+            "301f29",
+            0.62
+          ],
+          [
+            "f3e5bb",
+            0.46
+          ],
+          [
+            "ffa352",
+            0.35
+          ],
+          [
+            "402023",
+            0.67
+          ],
+          [
+            "8aa359",
+            0.57
+          ],
+          [
+            "ffe987",
+            0.41
+          ],
+          [
+            "ffe0aa",
+            0.17
+          ]
+        ]
+      },
+      {
+        "name": "berries",
+        "before": "light",
+        "tip": "bud",
+        "pitch": 20,
+        "length": 6.5,
+        "width": 4.2,
+        "lean": 0.32,
+        "offset": 4,
+        "body": 0.93,
+        "minWeight": 0.52,
+        "load": 9,
+        "resist": 0.17,
+        "blend": 0.1,
+        "dishes": [
+          [
+            "fcedb7",
+            0.73
+          ],
+          [
+            "d97621",
+            0.56
+          ],
+          [
+            "324341",
+            0.48
+          ],
+          [
+            "faeaa2",
+            0.43
+          ],
+          [
+            "7a2d31",
+            0.61
+          ],
+          [
+            "da632d",
+            0.63
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "bc3e967fababe052a52da90e08bc87dbe38e8e37eddca1891b2ff8f6b1ea8291",
+  "drawing": "5ca5ca71a4531efddfc6ad50d66f27c48d0f20b652548d4e105882bbf725429b",
+  "under": {
+    "height": "2236708a716101290201c0f210fb10ba5206305a025818dafce21dad4ad682db",
+    "colour": "4d447a77535ea198cad2f2d82c23f077cb3cddc3c7794bff7c842c9c9467bee0",
+    "time": 55944
+  },
+  "proposals": "42fc9676c0a7aa9c27ced2d713015073ec56e2327e766a070938942980249c07",
+  "turned": 7862,
+  "shortened": 15535,
+  "lifts": 212,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 9521.670407766327,
+      "loaded": 1196223.6821001938,
+      "last": 66,
+      "end": 2732
+    },
+    {
+      "name": "tables",
+      "first": 67,
+      "start": 2732,
+      "distance": 16924.526293713454,
+      "loaded": 856684.3559521064,
+      "last": 788,
+      "end": 10928
+    },
+    {
+      "name": "sand",
+      "first": 789,
+      "start": 10928,
+      "distance": 9741.516409249534,
+      "loaded": 837171.3539774211,
+      "last": 862,
+      "end": 13764
+    },
+    {
+      "name": "sun",
+      "first": 863,
+      "start": 13764,
+      "distance": 3358.9998987412487,
+      "loaded": 51947.69298236072,
+      "last": 921,
+      "end": 14923
+    },
+    {
+      "name": "canopy",
+      "first": 922,
+      "start": 14923,
+      "distance": 13427.05146962428,
+      "loaded": 1994358.519111501,
+      "last": 961,
+      "end": 18494
+    },
+    {
+      "name": "tooth",
+      "first": 962,
+      "start": 18494,
+      "distance": 2250.6907083664805,
+      "loaded": 197607.60659692623,
+      "last": 968,
+      "end": 19094
+    },
+    {
+      "name": "bank",
+      "first": 969,
+      "start": 19094,
+      "distance": 8576.722462230806,
+      "loaded": 1266845.3917661756,
+      "last": 999,
+      "end": 21404
+    },
+    {
+      "name": "canopy",
+      "first": 1000,
+      "start": 21404,
+      "distance": 11177.934997744675,
+      "loaded": 200050.49790924322,
+      "last": 1695,
+      "end": 28021
+    },
+    {
+      "name": "shelves",
+      "first": 1696,
+      "start": 28021,
+      "distance": 68443.32263697614,
+      "loaded": 1416759.040841776,
+      "last": 3438,
+      "end": 54703
+    },
+    {
+      "name": "bank",
+      "first": 3439,
+      "start": 54703,
+      "distance": 4134.825096031027,
+      "loaded": 197345.12211105693,
+      "last": 3477,
+      "end": 55944
+    },
+    {
+      "name": "thicket",
+      "first": 3478,
+      "start": 55944,
+      "distance": 119346.79310047707,
+      "loaded": 944042.6873874059,
+      "last": 9356,
+      "end": 117965
+    },
+    {
+      "name": "fans",
+      "first": 9357,
+      "start": 117965,
+      "distance": 29034.335508980348,
+      "loaded": 301018.653017072,
+      "last": 10470,
+      "end": 131366
+    },
+    {
+      "name": "tooth",
+      "first": 10471,
+      "start": 131366,
+      "distance": 8340.224897652783,
+      "loaded": 161728.70991178602,
+      "last": 10906,
+      "end": 135855
+    },
+    {
+      "name": "splinters",
+      "first": 10907,
+      "start": 135855,
+      "distance": 128709.0927997758,
+      "loaded": 424771.0112059023,
+      "last": 20713,
+      "end": 221980
+    },
+    {
+      "name": "cups",
+      "first": 20714,
+      "start": 221980,
+      "distance": 81511.28295139309,
+      "loaded": 1860265.3671848513,
+      "last": 23489,
+      "end": 257597
+    },
+    {
+      "name": "berries",
+      "first": 23490,
+      "start": 257597,
+      "distance": 36921.46609403098,
+      "loaded": 209970.74637818523,
+      "last": 30391,
+      "end": 304746
+    },
+    {
+      "name": "light",
+      "first": 30392,
+      "start": 304746,
+      "distance": 1658.1494719971104,
+      "loaded": 28949.088690815493,
+      "last": 30450,
+      "end": 305476
+    }
+  ],
+  "finish": 305476,
+  "balance": {
+    "loaded": 12145739.52712478,
+    "deposited": 3225996.5023803785,
+    "picked": 333788.8565734281,
+    "wasted": 9253450.059404451,
+    "dips": 30450,
+    "wipes": 30449,
+    "passes": 30450,
+    "surface": 2878880.7692267485,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 13326.873247954785,
+      "wet": 0.3761650789763215,
+      "drawn": 26646.170781139564,
+      "returned": 13319.297533182247,
+      "blocked": 31865967
+    },
+    "held": 81.82096863706714,
+    "onCloth": 2892207.6424747035,
+    "transferError": 0.0033322470262646675,
+    "error": 0.004276987165212631
+  },
+  "height": "b7097cc3bd80eb1b9e43e4f730be7a6f22c93530b61566ca7aba35f75715947f",
+  "colour": "c32a7ec239487b3f3c590ddbbade3fa6994171d7ef8d6a91510b3297cdd8744f",
+  "oil": "ecfaeae5a359e57873b2adf44d00eab3fea0f66ccc1e9c23fcdcf9e34a20540d",
+  "files": [
+    {
+      "name": "hedge.png",
+      "bytes": 1198395,
+      "sha256": "b966057c3fb74a6d78017e91ee7c329c31571054d35df399aa17bb55f031b83b"
+    },
+    {
+      "name": "hedge-large.png",
+      "bytes": 4876506,
+      "sha256": "8cd150b14e98d0456e6fb47a85684834bce23f8f21f088bd66e92baf39042beb"
+    },
+    {
+      "name": "hedge-inside.png",
+      "bytes": 121143,
+      "sha256": "07ceb0a07e9b15224c9633ddbc135c48bb63d9721ea53b10852348586db59fb3"
+    },
+    {
+      "name": "hedge-cast.png",
+      "bytes": 651710,
+      "sha256": "c63f420048337a2f89b0fb1ebf25159c91a3fdc9e058156489ad3d8b67cbc011"
+    },
+    {
+      "name": "hedge-colour.png",
+      "bytes": 1076965,
+      "sha256": "93569352363c648d677909e5f15873b93a3a48a80acac38af74801dbe1f2a550"
+    },
+    {
+      "name": "hedge-strips.png",
+      "bytes": 968685,
+      "sha256": "efb16ee3c0c20abc55557f2c00cbd518c2012109cd4948200c28c45e8a373b27"
+    }
+  ]
+}

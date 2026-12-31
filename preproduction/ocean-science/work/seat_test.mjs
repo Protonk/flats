@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import { shot, trace } from "../../photography/work/camera.mjs";
 import upper from "../trials/shutter.matte" with { type: "text" };
 import lower from "../trials/receiver.matte" with { type: "text" };
-import { advance, launch } from "./launch.mjs";
-import { encode, reading, seat, throughPort } from "./seat.mjs";
+import { advance, launch, shutter, surface } from "./launch.mjs";
+import { encode, illumination, reading, seat, throughPort } from "./seat.mjs";
+import { expose, span } from "./sun.mjs";
 import { meter, preview, rig, take } from "./trial.mjs";
 
 const { slit, shut, bare, receiver } = rig(upper, lower);
@@ -59,6 +60,30 @@ Deno.test("restart a saved state, reorder unrelated takes, then reproduce the ex
   const first = run();
   camera.photograph(take(launch(3), bare, preview));
   assert.deepEqual(run(), first);
+});
+
+Deno.test("replay sampled geometry alone, with no phase, launch state or date", () => {
+  const { cells, samples } = preview;
+  const dx = span / cells;
+  const record = shutter(start, 1 / 125, samples).map((state) => {
+    const at = surface(state);
+    return Array.from({ length: cells + 1 }, (_, i) => at(i * dx - span / 2));
+  });
+  const replay = JSON.parse(JSON.stringify(record)).map((row) => (x) =>
+    row[Math.round((x + span / 2) / dx)]
+  );
+  const fromWater = expose(replay, slit, preview);
+  const original = take(start, slit, preview);
+  assert.deepEqual(fromWater, original);
+  assert.deepEqual(camera.photograph(fromWater), camera.photograph(original));
+});
+
+Deno.test("the 2 m wave takes light from one fixed ring to the other", () => {
+  for (const direction of [1, -1]) {
+    const green = take(launch(3, direction / 4), slit, preview)[1];
+    assert.equal(illumination(green.bins, -97 * direction), 0);
+    assert.ok(illumination(green.bins, 97 * direction) > .92);
+  }
 });
 
 Deno.test("registered marks share illumination through a symmetric port", () => {

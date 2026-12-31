@@ -7,5 +7,7 @@ case "$*" in
   *) echo "Usage: sh print.sh [--check]" >&2
      exit 2 ;;
 esac
-deno bundle --quiet --no-remote --no-npm --format iife --platform browser work/bench.mjs |
-  deno run -R=work/bench.html "$permissions" print.mjs "$@"
+for page in bench crossing; do
+  deno bundle --quiet --no-remote --no-npm --format iife --platform browser "work/$page.mjs" |
+    deno run "-R=work/$page.html" "$permissions" print.mjs "$page" "$@"
+done

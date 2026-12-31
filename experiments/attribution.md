@@ -1,6 +1,11 @@
 # Did the water do it?
 
-Proposed first comparison. No runs yet. Hold [the atmosphere](../workshop/commission.md#what-moves)
+[Experiment I](../preproduction/ocean-science/crossing.md) has tried
+the optical part with prescribed waves, a switch to flat water and
+an opaque paint control. The [coupled comparison](../preproduction/ocean-science/PLAN.md)
+below still awaits a tank and a stroke.
+
+Hold [the atmosphere](../workshop/commission.md#what-moves)
 fixed across every run, including pressure, refractive index and sky
 illumination. The moving water supplies the changing surface normals.
 

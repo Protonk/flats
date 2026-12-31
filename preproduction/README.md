@@ -49,7 +49,13 @@ with opal. The [paint language](matte/language.md) leaves the glass intact.
 
 ## Ocean science
 
-[![Three free waves, three seconds after a push. The coldest one retains the least height.](ocean-science/plates/ripples.svg)](ocean-science/)
+| Still water | A ripple 0.1 mm high |
+| --- | --- |
+| [![A single patch of light across two painted marks](ocean-science/plates/flat.png)](ocean-science/crossing.md) | [![The same light in bright stripes](ocean-science/plates/short.png)](ocean-science/crossing.md) |
+
+[Experiment I](ocean-science/crossing.md) photographs a prescribed
+wave through a painted slot. Try a longer wave at the same steepness
+on the [moving bench](ocean-science/plates/crossing.html).
 
 [Three waters](ocean-science/) takes temperatures from Heron Reef,
 Rothera Point and Monterey Bay. Try the [same painted card](ocean-science/plates/bench.html)

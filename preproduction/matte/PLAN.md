@@ -30,7 +30,7 @@ should say how much of it survives the crossing.
 3. **Put two broad paintings in one shot.** Start from a
    [blocking drawing](../storyboards.md#blocking). Ask the foreground
    to hide something the sun can still reach. Try the chalk and apricot
-   pair from [ocean science](../ocean-science/HANDOFF.md) at two
+   pair from [ocean science](../ocean-science/PLAN.md#work-on-the-fills) at two
    distances. Match bands by wavelength and convert millimetres to
    metres at the boundary. Follow both paths through water with
    [photography](../photography/bench.md). Keep the seat, aperture,

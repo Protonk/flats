@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Light through a slot · Experiment I · Flats</title>
+    <style>
+    * {
+      box-sizing: border-box;
+    }
+    :root {
+      color: #123338;
+      background: #f2f0e5;
+      font: 16px/1.45 system-ui,sans-serif;
+      --fog: #c2ccc0;
+      --bottle: #105052;
+      --rust: #a8431f;
+    }
+    body,
+    figure,
+    p,
+    h1,
+    h2,
+    fieldset {
+      margin: 0;
+    }
+    main {
+      max-width: 1176px;
+      padding: 1.4rem clamp(1rem,3.4vw,2.5rem) 2.5rem;
+      margin: auto;
+    }
+    header,
+    .pair,
+    .actions,
+    .ruler,
+    footer {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: .55rem;
+    }
+    header,
+    footer {
+      flex-wrap: wrap;
+    }
+    header {
+      border-bottom: 1px solid;
+      padding-bottom: .7rem;
+    }
+    header b,
+    .mark,
+    h2 {
+      font: 650 .76rem/1.4 system-ui,sans-serif;
+      letter-spacing: .135em;
+      text-transform: uppercase;
+    }
+    header span,
+    footer,
+    small,
+    figcaption,
+    .ruler,
+    .note {
+      color: #405c5e;
+      font-size: .88rem;
+    }
+    h1 {
+      font: normal clamp(2.2rem,5vw,3.55rem)/1.05 Georgia,serif;
+      letter-spacing: -.035em;
+      margin: 1.4rem 0 .55rem;
+    }
+    .intro {
+      max-width: 77ch;
+      margin-bottom: 1.55rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.95fr) minmax(300px,1fr);
+      gap: clamp(1.1rem,3vw,2.6rem);
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    #picture {
+      background: #071b1d;
+    }
+    figcaption {
+      margin-top: .5rem;
+    }
+    .controls {
+      border-top: 2px solid var(--bottle);
+      padding-top: .9rem;
+    }
+    fieldset {
+      border: 0;
+      min-width: 0;
+      padding: 0;
+      margin: 0;
+    }
+    legend {
+      padding: 0 0 .5rem;
+    }
+    button,
+    select {
+      cursor: pointer;
+      font: inherit;
+      color: inherit;
+      background: none;
+      min-height: 40px;
+      border: 1px solid #6a8580;
+      border-radius: 3px;
+      padding: .35rem .66rem;
+      font-size: .92rem;
+    }
+    button:hover,
+    select:hover {
+      background: #e0e6da;
+    }
+    :focus-visible {
+      outline: 3px solid var(--rust);
+      outline-offset: 3px;
+    }
+    input {
+      accent-color: var(--bottle);
+      cursor: pointer;
+    }
+    input[type=range] {
+      width: 100%;
+      margin: .4rem 0;
+      display: block;
+      min-height: 2rem;
+    }
+    input[type=checkbox] {
+      margin: 0 .45rem 0 0;
+      width: 1.08rem;
+      height: 1.08rem;
+    }
+    label {
+      cursor: pointer;
+    }
+    #choices {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+    }
+    #choices button {
+      border-radius: 0;
+      white-space: nowrap;
+      padding: .25rem .15rem;
+    }
+    #choices button + button {
+      border-left: 0;
+    }
+    button[aria-pressed=true],
+    #play {
+      background: var(--bottle);
+      color: white;
+      border-color: var(--bottle);
+    }
+    button:disabled,
+    input:disabled {
+      opacity: .58;
+      cursor: default;
+    }
+    #play {
+      min-width: 5rem;
+    }
+    #play:hover {
+      background: #0b3d40;
+    }
+    #details {
+      display: block;
+      margin: .5rem 0 .85rem;
+      min-height: 1.45em;
+    }
+    .pair,
+    .check {
+      font-size: .93rem;
+      align-items: center;
+    }
+    .actions {
+      align-items: center;
+      margin-bottom: .5rem;
+    }
+    .actions button {
+      flex: 1;
+      padding-inline: .35rem;
+    }
+    select {
+      min-width: 8.8rem;
+      text-align: left;
+    }
+    .row {
+      margin: .6rem 0;
+    }
+    .check {
+      display: flex;
+      padding: .35rem 0;
+    }
+    .optics {
+      border-top: 1px solid var(--fog);
+      margin-top: .85rem;
+      padding-top: .25rem;
+    }
+    output,
+    td,
+    .ruler,
+    small {
+      font-variant-numeric: tabular-nums;
+    }
+    #phase,
+    #stepSize {
+      color: #405c5e;
+      font-size: .87rem;
+    }
+    #phase {
+      color: var(--rust);
+    }
+    .meter {
+      padding: 1.15rem 0 1.3rem;
+      border-top: 1px solid;
+      margin-top: 1.55rem;
+    }
+    #profile {
+      margin-top: .55rem;
+      background: #e4e9de;
+    }
+    .ruler {
+      font-size: .8rem;
+      margin-top: .22rem;
+    }
+    .note {
+      margin-top: .6rem;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: .93rem;
+    }
+    th,
+    td {
+      font-weight: normal;
+      border-bottom: 1px solid var(--fog);
+      padding: .48rem 0;
+      text-align: left;
+    }
+    td {
+      text-align: right;
+      font-weight: 550;
+    }
+    details {
+      border-top: 1px solid var(--fog);
+      padding: 1rem 0;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    details p {
+      margin: .7rem 0;
+      max-width: 80ch;
+    }
+    footer {
+      border-top: 1px solid;
+      padding-top: 1rem;
+    }
+    @media (max-width:810px) {
+      main {
+        max-width: 740px;
+        padding-top: 1rem;
+      }
+      .grid {
+        grid-template-columns: minmax(0,1fr);
+      }
+      h1 {
+        margin-top: 1rem;
+      }
+      .intro {
+        margin-bottom: 1rem;
+      }
+      .controls {
+        border: 0;
+        padding: 0;
+      }
+      .meter {
+        margin-top: 1.2rem;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header><b>Flats &nbsp; / &nbsp; Ocean science</b><span>Experiment I &nbsp; · &nbsp; Garden</span></header>
+      <h1>Light through a slot</h1>
+      <p
+        class="intro">Watch the white and apricot marks together. Try a longer wave with exactly the same steepness. What happens at the two dark edges of the light?</p>
+      <div class="grid">
+        <figure>
+          <canvas id="picture" width="720" height="480" role="img"
+            aria-label="Chalk above an apricot mark under the same strip of sunlight, with a scale between them."></canvas>
+          <figcaption>Fixed eye through a flat port &nbsp;·&nbsp; Five millimetres between ticks on the card</figcaption>
+        </figure>
+        <section class="controls" aria-label="Laboratory controls">
+          <fieldset>
+            <legend class="mark">Wavelength</legend>
+            <div id="choices">
+              <button aria-pressed="false">Flat</button>
+              <button aria-pressed="true">20 mm</button>
+              <button aria-pressed="false">60 cm</button>
+              <button aria-pressed="false">2 m</button>
+            </div>
+            <small id="details"></small>
+          </fieldset>
+          <div
+            class="pair"><label for="turn">Phase at opening</label><output id="phase" for="turn"></output></div>
+          <input id="turn" type="range" min="0" max="96" step="1" value="0">
+          <div
+            class="actions"><button id="play">Play</button><button id="step">Step</button><button id="reset">Reset</button></div>
+          <small id="stepSize"></small>
+          <div class="optics">
+            <div class="pair row"><label for="duration">Exposure</label>
+<select id="duration"><option value="0.008">1/125 s</option><option value="0">Instant</option></select></div>
+            <div class="pair row"><label for="mask">Upper matte</label>
+<select id="mask"><option value="slit">200 mm slot</option><option value="shut">Painted shut</option><option value="bare">Bare glass</option></select></div>
+            <label class="check"><input type="checkbox" id="level">Send flat water to the light</label>
+            <label class="check"><input type="checkbox" id="point">Replace the sun with a point</label>
+            <label
+              class="check"><input type="checkbox" id="fill" checked>Keep a little steady fill light</label>
+          </div>
+        </section>
+      </div>
+      <section class="grid meter" aria-label="Measurements">
+        <div>
+          <h2>Direct light on the card &nbsp; / &nbsp; 550 nm</h2>
+          <canvas id="profile" width="960" height="150" role="img"
+            aria-label="Green irradiance drawn across the middle 240 mm of the card."></canvas>
+          <div class="ruler"><span>−120 mm</span><span>Centre</span><span>+120 mm</span></div>
+          <p
+            class="note">The dashed line marks one unit of incident sunlight. The vertical scale stays fixed through all takes. Read the range over the middle 160 mm.</p>
+        </div>
+        <div>
+          <table>
+            <tbody>
+              <tr>
+                <th scope="row">Low to high</th>
+                <td id="range"></td>
+              </tr>
+              <tr>
+                <th scope="row">Centre millimetre</th>
+                <td id="centre"></td>
+              </tr>
+              <tr>
+                <th scope="row">Chalk · RGB</th>
+                <td id="chalk"></td>
+              </tr>
+              <tr>
+                <th scope="row">Apricot · RGB</th>
+                <td id="fruit"></td>
+              </tr>
+            </tbody>
+          </table>
+          <p
+            class="note">The camera samples the two marks at the same horizontal position. RGB includes the return through water and any fill.</p>
+        </div>
+      </section>
+      <details>
+        <summary>What reaches the camera?</summary>
+        <p>Play advances a prescribed wave by one step per picture. It runs slowly, at the pace this machine can draw. Each exposure starts at the indicated phase. Switch to flat water on the optical side while the wave advances. Every pixel should hold.</p>
+        <p>A vertical section of clean seawater carries the light down through a tilted painted sheet to a card at 900 mm. The slot is clear glass. The 32 mm camera looks down from between the two sheets. The light spreads along one axis. No water is being solved around the sheets.</p>
+        <p>These are preview samples. The print uses a finer division of the surface, sun and exposure. A point sun can push the highlights past white. The graph keeps their linear values up to six units.</p>
+        <p id="account"></p>
+      </details>
+      <footer><span>Clean seawater &nbsp;·&nbsp; 35 g/kg &nbsp;·&nbsp; 27.3 °C</span><span>First optical trial &nbsp; / &nbsp; 01</span></footer>
+      <noscript>This local experiment requires JavaScript. The PNG prints can be read separately.</noscript>
+    </main>
+    <script type="module" src="crossing.mjs"></script>
+  </body>
+</html>

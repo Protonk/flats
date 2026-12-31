@@ -6,7 +6,9 @@ plenty to argue about. Keep the early pictures, even if they come out dark,
 greenish and washed out, with very little pattern in the light. A cheap
 tourist camera looking into the shallows would be an encouraging first result.
 
-Once we have a view worth lighting, [one paddle stroke and a strip of sunlight
+[Experiment I](../preproduction/ocean-science/crossing.md) starts with
+two test paintings and a prescribed wave. Once we have a view worth
+lighting, [one paddle stroke and a strip of sunlight
 crossing painted sand](../experiments/attribution.md) could tell us something.
 Send the light through a gap in an inclined painting. Measure the water going
 round the glass. Would anything we did to the flow at that edge be visible

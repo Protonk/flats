@@ -1,4 +1,21 @@
-# Three waters
+# Ocean science
+
+## Experiment I · Photograph a wave
+
+[![Light through a painted slot falls in stripes across two fixed marks and the scale between them.](plates/short.png)](crossing.md)
+
+**[Open the moving experiment](plates/crossing.html)** from the
+checkout, or download that file alone and open it offline. Press
+**Play**. Change the distance between crests from 20 mm to 2 m.
+Watch the little dark rings at opposite ends of the marks.
+
+[Light through a slot](crossing.md) follows a prescribed surface
+through two painted sheets to one fixed underwater camera. Compare
+the six prints, trace the ray that crosses the centre and
+[account for the light](balance.md). The [plan for Experiments I–V](PLAN.md)
+keeps the work on the fills and the first tank together.
+
+## Three waters
 
 What can we change in the picture by filling the tank once, before the
 camera rolls?
@@ -9,13 +26,13 @@ refractive index and an account of which light travels the whole way.
 We owe the painters a way to try a mark at a known distance before they
 spend a week on it.
 
-**[Open the bench](plates/bench.html)** from the checkout, or download
+**[Open the three waters bench](plates/bench.html)** from the checkout, or download
 just that file and open it offline. Leave the labels hidden for a first
 look. Try the ten-metre path. Which pair belongs together? Reveal the
 readings and swap the two legs. Check what survives each trip, then both.
 The six arrangements repeat in a fixed order.
 
-## An apricot table
+### An apricot table
 
 ![One card under three fills, at 2.5 and 10 metres. On the longer path the table goes from apricot to green.](plates/card.svg)
 
@@ -45,7 +62,7 @@ This deliberate shortcut gives up the spectral response of a camera.
 There is no focus, reframing, moving light, bounce or light scattered
 into the view. The [meter](measurement.md) isolates the water loss.
 
-## The first fills
+### The first fills
 
 | Seat | Water temperature | Place to start looking |
 | --- | ---: | --- |
@@ -63,7 +80,7 @@ These are choices for a production. The places lend us temperatures.
 They have different tides, mixtures and ways of letting the light in.
 We have taken liberties even with the [air above the water](../../workshop/commission.md#what-moves).
 
-## A short wave
+### A short wave
 
 ![After three seconds Garden retains 58.9 percent of the initial amplitude, The Cathedral 33.4 and A Precipice 46.8.](plates/ripples.svg)
 
@@ -115,11 +132,12 @@ any refraction between layers. The face can still be as long as we like.
 
 ## Printing
 
-The editable [page](work/bench.html) and [controls](work/bench.mjs)
-use the same calculations as the plates. From the root with Deno
-(checked with 2.9.10), print all three files, check without writing or
-run the tests. The [measurement record](measurement.md#repeat-the-measurements)
-includes the separate Lean check.
+The [experiment](work/crossing.mjs) and [three waters bench](work/bench.mjs)
+use the same calculations as their prints. From the root with Deno
+(checked with 2.9.10), print both benches and all plates, check without
+writing or run the tests. See the separate Lean checks for
+[path transmission](measurement.md#repeat-the-measurements) and
+[direct power](crossing.md#repeat-the-exposure).
 
 ```sh
 sh preproduction/ocean-science/print.sh
@@ -127,4 +145,4 @@ sh preproduction/ocean-science/print.sh --check
 deno test preproduction/ocean-science/work
 ```
 
-[Ocean science handoff](HANDOFF.md) · [Three seats](../) · [Commission](../../workshop/commission.md#what-fills-the-set)
+[Ocean science plan](PLAN.md) · [Three seats](../) · [Commission](../../workshop/commission.md#what-fills-the-set)

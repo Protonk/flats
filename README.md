@@ -21,8 +21,12 @@ and follows its olive shadow down to the sand.
 and measures how much of an apricot mark gets back to the camera.
 [Civil Engineering](preproduction/civil-engineering/) finds a bank
 the camera can't see that still steals light from the picture.
-The [first water experiment](workshop/choices.md) is still a proposal.
-There is no running scene yet.
+
+[Experiment I · Photograph a wave](preproduction/ocean-science/crossing.md)
+follows sunlight from a prescribed ripple through two painted sheets
+to one fixed eye. The [first tank](preproduction/ocean-science/PLAN.md)
+and [paddle stroke](experiments/attribution.md) are still ahead.
+There is no running reef scene yet.
 
 The [film comparisons](sources/cinema.md) include the real shadows of
 painted clouds on a painted planet. A [visit to two underwater worlds](sources/reefs.md)

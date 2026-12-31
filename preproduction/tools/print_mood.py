@@ -17,7 +17,7 @@ def figure(number, ref, observation):
     title = ref["title"]
     image = ref["image"]
     lines = []
-    if ref["reuse"] in ("CC0", "Public domain"):
+    if ref["reuse"] in ("CC0", "Public domain", "CC BY-SA 4.0"):
         name = ref["file"]
         if Path(name).name != name or not (SOURCES / name).is_file():
             raise FileNotFoundError(name)

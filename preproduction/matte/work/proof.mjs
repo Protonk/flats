@@ -3,7 +3,7 @@
 export const shift = { x: 6, y: 3 };
 export const views = ["reflect", "transmit", "absorb", "shadow"];
 
-function encode(x) {
+export function encode(x) {
   const linear = Math.max(0, Math.min(x, 1));
   return Math.round(255 * (linear <= 0.0031308 ? 12.92 * linear : 1.055 * linear ** (1 / 2.4) - 0.055));
 }

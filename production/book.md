@@ -26,6 +26,15 @@ Dim, diffusely lit sets and a camera with limited reach are welcome.
 | Matte with both crews | [Eight stills](../preproduction/matte/easel/plates/), [two replies](../preproduction/matte/easel/returns.mjs) to a recut and a [portable order](../preproduction/matte/easel/#give-the-saved-order-to-another-maker) | Keep parent and reply together. Return a note about the drawing if the paint cannot settle it |
 | Director | The broad shapes above | Which passage, if any, wants changing after seeing the paint? |
 
+**Crew tools · 31 December 2026.** Paint wrote the first questions
+for the [AD’s matte bench](../crew/ad/matte.md). Ink tried choosing
+two stills for dailies from the [review wall](wall.html). The crews
+swapped readings and settled [six shared requirements](../crew/ad/).
+These are requirements only. The AD owns the next test. Withhold
+[the 124 mm print with the narrow bevel](../preproduction/garden/workshop/plates/long.png).
+Which question can we still answer at wrap with two unmarked stills
+and a separate key?
+
 ## Matte table 02 · 31 December 2026
 
 **Storyboards.** Paint Luna located the path and its interruption,

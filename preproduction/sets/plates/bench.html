@@ -1830,7 +1830,19 @@
       accepted
     };
   }
-  function ticket({ shop, glass: glass2 }) {
+  function dimension(order, number) {
+    if (order === void 0) return String(number);
+    const parts = /^(\d+)(?:\.(\d+))?$/.exec(String(number));
+    if (parts) {
+      const [p, q = "1"] = order.split("/");
+      const tail = parts[2] ?? "";
+      if (BigInt(parts[1] + tail) * BigInt(q) === BigInt(p) * 10n ** BigInt(tail.length)) {
+        return String(number);
+      }
+    }
+    return order;
+  }
+  function ticket({ job, shop, glass: glass2 }) {
     const pair = shop ? {
       bed: shop.request.bed,
       lip: shop.request.lip
@@ -1848,10 +1860,14 @@
     }
     for (const [name, part] of Object.entries(pair)) {
       const radius2 = part.shape === "RECT" ? " R" + part.cornerMm : "";
-      add(part.shape + " " + name.toUpperCase() + " X" + part.lengthMm + " Y" + part.widthMm + radius2 + " T" + part.thicknessMm);
+      const cut = name === "lip" ? job?.order : void 0;
+      const x = dimension(cut?.length, part.lengthMm);
+      const y = dimension(cut?.width, part.widthMm);
+      add(part.shape + " " + name.toUpperCase() + " X" + x + " Y" + y + radius2 + " T" + part.thicknessMm);
     }
     for (const [name, part] of Object.entries(pair)) {
-      add("BEVEL " + name.toUpperCase() + " W" + part.bevelMm + " A45");
+      const bevel = dimension(name === "lip" ? job?.order?.bevel : void 0, part.bevelMm);
+      add("BEVEL " + name.toUpperCase() + " W" + bevel + " A45");
     }
     add("INSPECT");
     return rows.join("\n") + "\n";

@@ -69,6 +69,8 @@ Deno.test("a rounded shop reading cannot grant clearance on a disagreed cut", ()
   assert.equal(exact.status, "pass");
   assert.equal(exact.shop.cut.reviewRequired, false);
   const below = cut("8", "399999999999999999/100000000000000000");
+  assert.notEqual(ticket(exact), ticket(below));
+  assert.match(ticket(below), /LIP X8 Y399999999999999999\/100000000000000000 T2/);
   assert.equal(below.shop.cut.radiusMm, exact.shop.cut.radiusMm);
   assert.equal(below.shop.cut.orderPasses, false);
   const roundedDown = cut("2601/200", "51/10");
@@ -79,4 +81,11 @@ Deno.test("a rounded shop reading cannot grant clearance on a disagreed cut", ()
     assert.equal(r.shop.gap.minimumMm, null);
     assert.equal(r.shop.placement, null);
   }
+});
+
+Deno.test("tickets retain nonterminating lengths and bevels beside the original decimal forms", () => {
+  const order = orders.shelf.replace("120mm", "361/3mm").replace("3/20mm", "1/7mm");
+  const paper = ticket(inspect(order).report);
+  assert.match(paper, /N020 ELLIPSE LIP X361\/3 Y24 T2/);
+  assert.match(paper, /N030 BEVEL BED W0.15 A45\nN040 BEVEL LIP W1\/7 A45/);
 });

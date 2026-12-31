@@ -41,8 +41,23 @@ export function supports({ d, slide }) {
   return { card, shutter, bounds, requiredMm, accepted };
 }
 
+// Keep the old short decimals only when they spell the exact written fraction.
+// In particular, a dimension a hair below 4 mm must not leave Sets as "4".
+function dimension(order, number) {
+  if (order === undefined) return String(number);
+  const parts = /^(\d+)(?:\.(\d+))?$/.exec(String(number));
+  if (parts) {
+    const [p, q = "1"] = order.split("/");
+    const tail = parts[2] ?? "";
+    if (BigInt(parts[1] + tail) * BigInt(q) === BigInt(p) * 10n ** BigInt(tail.length)) {
+      return String(number);
+    }
+  }
+  return order;
+}
+
 // The order stops at INSPECT. Only the shop can issue RELEASE.
-export function ticket({ shop, glass }) {
+export function ticket({ job, shop, glass }) {
   const pair = shop
     ? { bed: shop.request.bed, lip: shop.request.lip }
     : { card: glass.card, shutter: glass.shutter };
@@ -52,13 +67,14 @@ export function ticket({ shop, glass }) {
   }
   for (const [name, part] of Object.entries(pair)) {
     const radius = part.shape === "RECT" ? " R" + part.cornerMm : "";
-    add(
-      part.shape + " " + name.toUpperCase() + " X" + part.lengthMm + " Y" + part.widthMm +
-        radius + " T" + part.thicknessMm,
-    );
+    const cut = name === "lip" ? job?.order : undefined;
+    const x = dimension(cut?.length, part.lengthMm);
+    const y = dimension(cut?.width, part.widthMm);
+    add(part.shape + " " + name.toUpperCase() + " X" + x + " Y" + y + radius + " T" + part.thicknessMm);
   }
   for (const [name, part] of Object.entries(pair)) {
-    add("BEVEL " + name.toUpperCase() + " W" + part.bevelMm + " A45");
+    const bevel = dimension(name === "lip" ? job?.order?.bevel : undefined, part.bevelMm);
+    add("BEVEL " + name.toUpperCase() + " W" + bevel + " A45");
   }
   add("INSPECT");
   return rows.join("\n") + "\n";

@@ -140,6 +140,13 @@ cut for review in either direction. The [boundary tests](work/book_test.mjs)
 include a width just shy of 4 mm that rounds to 4 mm and an exact
 1 mm radius that the gauge reads just below 1 mm.
 
+The first ticket writer printed both that narrow width and exactly
+4 mm as `Y4`. The shop could not recover which job needed review.
+The [writer](work/stock.mjs) now checks the decimal spelling against
+the original fraction by integer cross multiplication. It prints the
+fraction when the decimal would change the order, even on a refused
+job. Keep the short decimal when it is exact, as in `W0.15`.
+
 The gap check uses $10^{-10}$ mm
 for numerical comparison. The separate 0.05 mm allowance is an
 example. We have no measurement of fabrication errors or backlash.

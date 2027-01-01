@@ -1,0 +1,398 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "132150",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.105,
+    "turn": 1.08,
+    "layers": [
+      {
+        "name": "tangles",
+        "before": "ribs",
+        "tip": "bud",
+        "pitch": 11.3,
+        "length": 31,
+        "width": 11,
+        "lean": 1.68,
+        "body": 0.68,
+        "load": 29,
+        "resist": 0.52,
+        "blend": 0.26,
+        "rise": 0.15,
+        "offset": 1,
+        "dishes": [
+          [
+            "f16426",
+            0.46
+          ],
+          [
+            "8c3345",
+            0.56
+          ],
+          [
+            "ffbe52",
+            0.37
+          ],
+          [
+            "09243b",
+            0.63
+          ],
+          [
+            "2d685d",
+            0.47
+          ],
+          [
+            "191535",
+            0.45
+          ],
+          [
+            "b6d699",
+            0.34
+          ],
+          [
+            "132f59",
+            0.62
+          ]
+        ]
+      },
+      {
+        "name": "crossings",
+        "before": "channel",
+        "tip": "thread",
+        "pitch": 9.3,
+        "length": 18,
+        "width": 4.1,
+        "lean": 1.26,
+        "body": 0.69,
+        "tint": 0.8,
+        "load": 20,
+        "resist": 0.38,
+        "blend": 0.22,
+        "rise": 0.18,
+        "offset": 2,
+        "dishes": [
+          [
+            "a44719",
+            0.45
+          ],
+          [
+            "ee7140",
+            0.38
+          ],
+          [
+            "fff3cf",
+            0.28
+          ],
+          [
+            "0b2a43",
+            0.65
+          ],
+          [
+            "4c9dc8",
+            0.54
+          ],
+          [
+            "0f0c1c",
+            0.69
+          ],
+          [
+            "080d15",
+            0.49
+          ],
+          [
+            "82dfb8",
+            0.35
+          ]
+        ]
+      },
+      {
+        "name": "seeds",
+        "before": "seams",
+        "tip": "bud",
+        "pitch": 18,
+        "length": 6,
+        "width": 4.6,
+        "lean": 1.26,
+        "body": 0.85,
+        "minWeight": 0.66,
+        "tint": 0.8,
+        "load": 11,
+        "resist": 0.2,
+        "blend": 0.12,
+        "offset": 4,
+        "dishes": [
+          [
+            "ffde81",
+            0.72
+          ],
+          [
+            "332740",
+            0.56
+          ],
+          [
+            "ca4023",
+            0.68
+          ],
+          [
+            "192047",
+            0.68
+          ],
+          [
+            "ffb585",
+            0.52
+          ],
+          [
+            "95e0cb",
+            0.45
+          ],
+          [
+            "39152f",
+            0.55
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "d0286167bce26e77ae9954cbdd8b629074778f205c0a25a6cde22d663091ccbe",
+  "drawing": "a3a9b1836d1417bc1ad81d3bc48ab4f640d57c3b806bffc11993ff1cbdb3cc13",
+  "under": {
+    "height": "16ae48d1e03b24ad36bb4f98635c24f497f88568ff609e77e7fa58ee089192b9",
+    "colour": "7b35bf950b56d363903ef1ac99c7b41b1a15e30cca964aa7f605965e64659075",
+    "time": 83117
+  },
+  "proposals": "b91af041d014abbff140918a17fdd3dcbee901dcf5933b9056ee2dddf90042f0",
+  "turned": 10357,
+  "shortened": 12939,
+  "lifts": 214,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 25408.823096666307,
+      "loaded": 2193107.7153634652,
+      "last": 302,
+      "end": 7968
+    },
+    {
+      "name": "spire",
+      "first": 303,
+      "start": 7968,
+      "distance": 6630.789413390113,
+      "loaded": 144292.7234190409,
+      "last": 464,
+      "end": 10517
+    },
+    {
+      "name": "vault",
+      "first": 465,
+      "start": 10517,
+      "distance": 70231.43427741856,
+      "loaded": 2117006.724796222,
+      "last": 2204,
+      "end": 37645
+    },
+    {
+      "name": "bank",
+      "first": 2205,
+      "start": 37645,
+      "distance": 22852.229623286563,
+      "loaded": 1076202.0984770758,
+      "last": 3060,
+      "end": 48040
+    },
+    {
+      "name": "pier",
+      "first": 3061,
+      "start": 48040,
+      "distance": 35035.556217859805,
+      "loaded": 1338272.04468357,
+      "last": 3718,
+      "end": 60422
+    },
+    {
+      "name": "gallery",
+      "first": 3719,
+      "start": 60422,
+      "distance": 56835.56244444612,
+      "loaded": 1927726.7815198516,
+      "last": 5261,
+      "end": 83117
+    },
+    {
+      "name": "tangles",
+      "first": 5262,
+      "start": 83117,
+      "distance": 111711.25660159216,
+      "loaded": 1006986.8036504649,
+      "last": 9677,
+      "end": 135236
+    },
+    {
+      "name": "ribs",
+      "first": 9678,
+      "start": 135236,
+      "distance": 14831.646116043878,
+      "loaded": 117715.45734273829,
+      "last": 10236,
+      "end": 142017
+    },
+    {
+      "name": "depth",
+      "first": 10237,
+      "start": 142017,
+      "distance": 3007.5737832488403,
+      "loaded": 155794.12852047943,
+      "last": 10263,
+      "end": 142914
+    },
+    {
+      "name": "crossings",
+      "first": 10264,
+      "start": 142914,
+      "distance": 122445.45502172745,
+      "loaded": 512835.9834494125,
+      "last": 18919,
+      "end": 221052
+    },
+    {
+      "name": "channel",
+      "first": 18920,
+      "start": 221052,
+      "distance": 1424.8111778422817,
+      "loaded": 24938.094429321587,
+      "last": 18944,
+      "end": 221546
+    },
+    {
+      "name": "lace",
+      "first": 18945,
+      "start": 221546,
+      "distance": 25996.14521514277,
+      "loaded": 239091.86009115726,
+      "last": 20752,
+      "end": 237994
+    },
+    {
+      "name": "blue",
+      "first": 20753,
+      "start": 237994,
+      "distance": 1337.0509924971716,
+      "loaded": 15202.668295843527,
+      "last": 20775,
+      "end": 238450
+    },
+    {
+      "name": "shell",
+      "first": 20776,
+      "start": 238450,
+      "distance": 25480.520588985968,
+      "loaded": 489829.53416859545,
+      "last": 22393,
+      "end": 253669
+    },
+    {
+      "name": "seeds",
+      "first": 22394,
+      "start": 253669,
+      "distance": 42378.45249617455,
+      "loaded": 285731.97558348626,
+      "last": 29192,
+      "end": 302046
+    },
+    {
+      "name": "seams",
+      "first": 29193,
+      "start": 302046,
+      "distance": 1030.934852665225,
+      "loaded": 14609.56762406975,
+      "last": 29250,
+      "end": 302619
+    },
+    {
+      "name": "lamps",
+      "first": 29251,
+      "start": 302619,
+      "distance": 5164.3724532575525,
+      "loaded": 54124.150460250676,
+      "last": 30228,
+      "end": 309310
+    }
+  ],
+  "finish": 309310,
+  "balance": {
+    "loaded": 11713468.311875045,
+    "deposited": 3150000.5321753714,
+    "picked": 291915.47685100813,
+    "wasted": 8855344.391431492,
+    "dips": 30228,
+    "wipes": 30227,
+    "passes": 30228,
+    "surface": 2845167.111787822,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 12917.94282755069,
+      "wet": 0.000022089228046849123,
+      "drawn": 25467.35969047889,
+      "returned": 12549.416862925062,
+      "blocked": 29760671
+    },
+    "held": 38.86507109669837,
+    "onCloth": 2858085.054615373,
+    "transferError": 0.0007089907303452492,
+    "error": 0.0007570837624371052
+  },
+  "height": "b7ed9918c366dc4996f6b261173b15deb89ff8a4687580d597af43edcf8e6384",
+  "colour": "a0b24af234ab33584c3ef3ef345aacc2a35b76f91fcc47f7ef862f45071b8d06",
+  "oil": "b7221a895667156be4e0f170a6f5bdbaea66cd2f86131736d4a09b4a61ddd940",
+  "files": [
+    {
+      "name": "02.png",
+      "bytes": 1168513,
+      "sha256": "4eb96af16180d2d7b990676d9287225d7d704d0f653c1ab3bc0b2271212074d6"
+    },
+    {
+      "name": "02-large.png",
+      "bytes": 4876488,
+      "sha256": "4d9552d1da51766608909195889da2a62932aae7f40df34fdf9726a23369c320"
+    },
+    {
+      "name": "02-inside.png",
+      "bytes": 127287,
+      "sha256": "5cead86d85c8a77dffd5597c77e45c6d1245158a3d91f3804501fc11739afd1b"
+    },
+    {
+      "name": "02-cast.png",
+      "bytes": 660399,
+      "sha256": "29b3f9b5e16d82c9b2331c4d22a0cc4ad64e5d312316d2fa6da56a1520fe9250"
+    },
+    {
+      "name": "02-colour.png",
+      "bytes": 1034146,
+      "sha256": "4777a72b28b41f743b238aab5e40a0dd1d4f8c21a867f448e895f58d8e9664f1"
+    },
+    {
+      "name": "02-strips.png",
+      "bytes": 930515,
+      "sha256": "b846f04569d726c218be56f3880461da1d45c9bc7ce1af989cbda630743903ab"
+    }
+  ]
+}

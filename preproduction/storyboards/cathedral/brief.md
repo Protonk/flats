@@ -56,4 +56,5 @@ proposal for later.
 give the arch away at a glance, or should we have to look into the dark
 between them to find it? I’d like to give the dark some time.
 
-[Storyboards](../README.md) · [Three views](../../../production/brief.md#the-cathedral)
+[The three paintings · Version 0](v0/README.md) · [Storyboards](../README.md) ·
+[Three views](../../../production/brief.md#the-cathedral)

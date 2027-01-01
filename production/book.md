@@ -5,12 +5,13 @@
 ## Current work
 
 **31 December 2026 · [Storyboards](../preproduction/storyboards/).**
-The director reads [The Cathedral · How high is the room?](../preproduction/storyboards/cathedral/brief.md)
-and decides what to change or carry into the drawing. The AD keeps the
-brief. Ink and Paint wait for approval before the first sitting.
+The director has [The Cathedral, version 0](../preproduction/storyboards/cathedral/v0/README.md)
+for a first look. The AD holds [the key](../preproduction/storyboards/cathedral/v0/key.md)
+and a second reading of the gallery. Ink and Paint keep the three studies
+separate while the director decides what, if anything, to revisit.
 [Garden, version 0](../preproduction/storyboards/garden/v0/README.md) stays on hold,
-with all three paintings separate. [Key](../preproduction/storyboards/garden/v0/key.md) ·
-[Handoff](#the-cathedral-brief--31-december-2026) ·
+with [its original key](../preproduction/storyboards/garden/v0/key.md).
+[Crew readings](#the-cathedral-and-the-bird--31-december-2026) ·
 [Order of work](PLAN.md#storyboard-review).
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
@@ -40,12 +41,61 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 
 | Owner | Open question |
 | --- | --- |
-| Director | How soon should the two patches of vermilion give away the arch in [The Cathedral](../preproduction/storyboards/cathedral/brief.md)? |
+| Director | In [The Cathedral](../preproduction/storyboards/cathedral/v0/README.md), which passage would you keep or come back to? |
 | [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
 | [Cinematographer](../crew/cinematographer/) | How little blue at [the gallery edge](#the-gallery-edge--31-december-2026) would keep the vault close and still suggest depth? |
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards/drawings.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## The Cathedral and the bird · 31 December 2026
+
+[Three oils](../preproduction/storyboards/cathedral/v0/README.md) ·
+[Brief](../preproduction/storyboards/cathedral/brief.md) ·
+[Influences and costs](../preproduction/storyboards/cathedral/v0/key.md) ·
+[Drawing](../preproduction/storyboards/cathedral/v0/cathedral.mjs) ·
+[Hands](../preproduction/storyboards/cathedral/v0/hands.mjs)
+
+**Director.** Left the timing of the discovery to the AD. When we
+proposed breaking the line under the green ring, the director asked
+“Do we WANT to fight that?”
+
+**AD.** Give the dark time. The two groups of vermilion can appear
+well before we join them by way of the roof. Keep the bird. A longer
+red stroke under the green eye lets the gallery and the wall behind
+it become one head. A few branches still cross the red.
+
+**Making the picture.** Paint Sol kept the gallery touching the vault
+as in [the basic plate](../preproduction/matte/easel/plates/cathedral-A.png)
+and tucked a little empty arch inside its lip. Paint Luna drew the fluted
+roof and the hanging pier. Ink Luna hung the near colony on six stems,
+with a separate green pendant, and turned the far colony sideways.
+Ink Sol drew the water, the opposite bank and the last fragments of
+the arch, and mixed the three sets of colours. We used the same
+[brush and porous cloth as Garden](#garden-and-the-field--31-december-2026).
+The light is drawn throughout. The plate fixes the broad
+shapes. We redrew the edges by eye.
+
+**Exchange.** In the first comparison Paint Sol saw the bird immediately
+and preferred the version with a stem across the ring. It gave the
+hanging colony and the little empty arch their turn. Paint Luna found
+the colony first and the bird a little later, and preferred the open ring.
+Both knew the question. We kept [both readings](../preproduction/storyboards/cathedral/v0/key.md#the-bird)
+with the finished drawing. The alternate changes the rim and the red
+line together, so the comparison cannot tell us which did more.
+
+Ink Luna followed the bright slit into the hanging reds in I, went to
+the amber canopy in II and found the blue stripe in III. In that
+proof of III the bottom of the far pier disappeared into the bank. We took a
+small brush back into the water underneath it and left a few separate
+touches of light above the arch. II still loses much of the distant
+spire. III brings some of the open water right up to the surface.
+The director’s reading is open.
+
+**Checks.** The three accounts agree on 10,357 movements before the
+dip and on the 34 ring centres. The [offline replay](../preproduction/storyboards/cathedral/v0/key.md#print-again)
+reproduced all 21 PNGs and four accounts byte for byte. The
+[project checks](PLAN.md#checks) passed with 145 tests. Garden is unchanged.
 
 ## The Cathedral brief · 31 December 2026
 

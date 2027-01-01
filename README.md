@@ -20,12 +20,12 @@ in The Cathedral and the steps into open water in A Precipice.
 
 ## Storyboards
 
-[**The Cathedral · How high is the room?**](preproduction/storyboards/cathedral/brief.md)
-is ready to read. Can we find an arch between two patches of vermilion?
+One drawing, three paintings. Open the oils first.
 
-[Garden · House style, version 0](preproduction/storyboards/garden/v0/README.md)
-holds one drawing still for three paintings. Look at the oils before
-opening [the key](preproduction/storyboards/garden/v0/key.md).
+| House style · Version 0 | After looking |
+| --- | --- |
+| [The Cathedral](preproduction/storyboards/cathedral/v0/README.md) | [How high is the room?](preproduction/storyboards/cathedral/v0/key.md) |
+| [Garden](preproduction/storyboards/garden/v0/README.md) | [The bend in the sand](preproduction/storyboards/garden/v0/key.md) |
 
 [All three views and how we make a storyboard](preproduction/storyboards/)
 

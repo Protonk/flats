@@ -1,0 +1,349 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "132150",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.058,
+    "turn": 0.69,
+    "layers": [
+      {
+        "name": "offshore",
+        "before": "vault",
+        "tip": "flake",
+        "pitch": 27,
+        "length": 80,
+        "width": 24,
+        "lean": 0.47,
+        "body": 0.43,
+        "load": 76,
+        "resist": 0.64,
+        "blend": 0.2,
+        "rise": 0.15,
+        "offset": 2,
+        "dishes": [
+          [
+            "386998",
+            0.28
+          ],
+          [
+            "84ebe3",
+            0.29
+          ],
+          [
+            "114161",
+            0.24
+          ],
+          [
+            "efffdd",
+            0.25
+          ]
+        ]
+      },
+      {
+        "name": "long folds",
+        "before": "ribs",
+        "tip": "flake",
+        "pitch": 25,
+        "length": 73,
+        "width": 17,
+        "lean": 0.32,
+        "body": 0.56,
+        "load": 61,
+        "resist": 0.74,
+        "blend": 0.13,
+        "rise": 0.16,
+        "dishes": [
+          [
+            "24598a",
+            0.41
+          ],
+          [
+            "50c4d9",
+            0.24
+          ],
+          [
+            "080f2f",
+            0.58
+          ],
+          [
+            "235672",
+            0.35
+          ],
+          [
+            "483453",
+            0.29
+          ],
+          [
+            "678ea3",
+            0.22
+          ]
+        ]
+      },
+      {
+        "name": "nicks",
+        "before": "blue",
+        "tip": "thread",
+        "pitch": 14.8,
+        "length": 27,
+        "width": 6.8,
+        "lean": 0.17,
+        "body": 0.36,
+        "load": 34,
+        "resist": 0.8,
+        "blend": 0.14,
+        "rise": 0.15,
+        "offset": 3,
+        "minWeight": 0.66,
+        "tint": 0.78,
+        "dishes": [
+          [
+            "090f32",
+            0.62
+          ],
+          [
+            "91dddc",
+            0.34
+          ],
+          [
+            "62b6dc",
+            0.53
+          ],
+          [
+            "87a5a4",
+            0.36
+          ],
+          [
+            "1c6474",
+            0.4
+          ],
+          [
+            "241538",
+            0.61
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "8572d41e300305064a38a9c1620b6c128938b5d642cee61ae499d79e33260638",
+  "drawing": "b245c695e0bc2cf389d4ee8638483a930a944dc849db390e3d07b349cca534ff",
+  "under": {
+    "height": "8fea907a7d75b282d2f12540a9bb9d4c2b3a85dc964fff61d7eaf0094132739e",
+    "colour": "861254c6d2ed274ef02ab5c5ac7a4bc2e41c6764ee51b12ac1e671d18b0e929e",
+    "time": 10517
+  },
+  "proposals": "ed3ca35b3cad1ec6a50a5ff7a5d00a78c70c99af10a99b4cb358b46ebe85cf69",
+  "turned": 10419,
+  "shortened": 2018,
+  "lifts": 22,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 25408.82309666631,
+      "loaded": 2180738.7677150364,
+      "last": 302,
+      "end": 7968
+    },
+    {
+      "name": "spire",
+      "first": 303,
+      "start": 7968,
+      "distance": 6630.789413390112,
+      "loaded": 137417.6380354478,
+      "last": 464,
+      "end": 10517
+    },
+    {
+      "name": "offshore",
+      "first": 465,
+      "start": 10517,
+      "distance": 49619.18774098631,
+      "loaded": 1093421.2561729709,
+      "last": 1310,
+      "end": 27557
+    },
+    {
+      "name": "vault",
+      "first": 1311,
+      "start": 27557,
+      "distance": 70231.4342774186,
+      "loaded": 2056633.6654395321,
+      "last": 3050,
+      "end": 54685
+    },
+    {
+      "name": "bank",
+      "first": 3051,
+      "start": 54685,
+      "distance": 22852.22962328656,
+      "loaded": 1059248.102983811,
+      "last": 3906,
+      "end": 65080
+    },
+    {
+      "name": "pier",
+      "first": 3907,
+      "start": 65080,
+      "distance": 35035.556217859805,
+      "loaded": 1305270.8599929353,
+      "last": 4564,
+      "end": 77462
+    },
+    {
+      "name": "gallery",
+      "first": 4565,
+      "start": 77462,
+      "distance": 56835.562444446135,
+      "loaded": 1873619.6842872938,
+      "last": 6107,
+      "end": 100157
+    },
+    {
+      "name": "long folds",
+      "first": 6108,
+      "start": 100157,
+      "distance": 49424.05677721543,
+      "loaded": 701113.9844880439,
+      "last": 7077,
+      "end": 117849
+    },
+    {
+      "name": "ribs",
+      "first": 7078,
+      "start": 117849,
+      "distance": 16074.953748113494,
+      "loaded": 119114.86268266477,
+      "last": 7693,
+      "end": 125248
+    },
+    {
+      "name": "depth",
+      "first": 7694,
+      "start": 125248,
+      "distance": 3007.5737832488403,
+      "loaded": 154907.49098917097,
+      "last": 7720,
+      "end": 126145
+    },
+    {
+      "name": "channel",
+      "first": 7721,
+      "start": 126145,
+      "distance": 1424.811177842282,
+      "loaded": 22931.907379075885,
+      "last": 7745,
+      "end": 126639
+    },
+    {
+      "name": "lace",
+      "first": 7746,
+      "start": 126639,
+      "distance": 25996.145215142762,
+      "loaded": 211227.24196821637,
+      "last": 9553,
+      "end": 143087
+    },
+    {
+      "name": "nicks",
+      "first": 9554,
+      "start": 143087,
+      "distance": 39589.74036636917,
+      "loaded": 366697.65965895914,
+      "last": 11535,
+      "end": 163834
+    },
+    {
+      "name": "blue",
+      "first": 11536,
+      "start": 163834,
+      "distance": 1337.0509924971711,
+      "loaded": 14259.840919729322,
+      "last": 11558,
+      "end": 164290
+    },
+    {
+      "name": "shell",
+      "first": 11559,
+      "start": 164290,
+      "distance": 25418.968177478237,
+      "loaded": 429573.54984304495,
+      "last": 13181,
+      "end": 179522
+    },
+    {
+      "name": "seams",
+      "first": 13182,
+      "start": 179522,
+      "distance": 1030.9348526652254,
+      "loaded": 12885.262374658138,
+      "last": 13239,
+      "end": 180095
+    },
+    {
+      "name": "lamps",
+      "first": 13240,
+      "start": 180095,
+      "distance": 5164.372453257558,
+      "loaded": 47216.01834094152,
+      "last": 14217,
+      "end": 186786
+    }
+  ],
+  "finish": 186786,
+  "balance": {
+    "loaded": 11786277.793271532,
+    "deposited": 2875994.743371815,
+    "picked": 265398.6147570721,
+    "wasted": 9175648.042627186,
+    "dips": 14217,
+    "wipes": 14216,
+    "passes": 14217,
+    "surface": 2595252.6477326863,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 15343.490363961175,
+      "wet": 0.000018312837198314008,
+      "drawn": 29320.035253697777,
+      "returned": 13976.544889723415,
+      "blocked": 25642253
+    },
+    "held": 33.622146080007,
+    "onCloth": 2610596.1380966473,
+    "transferError": -0.009481904562562704,
+    "error": -0.009598380420356989
+  },
+  "height": "d4eef8907928bf9fd00e882f161c378c1bfd80816beb83fda3a27960d973ae44",
+  "colour": "94374226395f44c911d3fd34481668fc6ed0d1e85070249c6fd7149ce54f0a57",
+  "oil": "bec8e9a0374a7e3d31da6df9ff5690ce02b89f3781e72bdd1ed2e079c69430dc",
+  "files": [
+    {
+      "name": "covered.png",
+      "bytes": 1072262,
+      "sha256": "c8d28884354fe369edfa65f65e9f05b21b38c1f35267d5aadea30ae6b243a185"
+    },
+    {
+      "name": "covered-large.png",
+      "bytes": 4718477,
+      "sha256": "084bd7074685c94abc6b000d39aee2989e203e636604db5ce86a5fb69bccdabe"
+    }
+  ]
+}

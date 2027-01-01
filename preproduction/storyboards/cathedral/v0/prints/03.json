@@ -1,0 +1,403 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "132150",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.081,
+    "turn": 1.16,
+    "layers": [
+      {
+        "name": "panels",
+        "before": "pier",
+        "tip": "block",
+        "pitch": 36,
+        "length": 56,
+        "width": 36,
+        "lean": 0.63,
+        "body": 0.7,
+        "load": 67,
+        "resist": 0.37,
+        "blend": 0.24,
+        "rise": 0.17,
+        "offset": 1,
+        "seam": [
+          "331d4f",
+          0.42,
+          3.6
+        ],
+        "dishes": [
+          [
+            "ef9b86",
+            0.35
+          ],
+          [
+            "4646ae",
+            0.55
+          ],
+          [
+            "329899",
+            0.53
+          ],
+          [
+            "82d7cc",
+            0.41
+          ],
+          [
+            "262274",
+            0.46
+          ],
+          [
+            "bc85b4",
+            0.28
+          ]
+        ]
+      },
+      {
+        "name": "veils",
+        "before": "ribs",
+        "tip": "block",
+        "pitch": 29,
+        "length": 42,
+        "width": 25,
+        "lean": 1.08,
+        "body": 0.67,
+        "load": 51,
+        "resist": 0.61,
+        "blend": 0.19,
+        "rise": 0.15,
+        "offset": 2,
+        "minWeight": 0.5,
+        "tint": 0.89,
+        "seam": [
+          "251633",
+          0.41,
+          3.4
+        ],
+        "dishes": [
+          [
+            "144875",
+            0.48
+          ],
+          [
+            "344eaf",
+            0.6
+          ],
+          [
+            "33bf9e",
+            0.55
+          ],
+          [
+            "1c0928",
+            0.56
+          ],
+          [
+            "ec9946",
+            0.36
+          ],
+          [
+            "e72e66",
+            0.48
+          ],
+          [
+            "331b62",
+            0.48
+          ],
+          [
+            "48baba",
+            0.38
+          ]
+        ]
+      },
+      {
+        "name": "petals",
+        "before": "channel",
+        "tip": "flake",
+        "pitch": 19,
+        "length": 21,
+        "width": 13,
+        "lean": 0.82,
+        "body": 0.81,
+        "load": 26,
+        "resist": 0.75,
+        "blend": 0.17,
+        "rise": 0.17,
+        "offset": 3,
+        "minWeight": 0.65,
+        "tint": 0.96,
+        "seam": [
+          "2a0f34",
+          0.38,
+          2.4
+        ],
+        "dishes": [
+          [
+            "43e6a9",
+            0.51
+          ],
+          [
+            "c66478",
+            0.51
+          ],
+          [
+            "2755d2",
+            0.68
+          ],
+          [
+            "170b22",
+            0.6
+          ],
+          [
+            "ff986b",
+            0.61
+          ],
+          [
+            "38235d",
+            0.67
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "8b7ceff4b1dcd54f0b6dd0909bbf2f8842975389d19963784d903bb27f7205e3",
+  "drawing": "a3a9b1836d1417bc1ad81d3bc48ab4f640d57c3b806bffc11993ff1cbdb3cc13",
+  "under": {
+    "height": "3c55f3d81c635157a5d846896658018b374419ad1713a369dfb4b62aecbb58e5",
+    "colour": "8e76660f68bca40d6b77298f5e5e190d8363d5cd2ae041ba0e56daa3cba74a40",
+    "time": 48040
+  },
+  "proposals": "ac1ab821916dc873865d712cbf6a630426a62af60199dec1ee13b48d74cde21c",
+  "turned": 10357,
+  "shortened": 2643,
+  "lifts": 31,
+  "groups": [
+    {
+      "name": "water",
+      "first": 1,
+      "start": 0,
+      "distance": 25408.823096666314,
+      "loaded": 2200143.999064171,
+      "last": 302,
+      "end": 7968
+    },
+    {
+      "name": "spire",
+      "first": 303,
+      "start": 7968,
+      "distance": 6630.789413390113,
+      "loaded": 148300.73270223942,
+      "last": 464,
+      "end": 10517
+    },
+    {
+      "name": "vault",
+      "first": 465,
+      "start": 10517,
+      "distance": 70231.43427741858,
+      "loaded": 2152439.613803527,
+      "last": 2204,
+      "end": 37645
+    },
+    {
+      "name": "bank",
+      "first": 2205,
+      "start": 37645,
+      "distance": 22852.229623286563,
+      "loaded": 1086086.1644632472,
+      "last": 3060,
+      "end": 48040
+    },
+    {
+      "name": "panels",
+      "first": 3061,
+      "start": 48040,
+      "distance": 75400.07887625399,
+      "loaded": 3077849.453728322,
+      "last": 4696,
+      "end": 75905
+    },
+    {
+      "name": "pier",
+      "first": 4697,
+      "start": 75905,
+      "distance": 35035.55621785979,
+      "loaded": 1357904.7818697076,
+      "last": 5354,
+      "end": 88287
+    },
+    {
+      "name": "gallery",
+      "first": 5355,
+      "start": 88287,
+      "distance": 56835.562444446135,
+      "loaded": 1959450.3886569794,
+      "last": 6897,
+      "end": 110982
+    },
+    {
+      "name": "veils",
+      "first": 6898,
+      "start": 110982,
+      "distance": 69384.47054015592,
+      "loaded": 2066013.5712876227,
+      "last": 8825,
+      "end": 138962
+    },
+    {
+      "name": "ribs",
+      "first": 8826,
+      "start": 138962,
+      "distance": 14831.646116043885,
+      "loaded": 124716.69638333656,
+      "last": 9384,
+      "end": 145743
+    },
+    {
+      "name": "depth",
+      "first": 9385,
+      "start": 145743,
+      "distance": 3007.5737832488403,
+      "loaded": 156301.23357666656,
+      "last": 9411,
+      "end": 146640
+    },
+    {
+      "name": "petals",
+      "first": 9412,
+      "start": 146640,
+      "distance": 71233.67312571543,
+      "loaded": 1250914.8666014373,
+      "last": 13681,
+      "end": 187906
+    },
+    {
+      "name": "channel",
+      "first": 13682,
+      "start": 187906,
+      "distance": 1424.8111778422822,
+      "loaded": 26125.320162888616,
+      "last": 13706,
+      "end": 188400
+    },
+    {
+      "name": "lace",
+      "first": 13707,
+      "start": 188400,
+      "distance": 25996.145215142773,
+      "loaded": 255427.09958010726,
+      "last": 15514,
+      "end": 204848
+    },
+    {
+      "name": "blue",
+      "first": 15515,
+      "start": 204848,
+      "distance": 1337.0509924971711,
+      "loaded": 15736.33779639937,
+      "last": 15537,
+      "end": 205304
+    },
+    {
+      "name": "shell",
+      "first": 15538,
+      "start": 205304,
+      "distance": 25480.520588985983,
+      "loaded": 524332.8409289531,
+      "last": 17155,
+      "end": 220523
+    },
+    {
+      "name": "seams",
+      "first": 17156,
+      "start": 220523,
+      "distance": 1030.9348526652248,
+      "loaded": 15633.58746064268,
+      "last": 17213,
+      "end": 221096
+    },
+    {
+      "name": "lamps",
+      "first": 17214,
+      "start": 221096,
+      "distance": 5164.3724532575625,
+      "loaded": 58512.59687539376,
+      "last": 18191,
+      "end": 227787
+    }
+  ],
+  "finish": 227787,
+  "balance": {
+    "loaded": 16475889.284941642,
+    "deposited": 4207080.112104497,
+    "picked": 829695.3138249703,
+    "wasted": 13098460.755317617,
+    "dips": 18191,
+    "wipes": 18190,
+    "passes": 18191,
+    "surface": 3362935.133751245,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 14449.68027982604,
+      "wet": 0.0000020438192747170177,
+      "drawn": 29259.892511573595,
+      "returned": 14810.212231739531,
+      "blocked": 58467386
+    },
+    "held": 43.731284233867825,
+    "onCloth": 3377384.814031071,
+    "transferError": -0.015751544386148453,
+    "error": -0.015691280364990234
+  },
+  "height": "04ede3877c1ee0e0d3fd2d8ba0b628f23868c8f4a33291f59901ffb3acbd15a1",
+  "colour": "7806a07656a23617c0d9dadaf9ea393e8fed1174af6704307789d1c6f81a89f4",
+  "oil": "0aaddcda72482789dde3fa0811dbdd7fe0d41333709de0d028b716f65e51ceff",
+  "files": [
+    {
+      "name": "03.png",
+      "bytes": 1120238,
+      "sha256": "913fa009e34e487e247c89056715aa27768e76ec716a99071c3634f995c5cfa3"
+    },
+    {
+      "name": "03-large.png",
+      "bytes": 4830410,
+      "sha256": "1ba710748bada9963bbbb119489f3a8375f4581dfc1bc63143395078c68cd796"
+    },
+    {
+      "name": "03-inside.png",
+      "bytes": 129978,
+      "sha256": "b9ecfad554d5b6311f5c9093d7b8a7e58b194d3d9d775b6ac39e497e3e6aba56"
+    },
+    {
+      "name": "03-cast.png",
+      "bytes": 654457,
+      "sha256": "38417a85bdab127f894b8f3c831ab7ee7aa30eca547677821413d473231514f3"
+    },
+    {
+      "name": "03-colour.png",
+      "bytes": 883027,
+      "sha256": "b6dd3b08026addbc50f7f57d4da8f97a1d7ba771376bf18a85b23a192a5e6f81"
+    },
+    {
+      "name": "03-strips.png",
+      "bytes": 650117,
+      "sha256": "95a68d8fc477fff9d9d7fa5bd4f74e5dc6da83ddcc657d33b35f10a3eeb57099"
+    }
+  ]
+}

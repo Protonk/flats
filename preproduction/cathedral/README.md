@@ -2,7 +2,9 @@
 
 *High and tall.*
 
-[Read the storyboard brief · How high is the room?](../storyboards/cathedral/brief.md)
+[See the three storyboards · Version 0](../storyboards/cathedral/v0/README.md) ·
+[How high is the room?](../storyboards/cathedral/v0/key.md) ·
+[Original brief](../storyboards/cathedral/brief.md)
 
 - [Mood board 1 · Where the roof goes](mood/01.md)
 - [Mood board 2 · A chapel built by a hermit crab](mood/02.md)

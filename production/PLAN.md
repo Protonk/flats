@@ -7,12 +7,13 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-**The Cathedral.** The director reads [How high is the room?](../preproduction/storyboards/cathedral/brief.md)
-before Ink and Paint begin. The AD records any revisions and waits for
-the director’s decision on the brief. On approval, use the
-[storyboard procedure](../preproduction/storyboards/#from-brief-to-first-reading)
-for three readings of one drawing. Leave the lighting sequence and
-painting on glass for separate work.
+**The Cathedral.** Show [the three oils](../preproduction/storyboards/cathedral/v0/README.md)
+at the same size, in order. Ask where the eye went first and what the
+director found later. Keep the first reading before opening
+[the key and alternate](../preproduction/storyboards/cathedral/v0/key.md).
+The director can pick a passage to keep, ask for a change or leave all
+three standing. The AD records the reading and the decision separately.
+Leave the lighting sequence and painting on glass for separate work.
 
 **Garden.** Hold [version 0](../preproduction/storyboards/garden/v0/README.md) as it stands.
 When the director returns to it, show the oils before
@@ -95,10 +96,14 @@ Edit the sources and regenerate affected outputs before checking again.
 | Dry paintings, notes, glass tickets or the matte table | `sh preproduction/matte/easel/print.sh` |
 | Images embedded in the review page or its template | `deno run -R=preproduction -W=production/wall.html production/wall.mjs` |
 
-For the three Garden storyboards, also run
-`sh preproduction/storyboards/garden/v0/print.sh --check` with the
+For a painted storyboard, also replay the affected view with the
 [pinned studio in local Git history](../preproduction/storyboards/garden/v0/key.md#print-again).
-This replays the oils and controls in a temporary directory.
+Each script remakes the oils and comparisons in a temporary directory.
+
+| View | Check |
+| --- | --- |
+| [Garden](../preproduction/storyboards/garden/v0/key.md#print-again) | `sh preproduction/storyboards/garden/v0/print.sh --check` |
+| [The Cathedral](../preproduction/storyboards/cathedral/v0/key.md#print-again) | `sh preproduction/storyboards/cathedral/v0/print.sh --check` |
 
 For proof work set `A_PULSO` to the built [a-pulso checkout](../sources/mathematics.md#a-pulso)
 and run `sh production/check-lean.sh`. Keep the proof and numerical

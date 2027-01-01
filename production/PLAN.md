@@ -7,14 +7,12 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-Show [the three Gardens](../preproduction/grainstacks/README.md)
-in order and [the field](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
-separately. Ask where the eye went and how far it could follow the sand.
-Then open [the key](../preproduction/grainstacks/key.md) and
-[the moved sheet](https://github.com/Protonk/grainstacks/blob/storyboards/trio/key.md#move-the-cloth).
-The director chooses what to take toward one house painting.
-Leave mixing for a later sitting. Keep [optional comparisons](../preproduction/grainstacks/PLAN.md)
-at the storyboard table. The storyboard brush has no assignment on glass.
+Hold [the three Gardens](../preproduction/grainstacks/README.md) as they stand.
+When the director returns to them, the AD can show the oils before
+[the key](../preproduction/grainstacks/key.md). The director chooses
+what to take toward one house painting. Keep the
+[optional comparisons](../preproduction/grainstacks/PLAN.md) for later.
+The storyboard brush has no assignment on glass.
 
 ## The next exchange
 
@@ -94,7 +92,7 @@ Edit the sources and regenerate affected outputs before checking again.
 For the three Garden storyboards, also run
 `sh preproduction/grainstacks/print.sh --check` with the
 [pinned studio in local Git history](../preproduction/grainstacks/key.md#print-again).
-In the Grainstacks `storyboards` checkout, `deno task check-trio`
+On Grainstacks `main`, `deno task check-trio`
 checks the field and both positions of the sheet.
 
 For proof work set `A_PULSO` to the built [a-pulso checkout](../sources/mathematics.md#a-pulso)

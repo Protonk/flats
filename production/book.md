@@ -4,13 +4,12 @@
 
 ## Current work
 
-**31 December 2026 · Storyboards.** [Garden, version 0](../preproduction/grainstacks/README.md)
-and [three sittings at Grainstacks](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
-are ready. The AD can show the oils before [the key](../preproduction/grainstacks/key.md).
-Paint can bring back a branch after the rings pass. Ink can change when a
-damp opening [gives colour back](#how-soon-can-a-brush-pick-up-its-own-paint).
-The director’s next decision is which interruption, if any, to carry
-into one house painting. The influences are still separate.
+**31 December 2026 · Storyboards.** The director has put
+[Garden, version 0](../preproduction/grainstacks/README.md) on hold.
+Leave the three paintings separate. The AD keeps the oils and [the key](../preproduction/grainstacks/key.md).
+Ink and Paint have no new sitting until the director returns to the
+question of what to carry into one house painting.
+[Grainstacks is in the gallery](#grainstacks-goes-up--31-december-2026).
 [Readings and costs](#garden-and-the-field--31-december-2026) ·
 [Open trials](../preproduction/grainstacks/PLAN.md).
 
@@ -47,6 +46,19 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## Grainstacks goes up · 31 December 2026
+
+The director chose [the three sittings](https://protonk.github.io/grainstacks/paintings/).
+We preserved the previous main on [music](https://github.com/Protonk/grainstacks/tree/music)
+before [merging storyboards](https://github.com/Protonk/grainstacks/commit/467a19e68406a9ec629a04ed988edc6cef683fc8).
+The [studio](https://protonk.github.io/grainstacks/studio/) shows what
+reached the weave. The close view switches between oil and cast at
+the same point. On a small screen reducing the full oil in the browser
+made the sky speckle. The viewer now uses the smaller prints until
+the visitor moves closer. All three full oils match the reviewed
+samples. The [gallery checks and deployment](https://github.com/Protonk/grainstacks/actions/runs/53059511022)
+passed. Garden and its pinned studio remain as they were.
 
 ## Garden and the field · 31 December 2026
 

@@ -5,14 +5,10 @@
 ## Current work
 
 **31 December 2026 · [Storyboards](../preproduction/storyboards/).**
-The director has [A Precipice, version 0](../preproduction/storyboards/precipice/v0/README.md)
-for a first look. The AD holds [the key and alternate](../preproduction/storyboards/precipice/v0/key.md).
-Ink and Paint keep the studies separate while the director decides
-what, if anything, to revisit. [The Cathedral](../preproduction/storyboards/cathedral/v0/README.md)
-stands as seen, with no notes.
-[Garden, version 0](../preproduction/storyboards/garden/v0/README.md) stays on hold,
-with [its original key](../preproduction/storyboards/garden/v0/key.md).
-[Crew readings](#the-last-few-inches--31-december-2026) ·
+The director [accepted version 0](#the-bemused-dinosaur--31-december-2026).
+All nine oils stand as seen. Ink and Paint keep the three studies for
+each view separate. The director will decide when to try mixing the
+influences and what to carry forward.
 [Order of work](PLAN.md#storyboard-review).
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
@@ -42,12 +38,29 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 
 | Owner | Open question |
 | --- | --- |
-| Director | In [A Precipice](../preproduction/storyboards/precipice/v0/README.md), where did you look first? Is there a passage to revisit? |
-| [AD](../crew/ad/) | After that reading, show [the two versions of III](../preproduction/storyboards/precipice/v0/key.md#one-stem). Does the high spray change ledges? |
+| Director | Which passages, if any, should meet in a single house painting? |
+| [AD](../crew/ad/) | When the director returns to the [nine oils](../preproduction/storyboards/), which originals should we hang together for comparison? |
 | [Cinematographer](../crew/cinematographer/) | How little blue at [the gallery edge](#the-gallery-edge--31-december-2026) would keep the vault close and still suggest depth? |
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards/drawings.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## The bemused dinosaur · 31 December 2026
+
+[Garden](../preproduction/storyboards/garden/v0/README.md) ·
+[The Cathedral](../preproduction/storyboards/cathedral/v0/README.md) ·
+[A Precipice](../preproduction/storyboards/precipice/v0/README.md)
+
+**Director.** Asked where the eye went first, the director sent a
+detail of the upper ledge in [A Precipice I](../preproduction/storyboards/precipice/v0/prints/01-large.png).
+
+> The bemused dinosaur. These are also flawless. I think we can say that the storyboard version 0 is good and our house style's first iteration is really encouraging.
+
+**AD.** I had been watching the four red loops in the dark. Just
+above them, a row of pale green dots gives the ledge a wonderfully
+dry smile. Like [the bird in The Cathedral](#the-cathedral-and-the-bird--31-december-2026),
+the face can disappear back into the rock. We left all nine
+paintings untouched.
 
 ## The last few inches · 31 December 2026
 
@@ -60,8 +73,8 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 **Director.** On [The Cathedral](#the-cathedral-and-the-bird--31-december-2026),
 “love it. No notes.” Asked for the three remaining paintings and
 one thing to learn from each, then gave the go-ahead for A Precipice.
-The director knows the three passages. The first reading of the oils
-is open.
+The director knew the three passages before
+[the first look](#the-bemused-dinosaur--31-december-2026).
 
 **AD.** Stay with [the basic plate](../preproduction/matte/easel/plates/precipice-A.png).
 The last two [mood boards](../preproduction/precipice/) proposed

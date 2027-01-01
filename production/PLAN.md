@@ -7,23 +7,12 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-**A Precipice.** Show [the three oils](../preproduction/storyboards/precipice/v0/README.md)
-at the same size, in order. Ask where the eye went first and how
-far down the director could see. The AD records that reading before
-opening [the key](../preproduction/storyboards/precipice/v0/key.md).
-Then compare III with [the alternate](../preproduction/storyboards/precipice/v0/key.md#one-stem).
-The director can leave all three standing or name a passage to revisit.
-Keep the [other framing](../preproduction/precipice/seats/01.md) at the matte table.
-Leave the lighting sequence and painting on glass for separate work.
-
-**The Cathedral.** Keep [version 0](../preproduction/storyboards/cathedral/v0/README.md)
-as seen. The [director had no notes](book.md#the-last-few-inches--31-december-2026).
-
-**Garden.** Hold [version 0](../preproduction/storyboards/garden/v0/README.md) as it stands.
-When the director returns to it, show the oils before
-[the key](../preproduction/storyboards/garden/v0/key.md). The director chooses
-what to take toward one house painting. Keep the
-[optional comparisons](../preproduction/storyboards/PLAN.md) for later.
+Keep [the nine oils](../preproduction/storyboards/) as the
+[accepted first iteration](book.md#the-bemused-dinosaur--31-december-2026).
+When the director returns to the house style, the AD can hang the
+originals together before opening the keys. The director chooses which
+passages to try together. Leave the [optional comparisons](../preproduction/storyboards/PLAN.md),
+lighting sequence and painting on glass for later.
 
 ## The next exchange
 

@@ -4,13 +4,17 @@ One drawing, three things to borrow. We want to find out what a visitor
 can discover by staying with a still picture. We try the three influences
 separately before deciding what to carry into one house style.
 
-| View | On the table | Where to look next |
-| --- | --- | --- |
-| [Garden](../garden/) | [Version 0 · Three paintings](garden/v0/README.md) · On hold | [The bend in the sand](garden/v0/key.md) · Read after looking |
-| [The Cathedral](../cathedral/) | [Version 0 · Three paintings](cathedral/v0/README.md) · No notes | [How high is the room?](cathedral/v0/key.md) · [Original brief](cathedral/brief.md) |
-| [A Precipice](../precipice/) | [Version 0 · Three paintings](precipice/v0/README.md) · For review | [The last few inches](precipice/v0/key.md) · [Original brief](precipice/brief.md) |
+The director accepted all nine paintings in version 0.
 
-[Current work](../../production/book.md#current-work) gives the next decision.
+| View | First look | After looking |
+| --- | --- | --- |
+| [Garden](../garden/) | [Three paintings](garden/v0/README.md) | [The bend in the sand](garden/v0/key.md) |
+| [The Cathedral](../cathedral/) | [Three paintings](cathedral/v0/README.md) | [How high is the room?](cathedral/v0/key.md) · [Original brief](cathedral/brief.md) |
+| [A Precipice](../precipice/) | [Three paintings](precipice/v0/README.md) | [The last few inches](precipice/v0/key.md) · [Original brief](precipice/brief.md) |
+
+[The director’s reading](../../production/book.md#the-bemused-dinosaur--31-december-2026) ·
+[Current work](../../production/book.md#current-work)
+
 For framing, the matte table and the separate work of painting on glass,
 see [Drawings and brush notes](drawings.md).
 

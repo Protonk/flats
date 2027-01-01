@@ -7,13 +7,17 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-**The Cathedral.** Show [the three oils](../preproduction/storyboards/cathedral/v0/README.md)
-at the same size, in order. Ask where the eye went first and what the
-director found later. Keep the first reading before opening
-[the key and alternate](../preproduction/storyboards/cathedral/v0/key.md).
-The director can pick a passage to keep, ask for a change or leave all
-three standing. The AD records the reading and the decision separately.
+**A Precipice.** Show [the three oils](../preproduction/storyboards/precipice/v0/README.md)
+at the same size, in order. Ask where the eye went first and how
+far down the director could see. The AD records that reading before
+opening [the key](../preproduction/storyboards/precipice/v0/key.md).
+Then compare III with [the alternate](../preproduction/storyboards/precipice/v0/key.md#one-stem).
+The director can leave all three standing or name a passage to revisit.
+Keep the [other framing](../preproduction/precipice/seats/01.md) at the matte table.
 Leave the lighting sequence and painting on glass for separate work.
+
+**The Cathedral.** Keep [version 0](../preproduction/storyboards/cathedral/v0/README.md)
+as seen. The [director had no notes](book.md#the-last-few-inches--31-december-2026).
 
 **Garden.** Hold [version 0](../preproduction/storyboards/garden/v0/README.md) as it stands.
 When the director returns to it, show the oils before
@@ -104,6 +108,7 @@ Each script remakes the oils and comparisons in a temporary directory.
 | --- | --- |
 | [Garden](../preproduction/storyboards/garden/v0/key.md#print-again) | `sh preproduction/storyboards/garden/v0/print.sh --check` |
 | [The Cathedral](../preproduction/storyboards/cathedral/v0/key.md#print-again) | `sh preproduction/storyboards/cathedral/v0/print.sh --check` |
+| [A Precipice](../preproduction/storyboards/precipice/v0/key.md#print-again) | `sh preproduction/storyboards/precipice/v0/print.sh --check` |
 
 For proof work set `A_PULSO` to the built [a-pulso checkout](../sources/mathematics.md#a-pulso)
 and run `sh production/check-lean.sh`. Keep the proof and numerical

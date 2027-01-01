@@ -5,13 +5,14 @@
 ## Current work
 
 **31 December 2026 · [Storyboards](../preproduction/storyboards/).**
-The director has [The Cathedral, version 0](../preproduction/storyboards/cathedral/v0/README.md)
-for a first look. The AD holds [the key](../preproduction/storyboards/cathedral/v0/key.md)
-and a second reading of the gallery. Ink and Paint keep the three studies
-separate while the director decides what, if anything, to revisit.
+The director has [A Precipice, version 0](../preproduction/storyboards/precipice/v0/README.md)
+for a first look. The AD holds [the key and alternate](../preproduction/storyboards/precipice/v0/key.md).
+Ink and Paint keep the studies separate while the director decides
+what, if anything, to revisit. [The Cathedral](../preproduction/storyboards/cathedral/v0/README.md)
+stands as seen, with no notes.
 [Garden, version 0](../preproduction/storyboards/garden/v0/README.md) stays on hold,
 with [its original key](../preproduction/storyboards/garden/v0/key.md).
-[Crew readings](#the-cathedral-and-the-bird--31-december-2026) ·
+[Crew readings](#the-last-few-inches--31-december-2026) ·
 [Order of work](PLAN.md#storyboard-review).
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
@@ -41,12 +42,69 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 
 | Owner | Open question |
 | --- | --- |
-| Director | In [The Cathedral](../preproduction/storyboards/cathedral/v0/README.md), which passage would you keep or come back to? |
-| [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
+| Director | In [A Precipice](../preproduction/storyboards/precipice/v0/README.md), where did you look first? Is there a passage to revisit? |
+| [AD](../crew/ad/) | After that reading, show [the two versions of III](../preproduction/storyboards/precipice/v0/key.md#one-stem). Does the high spray change ledges? |
 | [Cinematographer](../crew/cinematographer/) | How little blue at [the gallery edge](#the-gallery-edge--31-december-2026) would keep the vault close and still suggest depth? |
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
 | Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards/drawings.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## The last few inches · 31 December 2026
+
+[Three oils](../preproduction/storyboards/precipice/v0/README.md) ·
+[Brief](../preproduction/storyboards/precipice/brief.md) ·
+[Influences and costs](../preproduction/storyboards/precipice/v0/key.md) ·
+[Drawing](../preproduction/storyboards/precipice/v0/precipice.mjs) ·
+[Hands](../preproduction/storyboards/precipice/v0/hands.mjs)
+
+**Director.** On [The Cathedral](#the-cathedral-and-the-bird--31-december-2026),
+“love it. No notes.” Asked for the three remaining paintings and
+one thing to learn from each, then gave the go-ahead for A Precipice.
+The director knows the three passages. The first reading of the oils
+is open.
+
+**AD.** Stay with [the basic plate](../preproduction/matte/easel/plates/precipice-A.png).
+The last two [mood boards](../preproduction/precipice/) proposed
+putting growth on the far shoulder in B. Instead we have two fans
+growing at different distances on the same wall. One arm of the near
+fan reaches far enough to put its flowers among the other colony.
+The right side stays open all the way down.
+
+**Making the picture.** Paint Sol drew the near shelf, from the heavy
+folds of red and gold to six small lights at the tip. Paint Luna drew
+the overhang and its four dim mouths. Ink Luna drew the
+[overlapping fans](../preproduction/storyboards/precipice/v0/fans.mjs).
+Ink Sol drew the water, receding steps, distant light and fork,
+then mixed the three sets of colours. We redrew the edges by eye. The
+light and depth are inventions for a still picture. We kept
+[Garden’s brush and cloth](#garden-and-the-field--31-december-2026).
+
+**Exchange.** All four makers knew the brief. Looking at Paint’s
+work, Ink Luna followed the bright shelf out to the fork in I, went
+to the gold overhead in II and stayed among the coloured patches in
+the first proof of III. The four loops under the overhang came late.
+I’m keeping them. I see no need for an omission trial here.
+
+Paint Sol followed the red into the fan, then the long fork down.
+Without [one stem](../preproduction/storyboards/precipice/v0/key.md#one-stem)
+the high spray seemed to settle on the farther ledge. We tried
+cooling it and kept some lilac among the cream tips. Paint Luna saw
+a small orange crustacean at the fork and a second step down in the
+three blue mouths below it. We left the fork alone.
+
+In the first proofs of II and III the rings built another wall.
+Both teams preferred the openings we got by laying much of the
+pattern earlier. A later run of smaller marks gives back some of
+the life suspended in the water. Eight last strokes of blue let the
+ends of the fork hang free. The low step is easy to lose in II,
+and the edge under the high fan still comes and goes in III.
+
+**Checks.** All three accounts agree on 12,061 movements before the
+dip and on the field of 34 ring centres. The alternate omits one
+movement. The [offline replay](../preproduction/storyboards/precipice/v0/key.md#print-again)
+matched all 21 PNGs and four accounts byte for byte. The
+[project checks](PLAN.md#checks) passed with 147 tests. Garden
+and The Cathedral are unchanged.
 
 ## The Cathedral and the bird · 31 December 2026
 
@@ -90,7 +148,7 @@ proof of III the bottom of the far pier disappeared into the bank. We took a
 small brush back into the water underneath it and left a few separate
 touches of light above the arch. II still loses much of the distant
 spire. III brings some of the open water right up to the surface.
-The director’s reading is open.
+The [director’s response](#the-last-few-inches--31-december-2026) came after this exchange.
 
 **Checks.** The three accounts agree on 10,357 movements before the
 dip and on the 34 ring centres. The [offline replay](../preproduction/storyboards/cathedral/v0/key.md#print-again)

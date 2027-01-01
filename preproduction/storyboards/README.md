@@ -7,8 +7,8 @@ separately before deciding what to carry into one house style.
 | View | On the table | Where to look next |
 | --- | --- | --- |
 | [Garden](../garden/) | [Version 0 · Three paintings](garden/v0/README.md) · On hold | [The bend in the sand](garden/v0/key.md) · Read after looking |
-| [The Cathedral](../cathedral/) | [Version 0 · Three paintings](cathedral/v0/README.md) · For review | [How high is the room?](cathedral/v0/key.md) · [Original brief](cathedral/brief.md) |
-| [A Precipice](../precipice/) | [The basic plate](../matte/easel/plates/precipice-A.png) | [Compare the two drawings](../precipice/seats/01.md) |
+| [The Cathedral](../cathedral/) | [Version 0 · Three paintings](cathedral/v0/README.md) · No notes | [How high is the room?](cathedral/v0/key.md) · [Original brief](cathedral/brief.md) |
+| [A Precipice](../precipice/) | [Version 0 · Three paintings](precipice/v0/README.md) · For review | [The last few inches](precipice/v0/key.md) · [Original brief](precipice/brief.md) |
 
 [Current work](../../production/book.md#current-work) gives the next decision.
 For framing, the matte table and the separate work of painting on glass,

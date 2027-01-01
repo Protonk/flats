@@ -1,0 +1,415 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "1b6279",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.098,
+    "turn": 1.07,
+    "layers": [
+      {
+        "name": "stubble",
+        "before": "shelves",
+        "tip": "bud",
+        "pitch": 11.7,
+        "length": 31,
+        "width": 13,
+        "lean": 1.42,
+        "body": 0.58,
+        "load": 33,
+        "resist": 0.6,
+        "blend": 0.27,
+        "rise": 0.16,
+        "dishes": [
+          [
+            "8a3c36",
+            0.47
+          ],
+          [
+            "fb8118",
+            0.39
+          ],
+          [
+            "eabb58",
+            0.34
+          ],
+          [
+            "071e32",
+            0.62
+          ],
+          [
+            "246858",
+            0.51
+          ],
+          [
+            "422841",
+            0.51
+          ],
+          [
+            "efebbd",
+            0.33
+          ],
+          [
+            "16556d",
+            0.4
+          ]
+        ]
+      },
+      {
+        "name": "sparks",
+        "before": "slack",
+        "tip": "thread",
+        "pitch": 9.6,
+        "length": 18,
+        "width": 4.5,
+        "lean": 1.73,
+        "body": 0.73,
+        "load": 19,
+        "resist": 0.42,
+        "blend": 0.23,
+        "rise": 0.17,
+        "offset": 3,
+        "tint": 0.88,
+        "dishes": [
+          [
+            "722515",
+            0.44
+          ],
+          [
+            "eb481b",
+            0.41
+          ],
+          [
+            "ffeda8",
+            0.52
+          ],
+          [
+            "105774",
+            0.62
+          ],
+          [
+            "66bdd2",
+            0.47
+          ],
+          [
+            "211421",
+            0.68
+          ],
+          [
+            "290e19",
+            0.41
+          ],
+          [
+            "9dc974",
+            0.39
+          ]
+        ]
+      },
+      {
+        "name": "salt",
+        "before": "points",
+        "tip": "bud",
+        "pitch": 12.8,
+        "length": 8,
+        "width": 4.3,
+        "lean": 1.2,
+        "body": 0.83,
+        "minWeight": 0.68,
+        "load": 10,
+        "tint": 0.86,
+        "resist": 0.22,
+        "blend": 0.14,
+        "offset": 4,
+        "dishes": [
+          [
+            "ffe996",
+            0.66
+          ],
+          [
+            "5a2b28",
+            0.53
+          ],
+          [
+            "f13d1d",
+            0.56
+          ],
+          [
+            "1f2734",
+            0.65
+          ],
+          [
+            "ffc367",
+            0.5
+          ],
+          [
+            "a0e6c7",
+            0.53
+          ],
+          [
+            "1c3540",
+            0.58
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "71a1c015489e76d6e61c505f8276953dc0fb149f864428629ab9af2920b4dbb8",
+  "drawing": "debf583c8739357d339e7df234847cac5a92e1042bdad8f1807426cb30fa095b",
+  "under": {
+    "height": "583a3927397988fb5a9e232544350e0e1e5368cc7d49c5d1a971a96ede0b8632",
+    "colour": "906970660a506de156e55601f3e8d6e7c3b933fab5a074c995e14dd6501e6b09",
+    "time": 39439
+  },
+  "proposals": "353d4116129bb64f81e75b874b66f3f969b3aa9eb59c5c1f4bb940b7d1faed9f",
+  "turned": 12061,
+  "shortened": 12749,
+  "lifts": 77,
+  "groups": [
+    {
+      "name": "sea",
+      "first": 1,
+      "start": 0,
+      "distance": 16276.537833771667,
+      "loaded": 3182139.104292877,
+      "last": 26,
+      "end": 4209
+    },
+    {
+      "name": "swell",
+      "first": 27,
+      "start": 4209,
+      "distance": 18702.06857629993,
+      "loaded": 815301.782191785,
+      "last": 338,
+      "end": 10599
+    },
+    {
+      "name": "terraces",
+      "first": 339,
+      "start": 10599,
+      "distance": 19252.55946831763,
+      "loaded": 1119952.0913149072,
+      "last": 1048,
+      "end": 19313
+    },
+    {
+      "name": "overhang",
+      "first": 1049,
+      "start": 19313,
+      "distance": 46372.372790246,
+      "loaded": 1613694.8503576024,
+      "last": 1759,
+      "end": 34806
+    },
+    {
+      "name": "ledge",
+      "first": 1760,
+      "start": 34806,
+      "distance": 16264.216741795759,
+      "loaded": 1253485.9564097729,
+      "last": 1864,
+      "end": 39439
+    },
+    {
+      "name": "stubble",
+      "first": 1865,
+      "start": 39439,
+      "distance": 109469.86259640165,
+      "loaded": 1313391.9363824148,
+      "last": 6168,
+      "end": 90464
+    },
+    {
+      "name": "shelves",
+      "first": 6169,
+      "start": 90464,
+      "distance": 20193.5221251756,
+      "loaded": 324128.93746365607,
+      "last": 7796,
+      "end": 104500
+    },
+    {
+      "name": "colonies",
+      "first": 7797,
+      "start": 104500,
+      "distance": 67392.78306282332,
+      "loaded": 1181997.0532788914,
+      "last": 11111,
+      "end": 139574
+    },
+    {
+      "name": "sparks",
+      "first": 11112,
+      "start": 139574,
+      "distance": 120398.9472764045,
+      "loaded": 513694.14392250776,
+      "last": 19546,
+      "end": 215987
+    },
+    {
+      "name": "slack",
+      "first": 19547,
+      "start": 215987,
+      "distance": 8368.805429141195,
+      "loaded": 623215.8047033511,
+      "last": 19672,
+      "end": 218779
+    },
+    {
+      "name": "salt",
+      "first": 19673,
+      "start": 218779,
+      "distance": 50582.8971843683,
+      "loaded": 249223.68664849736,
+      "last": 26668,
+      "end": 270114
+    },
+    {
+      "name": "points",
+      "first": 26669,
+      "start": 270114,
+      "distance": 10609.944360605185,
+      "loaded": 250214.68071314692,
+      "last": 27735,
+      "end": 278646
+    },
+    {
+      "name": "far fans",
+      "first": 27736,
+      "start": 278646,
+      "distance": 4947.319370581936,
+      "loaded": 36021.41021648981,
+      "last": 28535,
+      "end": 284352
+    },
+    {
+      "name": "mouths",
+      "first": 28536,
+      "start": 284352,
+      "distance": 13820.502883203213,
+      "loaded": 203562.06117846258,
+      "last": 29153,
+      "end": 291197
+    },
+    {
+      "name": "rim",
+      "first": 29154,
+      "start": 291197,
+      "distance": 15166.78702114015,
+      "loaded": 201034.42986307666,
+      "last": 29870,
+      "end": 298922
+    },
+    {
+      "name": "near fans",
+      "first": 29871,
+      "start": 298922,
+      "distance": 9505.698151843591,
+      "loaded": 67242.58963027783,
+      "last": 31006,
+      "end": 307571
+    },
+    {
+      "name": "ebb",
+      "first": 31007,
+      "start": 307571,
+      "distance": 1736.819556899675,
+      "loaded": 164797.89728797786,
+      "last": 31014,
+      "end": 308049
+    },
+    {
+      "name": "glint",
+      "first": 31015,
+      "start": 308049,
+      "distance": 398.27800000623563,
+      "loaded": 5541.401704886928,
+      "last": 31043,
+      "end": 308307
+    },
+    {
+      "name": "fork",
+      "first": 31044,
+      "start": 308307,
+      "distance": 5584.715368341043,
+      "loaded": 83718.8256318979,
+      "last": 31796,
+      "end": 313883
+    }
+  ],
+  "finish": 313883,
+  "balance": {
+    "loaded": 13202358.64319248,
+    "deposited": 2992580.702817167,
+    "picked": 307178.64743615384,
+    "wasted": 10516888.682210011,
+    "dips": 31796,
+    "wipes": 31795,
+    "passes": 31796,
+    "surface": 2670916.6965304846,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 14485.342775493995,
+      "wet": 0.007151658786462655,
+      "drawn": 27183.793146089774,
+      "returned": 12698.450370582768,
+      "blocked": 27933927
+    },
+    "held": 67.90585109152128,
+    "onCloth": 2685402.0393059785,
+    "transferError": 0.016075034625828266,
+    "error": 0.015825397800654173
+  },
+  "height": "26ed8aa64088ff7ea14dc6ebc7a00d3ee73ac3605e0a4a3b90a94f64d3f90e32",
+  "colour": "79ab827f5212eda52c1c1a11d4f8f528a5fe271d352158c35df3388cdd5cf6f0",
+  "oil": "51553ea5acab0f0234b1f3086e8aa60c88389750c2c93b0fd8681d54fbc02b58",
+  "files": [
+    {
+      "name": "02.png",
+      "bytes": 1163094,
+      "sha256": "99a0ce39c1e917d2e088e0281bad61e38c0b15ed7e0109d0987d816207fe4481"
+    },
+    {
+      "name": "02-large.png",
+      "bytes": 4776415,
+      "sha256": "83f603845b02303e60915cf04055f48e40899cfcfb41b7f88b59ac7ff5f25677"
+    },
+    {
+      "name": "02-inside.png",
+      "bytes": 116135,
+      "sha256": "1f318b866c1843f4ccc3dece45154051e4cb43e442baeb955554cfaaf8e8d42a"
+    },
+    {
+      "name": "02-cast.png",
+      "bytes": 653615,
+      "sha256": "18408c432f9f9239dbc18f4aa229750fab2bdc639c10cd5612741c60729b1163"
+    },
+    {
+      "name": "02-colour.png",
+      "bytes": 1007049,
+      "sha256": "d8bce5ed6661dd26bbb2767e742cadab8bd14b21da4a6115972c273a41138895"
+    },
+    {
+      "name": "02-strips.png",
+      "bytes": 805635,
+      "sha256": "e6d54bfdb7dfba3a5f46cb69918f7cc30b0a7630deef420243b9882ca8d77f53"
+    }
+  ]
+}

@@ -24,6 +24,7 @@ One drawing, three paintings. Open the oils first.
 
 | House style · Version 0 | After looking |
 | --- | --- |
+| [A Precipice](preproduction/storyboards/precipice/v0/README.md) | [The last few inches](preproduction/storyboards/precipice/v0/key.md) |
 | [The Cathedral](preproduction/storyboards/cathedral/v0/README.md) | [How high is the room?](preproduction/storyboards/cathedral/v0/key.md) |
 | [Garden](preproduction/storyboards/garden/v0/README.md) | [The bend in the sand](preproduction/storyboards/garden/v0/key.md) |
 

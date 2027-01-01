@@ -3,7 +3,8 @@
 How different can three views feel within the same frame?
 
 [Storyboards](storyboards/) · [Garden, version 0](storyboards/garden/v0/README.md) ·
-[The Cathedral, version 0](storyboards/cathedral/v0/README.md)
+[The Cathedral, version 0](storyboards/cathedral/v0/README.md) ·
+[A Precipice, version 0](storyboards/precipice/v0/README.md)
 
 ## Katsushika Hokusai
 

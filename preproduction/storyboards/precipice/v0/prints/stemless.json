@@ -1,0 +1,399 @@
+{
+  "study": {
+    "size": [
+      960,
+      540
+    ],
+    "ground": "1b6279",
+    "ticks": 340000,
+    "charge": 34000000,
+    "relief": 0.087,
+    "turn": 1.21,
+    "layers": [
+      {
+        "name": "tiles",
+        "before": "swell",
+        "tip": "block",
+        "pitch": 35,
+        "length": 75,
+        "width": 38,
+        "lean": 0.62,
+        "body": 0.72,
+        "load": 76,
+        "resist": 0.46,
+        "blend": 0.28,
+        "rise": 0.17,
+        "offset": 2,
+        "seam": [
+          "242551",
+          0.32,
+          4.4
+        ],
+        "dishes": [
+          [
+            "fab584",
+            0.35
+          ],
+          [
+            "5450ae",
+            0.51
+          ],
+          [
+            "127674",
+            0.55
+          ],
+          [
+            "8edbc7",
+            0.51
+          ],
+          [
+            "162f6e",
+            0.55
+          ],
+          [
+            "c45689",
+            0.29
+          ]
+        ]
+      },
+      {
+        "name": "wall flowers",
+        "before": "swell",
+        "tip": "block",
+        "pitch": 26,
+        "length": 39,
+        "width": 21,
+        "lean": 1.07,
+        "body": 0.79,
+        "load": 54,
+        "resist": 0.67,
+        "blend": 0.18,
+        "rise": 0.15,
+        "minWeight": 0.43,
+        "seam": [
+          "321832",
+          0.52,
+          3.4
+        ],
+        "dishes": [
+          [
+            "c67284",
+            0.47
+          ],
+          [
+            "2f44a1",
+            0.57
+          ],
+          [
+            "3ddfb0",
+            0.49
+          ],
+          [
+            "1d0f31",
+            0.61
+          ],
+          [
+            "ffa338",
+            0.43
+          ],
+          [
+            "c13149",
+            0.53
+          ],
+          [
+            "30315e",
+            0.55
+          ],
+          [
+            "33998b",
+            0.4
+          ]
+        ]
+      },
+      {
+        "name": "corollas",
+        "before": "mouths",
+        "tip": "flake",
+        "pitch": 18,
+        "length": 20,
+        "width": 11.5,
+        "lean": 0.8,
+        "body": 0.82,
+        "load": 24,
+        "resist": 0.68,
+        "blend": 0.23,
+        "rise": 0.18,
+        "offset": 4,
+        "minWeight": 0.71,
+        "tint": 0.71,
+        "seam": [
+          "281e4f",
+          0.24,
+          1.4
+        ],
+        "dishes": [
+          [
+            "96d9bc",
+            0.56
+          ],
+          [
+            "ec6983",
+            0.56
+          ],
+          [
+            "576ce5",
+            0.61
+          ],
+          [
+            "181436",
+            0.61
+          ],
+          [
+            "ffd693",
+            0.51
+          ],
+          [
+            "442362",
+            0.67
+          ]
+        ]
+      }
+    ],
+    "linen": {
+      "pitch": 2.5,
+      "capacity": 0.065,
+      "seal": 4.2,
+      "life": 280
+    }
+  },
+  "scale": 4,
+  "move": [
+    0,
+    0
+  ],
+  "field": "39b2ca45a02cfc5f82ff0fc796718694e903be92a04bbc76e1f57cbf1849c6f9",
+  "cloth": "f3adbcd5af2466339534ea1f0221343838afdab4eda2fa9b327c738b869f956e",
+  "drawing": "bdd54108cbebb40f8f9962558ba98b3c16a0cd6bbb79ce9ef572baaf818c55dd",
+  "under": {
+    "height": "f1073f25f6ed1b9ba9bd6861f2c00fd6c7dce9bb82aae6a657e79d61f6269ee3",
+    "colour": "a2d08c8582e7028955d4d22ddee207b79e7f6088f4c615903fa8cc8dba9d6160",
+    "time": 4209
+  },
+  "proposals": "1aca551f7a474b728378189feaaa4e6764d7ce50c0f820e658c54eeab0407dc3",
+  "turned": 12060,
+  "shortened": 2632,
+  "lifts": 13,
+  "groups": [
+    {
+      "name": "sea",
+      "first": 1,
+      "start": 0,
+      "distance": 16276.537833771667,
+      "loaded": 3182139.104292877,
+      "last": 26,
+      "end": 4209
+    },
+    {
+      "name": "tiles",
+      "first": 27,
+      "start": 4209,
+      "distance": 82316.82497740757,
+      "loaded": 3100537.934959717,
+      "last": 1386,
+      "end": 32267
+    },
+    {
+      "name": "wall flowers",
+      "first": 1387,
+      "start": 32267,
+      "distance": 79520.13442441224,
+      "loaded": 2339516.6590187065,
+      "last": 3896,
+      "end": 65928
+    },
+    {
+      "name": "swell",
+      "first": 3897,
+      "start": 65928,
+      "distance": 18702.06857629993,
+      "loaded": 822580.9659727495,
+      "last": 4208,
+      "end": 72318
+    },
+    {
+      "name": "terraces",
+      "first": 4209,
+      "start": 72318,
+      "distance": 19252.55946831764,
+      "loaded": 1133864.849214131,
+      "last": 4918,
+      "end": 81032
+    },
+    {
+      "name": "overhang",
+      "first": 4919,
+      "start": 81032,
+      "distance": 46372.37279024601,
+      "loaded": 1631946.2083750088,
+      "last": 5629,
+      "end": 96525
+    },
+    {
+      "name": "ledge",
+      "first": 5630,
+      "start": 96525,
+      "distance": 16264.216741795763,
+      "loaded": 1255570.0342007726,
+      "last": 5734,
+      "end": 101158
+    },
+    {
+      "name": "shelves",
+      "first": 5735,
+      "start": 101158,
+      "distance": 20193.522125175594,
+      "loaded": 343911.33132645115,
+      "last": 7362,
+      "end": 115194
+    },
+    {
+      "name": "colonies",
+      "first": 7363,
+      "start": 115194,
+      "distance": 67392.7830628233,
+      "loaded": 1245935.6356777083,
+      "last": 10677,
+      "end": 150268
+    },
+    {
+      "name": "slack",
+      "first": 10678,
+      "start": 150268,
+      "distance": 8368.805429141192,
+      "loaded": 626143.5918850023,
+      "last": 10803,
+      "end": 153060
+    },
+    {
+      "name": "points",
+      "first": 10804,
+      "start": 153060,
+      "distance": 10609.944360605181,
+      "loaded": 264640.1424738504,
+      "last": 11870,
+      "end": 161592
+    },
+    {
+      "name": "far fans",
+      "first": 11871,
+      "start": 161592,
+      "distance": 4947.319370581933,
+      "loaded": 38812.275533851236,
+      "last": 12670,
+      "end": 167298
+    },
+    {
+      "name": "corollas",
+      "first": 12671,
+      "start": 167298,
+      "distance": 66480.27965147699,
+      "loaded": 987616.8032106217,
+      "last": 16870,
+      "end": 207020
+    },
+    {
+      "name": "mouths",
+      "first": 16871,
+      "start": 207020,
+      "distance": 13820.502883203215,
+      "loaded": 214651.65041635558,
+      "last": 17488,
+      "end": 213865
+    },
+    {
+      "name": "rim",
+      "first": 17489,
+      "start": 213865,
+      "distance": 15166.787021140148,
+      "loaded": 213208.9288161844,
+      "last": 18205,
+      "end": 221590
+    },
+    {
+      "name": "near fans",
+      "first": 18206,
+      "start": 221590,
+      "distance": 9426.263887416777,
+      "loaded": 72390.6657426469,
+      "last": 19340,
+      "end": 230214
+    },
+    {
+      "name": "ebb",
+      "first": 19341,
+      "start": 230214,
+      "distance": 1736.8195568996753,
+      "loaded": 164797.89728804678,
+      "last": 19348,
+      "end": 230692
+    },
+    {
+      "name": "glint",
+      "first": 19349,
+      "start": 230692,
+      "distance": 398.2780000062356,
+      "loaded": 5961.403125450015,
+      "last": 19377,
+      "end": 230950
+    },
+    {
+      "name": "fork",
+      "first": 19378,
+      "start": 230950,
+      "distance": 5584.715368341035,
+      "loaded": 90016.06935857981,
+      "last": 20130,
+      "end": 236526
+    }
+  ],
+  "finish": 236526,
+  "balance": {
+    "loaded": 17734242.15088871,
+    "deposited": 4080869.8437393894,
+    "picked": 725444.182817421,
+    "wasted": 14378737.445571544,
+    "dips": 20130,
+    "wipes": 20129,
+    "passes": 20130,
+    "surface": 3339257.5724188183,
+    "pores": {
+      "cols": 384,
+      "rows": 216,
+      "capacity": 24694.259687500158,
+      "inside": 16168.099819177198,
+      "wet": 0.0029491908217701176,
+      "drawn": 31378.319671610974,
+      "returned": 15210.21985240457,
+      "blocked": 47238902
+    },
+    "held": 79.04533900903294,
+    "onCloth": 3355425.6722379955,
+    "transferError": -0.011316027026623487,
+    "error": -0.012259837239980698
+  },
+  "height": "483a3786a451bc13b349cffd559938b867c8e127e0ece98892ecc94ff2cd4193",
+  "colour": "2384de539cd917a7ae4eee34bd60a498cf7581ba335c1a1d1a14fa8429716426",
+  "oil": "af4bb73530343b4aa4ff49c0fe3f9b2631c18f971fab7572cdcc284526d75258",
+  "files": [
+    {
+      "name": "stemless.png",
+      "bytes": 1101306,
+      "sha256": "a5d66122654cff99b8f5635c877f4417bfd8d8a35e7cbda9b714771ab6726f0a"
+    },
+    {
+      "name": "stemless-large.png",
+      "bytes": 4692668,
+      "sha256": "a9113340539cbab47510989b36b18681ab075b8b0b085d10d6a1f69c14dee726"
+    }
+  ]
+}

@@ -2,12 +2,15 @@
 
 *Long and deep.*
 
-[Basic plate](../matte/easel/plates/precipice-A.png) · [Storyboards](../storyboards/)
+[See the three storyboards · Version 0](../storyboards/precipice/v0/README.md) ·
+[The last few inches](../storyboards/precipice/v0/key.md) ·
+[Original brief](../storyboards/precipice/brief.md)
 
 - [Mood board 1 · What holds the blue open?](mood/01.md)
 - [Mood board 2 · How far away is that sail?](mood/02.md)
 - [Mood board 3 · Which flowers belong to the wall?](mood/03.md)
 
+[Basic plate](../matte/easel/plates/precipice-A.png) ·
 [Compare the two drawings](seats/01.md) · [All six drawings](../seats.md)
 
 Look along the face at a glancing angle. The nearest ledge runs out

@@ -1,7 +1,7 @@
 # The matte department
 
 **[Open the matte table](easel/plates/table.html)** from the checkout
-or download the HTML file and open it locally. Draw a [brush note](../storyboards.md#brush-notes)
+or download the HTML file and open it locally. Draw a [brush note](../storyboards/drawings.md#brush-notes)
 on either image, find a stroke or try another size of glass.
 The [dry studies](easel/) pair each drawing with its paintings.
 For the editable order and full-size prints, use the

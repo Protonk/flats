@@ -9,6 +9,6 @@ One drawing, three studies. Open any painting for a closer look.
 [![III. A red fan and a bend in the sand among shapes of plum, turquoise and peach.](prints/paving.png)](prints/paving-large.png)
 
 [The influences and the brush](key.md) ·
-[The basic plate](../matte/easel/plates/garden-B.png) ·
-[Three sittings at Grainstacks](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
-· [Production book](../../production/book.md#current-work)
+[The basic plate](../../../matte/easel/plates/garden-B.png) ·
+[Storyboards](../../README.md) ·
+[Production book](../../../../production/book.md#current-work)

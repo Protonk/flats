@@ -46,7 +46,7 @@ the paint again, this time in the shadow of its own obstruction.
 The [camera references](bench.md) distinguish the disposable camera from
 a published Fuji lens design. The [exposure record](window.md) gives the
 geometry, proof, editable paintings and instructions for printing these
-plates. The [storyboard](../storyboards.md#photography) takes the pupil
+plates. The [storyboard](../storyboards/drawings.md#photography) takes the pupil
 back to the drawing board.
 
 [Photography handoff](HANDOFF.md)

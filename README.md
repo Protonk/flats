@@ -18,6 +18,17 @@ Follow the sand around the bend in Garden, the light above the ledge
 in The Cathedral and the steps into open water in A Precipice.
 [Compare the drawings with the dry paintings](preproduction/matte/easel/).
 
+## Storyboards
+
+[**The Cathedral · How high is the room?**](preproduction/storyboards/cathedral/brief.md)
+is ready to read. Can we find an arch between two patches of vermilion?
+
+[Garden · House style, version 0](preproduction/storyboards/garden/v0/README.md)
+holds one drawing still for three paintings. Look at the oils before
+opening [the key](preproduction/storyboards/garden/v0/key.md).
+
+[All three views and how we make a storyboard](preproduction/storyboards/)
+
 ## Review a painting
 
 Download [the matte table](preproduction/matte/easel/plates/table.html)
@@ -36,19 +47,11 @@ image. Undo history ends when you close the file.
 [Camera audition requirements](crew/dp/camera-audition.md) ·
 [Project checks](production/PLAN.md#checks)
 
-## At the storyboard table
-
-[Garden · House style, version 0](preproduction/grainstacks/README.md)
-holds the drawing still for [three influences](preproduction/).
-In [Grainstacks · Three sittings](https://github.com/Protonk/grainstacks/blob/storyboards/trio/README.md)
-the same broken rings pass through the sky, trees and straw.
-[Look inside the cloth](preproduction/grainstacks/key.md#what-reached-the-cloth).
-
 ## Studies
 
 - [Three views](preproduction/) collects the visual references, drawings
-  and experiments. The [storyboard for an arch](preproduction/storyboards.md#the-arch)
-  asks how light might reveal the shape of a room.
+  and experiments. Follow a view from the choice of seat to a test on
+  glass in [Drawings and brush notes](preproduction/storyboards/drawings.md).
 - [A drawing to the painter and back](Notes%20on%20a%20production%20loop.md)
   follows a change to Garden. The [earlier comparisons](production/wall.html)
   show six drawings and a separate [overhead study](preproduction/garden/overhead/)

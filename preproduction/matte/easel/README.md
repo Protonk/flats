@@ -13,7 +13,7 @@ the notes hidden.
 
 These are the [framing references](../../../production/book.md#current-work).
 Paint Sol wrote the six face paintings. Paint Luna reviewed the shapes.
-The [brush notes](../../storyboards.md#brush-notes) are team suggestions.
+The [brush notes](../../storyboards/drawings.md#brush-notes) are team suggestions.
 
 ## Where a note goes
 

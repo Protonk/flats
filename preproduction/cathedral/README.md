@@ -2,6 +2,8 @@
 
 *High and tall.*
 
+[Read the storyboard brief · How high is the room?](../storyboards/cathedral/brief.md)
+
 - [Mood board 1 · Where the roof goes](mood/01.md)
 - [Mood board 2 · A chapel built by a hermit crab](mood/02.md)
 - [Mood board 3 · Which trunks cross the blue?](mood/03.md)
@@ -17,7 +19,7 @@ the gallery meets the vault and a little bright ring holds the eye.
 Try the [quieter rim](../matte/easel/plates/quieter.png) before looking
 down. The gallery tip stays put. Keep B to see what raising the eye did.
 
-There is a possible [piece of architecture to discover in the dark](../storyboards.md#the-arch).
+There is a possible [piece of architecture to discover in the dark](../storyboards/drawings.md#the-arch).
 The two ends of the arch might be a long way apart on the set.
 
 Imagine an [Antarctic reef](../ocean-science/#the-first-fills) in water

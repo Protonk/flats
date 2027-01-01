@@ -7,12 +7,18 @@ one picture and worth revisiting in another.
 
 ## Storyboard review
 
-Hold [the three Gardens](../preproduction/grainstacks/README.md) as they stand.
-When the director returns to them, the AD can show the oils before
-[the key](../preproduction/grainstacks/key.md). The director chooses
+**The Cathedral.** The director reads [How high is the room?](../preproduction/storyboards/cathedral/brief.md)
+before Ink and Paint begin. The AD records any revisions and waits for
+the director’s decision on the brief. On approval, use the
+[storyboard procedure](../preproduction/storyboards/#from-brief-to-first-reading)
+for three readings of one drawing. Leave the lighting sequence and
+painting on glass for separate work.
+
+**Garden.** Hold [version 0](../preproduction/storyboards/garden/v0/README.md) as it stands.
+When the director returns to it, show the oils before
+[the key](../preproduction/storyboards/garden/v0/key.md). The director chooses
 what to take toward one house painting. Keep the
-[optional comparisons](../preproduction/grainstacks/PLAN.md) for later.
-The storyboard brush has no assignment on glass.
+[optional comparisons](../preproduction/storyboards/PLAN.md) for later.
 
 ## The next exchange
 
@@ -49,7 +55,7 @@ hidden. Record the detail that would justify a substitution and what
 else it would cost. The [DP guide](../crew/dp/) explains the exercise.
 The dry paintings alone cannot settle a camera choice.
 
-**Paint.** Keep a [brush note](../preproduction/storyboards.md#brush-notes)
+**Paint.** Keep a [brush note](../preproduction/storyboards/drawings.md#brush-notes)
 on the drawing and [paint](../preproduction/matte/language.md) on the
 chosen face in local millimetres. A request for more sand on the far
 sheet can be answered by lifting paint on the near one. If the shape
@@ -90,10 +96,9 @@ Edit the sources and regenerate affected outputs before checking again.
 | Images embedded in the review page or its template | `deno run -R=preproduction -W=production/wall.html production/wall.mjs` |
 
 For the three Garden storyboards, also run
-`sh preproduction/grainstacks/print.sh --check` with the
-[pinned studio in local Git history](../preproduction/grainstacks/key.md#print-again).
-On Grainstacks `main`, `deno task check-trio`
-checks the field and both positions of the sheet.
+`sh preproduction/storyboards/garden/v0/print.sh --check` with the
+[pinned studio in local Git history](../preproduction/storyboards/garden/v0/key.md#print-again).
+This replays the oils and controls in a temporary directory.
 
 For proof work set `A_PULSO` to the built [a-pulso checkout](../sources/mathematics.md#a-pulso)
 and run `sh production/check-lean.sh`. Keep the proof and numerical

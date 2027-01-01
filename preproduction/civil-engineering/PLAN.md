@@ -15,7 +15,7 @@ from above and from the side. Place one bank outside both the
 view and the light.
 
 1. **Survey a viewpoint.** Take the [chosen camera](../photography/bench.md),
-   actual port and [two broad sheets](../storyboards.md#blocking).
+   actual port and [two broad sheets](../storyboards/drawings.md#blocking).
    Put them in one coordinate system with a waterline, units and
    elevations. Record the whole support including bevels. Reserve
    positive clearance from the vessel and between all separate solids.

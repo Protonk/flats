@@ -2,29 +2,29 @@
 
 [Look at the three oils](README.md) before opening the references.
 
-The view is [Garden](../garden/seats/B.svg). The
-[note about the sand](../garden/seats/B.notes.json) asks us to leave a way
+The view is [Garden](../../../garden/seats/B.svg). The
+[note about the sand](../../../garden/seats/B.notes.json) asks us to leave a way
 around the spur. Start under the overhang and follow the pale strip toward the
 lower edge. How much of it did you supply yourself?
 
 ## Three things to borrow
 
 **I · Props.** In Katsushika Hokusai’s
-[_Cushion Pine at Aoyama_](../garden/mood/01.md), look at the little uprights at
+[_Cushion Pine at Aoyama_](../../../garden/mood/01.md), look at the little uprights at
 the lower left. Much of the pine rests on them. In
 [this sitting](prints/props-large.png) a few green threads under the far tables
 have to hold up a great deal of blue. The dark point reaches clearly over the
 sand. The smallest pale fan keeps its forked tips. Some fine lines in open water
 still look scratched.
 
-**II · Hedge.** In Samuel Palmer’s [_The Lane Side_](../garden/mood/02.md),
+**II · Hedge.** In Samuel Palmer’s [_The Lane Side_](../../../garden/mood/02.md),
 start above the girl and follow the rail to the left through the roses. It goes
 missing in short lengths. In [this sitting](prints/hedge-large.png) small warm
 touches spill from the canopy into the water and catch the sand. The strand
 below the orange fan disappears at both ends. Its dip still gives us the turn.
 It costs a good deal of the far shelf.
 
-**III · Paving.** In Édouard Vuillard’s [_The Chestnuts_](../garden/mood/03.md),
+**III · Paving.** In Édouard Vuillard’s [_The Chestnuts_](../../../garden/mood/03.md),
 find the little head with the yellow collar just left of centre. One leaflet
 could hide it. In [this sitting](prints/paving-large.png) a dark seam can divide
 the coral and two pieces of sand. A patch in open water rivals the fan in size.
@@ -87,11 +87,11 @@ the [large return](prints/thin-large.png).
 ## Print again
 
 With Deno 2.9.10 and a local copy of
-[Grainstacks](https://github.com/Protonk/grainstacks/tree/storyboards) beside
+[Grainstacks](https://github.com/Protonk/grainstacks) beside
 flats, run from the flats root
 
 ```sh
-sh preproduction/grainstacks/print.sh --check
+sh preproduction/storyboards/garden/v0/print.sh --check
 ```
 
 The [script](print.sh) takes just the
@@ -108,13 +108,15 @@ To try one hand in a working copy of the storyboard studio, set `boards` to its
 ```sh
 boards=../grainstacks/studio/boards
 deno run --no-config --cached-only -R="$boards" -W=work \
-  preproduction/grainstacks/print.mjs "$boards" work/garden proof hedge
+  preproduction/storyboards/garden/v0/print.mjs "$boards" work/garden proof hedge
 ```
 
 Use `coarse`, `proof` or `fine` followed by any of `props`, `hedge` and
 `paving`. Leave the names off for all three. Use `thin` for the old brush alone.
-Try changing one `before` in [hands.mjs](hands.mjs). Which little things survive
-another crossing?
+In a new version, try changing one `before` in [hands.mjs](hands.mjs).
+Which little things survive another crossing?
 
-[The next comparison](PLAN.md) ·
-[The crew’s readings](../../production/book.md#garden-and-the-field--31-december-2026)
+[Storyboards](../../README.md) ·
+[Optional comparisons](../../PLAN.md#one-house-style) ·
+[The crew’s readings](../../../../production/book.md#garden-and-the-field--31-december-2026) ·
+[The same studio at Grainstacks](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/README.md)

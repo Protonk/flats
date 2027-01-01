@@ -9,6 +9,12 @@ Use the [matte table](../../preproduction/matte/easel/plates/table.html)
 or [review page](../../production/wall.html) for inspection afterwards.
 Their labels can give away the comparison.
 
+For painted [storyboards](../../preproduction/storyboards/), start with the
+view and the [order of work](../../production/PLAN.md#storyboard-review).
+Keep the brief apart from the first look at the oils. Use the
+[version guide](../../preproduction/storyboards/#keeping-a-version) to
+hand the pictures, key and printer to another AD.
+
 The three proposed tools below have requirements and examples. Use the
 linked prints to try each question by hand.
 

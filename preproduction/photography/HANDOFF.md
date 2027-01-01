@@ -33,7 +33,7 @@ obstruction before changing the lens. Record any loss of reach.
    bright mark with and without the branch, at the center and in a corner.
    Compare the fork, the two sand lines, color at the rim and falloff.
    Try a dome only if the flat window is costing us a picture we want.
-3. **Try one camera in all three views.** Use the [storyboard trials](../storyboards.md)
+3. **Try one camera in all three views.** Use the [storyboard trials](../storyboards/drawings.md)
    and two large mattes per view. Look low under the tables in Garden,
    across the gallery in The Cathedral and along the face in A Precipice.
    Compare height, distance to the obstruction and angle before changing

@@ -4,14 +4,14 @@
 
 ## Current work
 
-**31 December 2026 · Storyboards.** The director has put
-[Garden, version 0](../preproduction/grainstacks/README.md) on hold.
-Leave the three paintings separate. The AD keeps the oils and [the key](../preproduction/grainstacks/key.md).
-Ink and Paint have no new sitting until the director returns to the
-question of what to carry into one house painting.
-[Grainstacks is in the gallery](#grainstacks-goes-up--31-december-2026).
-[Readings and costs](#garden-and-the-field--31-december-2026) ·
-[Open trials](../preproduction/grainstacks/PLAN.md).
+**31 December 2026 · [Storyboards](../preproduction/storyboards/).**
+The director reads [The Cathedral · How high is the room?](../preproduction/storyboards/cathedral/brief.md)
+and decides what to change or carry into the drawing. The AD keeps the
+brief. Ink and Paint wait for approval before the first sitting.
+[Garden, version 0](../preproduction/storyboards/garden/v0/README.md) stays on hold,
+with all three paintings separate. [Key](../preproduction/storyboards/garden/v0/key.md) ·
+[Handoff](#the-cathedral-brief--31-december-2026) ·
+[Order of work](PLAN.md#storyboard-review).
 
 **31 December 2026 · Dry paintings.** [Compare the four views](../preproduction/matte/easel/)
 or [open the matte table](../preproduction/matte/easel/plates/table.html)
@@ -40,12 +40,37 @@ and [Vuillard](#three-paintings-by-vuillard--31-december-2026) with the views.
 
 | Owner | Open question |
 | --- | --- |
-| Director | Which passage, if any, deserves a closer study? The crew proposes [the bend in Garden B](#the-bend-in-garden-b--31-december-2026). |
+| Director | How soon should the two patches of vermilion give away the arch in [The Cathedral](../preproduction/storyboards/cathedral/brief.md)? |
 | [AD](../crew/ad/) | Do the four upper loops in A Precipice draw attention away from the drop? Decide whether an omission trial is worth asking for. |
 | [Cinematographer](../crew/cinematographer/) | How little blue at [the gallery edge](#the-gallery-edge--31-december-2026) would keep the vault close and still suggest depth? |
 | [DP](../crew/dp/) | In the existing [fork prints](../crew/dp/camera-audition.md#the-fork), what would we lose by trading the second line of sand for the crescent? |
-| Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards.md#brush-notes) while keeping the intended shape? |
+| Paint | Could a change on the other sheet answer a [brush note](../preproduction/storyboards/drawings.md#brush-notes) while keeping the intended shape? |
 | Ink | For the proposed change, what fits at the [fixed stops](../preproduction/sets/easel/) and what happens at the margins? |
+
+## The Cathedral brief · 31 December 2026
+
+**Director.** Keep Garden and the way we made it. Give the AD one
+place to find and update the storyboards. Bring the Cathedral brief
+to the director before making the pictures.
+
+**Proposal.** [How high is the room?](../preproduction/storyboards/cathedral/brief.md)
+asks how two landings might belong to one arch. Paint Sol proposed
+a hidden span, a shell-sized recess and one blue seen through several
+openings. Paint Luna pointed out that a seam of blue above the gallery
+would take us back towards [the higher eye](../preproduction/cathedral/seats/01.md).
+Keep the overlap in the basic plate. How soon the arch should appear
+is open. Only the existing plate accompanies the brief.
+
+**Handoff.** The [storyboard table](../preproduction/storyboards/)
+holds the first look, the key and the instructions for keeping a version.
+Ink kept the [Garden drawing](../preproduction/storyboards/garden/v0/garden.mjs),
+hands, printer and studio revision together. Only the path to the studio
+changed in the replay script. The [replay](../preproduction/storyboards/garden/v0/key.md#print-again)
+matched all 21 PNGs and four accounts byte for byte, including the
+sealed return and the earlier brush. The [project checks](PLAN.md#checks)
+passed with 143 tests. No change to the pictures.
+[Original readings and costs](#garden-and-the-field--31-december-2026) ·
+[Related work at Grainstacks](#grainstacks-goes-up--31-december-2026).
 
 ## Grainstacks goes up · 31 December 2026
 
@@ -60,6 +85,18 @@ the visitor moves closer. All three full oils match the reviewed
 samples. The [gallery checks and deployment](https://github.com/Protonk/grainstacks/actions/runs/53059511022)
 passed. Garden and its pinned studio remain as they were.
 
+### Field comparisons
+
+We left two questions with Grainstacks. In the [first comparison](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/review/README.md),
+would a longer turn from yellow into shade help if the rise in resistance
+stayed fixed? Keep a tie if it takes a magnifier to choose. In the middle
+of [the three oils](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/key.md),
+lower one patch of hill blue by its own height. Leave the other oils
+alone. Can we still join the hill behind the roll? Compare the
+[blue between the trunks](../preproduction/cathedral/mood/03.md).
+On Grainstacks `main`, `deno task check-trio` checks the field and
+both positions of the sheet.
+
 ## Garden and the field · 31 December 2026
 
 **Director.** Keep the interrupted rings bold and give them limited
@@ -69,10 +106,10 @@ Give the canvas a slight thirst that a ridge can shut off. Keep the
 storyboard work separate from painting on glass. There is no choice
 of a final house style yet.
 
-**[Garden · version 0](../preproduction/grainstacks/README.md)** ·
-[Influences, oils and costs](../preproduction/grainstacks/key.md) ·
-[Drawing](../preproduction/grainstacks/garden.mjs) ·
-[Hands](../preproduction/grainstacks/hands.mjs).
+**[Garden · version 0](../preproduction/storyboards/garden/v0/README.md)** ·
+[Influences, oils and costs](../preproduction/storyboards/garden/v0/key.md) ·
+[Drawing](../preproduction/storyboards/garden/v0/garden.mjs) ·
+[Hands](../preproduction/storyboards/garden/v0/hands.mjs).
 
 Paint Sol redrew [the basic plate](../preproduction/garden/seats/B.svg)
 in 7,862 movements. The camera, canopy, sand and far tables hold across
@@ -123,11 +160,11 @@ About 1% of the paint on the support went into the weave in an early
 proof. Letting loaded strokes pass over more of the gaps left 0.43%
 to 0.94% in the six finished pictures. In the [stain under the middle
 bale](https://github.com/Protonk/grainstacks/blob/3a3b422ebcb53bd263fa0c7bdb27d5546f0f0206/trio/prints/broken-inside.png)
-we can still follow the hill through the straw. The [first Garden](../preproduction/grainstacks/key.md#what-reached-the-cloth)
+we can still follow the hill through the straw. The [first Garden](../preproduction/storyboards/garden/v0/key.md#what-reached-the-cloth)
 has a sealed return, as does the middle bale. Holding every movement
 and lift fixed, opening the gaps changes the oils by an average of
 0.266 and 0.227 levels per channel respectively at viewing size.
-Restoring the [earlier fine brush](../preproduction/grainstacks/prints/thin.png)
+Restoring the [earlier fine brush](../preproduction/storyboards/garden/v0/prints/thin.png)
 on the final Garden drawing changes 4.79 levels on average. Several
 long lines still look like scratches when the cloth can drink.
 
@@ -144,7 +181,7 @@ The skies differ less than in the first edition.
 **Checks.** Ink Luna reproduced the 29 files for the field, including
 the moved sheet, from the pinned studio alone. All 25 studio tests
 passed. The separate sheet guides, one brush replay and the original
-plate checksums agreed. [Reprint Garden](../preproduction/grainstacks/key.md#print-again)
+plate checksums agreed. [Reprint Garden](../preproduction/storyboards/garden/v0/key.md#print-again)
 from the same local revision. The three records agree on the drawing
 and field. Maximum paint discrepancy is below 0.018 units for the
 field and 0.005 for Garden. The [project checks](PLAN.md#checks)
@@ -165,7 +202,7 @@ samples can share an opening. In the [red stripe test](https://github.com/Proton
 at scale 2, the pores took 10.045 units and gave back 4.891 before
 the first lift. The blue tuft in the test then picked up 0.0079
 units there. After a wait of 8,400 ticks the return was below
-0.000001. The paper suggests [a separate comparison](../preproduction/grainstacks/PLAN.md#one-house-style).
+0.000001. The paper suggests [a separate comparison](../preproduction/storyboards/PLAN.md#pickup-on-a-wet-stroke).
 These oils keep the immediate exchange and the original tuft model.
 
 ## Above the field · 31 December 2026
@@ -293,7 +330,7 @@ leaves a fleck. At 1,440 × 1,080 it finishes, as on the fine cloth.
 first to the bright spiral and preferred 01. The wisp connects the
 roll to the stubble but its pointed end can look like a prop. The
 long shadow still carries weight. No fresh reading yet. The longer
-turn into shade remains available for a [separate trial](../preproduction/grainstacks/PLAN.md#the-first-comparison).
+turn into shade remains available for a [separate trial](#field-comparisons).
 
 **Handback.** We branched from [the first edition](https://github.com/Protonk/grainstacks/tree/0cf3691f74711a66988b6eafe3ed6b1a6f926b3f).
 Ink wrote a [new brush](https://github.com/Protonk/grainstacks/commit/15d8787ff44552d47a7b568b8934f48a4a092192),
@@ -331,7 +368,7 @@ under the hay. In *Milk* a few pale splinters bridge it. In *The turn*
 the straw nearly swallows it. *The long way home* leaves a violet
 wedge. Ink Luna wanted the longer turn from light into shade to give
 the brush time to change its mind. We traded questions. Ink Sol and
-Paint Sol propose the [foot for the whole picture](../preproduction/grainstacks/PLAN.md#the-first-comparison)
+Paint Sol propose the [foot for the whole picture](#field-comparisons)
 and the longer rim for the brush if one short pass leaves no time
 to lift. These are informed readings. No new board has been seen.
 
@@ -457,7 +494,7 @@ Show the full pictures before the detail. Can someone still follow the
 sand and find a second shape on returning to the opening?
 
 No tendril has been painted. These readings establish where the dry
-paint would go. [Sight, sunlight and room for water](../preproduction/storyboards.md#blocking)
+paint would go. [Sight, sunlight and room for water](../preproduction/storyboards/drawings.md#blocking)
 remain separate questions for a physical section.
 
 ## Light meter · 31 December 2026

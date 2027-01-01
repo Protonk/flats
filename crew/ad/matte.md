@@ -47,7 +47,7 @@ Use the linked prints and point readings as controls.
    as an old one. Report clipping, numerical approximations and visible
    losses. A limit on vertices, marks or precision must never silently
    shorten a stroke.
-5. **Keep the drawing, ticket and paint independent.** A [brush note](../../preproduction/storyboards.md#brush-notes)
+5. **Keep the drawing, ticket and paint independent.** A [brush note](../../preproduction/storyboards/drawings.md#brush-notes)
    can cover a patch of the frame without making a stroke. Copy it
    once onto either registered face, redraw freely, leave it unanswered
    or send back another note. A request on FAR can be answered by

@@ -2,7 +2,7 @@
 # Rebuild Garden with the studio that made the prints. Leave both checkouts in place.
 set -eu
 here=$(CDPATH='' cd "$(dirname "$0")" && pwd)
-studio=${GRAINSTACKS:-"$here/../../../grainstacks"}
+studio=${GRAINSTACKS:-"$here/../../../../../grainstacks"}
 rev=d47b048dd3e0d6f979f5c383e96149a34ea661c8
 case "$*" in
   ""|--check) ;;

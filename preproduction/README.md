@@ -2,6 +2,9 @@
 
 How different can three views feel within the same frame?
 
+[Storyboards](storyboards/) · [Garden, version 0](storyboards/garden/v0/README.md) ·
+[The Cathedral, a brief for the director](storyboards/cathedral/brief.md)
+
 ## Katsushika Hokusai
 
 | [Garden](garden/) | [The Cathedral](cathedral/) | [A Precipice](precipice/) |
@@ -64,7 +67,7 @@ Each picture above opens a mood board. Compare the [six drawings](seats.md)
 and the [dry paintings](matte/easel/). For the framing choices and open
 questions see [current work](../production/book.md#current-work).
 Open the [matte table](matte/easel/plates/table.html) locally.
-Draw a [brush note](storyboards.md#brush-notes) on either image.
+Draw a [brush note](storyboards/drawings.md#brush-notes) on either image.
 The note stays with the drawing when you change the glass or paint.
 
 The [earlier comparisons](../production/wall.html) include four versions

@@ -26,7 +26,7 @@ fixed during a paint comparison.
    crossing a panel off centre. Repainting the clear margin must
    leave the solid and the water gap unchanged.
 3. **Compare a shadow at two distances.** This [deferred study](../../production/PLAN.md#deferred-work)
-   needs a [physical section](../storyboards.md#blocking). Let the
+   needs a [physical section](../storyboards/drawings.md#blocking). Let the
    foreground hide a point the sun can still reach. Use the
    [chalk and apricot pair](../ocean-science/PLAN.md#work-on-the-fills). Match bands by wavelength and convert millimetres to
    metres at the boundary. Follow both paths through water with

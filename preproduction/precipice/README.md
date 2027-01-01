@@ -2,6 +2,8 @@
 
 *Long and deep.*
 
+[Basic plate](../matte/easel/plates/precipice-A.png) · [Storyboards](../storyboards/)
+
 - [Mood board 1 · What holds the blue open?](mood/01.md)
 - [Mood board 2 · How far away is that sail?](mood/02.md)
 - [Mood board 3 · Which flowers belong to the wall?](mood/03.md)

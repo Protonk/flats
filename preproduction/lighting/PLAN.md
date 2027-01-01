@@ -45,7 +45,7 @@ light path it blocks. Leave visibility to the reader.
 
 ## One view worth lighting
 
-For a wet set, take the [blocking](../storyboards.md#blocking)
+For a wet set, take the [blocking](../storyboards/drawings.md#blocking)
 from the chosen seat and name one mark on each painting. Show the
 sun, sky, glass, water level, camera window and actual light paths
 in section. Check the [water gaps](../machine-shop/) and extend the
@@ -57,7 +57,7 @@ trials serve only these trials.
 - In **Garden**, can two little patches of sand under different tables
   change together? Compare a gap near the edge of a shadow with a
   wider gap. Include the view with the reflection cut.
-- In **The Cathedral**, try the [two vermilion marks](../storyboards.md#the-arch)
+- In **The Cathedral**, try the [two vermilion marks](../storyboards/drawings.md#the-arch)
   in the Antarctic fill. Can one opening serve both landings? Save the
   order of discovery after seeing the exposure.
 - In **A Precipice**, put the shadow caster just outside the frame.
